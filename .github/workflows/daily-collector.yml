@@ -1,0 +1,110 @@
+name: Basketball Daily Collector
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Match date (YYYY-MM-DD)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install libraries
+        run: pip install sportsdataverse==0.2.0
+
+      - name: Collect daily data
+        env:
+          MATCH_DATE: ${{ inputs.date }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          from pathlib import Path
+          from datetime import date, datetime, timezone
+
+          from sportsdataverse.nba.nba_espn_ext import espn_nba_scoreboard
+          from sportsdataverse.basketball.cba import cba_schedule_day
+          from sportsdataverse.basketball.kbl import kbl_schedule
+          from sportsdataverse.basketball.nbl import espn_nbl_scoreboard
+
+          day = date.fromisoformat(os.environ["MATCH_DATE"])
+          d = day.isoformat()
+          compact = day.strftime("%Y%m%d")
+
+          out = Path("daily-data")
+          out.mkdir(exist_ok=True)
+
+          sources = {
+              "NBA": lambda: espn_nba_scoreboard(dates=compact),
+              "CBA": lambda: cba_schedule_day(day=d),
+              "KBL": lambda: kbl_schedule(
+                  from_date=compact,
+                  to_date=compact
+              ),
+              "NBL": lambda: espn_nbl_scoreboard(dates=compact)
+          }
+
+          report = {
+              "requested_date": d,
+              "collected_at": datetime.now(timezone.utc).isoformat(),
+              "date_basis": "provider_calendar",
+              "leagues": {}
+          }
+
+          for league, fetch in sources.items():
+              try:
+                  rows = fetch().to_dicts()
+
+                  (out / f"{league}.json").write_text(
+                      json.dumps(
+                          rows,
+                          ensure_ascii=False,
+                          default=str
+                      ),
+                      encoding="utf-8"
+                  )
+
+                  report["leagues"][league] = {
+                      "status": "OK" if rows else "EMPTY_UNVERIFIED",
+                      "rows": len(rows)
+                  }
+
+              except Exception as e:
+                  report["leagues"][league] = {
+                      "status": "FAILED",
+                      "error": str(e)
+                  }
+
+          (out / "summary.json").write_text(
+              json.dumps(report, indent=2),
+              encoding="utf-8"
+          )
+
+          print(json.dumps(report, indent=2))
+
+          if any(
+              x["status"] == "FAILED"
+              for x in report["leagues"].values()
+          ):
+              raise SystemExit(1)
+          PY
+
+      - name: Save daily data
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: basketball-daily-data
+          path: daily-data/
+          retention-days: 7
