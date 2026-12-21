@@ -1,0 +1,53 @@
+name: Multi League Data Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        league: [CBA, KBL, NBL]
+
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install SportsDataverse
+        run: pip install sportsdataverse==0.2.0
+
+      - name: Test league data
+        env:
+          LEAGUE: ${{ matrix.league }}
+        run: |
+          python - <<'PY'
+          import os
+          league = os.environ["LEAGUE"]
+
+          if league == "CBA":
+              from sportsdataverse.basketball.cba import cba_player_box, parse_cba_player_box
+              raw = cba_player_box(schedule_id=100105799, return_parsed=False)
+              df = parse_cba_player_box(raw)
+
+          elif league == "KBL":
+              from sportsdataverse.basketball.kbl import kbl_score_track, parse_kbl_score_track
+              raw = kbl_score_track("S47G01N49", return_parsed=False)
+              df = parse_kbl_score_track(raw)
+
+          elif league == "NBL":
+              from sportsdataverse.basketball.nbl_au import nbl_rosetta_match, parse_nbl_rosetta_match_pbp
+              raw = nbl_rosetta_match(match_id="b217a699-4bef-11f0-bc08-933162362355", return_parsed=False)
+              df = parse_nbl_rosetta_match_pbp(raw)
+
+          assert len(df) > 0, "No usable data"
+          print(league, "DATA: OK")
+          print("Rows:", len(df))
+          print(df.head())
+          PY
