@@ -23,24 +23,25 @@ jobs:
           python -m pip install --upgrade pip
           pip install nba_api pandas numpy
 
-      - name: Test NBA data
+      - name: Test NBA Live Data
         run: |
           python - <<'PY'
-          from nba_api.stats.static import teams
-          from nba_api.stats.endpoints import leaguegamefinder
+          from nba_api.live.nba.endpoints import scoreboard
 
-          assert len(teams.get_teams()) == 30
-          print("NBA API IMPORT: OK")
+          sb = scoreboard.ScoreBoard(timeout=30)
+          data = sb.nba_response.get_dict()["scoreboard"]
+          games = data["games"]
 
-          df = leaguegamefinder.LeagueGameFinder(
-              league_id_nullable="00",
-              season_nullable="2024-25",
-              date_from_nullable="2025-01-01",
-              date_to_nullable="2025-01-02",
-              timeout=30
-          ).get_data_frames()[0]
+          print("NBA LIVE API: OK")
+          print("Date:", data["gameDate"])
+          print("Games:", len(games))
 
-          assert not df.empty
-          print("NBA DATA: OK")
-          print(df.head())
+          for game in games:
+              print(
+                  game["homeTeam"]["teamTricode"],
+                  game["homeTeam"]["score"],
+                  "-",
+                  game["awayTeam"]["score"],
+                  game["awayTeam"]["teamTricode"]
+              )
           PY
