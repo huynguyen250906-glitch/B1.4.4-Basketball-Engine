@@ -1,0 +1,1981 @@
+{
+  "batch": "B010",
+  "revision": "R2-FT-window-audit",
+  "observation_time_vn": "2026-12-22T04:01:46+07:00",
+  "state": "research_only_not_full_C1",
+  "R1": {
+    "path": "archive/research/B010/R1-diagnostic.json",
+    "blob_sha": "f27e1c3bd9547ce7f2b8ee1ea0b6409a9a47a335"
+  },
+  "source_dates": "2026-11-01 through 2026-12-20 provider calendar; no target results used",
+  "sources": [
+    "https://www.landofbasketball.com/results/2026_2027_nov_scores.htm",
+    "https://www.landofbasketball.com/results/2026_2027_dec_scores.htm",
+    "https://fathomytics.com/nba/schedule?week=2026-11-25"
+  ],
+  "source_notes": [
+    "Scores transcribed, mostly from same provider; independent audit incomplete; synthetic date/team keys not provider game IDs; exact final publication and tipoff timestamps not established.",
+    "NBA Cup championship December 11 excluded; FT includes OT."
+  ],
+  "raw_game_count": 336,
+  "raw_compact_format": "Each line is MM-DD followed by away/team score and home/team score pairs from source order. Year 2026.",
+  "raw_compact": "11-01 BOS108 ORL97 BKN98 IND90 LAC112 GSW124 TOR125 LAL131\n11-02 OKC117 CLE112 WSH103 ORL94 DET124 CHA91 ATL108 IND104 CHI107 PHI126 BKN90 NYK103 MIL100 MIN112 NOP135 MEM134 SAC115 DAL100 UTA97 SAS119 BOS93 HOU109 POR118 DEN110 TOR125 LAC118 MIA117 LAL138 PHX113 GSW116\n11-04 PHI112 DET106 ATL120 WSH105 CHA104 BKN114 CHI105 NYK135 MIL102 BOS109 UTA113 NOP120 IND107 MEM103 CLE116 OKC124 MIN117 HOU107 TOR109 DEN128 POR132 PHX119 DAL111 SAS112 LAL116 SAC103 MIA117 LAC116\n11-05 ORL104 PHX117 MIA100 GSW120\n11-06 WSH132 ATL139 BOS119 CHA80 PHI95 CLE119 OKC128 MEM97 TOR121 MIL107 MIN115 NOP109 UTA100 DAL112 SAS124 SAC109 POR118 LAL124\n11-07 DEN114 IND102 BKN121 ATL124 WSH75 OKC114 NYK109 CLE97 ORL119 GSW126 HOU99 PHX102 SAS125 POR103\n11-08 PHI127 CHI121 LAL121 DET116 UTA100 MIN115 BKN93 DAL130 BOS117 MIL97 NOP123 LAC139 MIA114 SAC108\n11-09 CLE112 CHA124 WSH111 DET122 LAL124 ATL114 MEM118 TOR102 IND122 DAL125 DEN100 HOU110 SAS122 PHX96 NOP87 GSW138\n11-10 MIL85 NYK117 BOS123 PHI101 LAC110 PHX133 MIA115 UTA109 ORL107 SAC100 OKC103 POR123\n11-11 CLE115 NYK107 BOS98 TOR93 WSH101 IND114 LAL123 MIL112 SAS124 CHI119 BKN145 NOP111 DEN123 MEM118 ORL123 UTA108 GSW108 HOU115 OKC108 POR118\n11-12 DET144 WSH140 TOR112 PHI123 DAL94 MIN133 CHA96 PHX101\n11-13 NYK104 IND106 MIL99 ORL107 CLE121 MIA133 MEM142 NOP111 ATL117 CHI125 UTA118 HOU125 GSW85 SAS123 POR120 SAC107 OKC112 LAC113\n11-14 DEN116 NOP108 DAL117 CLE127 DET117 MIA137 BKN110 MEM129 CHI117 MIN106\n11-15 IND124 PHI131 LAL131 PHX123 CHA105 LAC113 SAS110 UTA102 NYK112 TOR108 DAL94 BOS131 HOU147 WSH119 ATL113 MIL106 OKC125 SAC103\n11-16 ORL115 BOS105 MEM136 WSH120 CHI115 CLE126 HOU110 MIA128 PHI135 BKN123 POR98 MIN106 GSW94 NOP115 PHX117 DEN105\n11-17 NYK111 TOR102 POR105 MIN106 DET105 SAS93 UTA132 LAC107 CHA114 LAL118\n11-18 HOU119 IND104 MIL130 MIA137 PHI121 ORL116 MEM124 CLE121 WSH103 TOR99 CHI137 BKN107 ATL117 OKC112 DET122 NOP109 GSW94 DAL116 BOS101 DEN105 PHX128 SAC107 UTA109 LAL97\n11-19 NYK102 MIN99 POR124 MIL114 GSW98 MEM126 LAC112 SAS124\n11-20 CHA97 ATL111 TOR105 DET102 IND119 CLE128 ORL113 BKN111 NOP120 OKC126 WSH98 CHI94 PHX111 UTA101 HOU124 DEN133 SAC104 LAL106\n11-21 MIL129 PHI132 POR96 NYK97 NOP91 SAS114 LAC100 DAL110 MEM95 MIN104 BOS96 SAC97\n11-22 DET97 ATL107 OKC113 MIA123 ORL96 WSH116 DAL116 UTA114 DEN151 CHI145 IND106 NYK113 BOS87 GSW88\n11-23 MEM117 CHA111 POR128 PHI111 OKC120 IND125 MIL116 TOR111 BKN116 MIN142 CLE108 CHI122 PHX123 NOP119 LAC104 HOU116 UTA94 LAL109 SAS123 SAC107\n11-24 DET104 ORL86 BOS131 WSH116 DAL120 DEN101\n11-25 MIA104 PHI111 CHI107 CHA105 MIN113 OKC106 CLE102 NYK121 BKN104 MIL97 LAC97 MEM115 PHX104 HOU116 SAS111 POR116 SAC110 GSW129\n11-27 MIA108 NYK105 PHI111 IND87 MIL98 DET113 BKN100 TOR124 ATL87 BOS86 MEM114 MIN109 DAL113 PHX109 LAL96 SAS99 DEN120 UTA107 NOP105 LAC104 GSW94 POR116\n11-28 ORL116 WSH91 BKN118 CHA116 OKC111 MIL119 IND107 CHI108 PHI93 HOU131\n11-29 MIA124 CLE119 BOS105 SAS126 LAL103 MEM95 PHX105 UTA112 ATL132 NYK108 NOP109 POR112 ORL108 DET101 DEN105 TOR118 LAC103 GSW105 MIN116 SAC98\n11-30 DEN99 DET112 WSH103 CHA115 OKC109 BKN101 LAL105 HOU110 SAS125 MIL132 BOS125 DAL101 NOP113 SAC105\n12-01 MEM97 PHI103 IND124 CLE107 ATL100 MIA105 NYK117 CHI123 TOR114 HOU119 LAC104 PHX94 UTA114 GSW110 MIN113 POR104\n12-02 MEM89 DET97 DEN103 PHI119 CHA99 BOS105 ORL104 DAL96 NYK103 MIL114 LAL129 NOP123 BKN119 OKC111 TOR109 SAS120 IND127 ATL119 SAC101 PHX116 MIN124 LAC122\n12-03 WSH121 MIA125 CLE116 CHI104 UTA109 POR118\n12-04 PHI98 ATL107 SAS129 DAL122\n12-05 BOS117 DET103 MEM102 POR88\n12-06 PHX110 HOU121 MIL109 UTA136 WSH115 NYK112 ORL118 CLE105 LAC104 MIN105 LAL117 OKC113 SAC102 DEN115\n12-07 MIA110 IND138 CHA111 TOR117 BKN118 CHI91 GSW120 NOP119\n12-08 BOS111 ATL97 SAS109 MEM91\n12-10 DET110 PHI93 NYK114 CHA103 CHI106 ORL101 IND105 WSH106 CLE89 MIA139 NOP116 BKN121 POR95 DAL129 TOR130 MIL119 OKC123 PHX104 MIN106 SAC109 DEN117 GSW142 UTA120 LAL119 HOU127 LAC113\n12-12 MIL103 MEM136 CHA96 WSH90 ORL118 PHI100 GSW116 CLE106 NYK98 MIA104 MIN131 PHX119 DEN137 UTA123 ATL121 POR114\n12-13 BOS115 BKN105 TOR110 OKC116 DET108 IND122 HOU107 CHI115 LAC106 SAS111 NOP122 SAC110\n12-14 PHI101 ORL133 TOR99 CHA110 BKN108 DET106 WSH103 BOS134 MIA125 CHI120 MIL104 DAL119 GSW129 MEM135 NYK113 HOU107 ATL106 PHX124 MIN119 UTA115 NOP103 LAL111\n12-15 SAS117 CLE113 DEN120 POR111\n12-16 GSW106 IND129 WSH114 BOS119 CLE130 ORL112 LAC86 CHA109 PHX120 DET108 DAL124 BKN118 SAS106 TOR93 NYK114 NOP113 MIA106 MEM113 UTA96 CHI131 SAC102 OKC113 MIL111 HOU122 LAL121 MIN118\n12-17 DAL108 PHI111 POR108 IND100 ATL122 DEN115\n12-18 OKC109 CHA121 GSW112 TOR115 NYK105 WSH108 CLE109 DET118 ORL101 BKN97 UTA129 BOS144 PHX119 MIL113 LAL131 MIN116 LAC106 MIA117 CHI111 SAS107 SAC123 NOP112 HOU131 MEM104\n12-19 POR119 CHA108 ORL91 ATL99 CHI107 DAL128 LAL114 DEN106\n12-20 WSH102 BKN105 HOU106 TOR108 PHX105 MEM96 UTA115 CLE119 SAC107 MIA119 OKC120 ATL110 SAS109 NOP96 GSW116 MIL101 DET115 BOS118 IND132 LAC124",
+  "teamInputs": {
+    "ORL": {
+      "7": {
+        "PF": 110.57142857142857,
+        "PA": 105.42857142857143,
+        "game_ids": [
+          "2026-12-19:ORL:ATL",
+          "2026-12-18:ORL:BKN",
+          "2026-12-16:CLE:ORL",
+          "2026-12-14:PHI:ORL",
+          "2026-12-12:ORL:PHI",
+          "2026-12-10:CHI:ORL",
+          "2026-12-06:ORL:CLE"
+        ]
+      },
+      "20": {
+        "PF": 109.4,
+        "PA": 106.65,
+        "game_ids": [
+          "2026-12-19:ORL:ATL",
+          "2026-12-18:ORL:BKN",
+          "2026-12-16:CLE:ORL",
+          "2026-12-14:PHI:ORL",
+          "2026-12-12:ORL:PHI",
+          "2026-12-10:CHI:ORL",
+          "2026-12-06:ORL:CLE",
+          "2026-12-02:ORL:DAL",
+          "2026-11-29:ORL:DET",
+          "2026-11-28:ORL:WSH",
+          "2026-11-24:DET:ORL",
+          "2026-11-22:ORL:WSH",
+          "2026-11-20:ORL:BKN",
+          "2026-11-18:PHI:ORL",
+          "2026-11-16:ORL:BOS",
+          "2026-11-13:MIL:ORL",
+          "2026-11-11:ORL:UTA",
+          "2026-11-10:ORL:SAC",
+          "2026-11-07:ORL:GSW",
+          "2026-11-05:ORL:PHX"
+        ]
+      },
+      "observed_games": 22,
+      "last_game": "2026-12-19"
+    },
+    "SAC": {
+      "7": {
+        "PF": 107.71428571428571,
+        "PA": 114.71428571428571,
+        "game_ids": [
+          "2026-12-20:SAC:MIA",
+          "2026-12-18:SAC:NOP",
+          "2026-12-16:SAC:OKC",
+          "2026-12-13:NOP:SAC",
+          "2026-12-10:MIN:SAC",
+          "2026-12-06:SAC:DEN",
+          "2026-12-02:SAC:PHX"
+        ]
+      },
+      "20": {
+        "PF": 105.6,
+        "PA": 116,
+        "game_ids": [
+          "2026-12-20:SAC:MIA",
+          "2026-12-18:SAC:NOP",
+          "2026-12-16:SAC:OKC",
+          "2026-12-13:NOP:SAC",
+          "2026-12-10:MIN:SAC",
+          "2026-12-06:SAC:DEN",
+          "2026-12-02:SAC:PHX",
+          "2026-11-30:NOP:SAC",
+          "2026-11-29:MIN:SAC",
+          "2026-11-25:SAC:GSW",
+          "2026-11-23:SAS:SAC",
+          "2026-11-21:BOS:SAC",
+          "2026-11-20:SAC:LAL",
+          "2026-11-18:PHX:SAC",
+          "2026-11-15:OKC:SAC",
+          "2026-11-13:POR:SAC",
+          "2026-11-10:ORL:SAC",
+          "2026-11-08:MIA:SAC",
+          "2026-11-06:SAS:SAC",
+          "2026-11-04:LAL:SAC"
+        ]
+      },
+      "observed_games": 21,
+      "last_game": "2026-12-20"
+    },
+    "CLE": {
+      "7": {
+        "PF": 110.14285714285714,
+        "PA": 119.28571428571429,
+        "game_ids": [
+          "2026-12-20:UTA:CLE",
+          "2026-12-18:CLE:DET",
+          "2026-12-16:CLE:ORL",
+          "2026-12-15:SAS:CLE",
+          "2026-12-12:GSW:CLE",
+          "2026-12-10:CLE:MIA",
+          "2026-12-06:ORL:CLE"
+        ]
+      },
+      "20": {
+        "PF": 113.5,
+        "PA": 118.9,
+        "game_ids": [
+          "2026-12-20:UTA:CLE",
+          "2026-12-18:CLE:DET",
+          "2026-12-16:CLE:ORL",
+          "2026-12-15:SAS:CLE",
+          "2026-12-12:GSW:CLE",
+          "2026-12-10:CLE:MIA",
+          "2026-12-06:ORL:CLE",
+          "2026-12-03:CLE:CHI",
+          "2026-12-01:IND:CLE",
+          "2026-11-29:MIA:CLE",
+          "2026-11-25:CLE:NYK",
+          "2026-11-23:CLE:CHI",
+          "2026-11-20:IND:CLE",
+          "2026-11-18:MEM:CLE",
+          "2026-11-16:CHI:CLE",
+          "2026-11-14:DAL:CLE",
+          "2026-11-13:CLE:MIA",
+          "2026-11-11:CLE:NYK",
+          "2026-11-09:CLE:CHA",
+          "2026-11-07:NYK:CLE"
+        ]
+      },
+      "observed_games": 23,
+      "last_game": "2026-12-20"
+    },
+    "NYK": {
+      "7": {
+        "PF": 108.42857142857143,
+        "PA": 109.14285714285714,
+        "game_ids": [
+          "2026-12-18:NYK:WSH",
+          "2026-12-16:NYK:NOP",
+          "2026-12-14:NYK:HOU",
+          "2026-12-12:NYK:MIA",
+          "2026-12-10:NYK:CHA",
+          "2026-12-06:WSH:NYK",
+          "2026-12-02:NYK:MIL"
+        ]
+      },
+      "20": {
+        "PF": 109.1,
+        "PA": 107.15,
+        "game_ids": [
+          "2026-12-18:NYK:WSH",
+          "2026-12-16:NYK:NOP",
+          "2026-12-14:NYK:HOU",
+          "2026-12-12:NYK:MIA",
+          "2026-12-10:NYK:CHA",
+          "2026-12-06:WSH:NYK",
+          "2026-12-02:NYK:MIL",
+          "2026-12-01:NYK:CHI",
+          "2026-11-29:ATL:NYK",
+          "2026-11-27:MIA:NYK",
+          "2026-11-25:CLE:NYK",
+          "2026-11-22:IND:NYK",
+          "2026-11-21:POR:NYK",
+          "2026-11-19:NYK:MIN",
+          "2026-11-17:NYK:TOR",
+          "2026-11-15:NYK:TOR",
+          "2026-11-13:NYK:IND",
+          "2026-11-11:CLE:NYK",
+          "2026-11-10:MIL:NYK",
+          "2026-11-07:NYK:CLE"
+        ]
+      },
+      "observed_games": 22,
+      "last_game": "2026-12-18"
+    },
+    "CHA": {
+      "7": {
+        "PF": 108.28571428571429,
+        "PA": 104.85714285714286,
+        "game_ids": [
+          "2026-12-19:POR:CHA",
+          "2026-12-18:OKC:CHA",
+          "2026-12-16:LAC:CHA",
+          "2026-12-14:TOR:CHA",
+          "2026-12-12:CHA:WSH",
+          "2026-12-10:NYK:CHA",
+          "2026-12-07:CHA:TOR"
+        ]
+      },
+      "20": {
+        "PF": 105.75,
+        "PA": 109.8,
+        "game_ids": [
+          "2026-12-19:POR:CHA",
+          "2026-12-18:OKC:CHA",
+          "2026-12-16:LAC:CHA",
+          "2026-12-14:TOR:CHA",
+          "2026-12-12:CHA:WSH",
+          "2026-12-10:NYK:CHA",
+          "2026-12-07:CHA:TOR",
+          "2026-12-02:CHA:BOS",
+          "2026-11-30:WSH:CHA",
+          "2026-11-28:BKN:CHA",
+          "2026-11-25:CHI:CHA",
+          "2026-11-23:MEM:CHA",
+          "2026-11-20:CHA:ATL",
+          "2026-11-17:CHA:LAL",
+          "2026-11-15:CHA:LAC",
+          "2026-11-12:CHA:PHX",
+          "2026-11-09:CLE:CHA",
+          "2026-11-06:BOS:CHA",
+          "2026-11-04:CHA:BKN",
+          "2026-11-02:DET:CHA"
+        ]
+      },
+      "observed_games": 20,
+      "last_game": "2026-12-19"
+    },
+    "PHI": {
+      "7": {
+        "PF": 103.57142857142857,
+        "PA": 110.85714285714286,
+        "game_ids": [
+          "2026-12-17:DAL:PHI",
+          "2026-12-14:PHI:ORL",
+          "2026-12-12:ORL:PHI",
+          "2026-12-10:DET:PHI",
+          "2026-12-04:PHI:ATL",
+          "2026-12-02:DEN:PHI",
+          "2026-12-01:MEM:PHI"
+        ]
+      },
+      "20": {
+        "PF": 111.4,
+        "PA": 114.95,
+        "game_ids": [
+          "2026-12-17:DAL:PHI",
+          "2026-12-14:PHI:ORL",
+          "2026-12-12:ORL:PHI",
+          "2026-12-10:DET:PHI",
+          "2026-12-04:PHI:ATL",
+          "2026-12-02:DEN:PHI",
+          "2026-12-01:MEM:PHI",
+          "2026-11-28:PHI:HOU",
+          "2026-11-27:PHI:IND",
+          "2026-11-25:MIA:PHI",
+          "2026-11-23:POR:PHI",
+          "2026-11-21:MIL:PHI",
+          "2026-11-18:PHI:ORL",
+          "2026-11-16:PHI:BKN",
+          "2026-11-15:IND:PHI",
+          "2026-11-12:TOR:PHI",
+          "2026-11-10:BOS:PHI",
+          "2026-11-08:PHI:CHI",
+          "2026-11-06:PHI:CLE",
+          "2026-11-04:PHI:DET"
+        ]
+      },
+      "observed_games": 21,
+      "last_game": "2026-12-17"
+    },
+    "BKN": {
+      "7": {
+        "PF": 110.28571428571429,
+        "PA": 107.85714285714286,
+        "game_ids": [
+          "2026-12-20:WSH:BKN",
+          "2026-12-18:ORL:BKN",
+          "2026-12-16:DAL:BKN",
+          "2026-12-14:BKN:DET",
+          "2026-12-13:BOS:BKN",
+          "2026-12-10:NOP:BKN",
+          "2026-12-07:BKN:CHI"
+        ]
+      },
+      "20": {
+        "PF": 112,
+        "PA": 116.65,
+        "game_ids": [
+          "2026-12-20:WSH:BKN",
+          "2026-12-18:ORL:BKN",
+          "2026-12-16:DAL:BKN",
+          "2026-12-14:BKN:DET",
+          "2026-12-13:BOS:BKN",
+          "2026-12-10:NOP:BKN",
+          "2026-12-07:BKN:CHI",
+          "2026-12-02:BKN:OKC",
+          "2026-11-30:OKC:BKN",
+          "2026-11-28:BKN:CHA",
+          "2026-11-27:BKN:TOR",
+          "2026-11-25:BKN:MIL",
+          "2026-11-23:BKN:MIN",
+          "2026-11-20:ORL:BKN",
+          "2026-11-18:CHI:BKN",
+          "2026-11-16:PHI:BKN",
+          "2026-11-14:BKN:MEM",
+          "2026-11-11:BKN:NOP",
+          "2026-11-08:BKN:DAL",
+          "2026-11-07:BKN:ATL"
+        ]
+      },
+      "observed_games": 23,
+      "last_game": "2026-12-20"
+    },
+    "POR": {
+      "7": {
+        "PF": 107.57142857142857,
+        "PA": 112.71428571428571,
+        "game_ids": [
+          "2026-12-19:POR:CHA",
+          "2026-12-17:POR:IND",
+          "2026-12-15:DEN:POR",
+          "2026-12-12:ATL:POR",
+          "2026-12-10:POR:DAL",
+          "2026-12-05:MEM:POR",
+          "2026-12-03:UTA:POR"
+        ]
+      },
+      "20": {
+        "PF": 110.8,
+        "PA": 109.65,
+        "game_ids": [
+          "2026-12-19:POR:CHA",
+          "2026-12-17:POR:IND",
+          "2026-12-15:DEN:POR",
+          "2026-12-12:ATL:POR",
+          "2026-12-10:POR:DAL",
+          "2026-12-05:MEM:POR",
+          "2026-12-03:UTA:POR",
+          "2026-12-01:MIN:POR",
+          "2026-11-29:NOP:POR",
+          "2026-11-27:GSW:POR",
+          "2026-11-25:SAS:POR",
+          "2026-11-23:POR:PHI",
+          "2026-11-21:POR:NYK",
+          "2026-11-19:POR:MIL",
+          "2026-11-17:POR:MIN",
+          "2026-11-16:POR:MIN",
+          "2026-11-13:POR:SAC",
+          "2026-11-11:OKC:POR",
+          "2026-11-10:OKC:POR",
+          "2026-11-07:SAS:POR"
+        ]
+      },
+      "observed_games": 23,
+      "last_game": "2026-12-19"
+    },
+    "MIA": {
+      "7": {
+        "PF": 117.14285714285714,
+        "PA": 110.14285714285714,
+        "game_ids": [
+          "2026-12-20:SAC:MIA",
+          "2026-12-18:LAC:MIA",
+          "2026-12-16:MIA:MEM",
+          "2026-12-14:MIA:CHI",
+          "2026-12-12:NYK:MIA",
+          "2026-12-10:CLE:MIA",
+          "2026-12-07:MIA:IND"
+        ]
+      },
+      "20": {
+        "PF": 118.65,
+        "PA": 112.75,
+        "game_ids": [
+          "2026-12-20:SAC:MIA",
+          "2026-12-18:LAC:MIA",
+          "2026-12-16:MIA:MEM",
+          "2026-12-14:MIA:CHI",
+          "2026-12-12:NYK:MIA",
+          "2026-12-10:CLE:MIA",
+          "2026-12-07:MIA:IND",
+          "2026-12-03:WSH:MIA",
+          "2026-12-01:ATL:MIA",
+          "2026-11-29:MIA:CLE",
+          "2026-11-27:MIA:NYK",
+          "2026-11-25:MIA:PHI",
+          "2026-11-22:OKC:MIA",
+          "2026-11-18:MIL:MIA",
+          "2026-11-16:HOU:MIA",
+          "2026-11-14:DET:MIA",
+          "2026-11-13:CLE:MIA",
+          "2026-11-10:MIA:UTA",
+          "2026-11-08:MIA:SAC",
+          "2026-11-05:MIA:GSW"
+        ]
+      },
+      "observed_games": 22,
+      "last_game": "2026-12-20"
+    },
+    "CHI": {
+      "7": {
+        "PF": 111.57142857142857,
+        "PA": 111.71428571428571,
+        "game_ids": [
+          "2026-12-19:CHI:DAL",
+          "2026-12-18:CHI:SAS",
+          "2026-12-16:UTA:CHI",
+          "2026-12-14:MIA:CHI",
+          "2026-12-13:HOU:CHI",
+          "2026-12-10:CHI:ORL",
+          "2026-12-07:BKN:CHI"
+        ]
+      },
+      "20": {
+        "PF": 115.9,
+        "PA": 114.55,
+        "game_ids": [
+          "2026-12-19:CHI:DAL",
+          "2026-12-18:CHI:SAS",
+          "2026-12-16:UTA:CHI",
+          "2026-12-14:MIA:CHI",
+          "2026-12-13:HOU:CHI",
+          "2026-12-10:CHI:ORL",
+          "2026-12-07:BKN:CHI",
+          "2026-12-03:CLE:CHI",
+          "2026-12-01:NYK:CHI",
+          "2026-11-28:IND:CHI",
+          "2026-11-25:CHI:CHA",
+          "2026-11-23:CLE:CHI",
+          "2026-11-22:DEN:CHI",
+          "2026-11-20:WSH:CHI",
+          "2026-11-18:CHI:BKN",
+          "2026-11-16:CHI:CLE",
+          "2026-11-14:CHI:MIN",
+          "2026-11-13:ATL:CHI",
+          "2026-11-11:SAS:CHI",
+          "2026-11-08:PHI:CHI"
+        ]
+      },
+      "observed_games": 22,
+      "last_game": "2026-12-19"
+    },
+    "MIN": {
+      "7": {
+        "PF": 117,
+        "PA": 117.28571428571429,
+        "game_ids": [
+          "2026-12-18:LAL:MIN",
+          "2026-12-16:LAL:MIN",
+          "2026-12-14:MIN:UTA",
+          "2026-12-12:MIN:PHX",
+          "2026-12-10:MIN:SAC",
+          "2026-12-06:LAC:MIN",
+          "2026-12-02:MIN:LAC"
+        ]
+      },
+      "20": {
+        "PF": 114.8,
+        "PA": 108.95,
+        "game_ids": [
+          "2026-12-18:LAL:MIN",
+          "2026-12-16:LAL:MIN",
+          "2026-12-14:MIN:UTA",
+          "2026-12-12:MIN:PHX",
+          "2026-12-10:MIN:SAC",
+          "2026-12-06:LAC:MIN",
+          "2026-12-02:MIN:LAC",
+          "2026-12-01:MIN:POR",
+          "2026-11-29:MIN:SAC",
+          "2026-11-27:MEM:MIN",
+          "2026-11-25:MIN:OKC",
+          "2026-11-23:BKN:MIN",
+          "2026-11-21:MEM:MIN",
+          "2026-11-19:NYK:MIN",
+          "2026-11-17:POR:MIN",
+          "2026-11-16:POR:MIN",
+          "2026-11-14:CHI:MIN",
+          "2026-11-12:DAL:MIN",
+          "2026-11-08:UTA:MIN",
+          "2026-11-06:MIN:NOP"
+        ]
+      },
+      "observed_games": 22,
+      "last_game": "2026-12-18"
+    },
+    "PHX": {
+      "7": {
+        "PF": 114.42857142857143,
+        "PA": 114,
+        "game_ids": [
+          "2026-12-20:PHX:MEM",
+          "2026-12-18:PHX:MIL",
+          "2026-12-16:PHX:DET",
+          "2026-12-14:ATL:PHX",
+          "2026-12-12:MIN:PHX",
+          "2026-12-10:OKC:PHX",
+          "2026-12-06:PHX:HOU"
+        ]
+      },
+      "20": {
+        "PF": 113.05,
+        "PA": 111.75,
+        "game_ids": [
+          "2026-12-20:PHX:MEM",
+          "2026-12-18:PHX:MIL",
+          "2026-12-16:PHX:DET",
+          "2026-12-14:ATL:PHX",
+          "2026-12-12:MIN:PHX",
+          "2026-12-10:OKC:PHX",
+          "2026-12-06:PHX:HOU",
+          "2026-12-02:SAC:PHX",
+          "2026-12-01:LAC:PHX",
+          "2026-11-29:PHX:UTA",
+          "2026-11-27:DAL:PHX",
+          "2026-11-25:PHX:HOU",
+          "2026-11-23:PHX:NOP",
+          "2026-11-20:PHX:UTA",
+          "2026-11-18:PHX:SAC",
+          "2026-11-16:PHX:DEN",
+          "2026-11-15:LAL:PHX",
+          "2026-11-12:CHA:PHX",
+          "2026-11-10:LAC:PHX",
+          "2026-11-09:SAS:PHX"
+        ]
+      },
+      "observed_games": 24,
+      "last_game": "2026-12-20"
+    },
+    "SAS": {
+      "7": {
+        "PF": 112.57142857142857,
+        "PA": 104.57142857142857,
+        "game_ids": [
+          "2026-12-20:SAS:NOP",
+          "2026-12-18:CHI:SAS",
+          "2026-12-16:SAS:TOR",
+          "2026-12-15:SAS:CLE",
+          "2026-12-13:LAC:SAS",
+          "2026-12-08:SAS:MEM",
+          "2026-12-04:SAS:DAL"
+        ]
+      },
+      "20": {
+        "PF": 115.1,
+        "PA": 105.35,
+        "game_ids": [
+          "2026-12-20:SAS:NOP",
+          "2026-12-18:CHI:SAS",
+          "2026-12-16:SAS:TOR",
+          "2026-12-15:SAS:CLE",
+          "2026-12-13:LAC:SAS",
+          "2026-12-08:SAS:MEM",
+          "2026-12-04:SAS:DAL",
+          "2026-12-02:TOR:SAS",
+          "2026-11-30:SAS:MIL",
+          "2026-11-29:BOS:SAS",
+          "2026-11-27:LAL:SAS",
+          "2026-11-25:SAS:POR",
+          "2026-11-23:SAS:SAC",
+          "2026-11-21:NOP:SAS",
+          "2026-11-19:LAC:SAS",
+          "2026-11-17:DET:SAS",
+          "2026-11-15:SAS:UTA",
+          "2026-11-13:GSW:SAS",
+          "2026-11-11:SAS:CHI",
+          "2026-11-09:SAS:PHX"
+        ]
+      },
+      "observed_games": 24,
+      "last_game": "2026-12-20"
+    },
+    "MIL": {
+      "7": {
+        "PF": 108.57142857142857,
+        "PA": 125.42857142857143,
+        "game_ids": [
+          "2026-12-20:GSW:MIL",
+          "2026-12-18:PHX:MIL",
+          "2026-12-16:MIL:HOU",
+          "2026-12-14:MIL:DAL",
+          "2026-12-12:MIL:MEM",
+          "2026-12-10:TOR:MIL",
+          "2026-12-06:MIL:UTA"
+        ]
+      },
+      "20": {
+        "PF": 110.55,
+        "PA": 119.9,
+        "game_ids": [
+          "2026-12-20:GSW:MIL",
+          "2026-12-18:PHX:MIL",
+          "2026-12-16:MIL:HOU",
+          "2026-12-14:MIL:DAL",
+          "2026-12-12:MIL:MEM",
+          "2026-12-10:TOR:MIL",
+          "2026-12-06:MIL:UTA",
+          "2026-12-02:NYK:MIL",
+          "2026-11-30:SAS:MIL",
+          "2026-11-28:OKC:MIL",
+          "2026-11-27:MIL:DET",
+          "2026-11-25:BKN:MIL",
+          "2026-11-23:MIL:TOR",
+          "2026-11-21:MIL:PHI",
+          "2026-11-19:POR:MIL",
+          "2026-11-18:MIL:MIA",
+          "2026-11-15:ATL:MIL",
+          "2026-11-13:MIL:ORL",
+          "2026-11-11:LAL:MIL",
+          "2026-11-10:MIL:NYK"
+        ]
+      },
+      "observed_games": 24,
+      "last_game": "2026-12-20"
+    },
+    "NOP": {
+      "7": {
+        "PF": 111.57142857142857,
+        "PA": 115.42857142857143,
+        "game_ids": [
+          "2026-12-20:SAS:NOP",
+          "2026-12-18:SAC:NOP",
+          "2026-12-16:NYK:NOP",
+          "2026-12-14:NOP:LAL",
+          "2026-12-13:NOP:SAC",
+          "2026-12-10:NOP:BKN",
+          "2026-12-07:GSW:NOP"
+        ]
+      },
+      "20": {
+        "PF": 110.1,
+        "PA": 118.9,
+        "game_ids": [
+          "2026-12-20:SAS:NOP",
+          "2026-12-18:SAC:NOP",
+          "2026-12-16:NYK:NOP",
+          "2026-12-14:NOP:LAL",
+          "2026-12-13:NOP:SAC",
+          "2026-12-10:NOP:BKN",
+          "2026-12-07:GSW:NOP",
+          "2026-12-02:LAL:NOP",
+          "2026-11-30:NOP:SAC",
+          "2026-11-29:NOP:POR",
+          "2026-11-27:NOP:LAC",
+          "2026-11-23:PHX:NOP",
+          "2026-11-21:NOP:SAS",
+          "2026-11-20:NOP:OKC",
+          "2026-11-18:DET:NOP",
+          "2026-11-16:GSW:NOP",
+          "2026-11-14:DEN:NOP",
+          "2026-11-13:MEM:NOP",
+          "2026-11-11:BKN:NOP",
+          "2026-11-09:NOP:GSW"
+        ]
+      },
+      "observed_games": 24,
+      "last_game": "2026-12-20"
+    },
+    "MEM": {
+      "7": {
+        "PF": 111,
+        "PA": 110.14285714285714,
+        "game_ids": [
+          "2026-12-20:PHX:MEM",
+          "2026-12-18:HOU:MEM",
+          "2026-12-16:MIA:MEM",
+          "2026-12-14:GSW:MEM",
+          "2026-12-12:MIL:MEM",
+          "2026-12-08:SAS:MEM",
+          "2026-12-05:MEM:POR"
+        ]
+      },
+      "20": {
+        "PF": 113.7,
+        "PA": 108.9,
+        "game_ids": [
+          "2026-12-20:PHX:MEM",
+          "2026-12-18:HOU:MEM",
+          "2026-12-16:MIA:MEM",
+          "2026-12-14:GSW:MEM",
+          "2026-12-12:MIL:MEM",
+          "2026-12-08:SAS:MEM",
+          "2026-12-05:MEM:POR",
+          "2026-12-02:MEM:DET",
+          "2026-12-01:MEM:PHI",
+          "2026-11-29:LAL:MEM",
+          "2026-11-27:MEM:MIN",
+          "2026-11-25:LAC:MEM",
+          "2026-11-23:MEM:CHA",
+          "2026-11-21:MEM:MIN",
+          "2026-11-19:GSW:MEM",
+          "2026-11-18:MEM:CLE",
+          "2026-11-16:MEM:WSH",
+          "2026-11-14:BKN:MEM",
+          "2026-11-13:MEM:NOP",
+          "2026-11-11:DEN:MEM"
+        ]
+      },
+      "observed_games": 24,
+      "last_game": "2026-12-20"
+    },
+    "LAL": {
+      "7": {
+        "PF": 120.28571428571429,
+        "PA": 114.14285714285714,
+        "game_ids": [
+          "2026-12-19:LAL:DEN",
+          "2026-12-18:LAL:MIN",
+          "2026-12-16:LAL:MIN",
+          "2026-12-14:NOP:LAL",
+          "2026-12-10:UTA:LAL",
+          "2026-12-06:LAL:OKC",
+          "2026-12-02:LAL:NOP"
+        ]
+      },
+      "20": {
+        "PF": 115.75,
+        "PA": 110.5,
+        "game_ids": [
+          "2026-12-19:LAL:DEN",
+          "2026-12-18:LAL:MIN",
+          "2026-12-16:LAL:MIN",
+          "2026-12-14:NOP:LAL",
+          "2026-12-10:UTA:LAL",
+          "2026-12-06:LAL:OKC",
+          "2026-12-02:LAL:NOP",
+          "2026-11-30:LAL:HOU",
+          "2026-11-29:LAL:MEM",
+          "2026-11-27:LAL:SAS",
+          "2026-11-23:UTA:LAL",
+          "2026-11-20:SAC:LAL",
+          "2026-11-18:UTA:LAL",
+          "2026-11-17:CHA:LAL",
+          "2026-11-15:LAL:PHX",
+          "2026-11-11:LAL:MIL",
+          "2026-11-09:LAL:ATL",
+          "2026-11-08:LAL:DET",
+          "2026-11-06:POR:LAL",
+          "2026-11-04:LAL:SAC"
+        ]
+      },
+      "observed_games": 22,
+      "last_game": "2026-12-19"
+    },
+    "IND": {
+      "7": {
+        "PF": 121.85714285714286,
+        "PA": 111.57142857142857,
+        "game_ids": [
+          "2026-12-20:IND:LAC",
+          "2026-12-17:POR:IND",
+          "2026-12-16:GSW:IND",
+          "2026-12-13:DET:IND",
+          "2026-12-10:IND:WSH",
+          "2026-12-07:MIA:IND",
+          "2026-12-02:IND:ATL"
+        ]
+      },
+      "20": {
+        "PF": 115,
+        "PA": 113.25,
+        "game_ids": [
+          "2026-12-20:IND:LAC",
+          "2026-12-17:POR:IND",
+          "2026-12-16:GSW:IND",
+          "2026-12-13:DET:IND",
+          "2026-12-10:IND:WSH",
+          "2026-12-07:MIA:IND",
+          "2026-12-02:IND:ATL",
+          "2026-12-01:IND:CLE",
+          "2026-11-28:IND:CHI",
+          "2026-11-27:PHI:IND",
+          "2026-11-23:OKC:IND",
+          "2026-11-22:IND:NYK",
+          "2026-11-20:IND:CLE",
+          "2026-11-18:HOU:IND",
+          "2026-11-15:IND:PHI",
+          "2026-11-13:NYK:IND",
+          "2026-11-11:WSH:IND",
+          "2026-11-09:IND:DAL",
+          "2026-11-07:DEN:IND",
+          "2026-11-04:IND:MEM"
+        ]
+      },
+      "observed_games": 22,
+      "last_game": "2026-12-20"
+    },
+    "LAC": {
+      "7": {
+        "PF": 108.71428571428571,
+        "PA": 117.85714285714286,
+        "game_ids": [
+          "2026-12-20:IND:LAC",
+          "2026-12-18:LAC:MIA",
+          "2026-12-16:LAC:CHA",
+          "2026-12-13:LAC:SAS",
+          "2026-12-10:HOU:LAC",
+          "2026-12-06:LAC:MIN",
+          "2026-12-02:MIN:LAC"
+        ]
+      },
+      "20": {
+        "PF": 109.15,
+        "PA": 115.8,
+        "game_ids": [
+          "2026-12-20:IND:LAC",
+          "2026-12-18:LAC:MIA",
+          "2026-12-16:LAC:CHA",
+          "2026-12-13:LAC:SAS",
+          "2026-12-10:HOU:LAC",
+          "2026-12-06:LAC:MIN",
+          "2026-12-02:MIN:LAC",
+          "2026-12-01:LAC:PHX",
+          "2026-11-29:LAC:GSW",
+          "2026-11-27:NOP:LAC",
+          "2026-11-25:LAC:MEM",
+          "2026-11-23:LAC:HOU",
+          "2026-11-21:LAC:DAL",
+          "2026-11-19:LAC:SAS",
+          "2026-11-17:UTA:LAC",
+          "2026-11-15:CHA:LAC",
+          "2026-11-13:OKC:LAC",
+          "2026-11-10:LAC:PHX",
+          "2026-11-08:NOP:LAC",
+          "2026-11-04:MIA:LAC"
+        ]
+      },
+      "observed_games": 22,
+      "last_game": "2026-12-20"
+    },
+    "DEN": {
+      "7": {
+        "PF": 116.14285714285714,
+        "PA": 119,
+        "game_ids": [
+          "2026-12-19:LAL:DEN",
+          "2026-12-17:ATL:DEN",
+          "2026-12-15:DEN:POR",
+          "2026-12-12:DEN:UTA",
+          "2026-12-10:DEN:GSW",
+          "2026-12-06:SAC:DEN",
+          "2026-12-02:DEN:PHI"
+        ]
+      },
+      "20": {
+        "PF": 115.65,
+        "PA": 116.2,
+        "game_ids": [
+          "2026-12-19:LAL:DEN",
+          "2026-12-17:ATL:DEN",
+          "2026-12-15:DEN:POR",
+          "2026-12-12:DEN:UTA",
+          "2026-12-10:DEN:GSW",
+          "2026-12-06:SAC:DEN",
+          "2026-12-02:DEN:PHI",
+          "2026-11-30:DEN:DET",
+          "2026-11-29:DEN:TOR",
+          "2026-11-27:DEN:UTA",
+          "2026-11-24:DAL:DEN",
+          "2026-11-22:DEN:CHI",
+          "2026-11-20:HOU:DEN",
+          "2026-11-18:BOS:DEN",
+          "2026-11-16:PHX:DEN",
+          "2026-11-14:DEN:NOP",
+          "2026-11-11:DEN:MEM",
+          "2026-11-09:DEN:HOU",
+          "2026-11-07:DEN:IND",
+          "2026-11-04:TOR:DEN"
+        ]
+      },
+      "observed_games": 21,
+      "last_game": "2026-12-19"
+    }
+  },
+  "formula": "For each n=7,20 and team, average own PF and opponent PA. Equal mean of 7 and 20 predictions. No learned or altered coefficients.",
+  "sensitivity": "For each FT market compute signed gap for both windows and R1 pace variant; min absolute gap only if all signs agree. 3-point stress is illustrative and not calibrated; no HT doubling or cross-period ranking.",
+  "results": [
+    {
+      "id": 401910161,
+      "home": "ORL",
+      "away": "SAC",
+      "tipoff_utc": "2026-12-22T00:00:00Z",
+      "KU": {
+        "FT": [
+          217,
+          0.99,
+          0.95,
+          -11.5,
+          0.95,
+          0.99
+        ],
+        "HT": [
+          112,
+          0.98,
+          0.94,
+          -7,
+          1.01,
+          0.92
+        ]
+      },
+      "FT_R1": {
+        "home": 113.2,
+        "away": 106.2,
+        "total": 219.4,
+        "margin": 7
+      },
+      "FT_7": {
+        "home": 112.64285714,
+        "away": 106.57142857,
+        "total": 219.21428571,
+        "margin": 6.07142857
+      },
+      "FT_20": {
+        "home": 112.7,
+        "away": 106.125,
+        "total": 218.825,
+        "margin": 6.575
+      },
+      "FT_R2": {
+        "home": 112.67142857,
+        "away": 106.34821429,
+        "total": 219.01964286,
+        "margin": 6.32321429
+      },
+      "FT_markets": {
+        "total": {
+          "direction": "Over",
+          "old_direction": "Over",
+          "line": 217,
+          "mean_gap": 2.01964286,
+          "gaps_7_20": [
+            2.21428571,
+            1.825
+          ],
+          "prior_pace_gap": 3.6063,
+          "concordant": true,
+          "min_abs_gap": 1.825
+        },
+        "spread": {
+          "direction": "SAC",
+          "old_direction": "SAC",
+          "line": -11.5,
+          "mean_gap": -5.17678571,
+          "gaps_7_20": [
+            -5.42857143,
+            -4.925
+          ],
+          "prior_pace_gap": -6.0499,
+          "concordant": true,
+          "min_abs_gap": 4.925
+        }
+      },
+      "FT_sensitivity_best": "spread",
+      "illustrative_stress_3pt": true,
+      "HT_R1": {
+        "home": 56.35,
+        "away": 55.3,
+        "total": 111.65,
+        "margin": 1.05
+      },
+      "HT_R2": "NOT_READY",
+      "R1_diagnostic": {
+        "period": "HT",
+        "market": "spread",
+        "direction": "SAC",
+        "line": -7,
+        "odds_hk": 0.92,
+        "mean_gap_signed": -5.95,
+        "variant_gaps_signed": [
+          -2.9,
+          -9
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 5.8,
+        "market_novig": [
+          0.4885496183206107,
+          0.5114503816793893
+        ]
+      },
+      "quality": "UNRATED",
+      "roster_flag": null
+    },
+    {
+      "id": 401910160,
+      "home": "CLE",
+      "away": "NYK",
+      "tipoff_utc": "2026-12-22T00:00:00Z",
+      "KU": {
+        "FT": [
+          219,
+          0.99,
+          0.95,
+          -1.5,
+          0.97,
+          0.97
+        ],
+        "HT": [
+          112.5,
+          0.94,
+          0.98,
+          -0.5,
+          0.93,
+          1
+        ]
+      },
+      "FT_R1": {
+        "home": 111.475,
+        "away": 113.65,
+        "total": 225.125,
+        "margin": -2.175
+      },
+      "FT_7": {
+        "home": 109.64285714,
+        "away": 113.85714286,
+        "total": 223.5,
+        "margin": -4.21428571
+      },
+      "FT_20": {
+        "home": 110.325,
+        "away": 114,
+        "total": 224.325,
+        "margin": -3.675
+      },
+      "FT_R2": {
+        "home": 109.98392857,
+        "away": 113.92857143,
+        "total": 223.9125,
+        "margin": -3.94464286
+      },
+      "FT_markets": {
+        "total": {
+          "direction": "Over",
+          "old_direction": "Over",
+          "line": 219,
+          "mean_gap": 4.9125,
+          "gaps_7_20": [
+            4.5,
+            5.325
+          ],
+          "prior_pace_gap": 4.48705,
+          "concordant": true,
+          "min_abs_gap": 4.48705
+        },
+        "spread": {
+          "direction": "NYK",
+          "old_direction": "NYK",
+          "line": -1.5,
+          "mean_gap": -5.44464286,
+          "gaps_7_20": [
+            -5.71428571,
+            -5.175
+          ],
+          "prior_pace_gap": -4.0363,
+          "concordant": true,
+          "min_abs_gap": 4.0363
+        }
+      },
+      "FT_sensitivity_best": "total",
+      "illustrative_stress_3pt": true,
+      "HT_R1": {
+        "home": 56.175,
+        "away": 55.65,
+        "total": 111.825,
+        "margin": 0.525
+      },
+      "HT_R2": "NOT_READY",
+      "R1_diagnostic": {
+        "period": "FT",
+        "market": "total",
+        "direction": "Over",
+        "line": 219,
+        "odds_hk": 0.99,
+        "mean_gap_signed": 6.125,
+        "variant_gaps_signed": [
+          5.45,
+          6.8,
+          4.48705
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 4.48705,
+        "market_novig": [
+          0.4949238578680203,
+          0.5050761421319798
+        ]
+      },
+      "quality": "UNRATED",
+      "roster_flag": null
+    },
+    {
+      "id": 401910159,
+      "home": "CHA",
+      "away": "PHI",
+      "tipoff_utc": "2026-12-22T00:00:00Z",
+      "KU": {
+        "FT": [
+          214,
+          0.95,
+          0.99,
+          2,
+          1.01,
+          0.93
+        ],
+        "HT": [
+          109,
+          0.94,
+          0.98,
+          0.5,
+          0.96,
+          0.98
+        ]
+      },
+      "FT_R1": {
+        "home": 108.625,
+        "away": 107.525,
+        "total": 216.15,
+        "margin": 1.1
+      },
+      "FT_7": {
+        "home": 109.57142857,
+        "away": 104.21428571,
+        "total": 213.78571429,
+        "margin": 5.35714286
+      },
+      "FT_20": {
+        "home": 110.35,
+        "away": 110.6,
+        "total": 220.95,
+        "margin": -0.25
+      },
+      "FT_R2": {
+        "home": 109.96071429,
+        "away": 107.40714286,
+        "total": 217.36785714,
+        "margin": 2.55357143
+      },
+      "FT_markets": {
+        "total": {
+          "direction": "Over",
+          "old_direction": "Over",
+          "line": 214,
+          "mean_gap": 3.36785714,
+          "gaps_7_20": [
+            -0.21428571,
+            6.95
+          ],
+          "prior_pace_gap": 3.253625,
+          "concordant": false,
+          "min_abs_gap": 0
+        },
+        "spread": {
+          "direction": "CHA",
+          "old_direction": "CHA",
+          "line": 2,
+          "mean_gap": 4.55357143,
+          "gaps_7_20": [
+            7.35714286,
+            1.75
+          ],
+          "prior_pace_gap": 0.022775,
+          "concordant": true,
+          "min_abs_gap": 0.022775
+        }
+      },
+      "FT_sensitivity_best": "spread",
+      "illustrative_stress_3pt": false,
+      "HT_R1": {
+        "home": 57.375,
+        "away": 54.475,
+        "total": 111.85,
+        "margin": 2.9
+      },
+      "HT_R2": "NOT_READY",
+      "R1_diagnostic": {
+        "period": "HT",
+        "market": "total",
+        "direction": "Over",
+        "line": 109,
+        "odds_hk": 0.94,
+        "mean_gap_signed": 2.85,
+        "variant_gaps_signed": [
+          3.2,
+          2.5
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 5,
+        "market_novig": [
+          0.5051020408163266,
+          0.49489795918367346
+        ]
+      },
+      "quality": "UNRATED",
+      "roster_flag": null
+    },
+    {
+      "id": 401910162,
+      "home": "BKN",
+      "away": "POR",
+      "tipoff_utc": "2026-12-22T00:30:00Z",
+      "KU": {
+        "FT": [
+          221,
+          0.99,
+          0.95,
+          9.5,
+          0.97,
+          0.97
+        ],
+        "HT": [
+          114,
+          1,
+          0.91,
+          4.5,
+          0.99,
+          0.95
+        ]
+      },
+      "FT_R1": {
+        "home": 110.6,
+        "away": 111.75,
+        "total": 222.35,
+        "margin": -1.15
+      },
+      "FT_7": {
+        "home": 111.5,
+        "away": 107.71428571,
+        "total": 219.21428571,
+        "margin": 3.78571429
+      },
+      "FT_20": {
+        "home": 110.825,
+        "away": 113.725,
+        "total": 224.55,
+        "margin": -2.9
+      },
+      "FT_R2": {
+        "home": 111.1625,
+        "away": 110.71964286,
+        "total": 221.88214286,
+        "margin": 0.44285714
+      },
+      "FT_markets": {
+        "total": {
+          "direction": "Over",
+          "old_direction": "Over",
+          "line": 221,
+          "mean_gap": 0.88214286,
+          "gaps_7_20": [
+            -1.78571429,
+            3.55
+          ],
+          "prior_pace_gap": 3.250525,
+          "concordant": false,
+          "min_abs_gap": 0
+        },
+        "spread": {
+          "direction": "BKN",
+          "old_direction": "BKN",
+          "line": 9.5,
+          "mean_gap": 9.94285714,
+          "gaps_7_20": [
+            13.28571429,
+            6.6
+          ],
+          "prior_pace_gap": 5.015975,
+          "concordant": true,
+          "min_abs_gap": 5.015975
+        }
+      },
+      "FT_sensitivity_best": "spread",
+      "illustrative_stress_3pt": true,
+      "HT_R1": {
+        "home": 55.575,
+        "away": 55.275,
+        "total": 110.85,
+        "margin": 0.3
+      },
+      "HT_R2": "NOT_READY",
+      "R1_diagnostic": {
+        "period": "HT",
+        "market": "spread",
+        "direction": "BKN",
+        "line": 4.5,
+        "odds_hk": 0.99,
+        "mean_gap_signed": 4.8,
+        "variant_gaps_signed": [
+          3.25,
+          6.35
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 6.5,
+        "market_novig": [
+          0.4949238578680203,
+          0.5050761421319798
+        ]
+      },
+      "quality": "UNRATED",
+      "roster_flag": null
+    },
+    {
+      "id": 401910163,
+      "home": "MIA",
+      "away": "CHI",
+      "tipoff_utc": "2026-12-22T00:30:00Z",
+      "KU": {
+        "FT": [
+          235.5,
+          0.97,
+          0.97,
+          -7.5,
+          0.94,
+          1
+        ],
+        "HT": [
+          114.5,
+          0.91,
+          1,
+          -4.5,
+          0.97,
+          0.97
+        ]
+      },
+      "FT_R1": {
+        "home": 116.75,
+        "away": 113.25,
+        "total": 230,
+        "margin": 3.5
+      },
+      "FT_7": {
+        "home": 114.42857143,
+        "away": 110.85714286,
+        "total": 225.28571429,
+        "margin": 3.57142857
+      },
+      "FT_20": {
+        "home": 116.6,
+        "away": 114.325,
+        "total": 230.925,
+        "margin": 2.275
+      },
+      "FT_R2": {
+        "home": 115.51428571,
+        "away": 112.59107143,
+        "total": 228.10535714,
+        "margin": 2.92321429
+      },
+      "FT_markets": {
+        "total": {
+          "direction": "Under",
+          "old_direction": "Under",
+          "line": 235.5,
+          "mean_gap": -7.39464286,
+          "gaps_7_20": [
+            -10.21428571,
+            -4.575
+          ],
+          "prior_pace_gap": -2.8465,
+          "concordant": true,
+          "min_abs_gap": 2.8465
+        },
+        "spread": {
+          "direction": "CHI",
+          "old_direction": "CHI",
+          "line": -7.5,
+          "mean_gap": -4.57678571,
+          "gaps_7_20": [
+            -3.92857143,
+            -5.225
+          ],
+          "prior_pace_gap": -4.2175,
+          "concordant": true,
+          "min_abs_gap": 3.92857143
+        }
+      },
+      "FT_sensitivity_best": "spread",
+      "illustrative_stress_3pt": true,
+      "HT_R1": {
+        "home": 59,
+        "away": 56.3,
+        "total": 115.3,
+        "margin": 2.7
+      },
+      "HT_R2": "NOT_READY",
+      "R1_diagnostic": {
+        "period": "FT",
+        "market": "spread",
+        "direction": "CHI",
+        "line": -7.5,
+        "odds_hk": 1,
+        "mean_gap_signed": -4,
+        "variant_gaps_signed": [
+          -3.95,
+          -4.05,
+          -4.2175
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 3.95,
+        "market_novig": [
+          0.5076142131979696,
+          0.4923857868020305
+        ]
+      },
+      "quality": "UNRATED",
+      "roster_flag": null
+    },
+    {
+      "id": 401910164,
+      "home": "MIN",
+      "away": "PHX",
+      "tipoff_utc": "2026-12-22T01:00:00Z",
+      "KU": {
+        "FT": [
+          220.5,
+          0.97,
+          0.97,
+          -9,
+          1.01,
+          0.93
+        ],
+        "HT": [
+          114,
+          0.96,
+          0.96,
+          -5.5,
+          1,
+          0.93
+        ]
+      },
+      "FT_R1": {
+        "home": 114.225,
+        "away": 111.675,
+        "total": 225.9,
+        "margin": 2.55
+      },
+      "FT_7": {
+        "home": 115.5,
+        "away": 115.85714286,
+        "total": 231.35714286,
+        "margin": -0.35714286
+      },
+      "FT_20": {
+        "home": 113.275,
+        "away": 111,
+        "total": 224.275,
+        "margin": 2.275
+      },
+      "FT_R2": {
+        "home": 114.3875,
+        "away": 113.42857143,
+        "total": 227.81607143,
+        "margin": 0.95892857
+      },
+      "FT_markets": {
+        "total": {
+          "direction": "Over",
+          "old_direction": "Over",
+          "line": 220.5,
+          "mean_gap": 7.31607143,
+          "gaps_7_20": [
+            10.85714286,
+            3.775
+          ],
+          "prior_pace_gap": 4.789225,
+          "concordant": true,
+          "min_abs_gap": 3.775
+        },
+        "spread": {
+          "direction": "PHX",
+          "old_direction": "PHX",
+          "line": -9,
+          "mean_gap": -8.04107143,
+          "gaps_7_20": [
+            -9.35714286,
+            -6.725
+          ],
+          "prior_pace_gap": -4.988475,
+          "concordant": true,
+          "min_abs_gap": 4.988475
+        }
+      },
+      "FT_sensitivity_best": "spread",
+      "illustrative_stress_3pt": true,
+      "HT_R1": {
+        "home": 55.2,
+        "away": 56.525,
+        "total": 111.725,
+        "margin": -1.325
+      },
+      "HT_R2": "NOT_READY",
+      "R1_diagnostic": {
+        "period": "HT",
+        "market": "spread",
+        "direction": "PHX",
+        "line": -5.5,
+        "odds_hk": 0.93,
+        "mean_gap_signed": -6.825,
+        "variant_gaps_signed": [
+          -3.65,
+          -10
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 7.3,
+        "market_novig": [
+          0.49109414758269715,
+          0.5089058524173027
+        ]
+      },
+      "quality": "UNRATED",
+      "roster_flag": null
+    },
+    {
+      "id": 401910166,
+      "home": "SAS",
+      "away": "MIL",
+      "tipoff_utc": "2026-12-22T01:00:00Z",
+      "KU": {
+        "FT": [
+          224.5,
+          0.96,
+          0.98,
+          -11,
+          0.97,
+          0.97
+        ],
+        "HT": [
+          110,
+          0.97,
+          0.95,
+          -7,
+          1,
+          0.93
+        ]
+      },
+      "FT_R1": {
+        "home": 117.275,
+        "away": 108.725,
+        "total": 226,
+        "margin": 8.55
+      },
+      "FT_7": {
+        "home": 119,
+        "away": 106.57142857,
+        "total": 225.57142857,
+        "margin": 12.42857143
+      },
+      "FT_20": {
+        "home": 117.5,
+        "away": 107.95,
+        "total": 225.45,
+        "margin": 9.55
+      },
+      "FT_R2": {
+        "home": 118.25,
+        "away": 107.26071429,
+        "total": 225.51071429,
+        "margin": 10.98928571
+      },
+      "FT_markets": {
+        "total": {
+          "direction": "Over",
+          "old_direction": "Over",
+          "line": 224.5,
+          "mean_gap": 1.01071429,
+          "gaps_7_20": [
+            1.07142857,
+            0.95
+          ],
+          "prior_pace_gap": 1.57805,
+          "concordant": true,
+          "min_abs_gap": 0.95
+        },
+        "spread": {
+          "direction": "MIL",
+          "old_direction": "MIL",
+          "line": -11,
+          "mean_gap": -0.01071429,
+          "gaps_7_20": [
+            1.42857143,
+            -1.45
+          ],
+          "prior_pace_gap": -0.74635,
+          "concordant": false,
+          "min_abs_gap": 0
+        }
+      },
+      "FT_sensitivity_best": "total",
+      "illustrative_stress_3pt": false,
+      "HT_R1": {
+        "home": 56.975,
+        "away": 49.875,
+        "total": 106.85,
+        "margin": 7.1
+      },
+      "HT_R2": "NOT_READY",
+      "R1_diagnostic": {
+        "period": "FT",
+        "market": "total",
+        "direction": "Over",
+        "line": 224.5,
+        "odds_hk": 0.96,
+        "mean_gap_signed": 1.5,
+        "variant_gaps_signed": [
+          1.2,
+          1.8,
+          1.57805
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 1.2,
+        "market_novig": [
+          0.5025380710659898,
+          0.49746192893401014
+        ]
+      },
+      "quality": "UNRATED",
+      "roster_flag": null
+    },
+    {
+      "id": 401910165,
+      "home": "NOP",
+      "away": "MEM",
+      "tipoff_utc": "2026-12-22T01:00:00Z",
+      "KU": {
+        "FT": [
+          228,
+          0.97,
+          0.97,
+          4.5,
+          0.95,
+          0.99
+        ],
+        "HT": [
+          117,
+          0.96,
+          0.96,
+          2,
+          0.98,
+          0.96
+        ]
+      },
+      "FT_R1": {
+        "home": 110.775,
+        "away": 113.95,
+        "total": 224.725,
+        "margin": -3.175
+      },
+      "FT_7": {
+        "home": 110.85714286,
+        "away": 113.21428571,
+        "total": 224.07142857,
+        "margin": -2.35714286
+      },
+      "FT_20": {
+        "home": 109.5,
+        "away": 116.3,
+        "total": 225.8,
+        "margin": -6.8
+      },
+      "FT_R2": {
+        "home": 110.17857143,
+        "away": 114.75714286,
+        "total": 224.93571429,
+        "margin": -4.57857143
+      },
+      "FT_markets": {
+        "total": {
+          "direction": "Under",
+          "old_direction": "Under",
+          "line": 228,
+          "mean_gap": -3.06428571,
+          "gaps_7_20": [
+            -3.92857143,
+            -2.2
+          ],
+          "prior_pace_gap": -0.7219,
+          "concordant": true,
+          "min_abs_gap": 0.7219
+        },
+        "spread": {
+          "direction": "MEM",
+          "old_direction": "NOP",
+          "line": 4.5,
+          "mean_gap": -0.07857143,
+          "gaps_7_20": [
+            2.14285714,
+            -2.3
+          ],
+          "prior_pace_gap": -1.2155,
+          "concordant": false,
+          "min_abs_gap": 0
+        }
+      },
+      "FT_sensitivity_best": "total",
+      "illustrative_stress_3pt": false,
+      "HT_R1": {
+        "home": 55.175,
+        "away": 55.65,
+        "total": 110.825,
+        "margin": -0.475
+      },
+      "HT_R2": "NOT_READY",
+      "R1_diagnostic": {
+        "period": "HT",
+        "market": "total",
+        "direction": "Under",
+        "line": 117,
+        "odds_hk": 0.96,
+        "mean_gap_signed": -6.175,
+        "variant_gaps_signed": [
+          -3.7,
+          -8.65
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 7.4,
+        "market_novig": [
+          0.5,
+          0.5
+        ]
+      },
+      "quality": "UNRATED",
+      "roster_flag": null
+    },
+    {
+      "id": 401910167,
+      "home": "LAL",
+      "away": "IND",
+      "tipoff_utc": "2026-12-22T03:00:00Z",
+      "KU": {
+        "FT": [
+          229.5,
+          0.97,
+          0.97,
+          -10,
+          0.97,
+          0.97
+        ],
+        "HT": [
+          111.5,
+          0.91,
+          1,
+          -6.5,
+          1.01,
+          0.92
+        ]
+      },
+      "FT_R1": {
+        "home": 114.225,
+        "away": 113.35,
+        "total": 227.575,
+        "margin": 0.875
+      },
+      "FT_7": {
+        "home": 115.92857143,
+        "away": 118,
+        "total": 233.92857143,
+        "margin": -2.07142857
+      },
+      "FT_20": {
+        "home": 114.5,
+        "away": 112.75,
+        "total": 227.25,
+        "margin": 1.75
+      },
+      "FT_R2": {
+        "home": 115.21428571,
+        "away": 115.375,
+        "total": 230.58928571,
+        "margin": -0.16071429
+      },
+      "FT_markets": {
+        "total": {
+          "direction": "Over",
+          "old_direction": "Under",
+          "line": 229.5,
+          "mean_gap": 1.08928571,
+          "gaps_7_20": [
+            4.42857143,
+            -2.25
+          ],
+          "prior_pace_gap": -1.67805,
+          "concordant": false,
+          "min_abs_gap": 0
+        },
+        "spread": {
+          "direction": "IND",
+          "old_direction": "IND",
+          "line": -10,
+          "mean_gap": -10.16071429,
+          "gaps_7_20": [
+            -12.07142857,
+            -8.25
+          ],
+          "prior_pace_gap": -6.95305,
+          "concordant": true,
+          "min_abs_gap": 6.95305
+        }
+      },
+      "FT_sensitivity_best": "spread",
+      "illustrative_stress_3pt": true,
+      "HT_R1": {
+        "home": 61.35,
+        "away": 57.575,
+        "total": 118.925,
+        "margin": 3.775
+      },
+      "HT_R2": "NOT_READY",
+      "R1_diagnostic": {
+        "period": "HT",
+        "market": "total",
+        "direction": "Over",
+        "line": 111.5,
+        "odds_hk": 0.91,
+        "mean_gap_signed": 7.425,
+        "variant_gaps_signed": [
+          4.65,
+          10.2
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 9.3,
+        "market_novig": [
+          0.5115089514066496,
+          0.48849104859335046
+        ]
+      },
+      "quality": "UNRATED",
+      "roster_flag": "Luka available, Haliburton out according to reports; no quantified roster effect; do not elevate R2 diagnostic"
+    },
+    {
+      "id": 401910168,
+      "home": "LAC",
+      "away": "DEN",
+      "tipoff_utc": "2026-12-22T03:30:00Z",
+      "KU": {
+        "FT": [
+          233,
+          0.99,
+          0.95,
+          11,
+          1.01,
+          0.93
+        ],
+        "HT": [
+          113,
+          0.96,
+          0.96,
+          6,
+          0.96,
+          0.98
+        ]
+      },
+      "FT_R1": {
+        "home": 112.3,
+        "away": 114.35,
+        "total": 226.65,
+        "margin": -2.05
+      },
+      "FT_7": {
+        "home": 113.85714286,
+        "away": 117,
+        "total": 230.85714286,
+        "margin": -3.14285714
+      },
+      "FT_20": {
+        "home": 112.675,
+        "away": 115.725,
+        "total": 228.4,
+        "margin": -3.05
+      },
+      "FT_R2": {
+        "home": 113.26607143,
+        "away": 116.3625,
+        "total": 229.62857143,
+        "margin": -3.09642857
+      },
+      "FT_markets": {
+        "total": {
+          "direction": "Under",
+          "old_direction": "Under",
+          "line": 233,
+          "mean_gap": -3.37142857,
+          "gaps_7_20": [
+            -2.14285714,
+            -4.6
+          ],
+          "prior_pace_gap": -7.582475,
+          "concordant": true,
+          "min_abs_gap": 2.14285714
+        },
+        "spread": {
+          "direction": "LAC",
+          "old_direction": "LAC",
+          "line": 11,
+          "mean_gap": 7.90357143,
+          "gaps_7_20": [
+            7.85714286,
+            7.95
+          ],
+          "prior_pace_gap": 8.075075,
+          "concordant": true,
+          "min_abs_gap": 7.85714286
+        }
+      },
+      "FT_sensitivity_best": "spread",
+      "illustrative_stress_3pt": true,
+      "HT_R1": {
+        "home": 55.35,
+        "away": 57.475,
+        "total": 112.825,
+        "margin": -2.125
+      },
+      "HT_R2": "NOT_READY",
+      "R1_diagnostic": {
+        "period": "FT",
+        "market": "spread",
+        "direction": "LAC",
+        "line": 11,
+        "odds_hk": 1.01,
+        "mean_gap_signed": 8.95,
+        "variant_gaps_signed": [
+          8.1,
+          9.8,
+          8.075075
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 8.075075,
+        "market_novig": [
+          0.4898477157360407,
+          0.5101522842639593
+        ]
+      },
+      "quality": "UNRATED",
+      "roster_flag": null
+    }
+  ],
+  "availability_context": {
+    "sources": [
+      "https://cdn-uat.nba.com/stats/fantasynews?Team=pelicans",
+      "https://www.teamrankings.com/nba/matchup/pacers-lakers-2026-12-21/injuries",
+      "https://sports.yahoo.com/nba/articles/los-angeles-lakers-announce-injury-072856767.html"
+    ],
+    "LAL_IND": "Doncic available in NBA fantasy report; Haliburton reported out; team report completeness not established. No causal point adjustment."
+  },
+  "official_selections": [],
+  "official_tickets": [],
+  "new_diagnostic_groups": [],
+  "R1_paper_groups_retained": [
+    {
+      "id": "D1",
+      "fixture_ids": [
+        401910167,
+        401910168,
+        401910165
+      ],
+      "status": "diagnostic_only"
+    },
+    {
+      "id": "D2",
+      "fixture_ids": [
+        401910164,
+        401910162,
+        401910161
+      ],
+      "status": "diagnostic_only"
+    }
+  ],
+  "limitations": [
+    "Date-level A1-formula calculation only; exact strict A1 not established",
+    "HT 7/20 unavailable",
+    "No quantified B02-B06 completion, no verified HAR/PLAY updates, no trained/calibrated probability or grade",
+    "Do not count revisions as independent or promote algorithm without P10 and out-of-sample validation"
+  ],
+  "python_crosscheck": "All 10 FT total values matched to within 0.011 points; 10 synthetic unit tests passed; JavaScript independent recomputation."
+}
