@@ -1,0 +1,100 @@
+name: Basketball Data Collector
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install libraries
+        run: pip install nba_api==1.12.0 sportsdataverse==0.2.0
+
+      - name: Collect sample data
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from datetime import datetime, timezone
+
+          out = Path("data")
+          out.mkdir(exist_ok=True)
+
+          def nba():
+              from nba_api.live.nba.endpoints import scoreboard
+              return scoreboard.ScoreBoard(timeout=30).nba_response.get_dict()["scoreboard"]["games"]
+
+          def kbl():
+              from sportsdataverse.basketball.kbl import kbl_score_track
+              return kbl_score_track("S47G01N49").to_dicts()
+
+          def nbl():
+              from sportsdataverse.basketball.nbl_au import nbl_rosetta_match_pbp
+              return nbl_rosetta_match_pbp(
+                  match_id="b217a699-4bef-11f0-bc08-933162362355"
+              ).to_dicts()
+
+          def cba():
+              from sportsdataverse.basketball.cba import cba_schedule_day
+              return cba_schedule_day(day="2025-12-12").to_dicts()
+
+          tests = {
+              "NBA": nba,
+              "KBL": kbl,
+              "NBL": nbl,
+              "CBA": cba
+          }
+
+          summary = {}
+
+          for league, collect in tests.items():
+              try:
+                  rows = collect()
+
+                  if not rows:
+                      raise ValueError("No usable data")
+
+                  with open(out / f"{league}.json", "w", encoding="utf-8") as f:
+                      json.dump(rows, f, ensure_ascii=False, default=str)
+
+                  summary[league] = {
+                      "status": "OK",
+                      "rows": len(rows)
+                  }
+
+              except Exception as e:
+                  summary[league] = {
+                      "status": "FAILED",
+                      "error": str(e)
+                  }
+
+          report = {
+              "collected_at": datetime.now(timezone.utc).isoformat(),
+              "results": summary
+          }
+
+          with open(out / "summary.json", "w", encoding="utf-8") as f:
+              json.dump(report, f, indent=2)
+
+          print(json.dumps(report, indent=2))
+
+          if any(summary[x]["status"] != "OK" for x in ["NBA", "KBL", "NBL"]):
+              raise SystemExit(1)
+          PY
+
+      - name: Save collected data
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: basketball-data
+          path: data/
+          retention-days: 7
