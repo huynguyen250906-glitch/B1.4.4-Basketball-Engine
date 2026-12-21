@@ -1,0 +1,2144 @@
+{
+  "batch": "B010",
+  "revision": "R1-diagnostic",
+  "status": "research_only_unvalidated",
+  "observation_start": "2026-12-22T03:48:12+07:00",
+  "clock_checked_before_publication": "2026-12-22T03:51:30+07:00",
+  "official_engine": "B1.4.4",
+  "challenger": "B1.4.4-C1",
+  "model": "score proxy, not exact A1 or full C1",
+  "a1_unit_tests": "10/10 synthetic",
+  "python_crosscheck": "all 10 totals and selected directions/ranks matched",
+  "python_full_snapshot_sha256": "7298a565fb64af417cc3684f488b28e35620f6354b6affb661df3e87bc401bc9",
+  "columns": {
+    "teams": [
+      "FT_PF_season",
+      "FT_PA_season",
+      "FT_PF_last10",
+      "FT_PA_last10",
+      "HT_PF_season",
+      "HT_PA_season",
+      "HT_PF_last3",
+      "HT_PA_last3",
+      "pace",
+      "ORtg",
+      "DRtg"
+    ],
+    "KU": [
+      "total",
+      "over_hk",
+      "under_hk",
+      "home_handicap",
+      "home_hk",
+      "away_hk"
+    ],
+    "external_FT_reference": [
+      "FD_home_handicap",
+      "DK_home_handicap",
+      "displayed_total_book_unknown"
+    ]
+  },
+  "formula": "FT equal mean season and last10; HT equal mean season and last3; forecast per team is mean of own PF and opponent PA; FT pace sensitivity avg pace * mean ORtg and opposite DRtg /100; diagnostic rank min absolute gap across concordant variants with HT factor 2 (heuristic, not calibrated); no injury adjustment",
+  "sources": {
+    "fixtures": "https://github.com/titnguyendinh3105-pixel/B1.4.4-Basketball-Engine/blob/main/archive/daily/run-50886996089-1/2026-12-21/NBA.json",
+    "FT": "https://bisyssports.com/en/nba/stats",
+    "HT_pf": "https://www.teamrankings.com/nba/stat/1st-half-points-per-game",
+    "HT_pa": "https://www.teamrankings.com/nba/stat/opponent-1st-half-points-per-game",
+    "ratings": "https://statsnext.com/nba/team-stats",
+    "injury": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_15PM.pdf",
+    "market_reference": "https://onetabsports.com/slate/nba/"
+  },
+  "team_inputs": {
+    "ORL": [
+      108.4,
+      108.7,
+      110.2,
+      102.6,
+      54.4,
+      55.1,
+      49.3,
+      58.7,
+      96.4,
+      112.3,
+      112.1
+    ],
+    "SAC": [
+      106.8,
+      118.1,
+      106.7,
+      116.1,
+      53.1,
+      62,
+      54.3,
+      59.7,
+      100,
+      107,
+      117.9
+    ],
+    "CLE": [
+      115.3,
+      117.6,
+      111.3,
+      118.7,
+      57.7,
+      57.1,
+      60.3,
+      55.7,
+      99.5,
+      115.4,
+      117.8
+    ],
+    "NYK": [
+      109.4,
+      106.6,
+      108.9,
+      112.7,
+      55.1,
+      53.4,
+      54.7,
+      53.3,
+      95.6,
+      113.9,
+      111.1
+    ],
+    "CHA": [
+      103.8,
+      108.9,
+      108.8,
+      106,
+      53.8,
+      54.9,
+      54,
+      51,
+      94.4,
+      109.2,
+      114.5
+    ],
+    "PHI": [
+      111.2,
+      112.1,
+      104,
+      109.8,
+      57.7,
+      58,
+      54.3,
+      63.7,
+      98.5,
+      112.8,
+      114
+    ],
+    "BKN": [
+      110.5,
+      115.6,
+      111,
+      109.1,
+      56.6,
+      58.4,
+      56,
+      53.3,
+      97.6,
+      112.5,
+      118.1
+    ],
+    "POR": [
+      113.8,
+      110.4,
+      108.5,
+      110.5,
+      57.4,
+      56.7,
+      52,
+      53,
+      99.5,
+      114,
+      110.5
+    ],
+    "MIA": [
+      118.5,
+      115.6,
+      117.4,
+      111.1,
+      61.4,
+      57.6,
+      61,
+      55.7,
+      101.1,
+      116.5,
+      114.4
+    ],
+    "CHI": [
+      114.7,
+      118.9,
+      111.6,
+      112.2,
+      57.6,
+      59.9,
+      54.3,
+      53.7,
+      100.9,
+      112.7,
+      117.1
+    ],
+    "MIN": [
+      116,
+      108.5,
+      115.7,
+      113.7,
+      57.1,
+      54.4,
+      59.3,
+      58.3,
+      100.3,
+      115.2,
+      107.9
+    ],
+    "PHX": [
+      112.9,
+      113.7,
+      111.6,
+      111.5,
+      56.1,
+      57.1,
+      57.3,
+      47.3,
+      97.8,
+      115.5,
+      116.3
+    ],
+    "SAS": [
+      115.2,
+      105.9,
+      111.7,
+      106.7,
+      58,
+      54.1,
+      53,
+      47.7,
+      98.7,
+      117.2,
+      107.2
+    ],
+    "MIL": [
+      109.8,
+      120.5,
+      112.5,
+      121.7,
+      50.7,
+      58.2,
+      47,
+      58.7,
+      100.4,
+      109.6,
+      120.2
+    ],
+    "NOP": [
+      113.6,
+      119.5,
+      112.6,
+      115.4,
+      56.2,
+      57.2,
+      50.7,
+      56.3,
+      100.5,
+      111.6,
+      117.1
+    ],
+    "MEM": [
+      115.1,
+      109.5,
+      105.8,
+      107.4,
+      57.4,
+      55.8,
+      51.7,
+      58,
+      98.3,
+      117.3,
+      111.3
+    ],
+    "LAL": [
+      117.7,
+      111.9,
+      114.6,
+      110.3,
+      61.5,
+      56.2,
+      64.7,
+      59,
+      99.3,
+      118.2,
+      112.1
+    ],
+    "IND": [
+      114.1,
+      113.9,
+      117.1,
+      110.7,
+      56.1,
+      58.5,
+      59,
+      60.7,
+      100.5,
+      112.9,
+      112.9
+    ],
+    "LAC": [
+      108.9,
+      115.7,
+      107.2,
+      112.9,
+      55,
+      54.5,
+      55.7,
+      57.7,
+      99,
+      108.4,
+      115.4
+    ],
+    "DEN": [
+      115.1,
+      116.1,
+      113.7,
+      117,
+      57,
+      56.7,
+      60.7,
+      54,
+      99.3,
+      114.9,
+      116
+    ]
+  },
+  "results": [
+    {
+      "id": 401910161,
+      "home": "ORL",
+      "away": "SAC",
+      "tipoff_utc": "2026-12-22T00:00:00Z",
+      "KU": {
+        "FT": [
+          217,
+          0.99,
+          0.95,
+          -11.5,
+          0.95,
+          0.99
+        ],
+        "HT": [
+          112,
+          0.98,
+          0.94,
+          -7,
+          1.01,
+          0.92
+        ]
+      },
+      "strict_A1": {
+        "FT": "NOT_READY",
+        "HT": "NOT_READY"
+      },
+      "pred": {
+        "FT": {
+          "season": {
+            "home": 113.25,
+            "away": 107.75,
+            "total": 221,
+            "margin": 5.5
+          },
+          "recent": {
+            "home": 113.15,
+            "away": 104.65,
+            "total": 217.8,
+            "margin": 8.5
+          },
+          "mean": {
+            "home": 113.2,
+            "away": 106.2,
+            "total": 219.4,
+            "margin": 7
+          },
+          "markets": {
+            "total": {
+              "period": "FT",
+              "market": "total",
+              "direction": "Over",
+              "line": 217,
+              "odds_hk": 0.99,
+              "mean_gap_signed": 2.4,
+              "variant_gaps_signed": [
+                4,
+                0.8,
+                3.6063
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 0.8,
+              "market_novig": [
+                0.4949238578680203,
+                0.5050761421319798
+              ]
+            },
+            "spread": {
+              "period": "FT",
+              "market": "spread",
+              "direction": "SAC",
+              "line": -11.5,
+              "odds_hk": 0.99,
+              "mean_gap_signed": -4.5,
+              "variant_gaps_signed": [
+                -6,
+                -3,
+                -6.0499
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 3,
+              "market_novig": [
+                0.5050761421319798,
+                0.4949238578680203
+              ]
+            }
+          },
+          "pace_efficiency_sensitivity": {
+            "home": 113.0282,
+            "away": 107.5781,
+            "total": 220.6063,
+            "margin": 5.4501
+          }
+        },
+        "HT": {
+          "season": {
+            "home": 58.2,
+            "away": 54.1,
+            "total": 112.3,
+            "margin": 4.1
+          },
+          "recent": {
+            "home": 54.5,
+            "away": 56.5,
+            "total": 111,
+            "margin": -2
+          },
+          "mean": {
+            "home": 56.35,
+            "away": 55.3,
+            "total": 111.65,
+            "margin": 1.05
+          },
+          "markets": {
+            "total": {
+              "period": "HT",
+              "market": "total",
+              "direction": "Under",
+              "line": 112,
+              "odds_hk": 0.94,
+              "mean_gap_signed": -0.35,
+              "variant_gaps_signed": [
+                0.3,
+                -1
+              ],
+              "same_direction": false,
+              "rank_diagnostic": 0,
+              "market_novig": [
+                0.49489795918367346,
+                0.5051020408163266
+              ]
+            },
+            "spread": {
+              "period": "HT",
+              "market": "spread",
+              "direction": "SAC",
+              "line": -7,
+              "odds_hk": 0.92,
+              "mean_gap_signed": -5.95,
+              "variant_gaps_signed": [
+                -2.9,
+                -9
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 5.8,
+              "market_novig": [
+                0.4885496183206107,
+                0.5114503816793893
+              ]
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "period": "HT",
+        "market": "spread",
+        "direction": "SAC",
+        "line": -7,
+        "odds_hk": 0.92,
+        "mean_gap_signed": -5.95,
+        "variant_gaps_signed": [
+          -2.9,
+          -9
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 5.8,
+        "market_novig": [
+          0.4885496183206107,
+          0.5114503816793893
+        ]
+      },
+      "external_FT_reference": [
+        -10.5,
+        -11.5,
+        218.5
+      ]
+    },
+    {
+      "id": 401910160,
+      "home": "CLE",
+      "away": "NYK",
+      "tipoff_utc": "2026-12-22T00:00:00Z",
+      "KU": {
+        "FT": [
+          219,
+          0.99,
+          0.95,
+          -1.5,
+          0.97,
+          0.97
+        ],
+        "HT": [
+          112.5,
+          0.94,
+          0.98,
+          -0.5,
+          0.93,
+          1
+        ]
+      },
+      "strict_A1": {
+        "FT": "NOT_READY",
+        "HT": "NOT_READY"
+      },
+      "pred": {
+        "FT": {
+          "season": {
+            "home": 110.95,
+            "away": 113.5,
+            "total": 224.45,
+            "margin": -2.55
+          },
+          "recent": {
+            "home": 112,
+            "away": 113.8,
+            "total": 225.8,
+            "margin": -1.8
+          },
+          "mean": {
+            "home": 111.475,
+            "away": 113.65,
+            "total": 225.125,
+            "margin": -2.175
+          },
+          "markets": {
+            "total": {
+              "period": "FT",
+              "market": "total",
+              "direction": "Over",
+              "line": 219,
+              "odds_hk": 0.99,
+              "mean_gap_signed": 6.125,
+              "variant_gaps_signed": [
+                5.45,
+                6.8,
+                4.48705
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 4.48705,
+              "market_novig": [
+                0.4949238578680203,
+                0.5050761421319798
+              ]
+            },
+            "spread": {
+              "period": "FT",
+              "market": "spread",
+              "direction": "NYK",
+              "line": -1.5,
+              "odds_hk": 0.97,
+              "mean_gap_signed": -3.675,
+              "variant_gaps_signed": [
+                -4.05,
+                -3.3,
+                -4.0363
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 3.3,
+              "market_novig": [
+                0.5,
+                0.5
+              ]
+            }
+          },
+          "pace_efficiency_sensitivity": {
+            "home": 110.475375,
+            "away": 113.011675,
+            "total": 223.48705,
+            "margin": -2.5363
+          }
+        },
+        "HT": {
+          "season": {
+            "home": 55.55,
+            "away": 56.1,
+            "total": 111.65,
+            "margin": -0.55
+          },
+          "recent": {
+            "home": 56.8,
+            "away": 55.2,
+            "total": 112,
+            "margin": 1.6
+          },
+          "mean": {
+            "home": 56.175,
+            "away": 55.65,
+            "total": 111.825,
+            "margin": 0.525
+          },
+          "markets": {
+            "total": {
+              "period": "HT",
+              "market": "total",
+              "direction": "Under",
+              "line": 112.5,
+              "odds_hk": 0.98,
+              "mean_gap_signed": -0.675,
+              "variant_gaps_signed": [
+                -0.85,
+                -0.5
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 1,
+              "market_novig": [
+                0.5051020408163266,
+                0.49489795918367346
+              ]
+            },
+            "spread": {
+              "period": "HT",
+              "market": "spread",
+              "direction": "CLE",
+              "line": -0.5,
+              "odds_hk": 0.93,
+              "mean_gap_signed": 0.025,
+              "variant_gaps_signed": [
+                -1.05,
+                1.1
+              ],
+              "same_direction": false,
+              "rank_diagnostic": 0,
+              "market_novig": [
+                0.5089058524173027,
+                0.49109414758269715
+              ]
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "period": "FT",
+        "market": "total",
+        "direction": "Over",
+        "line": 219,
+        "odds_hk": 0.99,
+        "mean_gap_signed": 6.125,
+        "variant_gaps_signed": [
+          5.45,
+          6.8,
+          4.48705
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 4.48705,
+        "market_novig": [
+          0.4949238578680203,
+          0.5050761421319798
+        ]
+      },
+      "external_FT_reference": [
+        -2.5,
+        -2.5,
+        219.5
+      ]
+    },
+    {
+      "id": 401910159,
+      "home": "CHA",
+      "away": "PHI",
+      "tipoff_utc": "2026-12-22T00:00:00Z",
+      "KU": {
+        "FT": [
+          214,
+          0.95,
+          0.99,
+          2,
+          1.01,
+          0.93
+        ],
+        "HT": [
+          109,
+          0.94,
+          0.98,
+          0.5,
+          0.96,
+          0.98
+        ]
+      },
+      "strict_A1": {
+        "FT": "NOT_READY",
+        "HT": "NOT_READY"
+      },
+      "pred": {
+        "FT": {
+          "season": {
+            "home": 107.95,
+            "away": 110.05,
+            "total": 218,
+            "margin": -2.1
+          },
+          "recent": {
+            "home": 109.3,
+            "away": 105,
+            "total": 214.3,
+            "margin": 4.3
+          },
+          "mean": {
+            "home": 108.625,
+            "away": 107.525,
+            "total": 216.15,
+            "margin": 1.1
+          },
+          "markets": {
+            "total": {
+              "period": "FT",
+              "market": "total",
+              "direction": "Over",
+              "line": 214,
+              "odds_hk": 0.95,
+              "mean_gap_signed": 2.15,
+              "variant_gaps_signed": [
+                4,
+                0.3,
+                3.253625
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 0.3,
+              "market_novig": [
+                0.5050761421319798,
+                0.4949238578680203
+              ]
+            },
+            "spread": {
+              "period": "FT",
+              "market": "spread",
+              "direction": "CHA",
+              "line": 2,
+              "odds_hk": 1.01,
+              "mean_gap_signed": 3.1,
+              "variant_gaps_signed": [
+                -0.1,
+                6.3,
+                0.022775
+              ],
+              "same_direction": false,
+              "rank_diagnostic": 0,
+              "market_novig": [
+                0.4898477157360407,
+                0.5101522842639593
+              ]
+            }
+          },
+          "pace_efficiency_sensitivity": {
+            "home": 107.6382,
+            "away": 109.615425,
+            "total": 217.253625,
+            "margin": -1.977225
+          }
+        },
+        "HT": {
+          "season": {
+            "home": 55.9,
+            "away": 56.3,
+            "total": 112.2,
+            "margin": -0.4
+          },
+          "recent": {
+            "home": 58.85,
+            "away": 52.65,
+            "total": 111.5,
+            "margin": 6.2
+          },
+          "mean": {
+            "home": 57.375,
+            "away": 54.475,
+            "total": 111.85,
+            "margin": 2.9
+          },
+          "markets": {
+            "total": {
+              "period": "HT",
+              "market": "total",
+              "direction": "Over",
+              "line": 109,
+              "odds_hk": 0.94,
+              "mean_gap_signed": 2.85,
+              "variant_gaps_signed": [
+                3.2,
+                2.5
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 5,
+              "market_novig": [
+                0.5051020408163266,
+                0.49489795918367346
+              ]
+            },
+            "spread": {
+              "period": "HT",
+              "market": "spread",
+              "direction": "CHA",
+              "line": 0.5,
+              "odds_hk": 0.96,
+              "mean_gap_signed": 3.4,
+              "variant_gaps_signed": [
+                0.1,
+                6.7
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 0.2,
+              "market_novig": [
+                0.5025380710659898,
+                0.49746192893401014
+              ]
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "period": "HT",
+        "market": "total",
+        "direction": "Over",
+        "line": 109,
+        "odds_hk": 0.94,
+        "mean_gap_signed": 2.85,
+        "variant_gaps_signed": [
+          3.2,
+          2.5
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 5,
+        "market_novig": [
+          0.5051020408163266,
+          0.49489795918367346
+        ]
+      },
+      "external_FT_reference": [
+        1.5,
+        1.5,
+        212.5
+      ]
+    },
+    {
+      "id": 401910162,
+      "home": "BKN",
+      "away": "POR",
+      "tipoff_utc": "2026-12-22T00:30:00Z",
+      "KU": {
+        "FT": [
+          221,
+          0.99,
+          0.95,
+          9.5,
+          0.97,
+          0.97
+        ],
+        "HT": [
+          114,
+          1,
+          0.91,
+          4.5,
+          0.99,
+          0.95
+        ]
+      },
+      "strict_A1": {
+        "FT": "NOT_READY",
+        "HT": "NOT_READY"
+      },
+      "pred": {
+        "FT": {
+          "season": {
+            "home": 110.45,
+            "away": 114.7,
+            "total": 225.15,
+            "margin": -4.25
+          },
+          "recent": {
+            "home": 110.75,
+            "away": 108.8,
+            "total": 219.55,
+            "margin": 1.95
+          },
+          "mean": {
+            "home": 110.6,
+            "away": 111.75,
+            "total": 222.35,
+            "margin": -1.15
+          },
+          "markets": {
+            "total": {
+              "period": "FT",
+              "market": "total",
+              "direction": "Over",
+              "line": 221,
+              "odds_hk": 0.99,
+              "mean_gap_signed": 1.35,
+              "variant_gaps_signed": [
+                4.15,
+                -1.45,
+                3.250525
+              ],
+              "same_direction": false,
+              "rank_diagnostic": 0,
+              "market_novig": [
+                0.4949238578680203,
+                0.5050761421319798
+              ]
+            },
+            "spread": {
+              "period": "FT",
+              "market": "spread",
+              "direction": "BKN",
+              "line": 9.5,
+              "odds_hk": 0.97,
+              "mean_gap_signed": 8.35,
+              "variant_gaps_signed": [
+                5.25,
+                11.45,
+                5.015975
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 5.015975,
+              "market_novig": [
+                0.5,
+                0.5
+              ]
+            }
+          },
+          "pace_efficiency_sensitivity": {
+            "home": 109.88325,
+            "away": 114.367275,
+            "total": 224.250525,
+            "margin": -4.484025
+          }
+        },
+        "HT": {
+          "season": {
+            "home": 56.65,
+            "away": 57.9,
+            "total": 114.55,
+            "margin": -1.25
+          },
+          "recent": {
+            "home": 54.5,
+            "away": 52.65,
+            "total": 107.15,
+            "margin": 1.85
+          },
+          "mean": {
+            "home": 55.575,
+            "away": 55.275,
+            "total": 110.85,
+            "margin": 0.3
+          },
+          "markets": {
+            "total": {
+              "period": "HT",
+              "market": "total",
+              "direction": "Under",
+              "line": 114,
+              "odds_hk": 0.91,
+              "mean_gap_signed": -3.15,
+              "variant_gaps_signed": [
+                0.55,
+                -6.85
+              ],
+              "same_direction": false,
+              "rank_diagnostic": 0,
+              "market_novig": [
+                0.48849104859335046,
+                0.5115089514066496
+              ]
+            },
+            "spread": {
+              "period": "HT",
+              "market": "spread",
+              "direction": "BKN",
+              "line": 4.5,
+              "odds_hk": 0.99,
+              "mean_gap_signed": 4.8,
+              "variant_gaps_signed": [
+                3.25,
+                6.35
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 6.5,
+              "market_novig": [
+                0.4949238578680203,
+                0.5050761421319798
+              ]
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "period": "HT",
+        "market": "spread",
+        "direction": "BKN",
+        "line": 4.5,
+        "odds_hk": 0.99,
+        "mean_gap_signed": 4.8,
+        "variant_gaps_signed": [
+          3.25,
+          6.35
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 6.5,
+        "market_novig": [
+          0.4949238578680203,
+          0.5050761421319798
+        ]
+      },
+      "external_FT_reference": [
+        6.5,
+        6.5,
+        221.5
+      ]
+    },
+    {
+      "id": 401910163,
+      "home": "MIA",
+      "away": "CHI",
+      "tipoff_utc": "2026-12-22T00:30:00Z",
+      "KU": {
+        "FT": [
+          235.5,
+          0.97,
+          0.97,
+          -7.5,
+          0.94,
+          1
+        ],
+        "HT": [
+          114.5,
+          0.91,
+          1,
+          -4.5,
+          0.97,
+          0.97
+        ]
+      },
+      "strict_A1": {
+        "FT": "NOT_READY",
+        "HT": "NOT_READY"
+      },
+      "pred": {
+        "FT": {
+          "season": {
+            "home": 118.7,
+            "away": 115.15,
+            "total": 233.85,
+            "margin": 3.55
+          },
+          "recent": {
+            "home": 114.8,
+            "away": 111.35,
+            "total": 226.15,
+            "margin": 3.45
+          },
+          "mean": {
+            "home": 116.75,
+            "away": 113.25,
+            "total": 230,
+            "margin": 3.5
+          },
+          "markets": {
+            "total": {
+              "period": "FT",
+              "market": "total",
+              "direction": "Under",
+              "line": 235.5,
+              "odds_hk": 0.97,
+              "mean_gap_signed": -5.5,
+              "variant_gaps_signed": [
+                -1.65,
+                -9.35,
+                -2.8465
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 1.65,
+              "market_novig": [
+                0.5,
+                0.5
+              ]
+            },
+            "spread": {
+              "period": "FT",
+              "market": "spread",
+              "direction": "CHI",
+              "line": -7.5,
+              "odds_hk": 1,
+              "mean_gap_signed": -4,
+              "variant_gaps_signed": [
+                -3.95,
+                -4.05,
+                -4.2175
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 3.95,
+              "market_novig": [
+                0.5076142131979696,
+                0.4923857868020305
+              ]
+            }
+          },
+          "pace_efficiency_sensitivity": {
+            "home": 117.968,
+            "away": 114.6855,
+            "total": 232.6535,
+            "margin": 3.2825
+          }
+        },
+        "HT": {
+          "season": {
+            "home": 60.65,
+            "away": 57.6,
+            "total": 118.25,
+            "margin": 3.05
+          },
+          "recent": {
+            "home": 57.35,
+            "away": 55,
+            "total": 112.35,
+            "margin": 2.35
+          },
+          "mean": {
+            "home": 59,
+            "away": 56.3,
+            "total": 115.3,
+            "margin": 2.7
+          },
+          "markets": {
+            "total": {
+              "period": "HT",
+              "market": "total",
+              "direction": "Over",
+              "line": 114.5,
+              "odds_hk": 0.91,
+              "mean_gap_signed": 0.8,
+              "variant_gaps_signed": [
+                3.75,
+                -2.15
+              ],
+              "same_direction": false,
+              "rank_diagnostic": 0,
+              "market_novig": [
+                0.5115089514066496,
+                0.48849104859335046
+              ]
+            },
+            "spread": {
+              "period": "HT",
+              "market": "spread",
+              "direction": "CHI",
+              "line": -4.5,
+              "odds_hk": 0.97,
+              "mean_gap_signed": -1.8,
+              "variant_gaps_signed": [
+                -1.45,
+                -2.15
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 2.9,
+              "market_novig": [
+                0.5,
+                0.5
+              ]
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "period": "FT",
+        "market": "spread",
+        "direction": "CHI",
+        "line": -7.5,
+        "odds_hk": 1,
+        "mean_gap_signed": -4,
+        "variant_gaps_signed": [
+          -3.95,
+          -4.05,
+          -4.2175
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 3.95,
+        "market_novig": [
+          0.5076142131979696,
+          0.4923857868020305
+        ]
+      },
+      "external_FT_reference": [
+        -8.5,
+        -7.5,
+        234.5
+      ]
+    },
+    {
+      "id": 401910164,
+      "home": "MIN",
+      "away": "PHX",
+      "tipoff_utc": "2026-12-22T01:00:00Z",
+      "KU": {
+        "FT": [
+          220.5,
+          0.97,
+          0.97,
+          -9,
+          1.01,
+          0.93
+        ],
+        "HT": [
+          114,
+          0.96,
+          0.96,
+          -5.5,
+          1,
+          0.93
+        ]
+      },
+      "strict_A1": {
+        "FT": "NOT_READY",
+        "HT": "NOT_READY"
+      },
+      "pred": {
+        "FT": {
+          "season": {
+            "home": 114.85,
+            "away": 110.7,
+            "total": 225.55,
+            "margin": 4.15
+          },
+          "recent": {
+            "home": 113.6,
+            "away": 112.65,
+            "total": 226.25,
+            "margin": 0.95
+          },
+          "mean": {
+            "home": 114.225,
+            "away": 111.675,
+            "total": 225.9,
+            "margin": 2.55
+          },
+          "markets": {
+            "total": {
+              "period": "FT",
+              "market": "total",
+              "direction": "Over",
+              "line": 220.5,
+              "odds_hk": 0.97,
+              "mean_gap_signed": 5.4,
+              "variant_gaps_signed": [
+                5.05,
+                5.75,
+                4.789225
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 4.789225,
+              "market_novig": [
+                0.5,
+                0.5
+              ]
+            },
+            "spread": {
+              "period": "FT",
+              "market": "spread",
+              "direction": "PHX",
+              "line": -9,
+              "odds_hk": 0.93,
+              "mean_gap_signed": -6.45,
+              "variant_gaps_signed": [
+                -4.85,
+                -8.05,
+                -4.988475
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 4.85,
+              "market_novig": [
+                0.4898477157360407,
+                0.5101522842639593
+              ]
+            }
+          },
+          "pace_efficiency_sensitivity": {
+            "home": 114.650375,
+            "away": 110.63885,
+            "total": 225.289225,
+            "margin": 4.011525
+          }
+        },
+        "HT": {
+          "season": {
+            "home": 57.1,
+            "away": 55.25,
+            "total": 112.35,
+            "margin": 1.85
+          },
+          "recent": {
+            "home": 53.3,
+            "away": 57.8,
+            "total": 111.1,
+            "margin": -4.5
+          },
+          "mean": {
+            "home": 55.2,
+            "away": 56.525,
+            "total": 111.725,
+            "margin": -1.325
+          },
+          "markets": {
+            "total": {
+              "period": "HT",
+              "market": "total",
+              "direction": "Under",
+              "line": 114,
+              "odds_hk": 0.96,
+              "mean_gap_signed": -2.275,
+              "variant_gaps_signed": [
+                -1.65,
+                -2.9
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 3.3,
+              "market_novig": [
+                0.5,
+                0.5
+              ]
+            },
+            "spread": {
+              "period": "HT",
+              "market": "spread",
+              "direction": "PHX",
+              "line": -5.5,
+              "odds_hk": 0.93,
+              "mean_gap_signed": -6.825,
+              "variant_gaps_signed": [
+                -3.65,
+                -10
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 7.3,
+              "market_novig": [
+                0.49109414758269715,
+                0.5089058524173027
+              ]
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "period": "HT",
+        "market": "spread",
+        "direction": "PHX",
+        "line": -5.5,
+        "odds_hk": 0.93,
+        "mean_gap_signed": -6.825,
+        "variant_gaps_signed": [
+          -3.65,
+          -10
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 7.3,
+        "market_novig": [
+          0.49109414758269715,
+          0.5089058524173027
+        ]
+      },
+      "external_FT_reference": [
+        -9.5,
+        -9.5,
+        221.5
+      ]
+    },
+    {
+      "id": 401910166,
+      "home": "SAS",
+      "away": "MIL",
+      "tipoff_utc": "2026-12-22T01:00:00Z",
+      "KU": {
+        "FT": [
+          224.5,
+          0.96,
+          0.98,
+          -11,
+          0.97,
+          0.97
+        ],
+        "HT": [
+          110,
+          0.97,
+          0.95,
+          -7,
+          1,
+          0.93
+        ]
+      },
+      "strict_A1": {
+        "FT": "NOT_READY",
+        "HT": "NOT_READY"
+      },
+      "pred": {
+        "FT": {
+          "season": {
+            "home": 117.85,
+            "away": 107.85,
+            "total": 225.7,
+            "margin": 10
+          },
+          "recent": {
+            "home": 116.7,
+            "away": 109.6,
+            "total": 226.3,
+            "margin": 7.1
+          },
+          "mean": {
+            "home": 117.275,
+            "away": 108.725,
+            "total": 226,
+            "margin": 8.55
+          },
+          "markets": {
+            "total": {
+              "period": "FT",
+              "market": "total",
+              "direction": "Over",
+              "line": 224.5,
+              "odds_hk": 0.96,
+              "mean_gap_signed": 1.5,
+              "variant_gaps_signed": [
+                1.2,
+                1.8,
+                1.57805
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 1.2,
+              "market_novig": [
+                0.5025380710659898,
+                0.49746192893401014
+              ]
+            },
+            "spread": {
+              "period": "FT",
+              "market": "spread",
+              "direction": "MIL",
+              "line": -11,
+              "odds_hk": 0.97,
+              "mean_gap_signed": -2.45,
+              "variant_gaps_signed": [
+                -1,
+                -3.9,
+                -0.74635
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 0.74635,
+              "market_novig": [
+                0.5,
+                0.5
+              ]
+            }
+          },
+          "pace_efficiency_sensitivity": {
+            "home": 118.16585,
+            "away": 107.9122,
+            "total": 226.07805,
+            "margin": 10.25365
+          }
+        },
+        "HT": {
+          "season": {
+            "home": 58.1,
+            "away": 52.4,
+            "total": 110.5,
+            "margin": 5.7
+          },
+          "recent": {
+            "home": 55.85,
+            "away": 47.35,
+            "total": 103.2,
+            "margin": 8.5
+          },
+          "mean": {
+            "home": 56.975,
+            "away": 49.875,
+            "total": 106.85,
+            "margin": 7.1
+          },
+          "markets": {
+            "total": {
+              "period": "HT",
+              "market": "total",
+              "direction": "Under",
+              "line": 110,
+              "odds_hk": 0.95,
+              "mean_gap_signed": -3.15,
+              "variant_gaps_signed": [
+                0.5,
+                -6.8
+              ],
+              "same_direction": false,
+              "rank_diagnostic": 0,
+              "market_novig": [
+                0.49744897959183665,
+                0.5025510204081632
+              ]
+            },
+            "spread": {
+              "period": "HT",
+              "market": "spread",
+              "direction": "SAS",
+              "line": -7,
+              "odds_hk": 1,
+              "mean_gap_signed": 0.1,
+              "variant_gaps_signed": [
+                -1.3,
+                1.5
+              ],
+              "same_direction": false,
+              "rank_diagnostic": 0,
+              "market_novig": [
+                0.49109414758269715,
+                0.5089058524173027
+              ]
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "period": "FT",
+        "market": "total",
+        "direction": "Over",
+        "line": 224.5,
+        "odds_hk": 0.96,
+        "mean_gap_signed": 1.5,
+        "variant_gaps_signed": [
+          1.2,
+          1.8,
+          1.57805
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 1.2,
+        "market_novig": [
+          0.5025380710659898,
+          0.49746192893401014
+        ]
+      },
+      "external_FT_reference": [
+        -14.5,
+        -15.5,
+        224.5
+      ]
+    },
+    {
+      "id": 401910165,
+      "home": "NOP",
+      "away": "MEM",
+      "tipoff_utc": "2026-12-22T01:00:00Z",
+      "KU": {
+        "FT": [
+          228,
+          0.97,
+          0.97,
+          4.5,
+          0.95,
+          0.99
+        ],
+        "HT": [
+          117,
+          0.96,
+          0.96,
+          2,
+          0.98,
+          0.96
+        ]
+      },
+      "strict_A1": {
+        "FT": "NOT_READY",
+        "HT": "NOT_READY"
+      },
+      "pred": {
+        "FT": {
+          "season": {
+            "home": 111.55,
+            "away": 117.3,
+            "total": 228.85,
+            "margin": -5.75
+          },
+          "recent": {
+            "home": 110,
+            "away": 110.6,
+            "total": 220.6,
+            "margin": -0.6
+          },
+          "mean": {
+            "home": 110.775,
+            "away": 113.95,
+            "total": 224.725,
+            "margin": -3.175
+          },
+          "markets": {
+            "total": {
+              "period": "FT",
+              "market": "total",
+              "direction": "Under",
+              "line": 228,
+              "odds_hk": 0.97,
+              "mean_gap_signed": -3.275,
+              "variant_gaps_signed": [
+                0.85,
+                -7.4,
+                -0.7219
+              ],
+              "same_direction": false,
+              "rank_diagnostic": 0,
+              "market_novig": [
+                0.5,
+                0.5
+              ]
+            },
+            "spread": {
+              "period": "FT",
+              "market": "spread",
+              "direction": "NOP",
+              "line": 4.5,
+              "odds_hk": 0.95,
+              "mean_gap_signed": 1.325,
+              "variant_gaps_signed": [
+                -1.25,
+                3.9,
+                -1.2155
+              ],
+              "same_direction": false,
+              "rank_diagnostic": 0,
+              "market_novig": [
+                0.5050761421319798,
+                0.4949238578680203
+              ]
+            }
+          },
+          "pace_efficiency_sensitivity": {
+            "home": 110.7813,
+            "away": 116.4968,
+            "total": 227.2781,
+            "margin": -5.7155
+          }
+        },
+        "HT": {
+          "season": {
+            "home": 56,
+            "away": 57.3,
+            "total": 113.3,
+            "margin": -1.3
+          },
+          "recent": {
+            "home": 54.35,
+            "away": 54,
+            "total": 108.35,
+            "margin": 0.35
+          },
+          "mean": {
+            "home": 55.175,
+            "away": 55.65,
+            "total": 110.825,
+            "margin": -0.475
+          },
+          "markets": {
+            "total": {
+              "period": "HT",
+              "market": "total",
+              "direction": "Under",
+              "line": 117,
+              "odds_hk": 0.96,
+              "mean_gap_signed": -6.175,
+              "variant_gaps_signed": [
+                -3.7,
+                -8.65
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 7.4,
+              "market_novig": [
+                0.5,
+                0.5
+              ]
+            },
+            "spread": {
+              "period": "HT",
+              "market": "spread",
+              "direction": "NOP",
+              "line": 2,
+              "odds_hk": 0.98,
+              "mean_gap_signed": 1.525,
+              "variant_gaps_signed": [
+                0.7,
+                2.35
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 1.4,
+              "market_novig": [
+                0.49746192893401014,
+                0.5025380710659898
+              ]
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "period": "HT",
+        "market": "total",
+        "direction": "Under",
+        "line": 117,
+        "odds_hk": 0.96,
+        "mean_gap_signed": -6.175,
+        "variant_gaps_signed": [
+          -3.7,
+          -8.65
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 7.4,
+        "market_novig": [
+          0.5,
+          0.5
+        ]
+      },
+      "external_FT_reference": [
+        3.5,
+        3.5,
+        227.5
+      ]
+    },
+    {
+      "id": 401910167,
+      "home": "LAL",
+      "away": "IND",
+      "tipoff_utc": "2026-12-22T03:00:00Z",
+      "KU": {
+        "FT": [
+          229.5,
+          0.97,
+          0.97,
+          -10,
+          0.97,
+          0.97
+        ],
+        "HT": [
+          111.5,
+          0.91,
+          1,
+          -6.5,
+          1.01,
+          0.92
+        ]
+      },
+      "strict_A1": {
+        "FT": "NOT_READY",
+        "HT": "NOT_READY"
+      },
+      "pred": {
+        "FT": {
+          "season": {
+            "home": 115.8,
+            "away": 113,
+            "total": 228.8,
+            "margin": 2.8
+          },
+          "recent": {
+            "home": 112.65,
+            "away": 113.7,
+            "total": 226.35,
+            "margin": -1.05
+          },
+          "mean": {
+            "home": 114.225,
+            "away": 113.35,
+            "total": 227.575,
+            "margin": 0.875
+          },
+          "markets": {
+            "total": {
+              "period": "FT",
+              "market": "total",
+              "direction": "Under",
+              "line": 229.5,
+              "odds_hk": 0.97,
+              "mean_gap_signed": -1.925,
+              "variant_gaps_signed": [
+                -0.7,
+                -3.15,
+                -1.67805
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 0.7,
+              "market_novig": [
+                0.5,
+                0.5
+              ]
+            },
+            "spread": {
+              "period": "FT",
+              "market": "spread",
+              "direction": "IND",
+              "line": -10,
+              "odds_hk": 0.97,
+              "mean_gap_signed": -9.125,
+              "variant_gaps_signed": [
+                -7.2,
+                -11.05,
+                -6.95305
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 6.95305,
+              "market_novig": [
+                0.5,
+                0.5
+              ]
+            }
+          },
+          "pace_efficiency_sensitivity": {
+            "home": 115.43445,
+            "away": 112.3875,
+            "total": 227.82195,
+            "margin": 3.04695
+          }
+        },
+        "HT": {
+          "season": {
+            "home": 60,
+            "away": 56.15,
+            "total": 116.15,
+            "margin": 3.85
+          },
+          "recent": {
+            "home": 62.7,
+            "away": 59,
+            "total": 121.7,
+            "margin": 3.7
+          },
+          "mean": {
+            "home": 61.35,
+            "away": 57.575,
+            "total": 118.925,
+            "margin": 3.775
+          },
+          "markets": {
+            "total": {
+              "period": "HT",
+              "market": "total",
+              "direction": "Over",
+              "line": 111.5,
+              "odds_hk": 0.91,
+              "mean_gap_signed": 7.425,
+              "variant_gaps_signed": [
+                4.65,
+                10.2
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 9.3,
+              "market_novig": [
+                0.5115089514066496,
+                0.48849104859335046
+              ]
+            },
+            "spread": {
+              "period": "HT",
+              "market": "spread",
+              "direction": "IND",
+              "line": -6.5,
+              "odds_hk": 0.92,
+              "mean_gap_signed": -2.725,
+              "variant_gaps_signed": [
+                -2.65,
+                -2.8
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 5.3,
+              "market_novig": [
+                0.4885496183206107,
+                0.5114503816793893
+              ]
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "period": "HT",
+        "market": "total",
+        "direction": "Over",
+        "line": 111.5,
+        "odds_hk": 0.91,
+        "mean_gap_signed": 7.425,
+        "variant_gaps_signed": [
+          4.65,
+          10.2
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 9.3,
+        "market_novig": [
+          0.5115089514066496,
+          0.48849104859335046
+        ]
+      },
+      "external_FT_reference": [
+        -9.5,
+        -10.5,
+        229.5
+      ]
+    },
+    {
+      "id": 401910168,
+      "home": "LAC",
+      "away": "DEN",
+      "tipoff_utc": "2026-12-22T03:30:00Z",
+      "KU": {
+        "FT": [
+          233,
+          0.99,
+          0.95,
+          11,
+          1.01,
+          0.93
+        ],
+        "HT": [
+          113,
+          0.96,
+          0.96,
+          6,
+          0.96,
+          0.98
+        ]
+      },
+      "strict_A1": {
+        "FT": "NOT_READY",
+        "HT": "NOT_READY"
+      },
+      "pred": {
+        "FT": {
+          "season": {
+            "home": 112.5,
+            "away": 115.4,
+            "total": 227.9,
+            "margin": -2.9
+          },
+          "recent": {
+            "home": 112.1,
+            "away": 113.3,
+            "total": 225.4,
+            "margin": -1.2
+          },
+          "mean": {
+            "home": 112.3,
+            "away": 114.35,
+            "total": 226.65,
+            "margin": -2.05
+          },
+          "markets": {
+            "total": {
+              "period": "FT",
+              "market": "total",
+              "direction": "Under",
+              "line": 233,
+              "odds_hk": 0.95,
+              "mean_gap_signed": -6.35,
+              "variant_gaps_signed": [
+                -5.1,
+                -7.6,
+                -7.582475
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 5.1,
+              "market_novig": [
+                0.4949238578680203,
+                0.5050761421319798
+              ]
+            },
+            "spread": {
+              "period": "FT",
+              "market": "spread",
+              "direction": "LAC",
+              "line": 11,
+              "odds_hk": 1.01,
+              "mean_gap_signed": 8.95,
+              "variant_gaps_signed": [
+                8.1,
+                9.8,
+                8.075075
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 8.075075,
+              "market_novig": [
+                0.4898477157360407,
+                0.5101522842639593
+              ]
+            }
+          },
+          "pace_efficiency_sensitivity": {
+            "home": 111.2463,
+            "away": 114.171225,
+            "total": 225.417525,
+            "margin": -2.924925
+          }
+        },
+        "HT": {
+          "season": {
+            "home": 55.85,
+            "away": 55.75,
+            "total": 111.6,
+            "margin": 0.1
+          },
+          "recent": {
+            "home": 54.85,
+            "away": 59.2,
+            "total": 114.05,
+            "margin": -4.35
+          },
+          "mean": {
+            "home": 55.35,
+            "away": 57.475,
+            "total": 112.825,
+            "margin": -2.125
+          },
+          "markets": {
+            "total": {
+              "period": "HT",
+              "market": "total",
+              "direction": "Under",
+              "line": 113,
+              "odds_hk": 0.96,
+              "mean_gap_signed": -0.175,
+              "variant_gaps_signed": [
+                -1.4,
+                1.05
+              ],
+              "same_direction": false,
+              "rank_diagnostic": 0,
+              "market_novig": [
+                0.5,
+                0.5
+              ]
+            },
+            "spread": {
+              "period": "HT",
+              "market": "spread",
+              "direction": "LAC",
+              "line": 6,
+              "odds_hk": 0.96,
+              "mean_gap_signed": 3.875,
+              "variant_gaps_signed": [
+                6.1,
+                1.65
+              ],
+              "same_direction": true,
+              "rank_diagnostic": 3.3,
+              "market_novig": [
+                0.5025380710659898,
+                0.49746192893401014
+              ]
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "period": "FT",
+        "market": "spread",
+        "direction": "LAC",
+        "line": 11,
+        "odds_hk": 1.01,
+        "mean_gap_signed": 8.95,
+        "variant_gaps_signed": [
+          8.1,
+          9.8,
+          8.075075
+        ],
+        "same_direction": true,
+        "rank_diagnostic": 8.075075,
+        "market_novig": [
+          0.4898477157360407,
+          0.5101522842639593
+        ]
+      },
+      "external_FT_reference": [
+        8.5,
+        8.5,
+        229.5
+      ]
+    }
+  ],
+  "grade": "UNRATED",
+  "official_selections": [],
+  "official_tickets": [],
+  "paper_groups": [
+    {
+      "id": "D1",
+      "fixture_ids": [
+        401910167,
+        401910168,
+        401910165
+      ],
+      "status": "diagnostic_only"
+    },
+    {
+      "id": "D2",
+      "fixture_ids": [
+        401910164,
+        401910162,
+        401910161
+      ],
+      "status": "diagnostic_only"
+    }
+  ],
+  "injury_notes": {
+    "ORL": "Banchero, Franz Wagner, Bitadze out; SAC Keegan Murray out",
+    "CLE": "NYK Brunson, McBride, Clarkson out; CLE Watson questionable",
+    "CHA": "PHI Embiid out; CHA Knueppel out",
+    "BKN": "BKN Trey Murphy out; POR Lillard, Sharpe out; Holiday questionable",
+    "MIA": "Wiggins questionable; CHI Claxton probable, Jalen Smith out",
+    "MIN": "Edwards out; PHX Brooks and Mark Williams out",
+    "SAS": "Wembanyama rest, Fox and Vassell out; MIL Herro, Turner, Jaquez, Kuzma, LeVert out",
+    "NOP": "Mathurin out, Porter Jr questionable; MEM Boozer and Stewart questionable",
+    "LAL": "IND report not yet submitted; LAL Grimes available",
+    "LAC": "LAC report not yet submitted; DEN Whitmore out"
+  },
+  "back_to_back_schedule": [
+    "BKN",
+    "MEM",
+    "PHX",
+    "CLE",
+    "SAC",
+    "MIA",
+    "SAS",
+    "NOP",
+    "MIL",
+    "IND",
+    "LAC"
+  ],
+  "limitations": [
+    "Latest daily NBA archive only scheduled fixtures; no normalized verified 7/20 history; A1 strict not ready",
+    "FT through latest completed games; ratings through Dec19; HT exact data cutoff not independently confirmed",
+    "No fully implemented Champion or C1, player replacement, rotation, calibrated uncertainty or EV",
+    "HAR/PLAY unverified; FD/DK nonmatched timestamp context only; no blend",
+    "P10 grade diagnostic separately; no official sample count or weight change"
+  ]
+}
