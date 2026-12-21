@@ -1,0 +1,79 @@
+name: Basketball Library Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - group: Core
+            packages: numpy pandas scipy scikit-learn statsmodels geopy pdfplumber pytest hypothesis
+            modules: numpy pandas scipy sklearn statsmodels geopy pdfplumber pytest hypothesis
+
+          - group: Learning
+            packages: mapie ruptures river mlflow
+            modules: mapie ruptures river mlflow
+
+          - group: Sources
+            packages: pbpstats oddsharvester playwright
+            modules: pbpstats oddsharvester playwright
+
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install libraries
+        run: python -m pip install ${{ matrix.packages }}
+
+      - name: Check dependencies
+        run: python -m pip check
+
+      - name: Test libraries
+        env:
+          MODULES: ${{ matrix.modules }}
+        run: |
+          python - <<'PY'
+          import importlib
+          import os
+
+          failed = []
+
+          for name in os.environ["MODULES"].split():
+              try:
+                  importlib.import_module(name)
+                  print(name, "OK")
+              except Exception as e:
+                  print(name, "FAILED:", repr(e))
+                  failed.append(name)
+
+          if failed:
+              raise SystemExit(1)
+
+          print("LIBRARY IMPORT TEST: OK")
+          PY
+
+      - name: Test basic calculation
+        if: matrix.group == 'Core'
+        run: |
+          python - <<'PY'
+          from sklearn.metrics import mean_absolute_error
+          from scipy.stats import norm
+
+          assert mean_absolute_error([100, 110], [102, 108]) == 2
+          assert norm.cdf(0) == 0.5
+
+          print("CALCULATION TEST: OK")
+          PY
+
+      - name: Save installed versions
+        run: pip freeze
