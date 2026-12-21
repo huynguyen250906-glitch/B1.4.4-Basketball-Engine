@@ -1,0 +1,531 @@
+{
+  "spec_id": "B1.4.4-C1",
+  "spec_revision": "C1-spec.1",
+  "approved_date_vn": "2026-12-20",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "approval": {
+    "status": "approved_for_experiment",
+    "approved_changes": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14"
+    ],
+    "first_batch": "B009",
+    "first_postmortem": "P9",
+    "champion_replaced": false,
+    "historical_weights_changed": false,
+    "automatic_promotion": false
+  },
+  "base": {
+    "filename": "B1.4.4_MASTER_P8.json",
+    "sha256": "59dcf3cb01c18f76cec91a2af6e84a76dd5693bae1eaa838bd3770dd76421dce",
+    "last_batch": "B008",
+    "last_postmortem": "P8",
+    "historical_main_ledger": {
+      "main_wins": 12,
+      "main_losses": 20,
+      "main_pushes": 0,
+      "main_leg_rate": 0.375,
+      "tickets": 10,
+      "ticket_wins": 0,
+      "paper_roi": -1.0,
+      "paper_profit_units": -10,
+      "actual_cash_profit": null
+    },
+    "P8_one_per_fixture_diagnostic": {
+      "loss": 3,
+      "win": 1
+    },
+    "source_audit_status": "FT_HT_scoring_complete_source_audit_pending"
+  },
+  "precedence": "For B009 onward this approved operating overlay supersedes conflicting old workflow instructions (including B00 hard_gate and B08 PASS-only behavior) without mutating historical definitions, decisions, grades, or ledger. Champion methodology is frozen as far as reproducible; shared data-integrity and record-format rules apply to all engines. Explicitly document any missing historical details rather than silently reconstructing Champion.",
+  "implementation": {
+    "status": "approved_specification_not_executable_engine",
+    "executed_this_turn": false,
+    "fitted": false,
+    "calibrated": false,
+    "out_of_sample_validated": false,
+    "automatic_background_updates": false,
+    "persistent_immutable_storage_verified": false,
+    "notes": "No libraries installed or executed for NBA analysis in this specification update. Catalog records intended roles, not verified installation. No changes to GPT model or learned weights."
+  },
+  "changes": [
+    {
+      "id": "C01",
+      "modules": [
+        "B00"
+      ],
+      "title": "Component-level data quality",
+      "rule": "Record source, event identity, observed_at, retrieved_at, availability, completeness, conflicts and verification for each input. Continue unaffected analysis; quarantine contradictory or wrong-event records, never fabricate values. Produce a preliminary control forecast only from valid evidence when feasible.",
+      "acceptance_evidence": "Every feature has as-of provenance; conflicts and missing inputs are explicit; future and misidentified data excluded.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C02",
+      "modules": [
+        "B01"
+      ],
+      "title": "Separate offensive and defensive strength",
+      "rule": "Keep 7/20-game and season context; separate offensive efficiency, defensive efficiency, pace, consistency, opponent quality and current-roster representativeness. Preserve raw scores and possession denominators.",
+      "acceptance_evidence": "Separate home/away scoring errors and opponent-adjusted features reported; estimates with absent possessions labeled proxies.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C03",
+      "modules": [
+        "B02"
+      ],
+      "title": "Replacement-player analysis",
+      "rule": "Use pregame roster status, prior games without the absent player, expected rotation, usage redistribution, creation, defense and pace. Retain sample sizes and scenario assumptions. Never subtract individual points mechanically.",
+      "acceptance_evidence": "With/without and replacement samples explicitly documented; no duplicate injury adjustment already embedded in team sample.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C04",
+      "modules": [
+        "B03"
+      ],
+      "title": "Quantify coaching and rotation",
+      "rule": "Use verified coach identity, possession-level lineup/rotation evidence, shot zones, transition and tactical matchup when data exists. Separate observations from causal hypotheses.",
+      "acceptance_evidence": "No unsupported claims about coach adjustments; unavailable play-type and lineup data explicitly marked.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C05",
+      "modules": [
+        "B04"
+      ],
+      "title": "Game State Engine",
+      "rule": "Treat Q1-Q4, HT and OT as one coherent trajectory; study leading, trailing, tied, clutch, blowout and overtime states from pregame historical data. Model HT separately rather than simply dividing FT by two.",
+      "acceptance_evidence": "Quarter/half/regulation/OT reconciliations; no invented state-transition probabilities; clearly record settlement scope and missing PBP.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C06",
+      "modules": [
+        "B05"
+      ],
+      "title": "Historical H2H versus current matchup",
+      "rule": "Maintain up to five prior meetings as context; document roster, coach and role changes and compare current strengths/weaknesses. Do not assume old head-to-head patterns survive roster changes.",
+      "acceptance_evidence": "H2H sample dates and representativeness documented; current matchup separate; no postgame leakage.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C07",
+      "modules": [
+        "B06"
+      ],
+      "title": "Two-sided workload effects",
+      "rule": "Analyze rest, back-to-back, minutes, rotation depth, prior OT, estimated arena distance and timezone for both offense and defense. Geographic distance is not actual travel or observed fatigue.",
+      "acceptance_evidence": "Home/away scoring and defensive effects recorded separately; no assumed fixed direction of total-score effect; missing trip evidence identified.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C08",
+      "modules": [
+        "B07"
+      ],
+      "title": "Independent multi-source market observation",
+      "rule": "Preserve user-supplied KU quotes; compare only verified time-aligned, like-for-like market observations. Keep raw prices, line, period, settlement rules and provenance. Other sources diagnostic only; no invented HAR/PLAY. Keep sports forecast independent of market observation.",
+      "acceptance_evidence": "Source coverage and timestamps visible; no weighted consensus when required sources missing; shared feeds identified where known.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C09",
+      "modules": [
+        "B08"
+      ],
+      "title": "Cross-module challenge",
+      "rule": "Maintain evidence ledger with independent observations, contradictions, uncertainty, shared source groups and feature ownership. Resolve or flag disagreements without majority voting.",
+      "acceptance_evidence": "Each important inference traceable; counterevidence and unresolved conflicts documented before final forecast.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C10",
+      "modules": [
+        "B08"
+      ],
+      "title": "Scenario analysis and avoid double counting",
+      "rule": "Construct feasible adverse/base/favorable scenarios tied to uncertain inputs, not arbitrary probability weights. Record which module owns each adjustment and whether it is already in baseline. Check score/total/margin consistency and sensitivity.",
+      "acceptance_evidence": "Scenario assumptions and numerical calculations reproducible; duplicate effects removed; no unsupported calibrated probabilities.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C11",
+      "modules": [
+        "B09",
+        "B10",
+        "B11"
+      ],
+      "title": "Baseline-Champion-Challenger",
+      "rule": "Freeze baseline and Champion definitions before new fixtures. Run all three on same as-of raw snapshot and matched fixtures; keep outputs separate. Use walk-forward validation, chronological training/calibration/test separation and paired errors.",
+      "acceptance_evidence": "Comparable paired out-of-sample evaluations; no retroactive revision of the frozen predictions; no automatic promotion.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C12",
+      "modules": [
+        "B09",
+        "B10",
+        "B11",
+        "B12"
+      ],
+      "title": "Audit correct and incorrect forecasts",
+      "rule": "Audit all targeted games, including unselected directions as diagnostic records. Examine source validity, per-module assumptions, aggregation, realized events, alternative explanations and remaining uncertainty.",
+      "acceptance_evidence": "Correct result does not certify method; causal claims need supporting evidence; missing evidence remains unresolved.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C13",
+      "modules": [
+        "B12"
+      ],
+      "title": "Measure open-source tool contribution",
+      "rule": "Track catalog, available/imported, actually executed, tests passed, integrated and end-to-end validated separately. Record runtime version, exact operation, input/output, failure and reproducibility evidence.",
+      "acceptance_evidence": "No claim of use based solely on a README or install/import; compare specific tool contribution when matched evidence permits.",
+      "status": "approved_pending_implementation_and_validation"
+    },
+    {
+      "id": "C14",
+      "modules": [
+        "B12"
+      ],
+      "title": "Lock predictions and preserve revisions",
+      "rule": "Use append-only records keyed by batch, game ID, engine and revision; store as-of timestamp, snapshot ID/hash, code/spec version and prediction hash before tip-off. Later corrections append and reference prior IDs.",
+      "acceptance_evidence": "No overwrite or retroactive grading as pregame; distinguish simulated append-only policy from actual immutable storage; verify hash and deduplicate revisions.",
+      "status": "approved_pending_implementation_and_validation"
+    }
+  ],
+  "engine_protocol": {
+    "A": {
+      "id": "Baseline-A1-proposed",
+      "role": "simple diagnostic comparator",
+      "definition": "Freeze before B009: for each available 7-game and 20-game window estimate each team score as the mean of own points scored and opponent points conceded, then average the two window estimates equally. HT uses separate observed HT windows, not FT/2. Log missing windows and do not invent substitutes. Equal window weights are a proposed fixed experimental baseline, not fitted weights."
+    },
+    "B": {
+      "id": "B1.4.4",
+      "role": "Champion",
+      "definition": "Preserve documented B1.4.4 pre-C1 analytical method. Use shared operating controls, retain exact assumptions and flag any unreproducible components. Do not claim a fully implemented Champion if only qualitative analysis is available."
+    },
+    "C": {
+      "id": "B1.4.4-C1",
+      "role": "Challenger",
+      "definition": "Apply approved C01-C14. Record unimplemented or unavailable features explicitly; do not simulate successful execution."
+    },
+    "shared_inputs": "Same fixture set, timestamp cutoff, versioned raw snapshot and source access. Derived features may differ; extra source information requires a new shared revision.",
+    "output": "At most one primary research forecast per fixture in the user-facing summary. Preserve separate engine score forecasts, diagnostics, missingness and uncertainty internally; no fabricated probabilities and no real-money recommendations or claims of advantage. If an input is invalid, keep an explicit no-grade record and any valid independent control forecast; never force an outcome.",
+    "comparison": "Pair only matching fixtures, periods, cutoff and known outcomes. Report missing coverage, report scoring and margin MAE separately for FT and HT, and compare matched uncertainty coverage if available. Include simple baseline and keep simulated selection results separate from historical main ledger."
+  },
+  "B07_market_protocol": {
+    "raw_weights": {
+      "KU": 7,
+      "HAR": 3.5,
+      "PLAY": 3.5
+    },
+    "normalized_weights": {
+      "KU": 0.5,
+      "HAR": 0.25,
+      "PLAY": 0.25
+    },
+    "scope": "market-source comparison only; not model weights; no evidence of optimal weights",
+    "other_sources": "unweighted contextual observations",
+    "missing_source": "mark incomplete; no invented quote, substitution or automatic reweighting; no consensus number for incomplete required sources",
+    "data_fields": [
+      "fixture_id",
+      "source",
+      "underlying_feed_if_known",
+      "observed_at",
+      "retrieved_at",
+      "pregame_or_live",
+      "period",
+      "market",
+      "line",
+      "raw_price",
+      "price_format",
+      "settlement_scope",
+      "verification_status"
+    ]
+  },
+  "run_record": {
+    "required_fields": [
+      "batch_id",
+      "fixture_id",
+      "engine_id",
+      "engine_spec_revision",
+      "revision_id",
+      "supersedes_revision_id",
+      "as_of_timestamp",
+      "scheduled_tipoff",
+      "game_status_as_of",
+      "raw_snapshot_id",
+      "raw_snapshot_sha256",
+      "source_evidence",
+      "B00_quality_by_component",
+      "B01_to_B07_observations",
+      "B08_counterevidence",
+      "scenarios",
+      "FT_home_away",
+      "HT_home_away",
+      "total_margin_consistency",
+      "uncertainty_and_missingness",
+      "diagnostic_forecast",
+      "primary_forecast_if_any",
+      "tool_execution_log",
+      "prediction_sha256",
+      "lock_timestamp",
+      "implementation_coverage"
+    ],
+    "null_policy": "Missing values remain null with a reason. A forecast created after tip-off is not a pregame forecast."
+  },
+  "postmortem_protocol": [
+    "P.1 Verify actual results and grade locked predictions, including OT/period scope; do not duplicate prior scoring.",
+    "P.2 Audit pregame data provenance, identity, freshness and missingness.",
+    "P.3 Audit evidence and assumptions for B00-B07 for all games.",
+    "P.4 Audit B08 aggregation, conflicting evidence, double counting and selection logic.",
+    "P.5 Distinguish observed game events, model error, data error, and unresolved causes.",
+    "P.6 Record candidate changes separately from deployed rules; do not adjust weights after a single loss.",
+    "P.7 Test candidates with chronological out-of-sample data, paired comparisons and regression checks.",
+    "P.8 Log actual tool contributions, limitations and test evidence.",
+    "P.9 Append new postmortem, scores and spec/version changes; preserve historical ledger and source files."
+  ],
+  "evaluation": {
+    "metrics": [
+      "FT total MAE",
+      "HT total MAE",
+      "FT margin MAE",
+      "HT margin MAE",
+      "home and away score MAE",
+      "matched sample count",
+      "missing data coverage",
+      "forecast reproducibility",
+      "regression failures",
+      "uncertainty coverage when calibrated"
+    ],
+    "checkpoints_new_unique_fixtures": [
+      10,
+      30,
+      50,
+      100,
+      200
+    ],
+    "checkpoint_note": "Previously proposed review milestones only; not sufficient evidence for promotion or independent sample size. Account for correlated games and repeated revisions.",
+    "promotion": "Only after matched chronological outside-sample evaluation shows stable and material improvement relative to Champion and baseline with uncertainty, verified data, reproducibility and no material regression; document criteria before evaluation. No automatic promotion; user review needed. Roll back if evidence fails.",
+    "holdout_policy": "Do not tune against the final evaluation set; keep P8 findings as development hypotheses, not independent validation."
+  },
+  "tool_catalog": {
+    "count": 22,
+    "status": "roles approved; runtime installation and integration not reverified in this turn",
+    "items": [
+      {
+        "name": "nba_api",
+        "candidate_modules": [
+          "B00",
+          "B01",
+          "B02",
+          "B04",
+          "B05",
+          "B06"
+        ]
+      },
+      {
+        "name": "SportsDataverse-py",
+        "candidate_modules": [
+          "B00",
+          "B01",
+          "B02",
+          "B04",
+          "B05",
+          "B06"
+        ]
+      },
+      {
+        "name": "pbpstats",
+        "candidate_modules": [
+          "B02",
+          "B03",
+          "B04",
+          "B05"
+        ]
+      },
+      {
+        "name": "NBA Data - Shufinskiy",
+        "candidate_modules": [
+          "B09",
+          "B11"
+        ]
+      },
+      {
+        "name": "hoopR",
+        "candidate_modules": [
+          "B00",
+          "B01",
+          "B02",
+          "B04"
+        ]
+      },
+      {
+        "name": "DuckDB",
+        "candidate_modules": [
+          "B00",
+          "B09",
+          "B12"
+        ]
+      },
+      {
+        "name": "Pandera",
+        "candidate_modules": [
+          "B00"
+        ]
+      },
+      {
+        "name": "pytest",
+        "candidate_modules": [
+          "B00",
+          "B12"
+        ]
+      },
+      {
+        "name": "NumPy",
+        "candidate_modules": [
+          "B01",
+          "B08",
+          "B11"
+        ]
+      },
+      {
+        "name": "Pandas",
+        "candidate_modules": [
+          "B00",
+          "B01",
+          "B06",
+          "B12"
+        ]
+      },
+      {
+        "name": "SciPy",
+        "candidate_modules": [
+          "B04",
+          "B05",
+          "B08",
+          "B11"
+        ]
+      },
+      {
+        "name": "scikit-learn",
+        "candidate_modules": [
+          "B08",
+          "B09",
+          "B10",
+          "B11"
+        ]
+      },
+      {
+        "name": "OddsHarvester",
+        "candidate_modules": [
+          "B07"
+        ]
+      },
+      {
+        "name": "The Odds API - Python Samples",
+        "candidate_modules": [
+          "B07"
+        ]
+      },
+      {
+        "name": "pdfplumber",
+        "candidate_modules": [
+          "B00"
+        ]
+      },
+      {
+        "name": "Hypothesis",
+        "candidate_modules": [
+          "B00",
+          "B12"
+        ]
+      },
+      {
+        "name": "Statsmodels",
+        "candidate_modules": [
+          "B01",
+          "B02",
+          "B05",
+          "B06",
+          "B11"
+        ]
+      },
+      {
+        "name": "Ruptures",
+        "candidate_modules": [
+          "B03",
+          "B04"
+        ]
+      },
+      {
+        "name": "GeoPy",
+        "candidate_modules": [
+          "B06"
+        ]
+      },
+      {
+        "name": "MAPIE",
+        "candidate_modules": [
+          "B08"
+        ]
+      },
+      {
+        "name": "River",
+        "candidate_modules": [
+          "B10"
+        ]
+      },
+      {
+        "name": "MLflow",
+        "candidate_modules": [
+          "B11",
+          "B12"
+        ]
+      }
+    ],
+    "log_fields": [
+      "name",
+      "version",
+      "availability",
+      "import_test",
+      "execution_status",
+      "operation",
+      "input_artifact",
+      "output_artifact",
+      "test_status",
+      "integration_status",
+      "failure_reason"
+    ],
+    "shared_F1_5": "Reuse generic libraries only, not football data, model weights, predictions or ledgers. No duplicate installs."
+  },
+  "known_blockers": [
+    "Some older source packages and attachments have expired; reload only if required.",
+    "P8 primary-source provenance remains incomplete despite completed score grading.",
+    "Historical engine and C1 not verified as runnable applications.",
+    "Full roster/rotation/PBP data and HAR/PLAY feeds not yet established.",
+    "No trained, calibrated or validated NBA predictive model."
+  ],
+  "next_state": {
+    "official_engine": "B1.4.4",
+    "experimental_engine": "B1.4.4-C1",
+    "next_batch": "B009",
+    "next_postmortem": "P9",
+    "P8_status": "grading complete; source audit pending; no duplicate grading",
+    "action_on_next_input": "Create shared pregame snapshot; apply three-engine experiment as data and tools permit; record any unimplemented steps and preserve locked records."
+  }
+}

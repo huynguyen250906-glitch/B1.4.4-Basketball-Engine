@@ -1,0 +1,1986 @@
+{
+  "system": "B1.4.4-C1",
+  "batch": "B009",
+  "postmortem": "P9",
+  "date_vn": "2026-12-21",
+  "status": "all 40 diagnostic directions graded; primary source audit pending",
+  "source_cutoff_note": "Some official pages show stale pregame data; final scores graded provisionally on cited secondary sources. Cross-posts are not independent primary verification.",
+  "input_snapshot": {
+    "filename": "B1.4.4_B009_R1_snapshot.json",
+    "file_sha256": "ee123802e5d5578cc7c826b9acce234231955ae304d65c6ae5a136c6e596d788",
+    "canonical_sha256_verified": true
+  },
+  "base_master": {
+    "filename": "B1.4.4_MASTER_P8_C1.json",
+    "sha256": "2c10c0140b5064895ea9424c20ca64b91fb263c97bf587097ab41e927de8c8a8"
+  },
+  "games": [
+    {
+      "fixture_id": "BKN-WAS",
+      "quarter_scores_home_away": [
+        [
+          28,
+          33
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          28,
+          26
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "HT": [
+        51,
+        49
+      ],
+      "FT": [
+        105,
+        102
+      ],
+      "sources": [
+        "https://www.reddit.com/r/nba/comments/1ypqzoh/post_game_thread_the_brooklyn_nets_1018_defeat/",
+        "https://www.bulletsforever.com/washington-wizards-recaps/74911/washington-wizards-brooklyn-nets-nba-game-recap"
+      ],
+      "source_status": "secondary score report; primary final boxscore not verified; sources may share feed",
+      "OT": 0
+    },
+    {
+      "fixture_id": "TOR-HOU",
+      "quarter_scores_home_away": [
+        [
+          29,
+          32
+        ],
+        [
+          22,
+          27
+        ],
+        [
+          31,
+          20
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "HT": [
+        51,
+        59
+      ],
+      "FT": [
+        108,
+        106
+      ],
+      "sources": [
+        "https://www.reddit.com/r/torontoraptors/comments/1yprnxz/postgame_thread_toronto_raptors_1216_defeat/",
+        "https://fathomytics.com/nba/schedule?week=2026-12-16"
+      ],
+      "source_status": "secondary score report; primary final boxscore not verified; sources may share feed",
+      "OT": 0
+    },
+    {
+      "fixture_id": "MEM-PHX",
+      "quarter_scores_home_away": [
+        [
+          23,
+          22
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          22,
+          23
+        ]
+      ],
+      "HT": [
+        49,
+        48
+      ],
+      "FT": [
+        96,
+        105
+      ],
+      "sources": [
+        "https://www.reddit.com/r/nba/comments/1ypnldd/game_thread_phoenix_suns_1314_vs_memphis/",
+        "https://fathomytics.com/nba/schedule?week=2026-12-16"
+      ],
+      "source_status": "secondary score report; primary final boxscore not verified; sources may share feed",
+      "OT": 0
+    },
+    {
+      "fixture_id": "CLE-UTA",
+      "quarter_scores_home_away": [
+        [
+          25,
+          33
+        ],
+        [
+          40,
+          29
+        ],
+        [
+          23,
+          28
+        ],
+        [
+          31,
+          25
+        ]
+      ],
+      "HT": [
+        65,
+        62
+      ],
+      "FT": [
+        119,
+        115
+      ],
+      "sources": [
+        "https://www.landofbasketball.com/box_scores/2026/1220UTACLE.htm",
+        "https://fathomytics.com/nba/schedule?week=2026-12-16"
+      ],
+      "source_status": "secondary score report; primary final boxscore not verified; sources may share feed",
+      "OT": 0
+    },
+    {
+      "fixture_id": "MIA-SAC",
+      "quarter_scores_home_away": [
+        [
+          36,
+          23
+        ],
+        [
+          30,
+          34
+        ],
+        [
+          29,
+          25
+        ],
+        [
+          24,
+          25
+        ]
+      ],
+      "HT": [
+        66,
+        57
+      ],
+      "FT": [
+        119,
+        107
+      ],
+      "sources": [
+        "https://www.reddit.com/r/nba/comments/1ypq8c4/game_thread_sacramento_kings_422_vs_miami_heat/",
+        "https://fathomytics.com/nba/schedule?week=2026-12-16"
+      ],
+      "source_status": "secondary score report; primary final boxscore not verified; sources may share feed",
+      "OT": 0
+    },
+    {
+      "fixture_id": "NOP-SAS",
+      "quarter_scores_home_away": [
+        [
+          28,
+          28
+        ],
+        [
+          19,
+          25
+        ],
+        [
+          18,
+          30
+        ],
+        [
+          31,
+          26
+        ]
+      ],
+      "HT": [
+        47,
+        53
+      ],
+      "FT": [
+        96,
+        109
+      ],
+      "sources": [
+        "https://www.reddit.com/r/nba/comments/1yprhcs/game_thread_san_antonio_spurs_236_vs_new_orleans/",
+        "https://fathomytics.com/nba/schedule?week=2026-12-16"
+      ],
+      "source_status": "secondary score report; primary final boxscore not verified; sources may share feed",
+      "OT": 0
+    },
+    {
+      "fixture_id": "ATL-OKC",
+      "quarter_scores_home_away": [
+        [
+          24,
+          29
+        ],
+        [
+          28,
+          25
+        ],
+        [
+          31,
+          37
+        ],
+        [
+          27,
+          29
+        ]
+      ],
+      "HT": [
+        52,
+        54
+      ],
+      "FT": [
+        110,
+        120
+      ],
+      "sources": [
+        "https://www.reddit.com/r/nba/comments/1yprhcc/game_thread_oklahoma_city_thunder_1413_vs_atlanta/",
+        "https://fathomytics.com/nba/schedule?week=2026-12-16"
+      ],
+      "source_status": "secondary score report; primary final boxscore not verified; sources may share feed",
+      "OT": 0
+    },
+    {
+      "fixture_id": "BOS-DET",
+      "quarter_scores_home_away": [
+        [
+          33,
+          37
+        ],
+        [
+          32,
+          26
+        ],
+        [
+          26,
+          29
+        ],
+        [
+          27,
+          23
+        ]
+      ],
+      "HT": [
+        65,
+        63
+      ],
+      "FT": [
+        118,
+        115
+      ],
+      "sources": [
+        "https://www.reddit.com/r/bostonceltics/comments/1ypwwrl/post_game_thread_nba_the_celtics_defeat_the/",
+        "https://www.reddit.com/r/bostonceltics/comments/1ypsoti/game_thread_boston_celtics_vs_detroit_pistons/"
+      ],
+      "source_status": "secondary score report; primary final boxscore not verified; sources may share feed",
+      "OT": 0
+    },
+    {
+      "fixture_id": "MIL-GSW",
+      "quarter_scores_home_away": [
+        [
+          25,
+          21
+        ],
+        [
+          28,
+          26
+        ],
+        [
+          22,
+          36
+        ],
+        [
+          26,
+          33
+        ]
+      ],
+      "HT": [
+        53,
+        47
+      ],
+      "FT": [
+        101,
+        116
+      ],
+      "sources": [
+        "https://www.brewhoop.com/bucks-scores-results/84770/milwaukee-vs-golden-state-warriors-final-score-recap-steph-curry-gary-trent-jr-ryan-rollins"
+      ],
+      "source_status": "secondary score report; primary final boxscore not verified; sources may share feed",
+      "OT": 0
+    },
+    {
+      "fixture_id": "LAC-IND",
+      "quarter_scores_home_away": [
+        [
+          35,
+          38
+        ],
+        [
+          32,
+          29
+        ],
+        [
+          31,
+          38
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "HT": [
+        67,
+        67
+      ],
+      "FT": [
+        124,
+        132
+      ],
+      "sources": [
+        "https://www.reddit.com/r/nba/comments/1ypv2y7/game_thread_indiana_pacers_1116_vs_la_clippers/",
+        "https://www.reddit.com/r/LAClippers/comments/1ypz3un/postgame_thread_indiana_pacers_1216_defeat_la/"
+      ],
+      "source_status": "secondary score report; primary final boxscore not verified; sources may share feed",
+      "OT": 0
+    }
+  ],
+  "selected": [
+    {
+      "fixture_id": "BKN-WAS",
+      "market": "HT_home_handicap",
+      "selection": "BKN -1 HT",
+      "direction": "home",
+      "line": -1,
+      "price": 0.93,
+      "delta": 3.24,
+      "member_agreement": 1.0,
+      "worst_member_gap": 0.63,
+      "rank": 1.296,
+      "robust": 0.252,
+      "member_gaps": [
+        0.6300000000000026,
+        3.240000000000009,
+        5.8500000000000085
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 0.24,
+      "reason": "First-half recent form favors BKN; Davis and Tre Johnson remain questionable; season-only margin is narrow.",
+      "not_calibrated": true,
+      "grade": "W",
+      "settlement_gap": 1.0
+    },
+    {
+      "fixture_id": "TOR-HOU",
+      "market": "FT_home_handicap",
+      "selection": "TOR +9 FT",
+      "direction": "home",
+      "line": 9,
+      "price": 0.99,
+      "delta": 5.4341,
+      "member_agreement": 1.0,
+      "worst_member_gap": 4.1,
+      "rank": 1.35852,
+      "robust": 1.025,
+      "member_gaps": [
+        4.650000000000006,
+        7.5,
+        4.100000000000023,
+        4.702199999999991,
+        5.434066666666652
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 0.4341,
+      "reason": "All five FT point estimates give a Toronto loss narrower than 9; Barnes and Leonard out, Poeltl questionable, so the result is conditional and not a reliable player-adjusted forecast.",
+      "not_calibrated": true,
+      "grade": "W",
+      "settlement_gap": 11.0
+    },
+    {
+      "fixture_id": "MEM-PHX",
+      "market": "FT_home_handicap",
+      "selection": "PHX +5.5 FT",
+      "direction": "away",
+      "line": 5.5,
+      "price": 0.94,
+      "delta": 3.1067,
+      "member_agreement": 1.0,
+      "worst_member_gap": 1.8,
+      "rank": 0.77667,
+      "robust": 0.45,
+      "member_gaps": [
+        -1.8000000000000114,
+        -2.450000000000003,
+        -5.0,
+        -1.8700749999999857,
+        -3.1066916666666486
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -1.8933,
+      "reason": "Recent Memphis scoring is lower than season, but Memphis rebounding and Phoenix injuries contradict the margin signal.",
+      "not_calibrated": true,
+      "grade": "W",
+      "settlement_gap": 14.5
+    },
+    {
+      "fixture_id": "CLE-UTA",
+      "market": "FT_total",
+      "selection": "Xiu 237.5 FT",
+      "direction": "under",
+      "line": 237.5,
+      "price": 0.96,
+      "delta": 6.5698,
+      "member_agreement": 1.0,
+      "worst_member_gap": 4.4,
+      "rank": 1.31396,
+      "robust": 0.88,
+      "member_gaps": [
+        -7.050000000000011,
+        -6.950000000000017,
+        -4.400000000000006,
+        -8.359399999999994,
+        -6.5697999999999865
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 1.5698,
+      "reason": "Manual override of top margin diagnostic: independent score totals consistently below 237.5; uncertainty on current Utah roster makes handicaps less robust. Weak defenses are counterevidence.",
+      "not_calibrated": true,
+      "grade": "W",
+      "settlement_gap": 3.5
+    },
+    {
+      "fixture_id": "MIA-SAC",
+      "market": "HT_total",
+      "selection": "Xiu 119 HT",
+      "direction": "under",
+      "line": 119,
+      "price": 1,
+      "delta": 4.57,
+      "member_agreement": 1.0,
+      "worst_member_gap": 2.19,
+      "rank": 1.52333,
+      "robust": 0.73,
+      "member_gaps": [
+        -2.1899999999999977,
+        -4.569999999999993,
+        -6.950000000000003
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 1.57,
+      "reason": "Independent first-half averages suggest a lower total; Miami home attack and Sacramento first-half defense are major counterevidence.",
+      "not_calibrated": true,
+      "grade": "L",
+      "settlement_gap": -4.0
+    },
+    {
+      "fixture_id": "NOP-SAS",
+      "market": "HT_home_handicap",
+      "selection": "NOP +5.5 HT",
+      "direction": "home",
+      "line": 5.5,
+      "price": 1.01,
+      "delta": 5.2775,
+      "member_agreement": 1.0,
+      "worst_member_gap": 3.205,
+      "rank": 2.111,
+      "robust": 1.282,
+      "member_gaps": [
+        3.204999999999991,
+        5.277499999999989,
+        7.349999999999994
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 2.2775,
+      "reason": "Recent first-half margins and Fox out support smaller early deficit; Spurs defense and roster changes in New Orleans are counterevidence.",
+      "not_calibrated": true,
+      "grade": "L",
+      "settlement_gap": -0.5
+    },
+    {
+      "fixture_id": "ATL-OKC",
+      "market": "FT_total",
+      "selection": "Xiu 230 FT",
+      "direction": "under",
+      "line": 230,
+      "price": 0.94,
+      "delta": 6.0315,
+      "member_agreement": 1.0,
+      "worst_member_gap": 3.6,
+      "rank": 1.20629,
+      "robust": 0.72,
+      "member_gaps": [
+        -5.449999999999989,
+        -3.5999999999999943,
+        -8.449999999999989,
+        -6.044399999999996,
+        -6.031466666666688
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 1.0315,
+      "reason": "Multiple FT summaries below 230 and old external totals lower; both teams missing contributors; Atlanta back-to-back could degrade defense.",
+      "not_calibrated": true,
+      "grade": "P",
+      "settlement_gap": 0.0
+    },
+    {
+      "fixture_id": "BOS-DET",
+      "market": "HT_total",
+      "selection": "Xiu 109.5 HT",
+      "direction": "under",
+      "line": 109.5,
+      "price": 0.98,
+      "delta": 3.185,
+      "member_agreement": 1.0,
+      "worst_member_gap": 1.72,
+      "rank": 1.06167,
+      "robust": 0.57333,
+      "member_gaps": [
+        -1.7199999999999989,
+        -3.1850000000000023,
+        -4.650000000000006
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 0.185,
+      "reason": "Manual override of top Detroit handicap diagnostic due to Cunningham out and Duren questionable; Boston defense and low pace favor low first-half total. Detroit defense could weaken.",
+      "not_calibrated": true,
+      "grade": "L",
+      "settlement_gap": -18.5
+    },
+    {
+      "fixture_id": "MIL-GSW",
+      "market": "HT_total",
+      "selection": "Xiu 113 HT",
+      "direction": "under",
+      "line": 113,
+      "price": 0.97,
+      "delta": 2.525,
+      "member_agreement": 1.0,
+      "worst_member_gap": 1.45,
+      "rank": 0.84167,
+      "robust": 0.48333,
+      "member_gaps": [
+        -3.5999999999999943,
+        -2.5250000000000057,
+        -1.4500000000000028
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -0.475,
+      "reason": "Season and recent first-half references below 113; Curry and Green questionable make both offense and defense uncertain.",
+      "not_calibrated": true,
+      "grade": "W",
+      "settlement_gap": 13.0
+    },
+    {
+      "fixture_id": "LAC-IND",
+      "market": "HT_home_handicap",
+      "selection": "LAC +2.5 HT",
+      "direction": "home",
+      "line": 2.5,
+      "price": 0.99,
+      "delta": 3.62,
+      "member_agreement": 1.0,
+      "worst_member_gap": 3.25,
+      "rank": 1.448,
+      "robust": 1.3,
+      "member_gaps": [
+        3.989999999999995,
+        3.6199999999999974,
+        3.25
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 0.62,
+      "reason": "Recent first-half scoring margins and Haliburton out; Ingram and Braden Smith questionable, so uncertainty remains high.",
+      "not_calibrated": true,
+      "grade": "W",
+      "settlement_gap": 2.5
+    }
+  ],
+  "all_diagnostic_directions": [
+    {
+      "fixture_id": "BKN-WAS",
+      "market": "HT_home_handicap",
+      "selection": "BKN -1 HT",
+      "direction": "home",
+      "line": -1,
+      "price": 0.93,
+      "delta": 3.24,
+      "member_agreement": 1.0,
+      "worst_member_gap": 0.63,
+      "rank": 1.296,
+      "robust": 0.252,
+      "member_gaps": [
+        0.6300000000000026,
+        3.240000000000009,
+        5.8500000000000085
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 0.24,
+      "grade": "W",
+      "settlement_gap": 1.0,
+      "selected": true
+    },
+    {
+      "fixture_id": "BKN-WAS",
+      "market": "FT_total",
+      "selection": "Tai 221.5 FT",
+      "direction": "over",
+      "line": 221.5,
+      "price": 0.97,
+      "delta": 2.0484,
+      "member_agreement": 1.0,
+      "worst_member_gap": 0.65,
+      "rank": 0.40968,
+      "robust": 0.13,
+      "member_gaps": [
+        4.149999999999977,
+        3.1999999999999886,
+        0.6500000000000057,
+        2.295199999999994,
+        2.048400000000015
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -2.9516,
+      "grade": "L",
+      "settlement_gap": -14.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "BKN-WAS",
+      "market": "FT_home_handicap",
+      "selection": "WAS +2.5 FT",
+      "direction": "away",
+      "line": 2.5,
+      "price": 0.95,
+      "delta": 1.1513,
+      "member_agreement": 0.8,
+      "worst_member_gap": -1.65,
+      "rank": 0.23027,
+      "robust": -0.4125,
+      "member_gaps": [
+        -1.9500000000000028,
+        -3.1000000000000085,
+        1.6500000000000057,
+        -2.0039999999999907,
+        -1.1513333333333406
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -3.8487,
+      "grade": "L",
+      "settlement_gap": -0.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "BKN-WAS",
+      "market": "HT_total",
+      "selection": "Xiu 114 HT",
+      "direction": "under",
+      "line": 114,
+      "price": 0.94,
+      "delta": 0.06,
+      "member_agreement": 0.6666666666666666,
+      "worst_member_gap": -0.83,
+      "rank": 0.01333,
+      "robust": -0.27667,
+      "member_gaps": [
+        0.8300000000000125,
+        -0.060000000000002274,
+        -0.9500000000000028
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -2.94,
+      "grade": "W",
+      "settlement_gap": 14.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "TOR-HOU",
+      "market": "FT_home_handicap",
+      "selection": "TOR +9 FT",
+      "direction": "home",
+      "line": 9,
+      "price": 0.99,
+      "delta": 5.4341,
+      "member_agreement": 1.0,
+      "worst_member_gap": 4.1,
+      "rank": 1.35852,
+      "robust": 1.025,
+      "member_gaps": [
+        4.650000000000006,
+        7.5,
+        4.100000000000023,
+        4.702199999999991,
+        5.434066666666652
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 0.4341,
+      "grade": "W",
+      "settlement_gap": 11.0,
+      "selected": true
+    },
+    {
+      "fixture_id": "TOR-HOU",
+      "market": "HT_total",
+      "selection": "Tai 109 HT",
+      "direction": "over",
+      "line": 109,
+      "price": 1,
+      "delta": 2.38,
+      "member_agreement": 1.0,
+      "worst_member_gap": 1.56,
+      "rank": 0.79333,
+      "robust": 0.52,
+      "member_gaps": [
+        1.5600000000000023,
+        2.3799999999999955,
+        3.200000000000003
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -0.62,
+      "grade": "W",
+      "settlement_gap": 1.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "TOR-HOU",
+      "market": "FT_total",
+      "selection": "Tai 223 FT",
+      "direction": "over",
+      "line": 223,
+      "price": 0.98,
+      "delta": 2.7715,
+      "member_agreement": 1.0,
+      "worst_member_gap": 2.2146,
+      "rank": 0.55431,
+      "robust": 0.44292,
+      "member_gaps": [
+        2.8499999999999943,
+        3.1000000000000227,
+        3.0,
+        2.2146000000000186,
+        2.771533333333366
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -2.2285,
+      "grade": "L",
+      "settlement_gap": -9.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "TOR-HOU",
+      "market": "HT_home_handicap",
+      "selection": "HOU -4 HT",
+      "direction": "away",
+      "line": -4,
+      "price": 0.95,
+      "delta": 0.12,
+      "member_agreement": 0.6666666666666666,
+      "worst_member_gap": -0.06,
+      "rank": 0.032,
+      "robust": -0.024,
+      "member_gaps": [
+        0.060000000000002274,
+        -0.11999999999999744,
+        -0.29999999999999716
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -2.88,
+      "grade": "W",
+      "settlement_gap": 4.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "MEM-PHX",
+      "market": "FT_home_handicap",
+      "selection": "PHX +5.5 FT",
+      "direction": "away",
+      "line": 5.5,
+      "price": 0.94,
+      "delta": 3.1067,
+      "member_agreement": 1.0,
+      "worst_member_gap": 1.8,
+      "rank": 0.77667,
+      "robust": 0.45,
+      "member_gaps": [
+        -1.8000000000000114,
+        -2.450000000000003,
+        -5.0,
+        -1.8700749999999857,
+        -3.1066916666666486
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -1.8933,
+      "grade": "W",
+      "settlement_gap": 14.5,
+      "selected": true
+    },
+    {
+      "fixture_id": "MEM-PHX",
+      "market": "FT_total",
+      "selection": "Tai 220.5 FT",
+      "direction": "over",
+      "line": 220.5,
+      "price": 0.96,
+      "delta": 4.0841,
+      "member_agreement": 0.8,
+      "worst_member_gap": -0.2,
+      "rank": 0.65346,
+      "robust": -0.04,
+      "member_gaps": [
+        6.0,
+        7.350000000000023,
+        -0.19999999999998863,
+        5.1023250000000075,
+        4.084108333333347
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -0.9159,
+      "grade": "L",
+      "settlement_gap": -19.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "MEM-PHX",
+      "market": "HT_total",
+      "selection": "Xiu 113.5 HT",
+      "direction": "under",
+      "line": 113.5,
+      "price": 0.95,
+      "delta": 1.6325,
+      "member_agreement": 0.6666666666666666,
+      "worst_member_gap": -0.285,
+      "rank": 0.36278,
+      "robust": -0.095,
+      "member_gaps": [
+        0.2849999999999966,
+        -1.6324999999999932,
+        -3.5500000000000114
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -1.3675,
+      "grade": "W",
+      "settlement_gap": 16.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "MEM-PHX",
+      "market": "HT_home_handicap",
+      "selection": "PHX +2.5 HT",
+      "direction": "away",
+      "line": 2.5,
+      "price": 1.01,
+      "delta": 0.5025,
+      "member_agreement": 0.6666666666666666,
+      "worst_member_gap": -0.15,
+      "rank": 0.134,
+      "robust": -0.06,
+      "member_gaps": [
+        -1.1550000000000011,
+        -0.5025000000000048,
+        0.14999999999999858
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -2.4975,
+      "grade": "W",
+      "settlement_gap": 1.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "CLE-UTA",
+      "market": "FT_home_handicap",
+      "selection": "UTA +8 FT",
+      "direction": "away",
+      "line": 8,
+      "price": 0.95,
+      "delta": 6.708,
+      "member_agreement": 1.0,
+      "worst_member_gap": 3.85,
+      "rank": 1.677,
+      "robust": 0.9625,
+      "member_gaps": [
+        -5.950000000000003,
+        -3.8499999999999943,
+        -10.299999999999983,
+        -5.974000000000018,
+        -6.707999999999984
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 1.708,
+      "grade": "W",
+      "settlement_gap": 4.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "CLE-UTA",
+      "market": "FT_total",
+      "selection": "Xiu 237.5 FT",
+      "direction": "under",
+      "line": 237.5,
+      "price": 0.96,
+      "delta": 6.5698,
+      "member_agreement": 1.0,
+      "worst_member_gap": 4.4,
+      "rank": 1.31396,
+      "robust": 0.88,
+      "member_gaps": [
+        -7.050000000000011,
+        -6.950000000000017,
+        -4.400000000000006,
+        -8.359399999999994,
+        -6.5697999999999865
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 1.5698,
+      "grade": "W",
+      "settlement_gap": 3.5,
+      "selected": true
+    },
+    {
+      "fixture_id": "CLE-UTA",
+      "market": "HT_total",
+      "selection": "Xiu 116 HT",
+      "direction": "under",
+      "line": 116,
+      "price": 0.95,
+      "delta": 2.46,
+      "member_agreement": 1.0,
+      "worst_member_gap": 2.27,
+      "rank": 0.82,
+      "robust": 0.75667,
+      "member_gaps": [
+        -2.2700000000000102,
+        -2.460000000000008,
+        -2.6500000000000057
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -0.54,
+      "grade": "L",
+      "settlement_gap": -11.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "CLE-UTA",
+      "market": "HT_home_handicap",
+      "selection": "UTA +4.5 HT",
+      "direction": "away",
+      "line": 4.5,
+      "price": 0.92,
+      "delta": 1.065,
+      "member_agreement": 1.0,
+      "worst_member_gap": 0.95,
+      "rank": 0.426,
+      "robust": 0.38,
+      "member_gaps": [
+        -1.1799999999999997,
+        -1.0649999999999977,
+        -0.9499999999999957
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -1.935,
+      "grade": "W",
+      "settlement_gap": 1.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "MIA-SAC",
+      "market": "HT_total",
+      "selection": "Xiu 119 HT",
+      "direction": "under",
+      "line": 119,
+      "price": 1,
+      "delta": 4.57,
+      "member_agreement": 1.0,
+      "worst_member_gap": 2.19,
+      "rank": 1.52333,
+      "robust": 0.73,
+      "member_gaps": [
+        -2.1899999999999977,
+        -4.569999999999993,
+        -6.950000000000003
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 1.57,
+      "grade": "L",
+      "settlement_gap": -4.0,
+      "selected": true
+    },
+    {
+      "fixture_id": "MIA-SAC",
+      "market": "FT_home_handicap",
+      "selection": "SAC +13.5 FT",
+      "direction": "away",
+      "line": 13.5,
+      "price": 1,
+      "delta": 5.29,
+      "member_agreement": 1.0,
+      "worst_member_gap": 3.45,
+      "rank": 1.32249,
+      "robust": 0.8625,
+      "member_gaps": [
+        -6.650000000000006,
+        -3.450000000000017,
+        -5.900000000000006,
+        -6.519850000000005,
+        -5.289950000000005
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 0.29,
+      "grade": "W",
+      "settlement_gap": 1.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "MIA-SAC",
+      "market": "FT_total",
+      "selection": "Xiu 233 FT",
+      "direction": "under",
+      "line": 233,
+      "price": 0.95,
+      "delta": 4.208,
+      "member_agreement": 1.0,
+      "worst_member_gap": 1.15,
+      "rank": 0.8416,
+      "robust": 0.23,
+      "member_gaps": [
+        -3.3499999999999943,
+        -1.1500000000000057,
+        -7.799999999999983,
+        -3.6740499999999656,
+        -4.208016666666651
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -0.792,
+      "grade": "W",
+      "settlement_gap": 7.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "MIA-SAC",
+      "market": "HT_home_handicap",
+      "selection": "SAC +8 HT",
+      "direction": "away",
+      "line": 8,
+      "price": 0.93,
+      "delta": 0.595,
+      "member_agreement": 0.6666666666666666,
+      "worst_member_gap": -0.55,
+      "rank": 0.15867,
+      "robust": -0.22,
+      "member_gaps": [
+        -1.740000000000009,
+        -0.595000000000006,
+        0.5499999999999972
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -2.405,
+      "grade": "L",
+      "settlement_gap": -1.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "NOP-SAS",
+      "market": "HT_home_handicap",
+      "selection": "NOP +5.5 HT",
+      "direction": "home",
+      "line": 5.5,
+      "price": 1.01,
+      "delta": 5.2775,
+      "member_agreement": 1.0,
+      "worst_member_gap": 3.205,
+      "rank": 2.111,
+      "robust": 1.282,
+      "member_gaps": [
+        3.204999999999991,
+        5.277499999999989,
+        7.349999999999994
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 2.2775,
+      "grade": "L",
+      "settlement_gap": -0.5,
+      "selected": true
+    },
+    {
+      "fixture_id": "NOP-SAS",
+      "market": "HT_total",
+      "selection": "Xiu 115.5 HT",
+      "direction": "under",
+      "line": 115.5,
+      "price": 0.98,
+      "delta": 4.0175,
+      "member_agreement": 1.0,
+      "worst_member_gap": 2.285,
+      "rank": 1.33917,
+      "robust": 0.76167,
+      "member_gaps": [
+        -2.2849999999999966,
+        -4.017499999999998,
+        -5.75
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 1.0175,
+      "grade": "W",
+      "settlement_gap": 15.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "NOP-SAS",
+      "market": "FT_home_handicap",
+      "selection": "NOP +10 FT",
+      "direction": "home",
+      "line": 10,
+      "price": 1,
+      "delta": 4.1329,
+      "member_agreement": 1.0,
+      "worst_member_gap": 2.55,
+      "rank": 1.03321,
+      "robust": 0.6375,
+      "member_gaps": [
+        2.549999999999997,
+        3.3999999999999915,
+        6.3999999999999915,
+        2.598550000000003,
+        4.132850000000019
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -0.8671,
+      "grade": "L",
+      "settlement_gap": -3.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "NOP-SAS",
+      "market": "FT_total",
+      "selection": "Tai 225 FT",
+      "direction": "over",
+      "line": 225,
+      "price": 0.97,
+      "delta": 1.1378,
+      "member_agreement": 0.6,
+      "worst_member_gap": -0.3,
+      "rank": 0.13654,
+      "robust": -0.06,
+      "member_gaps": [
+        2.8500000000000227,
+        3.8000000000000114,
+        -0.30000000000001137,
+        -0.0865500000000452,
+        1.1378166666666516
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -3.8622,
+      "grade": "L",
+      "settlement_gap": -20.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "ATL-OKC",
+      "market": "FT_total",
+      "selection": "Xiu 230 FT",
+      "direction": "under",
+      "line": 230,
+      "price": 0.94,
+      "delta": 6.0315,
+      "member_agreement": 1.0,
+      "worst_member_gap": 3.6,
+      "rank": 1.20629,
+      "robust": 0.72,
+      "member_gaps": [
+        -5.449999999999989,
+        -3.5999999999999943,
+        -8.449999999999989,
+        -6.044399999999996,
+        -6.031466666666688
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 1.0315,
+      "grade": "P",
+      "settlement_gap": 0.0,
+      "selected": true
+    },
+    {
+      "fixture_id": "ATL-OKC",
+      "market": "FT_home_handicap",
+      "selection": "ATL +1 FT",
+      "direction": "home",
+      "line": 1,
+      "price": 0.96,
+      "delta": 1.3833,
+      "member_agreement": 1.0,
+      "worst_member_gap": 1.0,
+      "rank": 0.34583,
+      "robust": 0.25,
+      "member_gaps": [
+        1.0500000000000114,
+        1.5999999999999943,
+        1.5499999999999972,
+        1.0,
+        1.38333333333334
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -3.6167,
+      "grade": "L",
+      "settlement_gap": -9.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "ATL-OKC",
+      "market": "HT_total",
+      "selection": "Tai 112.5 HT",
+      "direction": "over",
+      "line": 112.5,
+      "price": 0.99,
+      "delta": 1.015,
+      "member_agreement": 1.0,
+      "worst_member_gap": 0.85,
+      "rank": 0.33833,
+      "robust": 0.28333,
+      "member_gaps": [
+        1.1800000000000068,
+        1.0150000000000006,
+        0.8500000000000085
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -1.985,
+      "grade": "L",
+      "settlement_gap": -6.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "ATL-OKC",
+      "market": "HT_home_handicap",
+      "selection": "OKC -0.5 HT",
+      "direction": "away",
+      "line": -0.5,
+      "price": 1.03,
+      "delta": 0.77,
+      "member_agreement": 1.0,
+      "worst_member_gap": 0.59,
+      "rank": 0.308,
+      "robust": 0.236,
+      "member_gaps": [
+        -0.5899999999999963,
+        -0.769999999999996,
+        -0.9500000000000028
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -2.23,
+      "grade": "W",
+      "settlement_gap": 1.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "BOS-DET",
+      "market": "FT_home_handicap",
+      "selection": "DET +9 FT",
+      "direction": "away",
+      "line": 9,
+      "price": 0.95,
+      "delta": 5.6034,
+      "member_agreement": 1.0,
+      "worst_member_gap": 4.25,
+      "rank": 1.40085,
+      "robust": 1.0625,
+      "member_gaps": [
+        -6.200000000000003,
+        -6.300000000000011,
+        -4.25,
+        -6.260199999999983,
+        -5.6033999999999935
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 0.6034,
+      "grade": "W",
+      "settlement_gap": 6.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "BOS-DET",
+      "market": "HT_total",
+      "selection": "Xiu 109.5 HT",
+      "direction": "under",
+      "line": 109.5,
+      "price": 0.98,
+      "delta": 3.185,
+      "member_agreement": 1.0,
+      "worst_member_gap": 1.72,
+      "rank": 1.06167,
+      "robust": 0.57333,
+      "member_gaps": [
+        -1.7199999999999989,
+        -3.1850000000000023,
+        -4.650000000000006
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 0.185,
+      "grade": "L",
+      "settlement_gap": -18.5,
+      "selected": true
+    },
+    {
+      "fixture_id": "BOS-DET",
+      "market": "FT_total",
+      "selection": "Tai 214 FT",
+      "direction": "over",
+      "line": 214,
+      "price": 0.95,
+      "delta": 4.3364,
+      "member_agreement": 1.0,
+      "worst_member_gap": 1.7592,
+      "rank": 0.86728,
+      "robust": 0.35185,
+      "member_gaps": [
+        3.1000000000000227,
+        6.800000000000011,
+        4.449999999999989,
+        1.7592499999999518,
+        4.336416666666651
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -0.6636,
+      "grade": "W",
+      "settlement_gap": 19.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "BOS-DET",
+      "market": "HT_home_handicap",
+      "selection": "DET +5 HT",
+      "direction": "away",
+      "line": 5,
+      "price": 0.92,
+      "delta": 1.485,
+      "member_agreement": 1.0,
+      "worst_member_gap": 0.62,
+      "rank": 0.594,
+      "robust": 0.248,
+      "member_gaps": [
+        -0.6200000000000045,
+        -1.4850000000000065,
+        -2.3500000000000014
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -1.515,
+      "grade": "W",
+      "settlement_gap": 3.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "MIL-GSW",
+      "market": "HT_total",
+      "selection": "Xiu 113 HT",
+      "direction": "under",
+      "line": 113,
+      "price": 0.97,
+      "delta": 2.525,
+      "member_agreement": 1.0,
+      "worst_member_gap": 1.45,
+      "rank": 0.84167,
+      "robust": 0.48333,
+      "member_gaps": [
+        -3.5999999999999943,
+        -2.5250000000000057,
+        -1.4500000000000028
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -0.475,
+      "grade": "W",
+      "settlement_gap": 13.0,
+      "selected": true
+    },
+    {
+      "fixture_id": "MIL-GSW",
+      "market": "HT_home_handicap",
+      "selection": "GSW -1.5 HT",
+      "direction": "away",
+      "line": -1.5,
+      "price": 0.93,
+      "delta": 0.925,
+      "member_agreement": 1.0,
+      "worst_member_gap": 0.35,
+      "rank": 0.37,
+      "robust": 0.14,
+      "member_gaps": [
+        -1.5,
+        -0.9250000000000043,
+        -0.3500000000000085
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -2.075,
+      "grade": "L",
+      "settlement_gap": -7.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "MIL-GSW",
+      "market": "FT_total",
+      "selection": "Xiu 232 FT",
+      "direction": "under",
+      "line": 232,
+      "price": 0.98,
+      "delta": 1.4712,
+      "member_agreement": 0.8,
+      "worst_member_gap": -1.15,
+      "rank": 0.23538,
+      "robust": -0.23,
+      "member_gaps": [
+        -3.25,
+        -1.8000000000000114,
+        1.1500000000000057,
+        -3.7634500000000344,
+        -1.4711500000000228
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -3.5288,
+      "grade": "W",
+      "settlement_gap": 15.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "MIL-GSW",
+      "market": "FT_home_handicap",
+      "selection": "MIL +3.5 FT",
+      "direction": "home",
+      "line": 3.5,
+      "price": 0.98,
+      "delta": 0.8551,
+      "member_agreement": 0.4,
+      "worst_member_gap": -1.4847,
+      "rank": 0.08551,
+      "robust": -0.37116,
+      "member_gaps": [
+        -1.4499999999999886,
+        5.1000000000000085,
+        -1.049999999999983,
+        -1.484650000000002,
+        0.8551166666666745
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -4.1449,
+      "grade": "L",
+      "settlement_gap": -11.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "LAC-IND",
+      "market": "HT_home_handicap",
+      "selection": "LAC +2.5 HT",
+      "direction": "home",
+      "line": 2.5,
+      "price": 0.99,
+      "delta": 3.62,
+      "member_agreement": 1.0,
+      "worst_member_gap": 3.25,
+      "rank": 1.448,
+      "robust": 1.3,
+      "member_gaps": [
+        3.989999999999995,
+        3.6199999999999974,
+        3.25
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 9,
+      "stress_min_gap": 0.62,
+      "grade": "W",
+      "settlement_gap": 2.5,
+      "selected": true
+    },
+    {
+      "fixture_id": "LAC-IND",
+      "market": "HT_total",
+      "selection": "Tai 109 HT",
+      "direction": "over",
+      "line": 109,
+      "price": 0.94,
+      "delta": 2.01,
+      "member_agreement": 1.0,
+      "worst_member_gap": 1.75,
+      "rank": 0.67,
+      "robust": 0.58333,
+      "member_gaps": [
+        2.269999999999996,
+        2.009999999999991,
+        1.75
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 8,
+      "stress_min_gap": -0.99,
+      "grade": "W",
+      "settlement_gap": 25.0,
+      "selected": false
+    },
+    {
+      "fixture_id": "LAC-IND",
+      "market": "FT_total",
+      "selection": "Tai 223.5 FT",
+      "direction": "over",
+      "line": 223.5,
+      "price": 0.97,
+      "delta": 2.3064,
+      "member_agreement": 0.8,
+      "worst_member_gap": -2.3,
+      "rank": 0.36902,
+      "robust": -0.46,
+      "member_gaps": [
+        1.6999999999999886,
+        8.5,
+        -2.299999999999983,
+        0.7191250000000196,
+        2.3063750000000027
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -2.6936,
+      "grade": "W",
+      "settlement_gap": 32.5,
+      "selected": false
+    },
+    {
+      "fixture_id": "LAC-IND",
+      "market": "FT_home_handicap",
+      "selection": "LAC +5 FT",
+      "direction": "home",
+      "line": 5,
+      "price": 0.99,
+      "delta": 1.4752,
+      "member_agreement": 0.8,
+      "worst_member_gap": -1.4,
+      "rank": 0.29504,
+      "robust": -0.35,
+      "member_gaps": [
+        1.6999999999999886,
+        4.1000000000000085,
+        -1.4000000000000057,
+        1.725625000000008,
+        1.4752083333333132
+      ],
+      "stress_cases": 9,
+      "stress_positive_cases": 6,
+      "stress_min_gap": -3.5248,
+      "grade": "L",
+      "settlement_gap": -3.0,
+      "selected": false
+    }
+  ],
+  "counts": {
+    "selected": {
+      "W": 6,
+      "L": 3,
+      "P": 1,
+      "decisive_win_rate": 0.6666666666666666
+    },
+    "all": {
+      "W": 23,
+      "L": 16,
+      "P": 1,
+      "decisive_win_rate": 0.5897435897435898
+    },
+    "unselected": {
+      "W": 17,
+      "L": 13,
+      "P": 0,
+      "decisive_win_rate": 0.5666666666666667
+    },
+    "by_market": {
+      "FT_home_handicap": {
+        "W": 5,
+        "L": 5,
+        "P": 0,
+        "decisive_win_rate": 0.5
+      },
+      "FT_total": {
+        "W": 5,
+        "L": 4,
+        "P": 1,
+        "decisive_win_rate": 0.5555555555555556
+      },
+      "HT_home_handicap": {
+        "W": 7,
+        "L": 3,
+        "P": 0,
+        "decisive_win_rate": 0.7
+      },
+      "HT_total": {
+        "W": 6,
+        "L": 4,
+        "P": 0,
+        "decisive_win_rate": 0.6
+      }
+    },
+    "selected_by_period": {
+      "FT": {
+        "W": 3,
+        "L": 0,
+        "P": 1,
+        "decisive_win_rate": 1.0
+      },
+      "HT": {
+        "W": 3,
+        "L": 3,
+        "P": 0,
+        "decisive_win_rate": 0.5
+      }
+    },
+    "selected_stress_positive": {
+      "W": 4,
+      "L": 3,
+      "P": 1,
+      "decisive_win_rate": 0.5714285714285714
+    },
+    "selected_stress_nonpositive": {
+      "W": 2,
+      "L": 0,
+      "P": 0,
+      "decisive_win_rate": 1.0
+    }
+  },
+  "binomial_interval_selected_decisive_exact_95pct_descriptive_only": [
+    0.2992950562085404,
+    0.9251453685803117
+  ],
+  "tickets": [
+    {
+      "id": "B009/T01",
+      "fixture_ids": [
+        "CLE-UTA",
+        "MIA-SAC",
+        "NOP-SAS"
+      ],
+      "status": "eligible",
+      "grades": [
+        "W",
+        "L",
+        "L"
+      ],
+      "grade": "LOSS",
+      "all_three_won": false,
+      "decimal_if_all_win": 7.879199999999999,
+      "paper_return_per_unit_if_push_void": 0.0,
+      "source": "original R1 snapshot"
+    },
+    {
+      "id": "B009/T02",
+      "fixture_ids": [
+        "ATL-OKC",
+        "LAC-IND",
+        "TOR-HOU"
+      ],
+      "status": "eligible",
+      "grades": [
+        "P",
+        "W",
+        "W"
+      ],
+      "grade": "WIN_WITH_PUSH",
+      "all_three_won": false,
+      "decimal_if_all_win": 7.682594,
+      "paper_return_per_unit_if_push_void": 3.9601,
+      "source": "chat declaration 02:06 VN; not originally in R1 snapshot"
+    },
+    {
+      "id": "B009/T03",
+      "fixture_ids": [
+        "BKN-WAS",
+        "BOS-DET",
+        "MIL-GSW"
+      ],
+      "status": "excluded_rule_5_10_15_violation",
+      "grades": [
+        "W",
+        "L",
+        "W"
+      ],
+      "grade": "LOSS",
+      "all_three_won": false,
+      "decimal_if_all_win": 7.528158,
+      "paper_return_per_unit_if_push_void": 0.0,
+      "source": "chat declaration 02:06 VN; not originally in R1 snapshot"
+    }
+  ],
+  "ticket_settlement_assumption": "Illustrative only: a push leg is void at multiplier 1; KU actual terms/settlement and stakes not independently verified. Full-three-win count distinct.",
+  "historical_main_ledger_unchanged": {
+    "main_wins": 12,
+    "main_losses": 20,
+    "main_pushes": 0,
+    "main_leg_rate": 0.375,
+    "tickets": 10,
+    "ticket_wins": 0,
+    "paper_roi": -1.0,
+    "paper_profit_units": -10,
+    "actual_cash_profit": null
+  },
+  "proxy_comparison": {
+    "FT": {
+      "A_season_FT": {
+        "total_MAE": 14.995,
+        "margin_MAE": 5.915000000000001,
+        "per_team_MAE": 7.8025
+      },
+      "B_proxy_FT": {
+        "total_MAE": 14.430000000000012,
+        "margin_MAE": 5.993333333333335,
+        "per_team_MAE": 7.493333333333338
+      },
+      "C_proxy_FT": {
+        "total_MAE": 14.332116666666673,
+        "margin_MAE": 5.985163333333338,
+        "per_team_MAE": 7.43355
+      },
+      "venue_FT": {
+        "total_MAE": 14.275000000000002,
+        "margin_MAE": 6.225000000000004,
+        "per_team_MAE": 7.657500000000001
+      },
+      "recent10_FT": {
+        "total_MAE": 14.179999999999998,
+        "margin_MAE": 6.1999999999999975,
+        "per_team_MAE": 7.6450000000000005
+      },
+      "pace_FT": {
+        "total_MAE": 14.70135,
+        "margin_MAE": 5.902530000000003,
+        "per_team_MAE": 7.633149999999997
+      }
+    },
+    "HT": {
+      "HT_season": {
+        "total_MAE": 12.488000000000003,
+        "margin_MAE": 2.531999999999999,
+        "per_team_MAE": 6.4190000000000005
+      },
+      "HT_recent": {
+        "total_MAE": 12.785,
+        "margin_MAE": 2.8850000000000016,
+        "per_team_MAE": 6.467499999999999
+      },
+      "HT_proxy": {
+        "total_MAE": 12.636500000000002,
+        "margin_MAE": 2.6715000000000004,
+        "per_team_MAE": 6.443250000000001
+      }
+    }
+  },
+  "full_engine_comparison": {
+    "status": "not possible",
+    "reason": "All A1_exact, B_champion_exact, C1_full fields null in locked snapshot; diagnostic proxies not equivalent to approved engines."
+  },
+  "sensitivity_audit": {
+    "FT": {
+      "actual_total_in_illustrative_range": 2,
+      "actual_margin_in_illustrative_range": 5,
+      "both_team_scores_in_illustrative_range": 0,
+      "N": 10,
+      "total_error_actual_minus_forecast": {
+        "BKN-WAS": -16.548400000000015,
+        "TOR-HOU": -11.771533333333366,
+        "MEM-PHX": -23.584108333333347,
+        "CLE-UTA": 3.0697999999999865,
+        "MIA-SAC": -2.7919833333333486,
+        "NOP-SAS": -21.13781666666665,
+        "ATL-OKC": 6.031466666666688,
+        "BOS-DET": 14.66358333333335,
+        "MIL-GSW": -13.528849999999977,
+        "LAC-IND": 30.193624999999997
+      },
+      "range_total_plus_minus": 5,
+      "not_calibrated_interval": true
+    },
+    "HT": {
+      "actual_total_in_illustrative_range": 1,
+      "actual_margin_in_illustrative_range": 7,
+      "both_team_scores_in_illustrative_range": 0,
+      "N": 10,
+      "total_error_actual_minus_forecast": {
+        "BKN-WAS": -13.939999999999998,
+        "TOR-HOU": -1.3799999999999955,
+        "MEM-PHX": -14.867500000000007,
+        "CLE-UTA": 13.460000000000008,
+        "MIA-SAC": 8.569999999999993,
+        "NOP-SAS": -11.482500000000002,
+        "ATL-OKC": -7.515000000000001,
+        "BOS-DET": 21.685000000000002,
+        "MIL-GSW": -10.474999999999994,
+        "LAC-IND": 22.99000000000001
+      },
+      "range_total_plus_minus": 3,
+      "not_calibrated_interval": true
+    }
+  },
+  "market_line_reference_audit": {
+    "KU": {
+      "FT_total_line_MAE": 14.0,
+      "FT_margin_line_MAE": 6.4,
+      "not_comparable_same_timestamp": true
+    },
+    "FanDuel": {
+      "FT_total_line_MAE": 15.2,
+      "FT_margin_line_MAE": 5.7,
+      "not_comparable_same_timestamp": true
+    },
+    "DraftKings": {
+      "FT_total_line_MAE": 15.1,
+      "FT_margin_line_MAE": 5.7,
+      "not_comparable_same_timestamp": true
+    }
+  },
+  "B07_missing": "HAR PLAY and external HT quotes unavailable in pregame snapshot; no weighted consensus, no substitution. Older FD/DK not contemporaneous.",
+  "runtime_audit": {
+    "pregame_log_as_recorded": [
+      {
+        "name": "NumPy",
+        "operation": "matrix arithmetic, stress grid, decimal multiplication",
+        "status": "executed"
+      },
+      {
+        "name": "Pandas",
+        "operation": "structured team inputs and indexed lookup",
+        "status": "executed"
+      },
+      {
+        "name": "Python assert",
+        "operation": "10 distinct fixtures, 4 markets each, valid prices, 9 stress cases",
+        "status": "passed"
+      },
+      {
+        "name": "Other tools",
+        "operation": "import availability checked, not used in this model",
+        "status": "not executed for calculation"
+      }
+    ],
+    "postgame_used": [
+      "Python standard library",
+      "NumPy",
+      "Pandas",
+      "SciPy",
+      "Scikit-learn",
+      "pytest"
+    ],
+    "import_discovery_current_runtime": {
+      "numpy": true,
+      "pandas": true,
+      "scipy": true,
+      "sklearn": true,
+      "pytest": true,
+      "statsmodels": true,
+      "geopy": true,
+      "pdfplumber": true,
+      "nba_api": false,
+      "sportsdataverse": false,
+      "pbpstats": false,
+      "duckdb": false,
+      "pandera": false,
+      "hypothesis": false,
+      "ruptures": false,
+      "mapie": false,
+      "river": false,
+      "mlflow": false,
+      "playwright": true
+    },
+    "tests": "8 pytest tests passed (arithmetic, hash, grading, rule, immutability; not predictive validation)"
+  },
+  "adjustment_proposals": [
+    {
+      "id": "C15",
+      "scope": "B12",
+      "status": "proposed, not approved",
+      "description": "validate frozen 5-10-15 cap, nonduplicate fixtures, lock timestamps, source weights, one selected forecast per fixture; T03 excluded."
+    },
+    {
+      "id": "P9-H01",
+      "scope": "B04,B08",
+      "status": "test proposal only",
+      "description": "derive uncertainty from time-ordered out-of-sample residuals separately by period and target; current illustrative stress ranges cover only 2/10 FT totals and 1/10 HT totals."
+    },
+    {
+      "id": "P9-H02",
+      "scope": "B02,B03,B06",
+      "status": "test proposal only",
+      "description": "test roster-conditioned offense/defense and rotation scenarios, preserve counterevidence; no causal attribution from scores alone."
+    },
+    {
+      "id": "P9-H03",
+      "scope": "B09,B11",
+      "status": "test proposal only",
+      "description": "freeze executable baseline and champion; compare proxies and market references separately, use matched fixtures and held-out future data."
+    }
+  ],
+  "next_state": {
+    "official_engine": "B1.4.4",
+    "experimental_engine": "B1.4.4-C1",
+    "next_batch": "B010",
+    "next_postmortem": "P10",
+    "P9_status": "graded_provisionally_pending_primary_source_audit",
+    "weights_changed": false,
+    "rule_C15_approval_pending": true
+  },
+  "unresolved": [
+    "Final primary boxscores not verified, full play-by-play and rotation data absent",
+    "Full A/B/C implementation, independent calibration and trained weights missing",
+    "Some previous source archives expired; no actual stake data"
+  ]
+}
