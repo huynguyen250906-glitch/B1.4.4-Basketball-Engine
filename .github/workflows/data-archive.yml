@@ -1,0 +1,129 @@
+name: Basketball Data Archive
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: basketball-data-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Check repository
+        env:
+          PRIVATE_REPO: ${{ github.event.repository.private }}
+        run: |
+          test "$PRIVATE_REPO" = "true"
+          test "$GITHUB_REF" = "refs/heads/main"
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Download raw data
+        uses: actions/download-artifact@v4
+        with:
+          name: basketball-data
+          run-id: "50879437319"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: incoming/raw
+
+      - name: Download validation report
+        uses: actions/download-artifact@v4
+        with:
+          name: basketball-database
+          run-id: "50880550228"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: incoming/database
+
+      - name: Archive validated snapshot
+        run: |
+          python - <<'PY'
+          import json
+          import hashlib
+          from pathlib import Path
+
+          raw = Path("incoming/raw")
+          dest = Path("archive/samples/run-50879437319")
+          dest.mkdir(parents=True, exist_ok=True)
+
+          summary = json.loads(
+              (raw / "summary.json").read_text(encoding="utf-8")
+          )
+
+          validation_path = Path(
+              "incoming/database/validation.json"
+          )
+
+          validation = json.loads(
+              validation_path.read_text(encoding="utf-8")
+          )
+
+          files = {}
+
+          for league in ["NBA", "CBA", "KBL", "NBL"]:
+              name = f"{league}.json"
+              source = raw / name
+              data = json.loads(source.read_text(encoding="utf-8"))
+
+              assert summary["results"][league]["status"] == "OK"
+              assert len(data) == validation[league]["rows"]
+              assert len(data) == summary["results"][league]["rows"]
+
+              files[name] = source.read_bytes()
+
+          files["summary.json"] = (raw / "summary.json").read_bytes()
+          files["validation.json"] = validation_path.read_bytes()
+
+          manifest = {
+              "collection_run": 50879437319,
+              "validation_run": 50880550228,
+              "type": "sample",
+              "records": sum(
+                  x["rows"] for x in validation.values()
+              ),
+              "sha256": {
+                  name: hashlib.sha256(content).hexdigest()
+                  for name, content in files.items()
+              }
+          }
+
+          files["manifest.json"] = json.dumps(
+              manifest, indent=2
+          ).encode("utf-8")
+
+          for name, content in files.items():
+              target = dest / name
+              if target.exists():
+                  assert target.read_bytes() == content
+
+          for name, content in files.items():
+              (dest / name).write_bytes(content)
+
+          print("ARCHIVE VALIDATION: OK")
+          print(json.dumps(manifest, indent=2))
+          PY
+
+      - name: Save archive to GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add archive/samples/
+
+          if git diff --cached --quiet; then
+            echo "Snapshot already archived"
+          else
+            git commit -m "Archive validated basketball sample"
+            git push origin HEAD:main
+          fi
