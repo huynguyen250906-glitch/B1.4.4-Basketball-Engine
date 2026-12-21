@@ -1,0 +1,52 @@
+name: CBA Data Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install SportsDataverse
+        run: pip install sportsdataverse==0.2.0
+
+      - name: Test CBA sources
+        run: |
+          python - <<'PY'
+          from sportsdataverse.basketball.cba import (
+              cba_teams,
+              cba_period_scores
+          )
+
+          tests = {
+              "CBA TEAMS": lambda: cba_teams(),
+              "CBA PERIOD SCORES": lambda: cba_period_scores(
+                  schedule_id=100105799
+              )
+          }
+
+          failed = []
+
+          for name, test in tests.items():
+              try:
+                  df = test()
+                  assert len(df) > 0
+                  print(name, "OK")
+                  print("Rows:", len(df))
+                  print(df.head())
+              except Exception as e:
+                  print(name, "FAILED:", repr(e))
+                  failed.append(name)
+
+          if failed:
+              raise SystemExit(1)
+          PY
