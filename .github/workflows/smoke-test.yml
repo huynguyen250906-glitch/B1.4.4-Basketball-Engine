@@ -1,0 +1,46 @@
+name: Basketball Engine Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install libraries
+        run: |
+          python -m pip install --upgrade pip
+          pip install nba_api pandas numpy
+
+      - name: Test NBA data
+        run: |
+          python - <<'PY'
+          from nba_api.stats.static import teams
+          from nba_api.stats.endpoints import leaguegamefinder
+
+          assert len(teams.get_teams()) == 30
+          print("NBA API IMPORT: OK")
+
+          df = leaguegamefinder.LeagueGameFinder(
+              league_id_nullable="00",
+              season_nullable="2024-25",
+              date_from_nullable="2025-01-01",
+              date_to_nullable="2025-01-02",
+              timeout=30
+          ).get_data_frames()[0]
+
+          assert not df.empty
+          print("NBA DATA: OK")
+          print(df.head())
+          PY
