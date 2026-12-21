@@ -1,22 +1,37 @@
 name: Basketball Daily Collector
 
 on:
+  schedule:
+    - cron: '15 5,16 * * *'
   workflow_dispatch:
     inputs:
       date:
-        description: "Match date (YYYY-MM-DD)"
-        required: true
+        description: "YYYY-MM-DD (optional)"
+        required: false
         type: string
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: basketball-daily
+  cancel-in-progress: false
 
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
 
     steps:
+      - name: Check private repository
+        env:
+          PRIVATE_REPO: ${{ github.event.repository.private }}
+        run: |
+          test "$PRIVATE_REPO" = "true"
+          test "$GITHUB_REF" = "refs/heads/main"
+
+      - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -24,87 +39,130 @@ jobs:
       - name: Install libraries
         run: pip install sportsdataverse==0.2.0
 
-      - name: Collect daily data
+      - name: Collect and validate data
         env:
           MATCH_DATE: ${{ inputs.date }}
         run: |
           python - <<'PY'
           import os
           import json
+          import hashlib
           from pathlib import Path
-          from datetime import date, datetime, timezone
+          from datetime import date, datetime, timedelta, timezone
+          from zoneinfo import ZoneInfo
 
           from sportsdataverse.nba.nba_espn_ext import espn_nba_scoreboard
           from sportsdataverse.basketball.cba import cba_schedule_day
           from sportsdataverse.basketball.kbl import kbl_schedule
           from sportsdataverse.basketball.nbl import espn_nbl_scoreboard
 
-          day = date.fromisoformat(os.environ["MATCH_DATE"])
-          d = day.isoformat()
-          compact = day.strftime("%Y%m%d")
+          now = datetime.now(ZoneInfo("Asia/Ho_Chi_Minh"))
+          today = now.date()
 
-          out = Path("daily-data")
-          out.mkdir(exist_ok=True)
+          requested = os.environ.get("MATCH_DATE", "").strip()
 
-          sources = {
-              "NBA": lambda: espn_nba_scoreboard(dates=compact),
-              "CBA": lambda: cba_schedule_day(day=d),
-              "KBL": lambda: kbl_schedule(
-                  from_date=compact,
-                  to_date=compact
-              ),
-              "NBL": lambda: espn_nbl_scoreboard(dates=compact)
-          }
+          if requested:
+              days = [date.fromisoformat(requested)]
+          else:
+              days = [today - timedelta(days=1), today]
+
+          run_id = os.environ["GITHUB_RUN_ID"]
+          attempt = os.environ["GITHUB_RUN_ATTEMPT"]
+
+          root = Path(f"archive/daily/run-{run_id}-{attempt}")
+          root.mkdir(parents=True, exist_ok=False)
 
           report = {
-              "requested_date": d,
               "collected_at": datetime.now(timezone.utc).isoformat(),
               "date_basis": "provider_calendar",
-              "leagues": {}
+              "results": {}
           }
 
-          for league, fetch in sources.items():
-              try:
-                  rows = fetch().to_dicts()
+          for day in days:
+              d = day.isoformat()
+              compact = day.strftime("%Y%m%d")
 
-                  (out / f"{league}.json").write_text(
-                      json.dumps(
+              out = root / d
+              out.mkdir()
+
+              sources = {
+                  "NBA": lambda: espn_nba_scoreboard(dates=compact),
+                  "CBA": lambda: cba_schedule_day(day=d),
+                  "KBL": lambda: kbl_schedule(
+                      from_date=compact,
+                      to_date=compact
+                  ),
+                  "NBL": lambda: espn_nbl_scoreboard(dates=compact)
+              }
+
+              report["results"][d] = {}
+
+              for league, fetch in sources.items():
+                  try:
+                      rows = fetch().to_dicts()
+
+                      assert isinstance(rows, list)
+                      assert all(isinstance(r, dict) for r in rows)
+
+                      content = json.dumps(
                           rows,
                           ensure_ascii=False,
                           default=str
-                      ),
-                      encoding="utf-8"
-                  )
+                      ).encode("utf-8")
 
-                  report["leagues"][league] = {
-                      "status": "OK" if rows else "EMPTY_UNVERIFIED",
-                      "rows": len(rows)
-                  }
+                      (out / f"{league}.json").write_bytes(content)
 
-              except Exception as e:
-                  report["leagues"][league] = {
-                      "status": "FAILED",
-                      "error": str(e)
-                  }
+                      report["results"][d][league] = {
+                          "status": "OK" if rows else "EMPTY_UNVERIFIED",
+                          "rows": len(rows),
+                          "sha256": hashlib.sha256(content).hexdigest()
+                      }
 
-          (out / "summary.json").write_text(
-              json.dumps(report, indent=2),
-              encoding="utf-8"
+                  except Exception as e:
+                      report["results"][d][league] = {
+                          "status": "FAILED",
+                          "error": str(e)
+                      }
+
+          content = json.dumps(report, indent=2)
+
+          (root / "summary.json").write_text(content)
+          Path("archive/daily/latest-run.json").write_text(
+              json.dumps({"path": str(root), **report}, indent=2)
           )
 
-          print(json.dumps(report, indent=2))
-
-          if any(
-              x["status"] == "FAILED"
-              for x in report["leagues"].values()
-          ):
-              raise SystemExit(1)
+          print(content)
           PY
 
-      - name: Save daily data
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: basketball-daily-data
-          path: daily-data/
-          retention-days: 7
+      - name: Save data permanently
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add archive/daily/
+          git commit -m "Archive basketball daily data"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Check collection status
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          report = json.loads(
+              Path("archive/daily/latest-run.json").read_text()
+          )
+
+          failed = [
+              (day, league)
+              for day, leagues in report["results"].items()
+              for league, result in leagues.items()
+              if result["status"] == "FAILED"
+          ]
+
+          print("Failed sources:", failed)
+
+          if failed:
+              raise SystemExit(1)
+          PY
