@@ -1,0 +1,127 @@
+name: Basketball Database Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  database:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install database libraries
+        run: pip install duckdb "pandera[pandas]"
+
+      - name: Download collected data
+        uses: actions/download-artifact@v4
+        with:
+          name: basketball-data
+          run-id: "50879437319"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: data
+
+      - name: Validate and store data
+        run: |
+          python - <<'PY'
+          import json
+          import duckdb
+          import pandas as pd
+          import pandera.pandas as pa
+          from pathlib import Path
+
+          out = Path("warehouse")
+          out.mkdir(exist_ok=True)
+
+          db = duckdb.connect(str(out / "basketball.duckdb"))
+
+          db.execute("""
+              CREATE TABLE raw_records (
+                  league VARCHAR,
+                  row_no BIGINT,
+                  game_id VARCHAR,
+                  payload JSON,
+                  PRIMARY KEY (league, row_no)
+              )
+          """)
+
+          keys = {
+              "NBA": ["gameId"],
+              "CBA": ["schedule_id"],
+              "KBL": ["gmkey", "period", "checkpoint"],
+              "NBL": ["match_id", "action_id"]
+          }
+
+          report = {}
+
+          for league, columns in keys.items():
+              rows = json.loads(
+                  Path(f"data/{league}.json").read_text()
+              )
+
+              df = pd.DataFrame(rows)
+
+              schema = pa.DataFrameSchema({
+                  k: pa.Column(nullable=False)
+                  for k in columns
+              })
+
+              schema.validate(df)
+
+              duplicates = int(df.duplicated(
+                  subset=columns
+              ).sum())
+
+              records = [
+                  (
+                      league,
+                      i,
+                      str(row[columns[0]]),
+                      json.dumps(row, ensure_ascii=False)
+                  )
+                  for i, row in enumerate(rows)
+              ]
+
+              db.executemany(
+                  "INSERT INTO raw_records VALUES (?, ?, ?, ?)",
+                  records
+              )
+
+              report[league] = {
+                  "rows": len(rows),
+                  "games": int(df[columns[0]].nunique()),
+                  "duplicate_keys": duplicates
+              }
+
+          count = db.execute(
+              "SELECT COUNT(*) FROM raw_records"
+          ).fetchone()[0]
+
+          assert count == sum(
+              x["rows"] for x in report.values()
+          )
+
+          db.close()
+
+          (out / "validation.json").write_text(
+              json.dumps(report, indent=2)
+          )
+
+          print(json.dumps(report, indent=2))
+          print("DATABASE TEST: OK")
+          print("Total records:", count)
+          PY
+
+      - name: Save database
+        uses: actions/upload-artifact@v4
+        with:
+          name: basketball-database
+          path: warehouse/
+          retention-days: 7
