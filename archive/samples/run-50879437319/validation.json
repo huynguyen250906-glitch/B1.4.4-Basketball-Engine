@@ -1,0 +1,22 @@
+{
+  "NBA": {
+    "rows": 10,
+    "games": 10,
+    "duplicate_keys": 0
+  },
+  "CBA": {
+    "rows": 1,
+    "games": 1,
+    "duplicate_keys": 0
+  },
+  "KBL": {
+    "rows": 32,
+    "games": 1,
+    "duplicate_keys": 0
+  },
+  "NBL": {
+    "rows": 982,
+    "games": 1,
+    "duplicate_keys": 2
+  }
+}

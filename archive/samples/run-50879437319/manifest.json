@@ -1,0 +1,14 @@
+{
+  "collection_run": 50879437319,
+  "validation_run": 50880550228,
+  "type": "sample",
+  "records": 1025,
+  "sha256": {
+    "NBA.json": "4148acecfdc47c67befdf3844ac3f32b4e64572862c43ba6773aa31604632d25",
+    "CBA.json": "f048615596b9ad57882b0fbf2c0fc5eee15ba277820a221dcbea239530da3a62",
+    "KBL.json": "5292da2a0f09074e76233ab0a37c1e83ad94dbb3272cb8f66e9ad5c981ae0be4",
+    "NBL.json": "8f35fd56871fd2dcd57791d1fb62f43582a38989735ca00e80f989fd7d72bd91",
+    "summary.json": "8ca6b6335728a02e2f5f6959d04f7df18a89666300f660f599a0e1b5a9c4e942",
+    "validation.json": "d8268c7a6bd9d611dc6ddb4d4a4ca420ebc98ccae9f760b307b6601707b1a5e1"
+  }
+}
