@@ -1,0 +1,5931 @@
+{
+  "schema_version": 1,
+  "batch": "B011",
+  "revision": "R1-prelineup-diagnostic",
+  "created_at_utc": "2026-12-23T18:05:49.588635+00:00",
+  "mode": "FROZEN_RESEARCH_SNAPSHOT_NO_REAL_MONEY_SELECTION",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "target_provider_date": "2026-12-23",
+  "target_vietnam_date": "2026-12-24",
+  "original_user_quote_metadata": {
+    "batch": "B011",
+    "revision": "R1-input",
+    "provider_date": "2026-12-23",
+    "vietnam_date": "2026-12-24",
+    "first_processed_at_utc": "2026-12-23T17:59:42Z",
+    "quote_observed_at": null,
+    "bookmaker": null,
+    "source": "User message in current chat",
+    "price_format": "Hong Kong (assumed from prior convention; bookmaker not yet confirmed)",
+    "ft_overtime_settlement_rule": "not confirmed by source",
+    "user_requested_mode": "real_money_analysis",
+    "fields_ft_ht": [
+      "total_line",
+      "over_hk",
+      "under_hk",
+      "home_spread",
+      "home_hk",
+      "away_hk"
+    ]
+  },
+  "original_baseline_file": {
+    "name": "baseline_a1(1).py",
+    "library_file_id": "libfile_e6d828af5e80819189ea828d9a8a0cc8",
+    "materialization_status": "content_missing_nonretryable",
+    "original_code_executed": false
+  },
+  "calculation": {
+    "batch": "B011",
+    "revision": "R1_formula_diagnostic",
+    "calculated_at_utc": "2026-12-23T18:02:04.283771+00:00",
+    "calculation_type": "date_level_reimplementation_of_archived_B010_R2_fixed_arithmetic",
+    "original_A1_executed": false,
+    "core_engine_changed": false,
+    "learned_weights_changed": false,
+    "fitted": false,
+    "calibrated": false,
+    "out_of_sample_validated": false,
+    "formula": "H_n=(H_PF_n+A_PA_n)/2; A_n=(A_PF_n+H_PA_n)/2; score=(score_7+score_20)/2; total=H+A; margin=H-A",
+    "fraction_arithmetic": true,
+    "shared_observed_history_through_provider_date": "2026-12-22",
+    "latest_new_history_snapshot_collected_at": "2026-12-23T16:55:16.919451+00:00",
+    "source_provenance": [
+      {
+        "path": "archive/research/B010/R2-FT-window-audit.json",
+        "url": "https://github.com/titnguyendinh3105-pixel/B1.4.4-Basketball-Engine/blob/main/archive/research/B010/R2-FT-window-audit.json",
+        "blob_sha": "b60fef823c5059b400bdc6db17c55947373ed6df",
+        "rows": 336,
+        "original_sources": [
+          "https://www.landofbasketball.com/results/2026_2027_nov_scores.htm",
+          "https://www.landofbasketball.com/results/2026_2027_dec_scores.htm",
+          "https://fathomytics.com/nba/schedule?week=2026-11-25"
+        ],
+        "original_observation_time_vn": "2026-12-22T04:01:46+07:00",
+        "source_notes": [
+          "Scores transcribed, mostly from same provider; independent audit incomplete; synthetic date/team keys not provider game IDs; exact final publication and tipoff timestamps not established.",
+          "NBA Cup championship December 11 excluded; FT includes OT."
+        ]
+      },
+      {
+        "path": "archive/daily/run-51115897505-1/2026-12-21/NBA.json",
+        "url": "https://github.com/titnguyendinh3105-pixel/B1.4.4-Basketball-Engine/blob/main/archive/daily/run-51115897505-1/2026-12-21/NBA.json",
+        "blob_sha": "ffdcf0393866113b76a5055f61d7db95a6acb1fa",
+        "rows": 10,
+        "status": "all_final_at_archive_snapshot"
+      },
+      {
+        "path": "archive/daily/run-51387415118-1/2026-12-22/NBA.json",
+        "url": "https://github.com/titnguyendinh3105-pixel/B1.4.4-Basketball-Engine/blob/main/archive/daily/run-51387415118-1/2026-12-22/NBA.json",
+        "blob_sha": "11a6959e01c9977c626b45d73307744a2a83eed7",
+        "rows": 3,
+        "status": "all_final_at_archive_snapshot"
+      },
+      {
+        "path": "archive/daily/run-51387415118-1/2026-12-23/NBA.json",
+        "url": "https://github.com/titnguyendinh3105-pixel/B1.4.4-Basketball-Engine/blob/main/archive/daily/run-51387415118-1/2026-12-23/NBA.json",
+        "blob_sha": "897186d94e233ab9532d333353522924c3f9c857",
+        "rows": 15,
+        "role": "target_schedule_only"
+      }
+    ],
+    "reproduction_check": {
+      "old_fixture_count": 10,
+      "comparisons": 120,
+      "max_abs_residual_all_values": 4.285737986720051e-09,
+      "max_abs_residual_FT_R2_totals": 4.285737986720051e-09,
+      "max_abs_residual_FT_R2_margins": 4.285714449991929e-09,
+      "passed_rounding_tolerance_1e_minus_7": true,
+      "detail": [
+        {
+          "fixture_id": 401910161,
+          "home": "ORL",
+          "away": "SAC",
+          "residual_recalculated_minus_archived": {
+            "FT_7": {
+              "home": 2.8571349730555085e-09,
+              "away": 1.4285745919551118e-09,
+              "total": 4.28570956501062e-09,
+              "margin": 1.428571039241433e-09
+            },
+            "FT_20": {
+              "home": 0.0,
+              "away": 0.0,
+              "total": 0.0,
+              "margin": 0.0
+            },
+            "FT_R2": {
+              "home": 1.4285745919551118e-09,
+              "away": -4.28570956501062e-09,
+              "total": -2.8571491839102237e-09,
+              "margin": -4.285714005902719e-09
+            }
+          }
+        },
+        {
+          "fixture_id": 401910160,
+          "home": "CLE",
+          "away": "NYK",
+          "residual_recalculated_minus_archived": {
+            "FT_7": {
+              "home": 2.8571349730555085e-09,
+              "away": -2.8571349730555085e-09,
+              "total": 0.0,
+              "margin": -4.285714005902719e-09
+            },
+            "FT_20": {
+              "home": 0.0,
+              "away": 0.0,
+              "total": 0.0,
+              "margin": 0.0
+            },
+            "FT_R2": {
+              "home": 1.4285745919551118e-09,
+              "away": -1.4285745919551118e-09,
+              "total": 0.0,
+              "margin": 2.8571429666612858e-09
+            }
+          }
+        },
+        {
+          "fixture_id": 401910159,
+          "home": "CHA",
+          "away": "PHI",
+          "residual_recalculated_minus_archived": {
+            "FT_7": {
+              "home": 1.4285745919551118e-09,
+              "away": 4.28570956501062e-09,
+              "total": -4.28570956501062e-09,
+              "margin": -2.8571429666612858e-09
+            },
+            "FT_20": {
+              "home": 0.0,
+              "away": 0.0,
+              "total": 0.0,
+              "margin": 0.0
+            },
+            "FT_R2": {
+              "home": -4.28570956501062e-09,
+              "away": -2.8571349730555085e-09,
+              "total": 2.8571207622007933e-09,
+              "margin": -1.4285714833306429e-09
+            }
+          }
+        },
+        {
+          "fixture_id": 401910162,
+          "home": "BKN",
+          "away": "POR",
+          "residual_recalculated_minus_archived": {
+            "FT_7": {
+              "home": 0.0,
+              "away": 4.28570956501062e-09,
+              "total": 4.28570956501062e-09,
+              "margin": -4.285714449991929e-09
+            },
+            "FT_20": {
+              "home": 0.0,
+              "away": 0.0,
+              "total": 0.0,
+              "margin": 0.0
+            },
+            "FT_R2": {
+              "home": 0.0,
+              "away": -2.8571349730555085e-09,
+              "total": -2.8571207622007933e-09,
+              "margin": 2.8571428556389833e-09
+            }
+          }
+        },
+        {
+          "fixture_id": 401910163,
+          "home": "MIA",
+          "away": "CHI",
+          "residual_recalculated_minus_archived": {
+            "FT_7": {
+              "home": -1.4285745919551118e-09,
+              "away": -2.8571349730555085e-09,
+              "total": -4.28570956501062e-09,
+              "margin": 1.4285714833306429e-09
+            },
+            "FT_20": {
+              "home": 0.0,
+              "away": 0.0,
+              "total": 0.0,
+              "margin": 0.0
+            },
+            "FT_R2": {
+              "home": 4.2857237758653355e-09,
+              "away": -1.4285745919551118e-09,
+              "total": 2.8571491839102237e-09,
+              "margin": -4.285714449991929e-09
+            }
+          }
+        },
+        {
+          "fixture_id": 401910164,
+          "home": "MIN",
+          "away": "PHX",
+          "residual_recalculated_minus_archived": {
+            "FT_7": {
+              "home": 0.0,
+              "away": -2.8571349730555085e-09,
+              "total": -2.8571491839102237e-09,
+              "margin": 2.8571428556389833e-09
+            },
+            "FT_20": {
+              "home": 0.0,
+              "away": 0.0,
+              "total": 0.0,
+              "margin": 0.0
+            },
+            "FT_R2": {
+              "home": 0.0,
+              "away": -1.4285745919551118e-09,
+              "total": -1.4285603811003966e-09,
+              "margin": 1.4285714833306429e-09
+            }
+          }
+        },
+        {
+          "fixture_id": 401910166,
+          "home": "SAS",
+          "away": "MIL",
+          "residual_recalculated_minus_archived": {
+            "FT_7": {
+              "home": 0.0,
+              "away": 1.4285745919551118e-09,
+              "total": 1.428588802809827e-09,
+              "margin": -1.428571039241433e-09
+            },
+            "FT_20": {
+              "home": 0.0,
+              "away": 0.0,
+              "total": 0.0,
+              "margin": 0.0
+            },
+            "FT_R2": {
+              "home": 0.0,
+              "away": -4.28570956501062e-09,
+              "total": -4.285737986720051e-09,
+              "margin": 4.285713117724299e-09
+            }
+          }
+        },
+        {
+          "fixture_id": 401910165,
+          "home": "NOP",
+          "away": "MEM",
+          "residual_recalculated_minus_archived": {
+            "FT_7": {
+              "home": -2.8571349730555085e-09,
+              "away": 4.28570956501062e-09,
+              "total": 1.428588802809827e-09,
+              "margin": 2.8571429666612858e-09
+            },
+            "FT_20": {
+              "home": 0.0,
+              "away": 0.0,
+              "total": 0.0,
+              "margin": 0.0
+            },
+            "FT_R2": {
+              "home": -1.4285745919551118e-09,
+              "away": -2.8571491839102237e-09,
+              "total": -4.28570956501062e-09,
+              "margin": 1.4285719274198527e-09
+            }
+          }
+        },
+        {
+          "fixture_id": 401910167,
+          "home": "LAL",
+          "away": "IND",
+          "residual_recalculated_minus_archived": {
+            "FT_7": {
+              "home": -1.4285745919551118e-09,
+              "away": 0.0,
+              "total": -1.428588802809827e-09,
+              "margin": -1.4285714833306429e-09
+            },
+            "FT_20": {
+              "home": 0.0,
+              "away": 0.0,
+              "total": 0.0,
+              "margin": 0.0
+            },
+            "FT_R2": {
+              "home": 4.28570956501062e-09,
+              "away": 0.0,
+              "total": 4.28570956501062e-09,
+              "margin": 4.285714283458475e-09
+            }
+          }
+        },
+        {
+          "fixture_id": 401910168,
+          "home": "LAC",
+          "away": "DEN",
+          "residual_recalculated_minus_archived": {
+            "FT_7": {
+              "home": -2.8571349730555085e-09,
+              "away": 0.0,
+              "total": -2.8571491839102237e-09,
+              "margin": -2.8571429666612858e-09
+            },
+            "FT_20": {
+              "home": 0.0,
+              "away": 0.0,
+              "total": 0.0,
+              "margin": 0.0
+            },
+            "FT_R2": {
+              "home": -1.4285745919551118e-09,
+              "away": 0.0,
+              "total": -1.4285603811003966e-09,
+              "margin": -1.4285714833306429e-09
+            }
+          }
+        }
+      ]
+    },
+    "structural_validation": {
+      "old": {
+        "rows": 336,
+        "duplicate_fixture_keys": [],
+        "multiple_games_per_team_provider_day": [],
+        "ties": 0
+      },
+      "updated": {
+        "rows": 349,
+        "duplicate_fixture_keys": [],
+        "multiple_games_per_team_provider_day": [],
+        "ties": 0
+      },
+      "all_30_teams_have_20_rows_within_60_days": true,
+      "does_not_establish_provider_completeness": true
+    },
+    "team_inputs": {
+      "ATL": {
+        "observed_games_before_target": 21,
+        "last_game_provider_date": "2026-12-20",
+        "calendar_days_between_games": 3,
+        "full_calendar_rest_days": 2,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 108.85714285714286,
+          "PA": 110.42857142857143,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-04",
+          "game_keys": [
+            "2026-12-20:OKC:ATL",
+            "2026-12-19:ORL:ATL",
+            "2026-12-17:ATL:DEN",
+            "2026-12-14:ATL:PHX",
+            "2026-12-12:ATL:POR",
+            "2026-12-08:BOS:ATL",
+            "2026-12-04:PHI:ATL"
+          ]
+        },
+        "20": {
+          "PF": 113.1,
+          "PA": 110.9,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-04",
+          "game_keys": [
+            "2026-12-20:OKC:ATL",
+            "2026-12-19:ORL:ATL",
+            "2026-12-17:ATL:DEN",
+            "2026-12-14:ATL:PHX",
+            "2026-12-12:ATL:POR",
+            "2026-12-08:BOS:ATL",
+            "2026-12-04:PHI:ATL",
+            "2026-12-02:IND:ATL",
+            "2026-12-01:ATL:MIA",
+            "2026-11-29:ATL:NYK",
+            "2026-11-27:ATL:BOS",
+            "2026-11-22:DET:ATL",
+            "2026-11-20:CHA:ATL",
+            "2026-11-18:ATL:OKC",
+            "2026-11-15:ATL:MIL",
+            "2026-11-13:ATL:CHI",
+            "2026-11-09:LAL:ATL",
+            "2026-11-07:BKN:ATL",
+            "2026-11-06:WAS:ATL",
+            "2026-11-04:ATL:WAS"
+          ]
+        }
+      },
+      "BKN": {
+        "observed_games_before_target": 24,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 109.42857142857143,
+          "PA": 108.42857142857143,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910162",
+            "2026-12-20:WAS:BKN",
+            "2026-12-18:ORL:BKN",
+            "2026-12-16:DAL:BKN",
+            "2026-12-14:BKN:DET",
+            "2026-12-13:BOS:BKN",
+            "2026-12-10:NOP:BKN"
+          ]
+        },
+        "20": {
+          "PF": 111.55,
+          "PA": 115.2,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-08",
+          "game_keys": [
+            "401910162",
+            "2026-12-20:WAS:BKN",
+            "2026-12-18:ORL:BKN",
+            "2026-12-16:DAL:BKN",
+            "2026-12-14:BKN:DET",
+            "2026-12-13:BOS:BKN",
+            "2026-12-10:NOP:BKN",
+            "2026-12-07:BKN:CHI",
+            "2026-12-02:BKN:OKC",
+            "2026-11-30:OKC:BKN",
+            "2026-11-28:BKN:CHA",
+            "2026-11-27:BKN:TOR",
+            "2026-11-25:BKN:MIL",
+            "2026-11-23:BKN:MIN",
+            "2026-11-20:ORL:BKN",
+            "2026-11-18:CHI:BKN",
+            "2026-11-16:PHI:BKN",
+            "2026-11-14:BKN:MEM",
+            "2026-11-11:BKN:NOP",
+            "2026-11-08:BKN:DAL"
+          ]
+        }
+      },
+      "BOS": {
+        "observed_games_before_target": 24,
+        "last_game_provider_date": "2026-12-20",
+        "calendar_days_between_games": 3,
+        "full_calendar_rest_days": 2,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 122.57142857142857,
+          "PA": 109.42857142857143,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-05",
+          "game_keys": [
+            "2026-12-20:DET:BOS",
+            "2026-12-18:UTA:BOS",
+            "2026-12-16:WAS:BOS",
+            "2026-12-14:WAS:BOS",
+            "2026-12-13:BOS:BKN",
+            "2026-12-08:BOS:ATL",
+            "2026-12-05:BOS:DET"
+          ]
+        },
+        "20": {
+          "PF": 113.4,
+          "PA": 104.25,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-08",
+          "game_keys": [
+            "2026-12-20:DET:BOS",
+            "2026-12-18:UTA:BOS",
+            "2026-12-16:WAS:BOS",
+            "2026-12-14:WAS:BOS",
+            "2026-12-13:BOS:BKN",
+            "2026-12-08:BOS:ATL",
+            "2026-12-05:BOS:DET",
+            "2026-12-02:CHA:BOS",
+            "2026-11-30:BOS:DAL",
+            "2026-11-29:BOS:SAS",
+            "2026-11-27:ATL:BOS",
+            "2026-11-24:BOS:WAS",
+            "2026-11-22:BOS:GSW",
+            "2026-11-21:BOS:SAC",
+            "2026-11-18:BOS:DEN",
+            "2026-11-16:ORL:BOS",
+            "2026-11-15:DAL:BOS",
+            "2026-11-11:BOS:TOR",
+            "2026-11-10:BOS:PHI",
+            "2026-11-08:BOS:MIL"
+          ]
+        }
+      },
+      "CHA": {
+        "observed_games_before_target": 21,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 107.71428571428571,
+          "PA": 101.85714285714286,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910159",
+            "2026-12-19:POR:CHA",
+            "2026-12-18:OKC:CHA",
+            "2026-12-16:LAC:CHA",
+            "2026-12-14:TOR:CHA",
+            "2026-12-12:CHA:WAS",
+            "2026-12-10:NYK:CHA"
+          ]
+        },
+        "20": {
+          "PF": 106.55,
+          "PA": 108.4,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-04",
+          "game_keys": [
+            "401910159",
+            "2026-12-19:POR:CHA",
+            "2026-12-18:OKC:CHA",
+            "2026-12-16:LAC:CHA",
+            "2026-12-14:TOR:CHA",
+            "2026-12-12:CHA:WAS",
+            "2026-12-10:NYK:CHA",
+            "2026-12-07:CHA:TOR",
+            "2026-12-02:CHA:BOS",
+            "2026-11-30:WAS:CHA",
+            "2026-11-28:BKN:CHA",
+            "2026-11-25:CHI:CHA",
+            "2026-11-23:MEM:CHA",
+            "2026-11-20:CHA:ATL",
+            "2026-11-17:CHA:LAL",
+            "2026-11-15:CHA:LAC",
+            "2026-11-12:CHA:PHX",
+            "2026-11-09:CLE:CHA",
+            "2026-11-06:BOS:CHA",
+            "2026-11-04:CHA:BKN"
+          ]
+        }
+      },
+      "CHI": {
+        "observed_games_before_target": 23,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 116.0,
+          "PA": 113.14285714285714,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910163",
+            "2026-12-19:CHI:DAL",
+            "2026-12-18:CHI:SAS",
+            "2026-12-16:UTA:CHI",
+            "2026-12-14:MIA:CHI",
+            "2026-12-13:HOU:CHI",
+            "2026-12-10:CHI:ORL"
+          ]
+        },
+        "20": {
+          "PF": 115.95,
+          "PA": 114.6,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-11",
+          "game_keys": [
+            "401910163",
+            "2026-12-19:CHI:DAL",
+            "2026-12-18:CHI:SAS",
+            "2026-12-16:UTA:CHI",
+            "2026-12-14:MIA:CHI",
+            "2026-12-13:HOU:CHI",
+            "2026-12-10:CHI:ORL",
+            "2026-12-07:BKN:CHI",
+            "2026-12-03:CLE:CHI",
+            "2026-12-01:NYK:CHI",
+            "2026-11-28:IND:CHI",
+            "2026-11-25:CHI:CHA",
+            "2026-11-23:CLE:CHI",
+            "2026-11-22:DEN:CHI",
+            "2026-11-20:WAS:CHI",
+            "2026-11-18:CHI:BKN",
+            "2026-11-16:CHI:CLE",
+            "2026-11-14:CHI:MIN",
+            "2026-11-13:ATL:CHI",
+            "2026-11-11:SAS:CHI"
+          ]
+        }
+      },
+      "CLE": {
+        "observed_games_before_target": 24,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 110.42857142857143,
+          "PA": 116.71428571428571,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910160",
+            "2026-12-20:UTA:CLE",
+            "2026-12-18:CLE:DET",
+            "2026-12-16:CLE:ORL",
+            "2026-12-15:SAS:CLE",
+            "2026-12-12:GSW:CLE",
+            "2026-12-10:CLE:MIA"
+          ]
+        },
+        "20": {
+          "PF": 114.0,
+          "PA": 118.45,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-09",
+          "game_keys": [
+            "401910160",
+            "2026-12-20:UTA:CLE",
+            "2026-12-18:CLE:DET",
+            "2026-12-16:CLE:ORL",
+            "2026-12-15:SAS:CLE",
+            "2026-12-12:GSW:CLE",
+            "2026-12-10:CLE:MIA",
+            "2026-12-06:ORL:CLE",
+            "2026-12-03:CLE:CHI",
+            "2026-12-01:IND:CLE",
+            "2026-11-29:MIA:CLE",
+            "2026-11-25:CLE:NYK",
+            "2026-11-23:CLE:CHI",
+            "2026-11-20:IND:CLE",
+            "2026-11-18:MEM:CLE",
+            "2026-11-16:CHI:CLE",
+            "2026-11-14:DAL:CLE",
+            "2026-11-13:CLE:MIA",
+            "2026-11-11:CLE:NYK",
+            "2026-11-09:CLE:CHA"
+          ]
+        }
+      },
+      "DAL": {
+        "observed_games_before_target": 22,
+        "last_game_provider_date": "2026-12-22",
+        "calendar_days_between_games": 1,
+        "full_calendar_rest_days": 0,
+        "back_to_back_schedule": true,
+        "7": {
+          "PF": 122.57142857142857,
+          "PA": 111.71428571428571,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-04",
+          "game_keys": [
+            "401910171",
+            "2026-12-19:CHI:DAL",
+            "2026-12-17:DAL:PHI",
+            "2026-12-16:DAL:BKN",
+            "2026-12-14:MIL:DAL",
+            "2026-12-10:POR:DAL",
+            "2026-12-04:SAS:DAL"
+          ]
+        },
+        "20": {
+          "PF": 115.1,
+          "PA": 111.75,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-06",
+          "game_keys": [
+            "401910171",
+            "2026-12-19:CHI:DAL",
+            "2026-12-17:DAL:PHI",
+            "2026-12-16:DAL:BKN",
+            "2026-12-14:MIL:DAL",
+            "2026-12-10:POR:DAL",
+            "2026-12-04:SAS:DAL",
+            "2026-12-02:ORL:DAL",
+            "2026-11-30:BOS:DAL",
+            "2026-11-27:DAL:PHX",
+            "2026-11-24:DAL:DEN",
+            "2026-11-22:DAL:UTA",
+            "2026-11-21:LAC:DAL",
+            "2026-11-18:GSW:DAL",
+            "2026-11-15:DAL:BOS",
+            "2026-11-14:DAL:CLE",
+            "2026-11-12:DAL:MIN",
+            "2026-11-09:IND:DAL",
+            "2026-11-08:BKN:DAL",
+            "2026-11-06:UTA:DAL"
+          ]
+        }
+      },
+      "DEN": {
+        "observed_games_before_target": 22,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 119.42857142857143,
+          "PA": 114.57142857142857,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-06",
+          "game_keys": [
+            "401910168",
+            "2026-12-19:LAL:DEN",
+            "2026-12-17:ATL:DEN",
+            "2026-12-15:DEN:POR",
+            "2026-12-12:DEN:UTA",
+            "2026-12-10:DEN:GSW",
+            "2026-12-06:SAC:DEN"
+          ]
+        },
+        "20": {
+          "PF": 115.55,
+          "PA": 115.15,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-07",
+          "game_keys": [
+            "401910168",
+            "2026-12-19:LAL:DEN",
+            "2026-12-17:ATL:DEN",
+            "2026-12-15:DEN:POR",
+            "2026-12-12:DEN:UTA",
+            "2026-12-10:DEN:GSW",
+            "2026-12-06:SAC:DEN",
+            "2026-12-02:DEN:PHI",
+            "2026-11-30:DEN:DET",
+            "2026-11-29:DEN:TOR",
+            "2026-11-27:DEN:UTA",
+            "2026-11-24:DAL:DEN",
+            "2026-11-22:DEN:CHI",
+            "2026-11-20:HOU:DEN",
+            "2026-11-18:BOS:DEN",
+            "2026-11-16:PHX:DEN",
+            "2026-11-14:DEN:NOP",
+            "2026-11-11:DEN:MEM",
+            "2026-11-09:DEN:HOU",
+            "2026-11-07:DEN:IND"
+          ]
+        }
+      },
+      "DET": {
+        "observed_games_before_target": 23,
+        "last_game_provider_date": "2026-12-22",
+        "calendar_days_between_games": 1,
+        "full_calendar_rest_days": 0,
+        "back_to_back_schedule": true,
+        "7": {
+          "PF": 113.14285714285714,
+          "PA": 112.42857142857143,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910170",
+            "2026-12-20:DET:BOS",
+            "2026-12-18:CLE:DET",
+            "2026-12-16:PHX:DET",
+            "2026-12-14:BKN:DET",
+            "2026-12-13:DET:IND",
+            "2026-12-10:DET:PHI"
+          ]
+        },
+        "20": {
+          "PF": 111.55,
+          "PA": 109.3,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-09",
+          "game_keys": [
+            "401910170",
+            "2026-12-20:DET:BOS",
+            "2026-12-18:CLE:DET",
+            "2026-12-16:PHX:DET",
+            "2026-12-14:BKN:DET",
+            "2026-12-13:DET:IND",
+            "2026-12-10:DET:PHI",
+            "2026-12-05:BOS:DET",
+            "2026-12-02:MEM:DET",
+            "2026-11-30:DEN:DET",
+            "2026-11-29:ORL:DET",
+            "2026-11-27:MIL:DET",
+            "2026-11-24:DET:ORL",
+            "2026-11-22:DET:ATL",
+            "2026-11-20:TOR:DET",
+            "2026-11-18:DET:NOP",
+            "2026-11-17:DET:SAS",
+            "2026-11-14:DET:MIA",
+            "2026-11-12:DET:WAS",
+            "2026-11-09:WAS:DET"
+          ]
+        }
+      },
+      "GSW": {
+        "observed_games_before_target": 23,
+        "last_game_provider_date": "2026-12-22",
+        "calendar_days_between_games": 1,
+        "full_calendar_rest_days": 0,
+        "back_to_back_schedule": true,
+        "7": {
+          "PF": 119.85714285714286,
+          "PA": 118.71428571428571,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910171",
+            "2026-12-20:GSW:MIL",
+            "2026-12-18:GSW:TOR",
+            "2026-12-16:GSW:IND",
+            "2026-12-14:GSW:MEM",
+            "2026-12-12:GSW:CLE",
+            "2026-12-10:DEN:GSW"
+          ]
+        },
+        "20": {
+          "PF": 111.4,
+          "PA": 114.05,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-07",
+          "game_keys": [
+            "401910171",
+            "2026-12-20:GSW:MIL",
+            "2026-12-18:GSW:TOR",
+            "2026-12-16:GSW:IND",
+            "2026-12-14:GSW:MEM",
+            "2026-12-12:GSW:CLE",
+            "2026-12-10:DEN:GSW",
+            "2026-12-07:GSW:NOP",
+            "2026-12-01:UTA:GSW",
+            "2026-11-29:LAC:GSW",
+            "2026-11-27:GSW:POR",
+            "2026-11-25:SAC:GSW",
+            "2026-11-22:BOS:GSW",
+            "2026-11-19:GSW:MEM",
+            "2026-11-18:GSW:DAL",
+            "2026-11-16:GSW:NOP",
+            "2026-11-13:GSW:SAS",
+            "2026-11-11:GSW:HOU",
+            "2026-11-09:NOP:GSW",
+            "2026-11-07:ORL:GSW"
+          ]
+        }
+      },
+      "HOU": {
+        "observed_games_before_target": 22,
+        "last_game_provider_date": "2026-12-20",
+        "calendar_days_between_games": 3,
+        "full_calendar_rest_days": 2,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 117.28571428571429,
+          "PA": 110.57142857142857,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-06",
+          "game_keys": [
+            "2026-12-20:HOU:TOR",
+            "2026-12-18:HOU:MEM",
+            "2026-12-16:MIL:HOU",
+            "2026-12-14:NYK:HOU",
+            "2026-12-13:HOU:CHI",
+            "2026-12-10:HOU:LAC",
+            "2026-12-06:PHX:HOU"
+          ]
+        },
+        "20": {
+          "PF": 118.1,
+          "PA": 110.3,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-07",
+          "game_keys": [
+            "2026-12-20:HOU:TOR",
+            "2026-12-18:HOU:MEM",
+            "2026-12-16:MIL:HOU",
+            "2026-12-14:NYK:HOU",
+            "2026-12-13:HOU:CHI",
+            "2026-12-10:HOU:LAC",
+            "2026-12-06:PHX:HOU",
+            "2026-12-01:TOR:HOU",
+            "2026-11-30:LAL:HOU",
+            "2026-11-28:PHI:HOU",
+            "2026-11-25:PHX:HOU",
+            "2026-11-23:LAC:HOU",
+            "2026-11-20:HOU:DEN",
+            "2026-11-18:HOU:IND",
+            "2026-11-16:HOU:MIA",
+            "2026-11-15:HOU:WAS",
+            "2026-11-13:UTA:HOU",
+            "2026-11-11:GSW:HOU",
+            "2026-11-09:DEN:HOU",
+            "2026-11-07:HOU:PHX"
+          ]
+        }
+      },
+      "IND": {
+        "observed_games_before_target": 23,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 119.14285714285714,
+          "PA": 110.14285714285714,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-07",
+          "game_keys": [
+            "401910167",
+            "2026-12-20:IND:LAC",
+            "2026-12-17:POR:IND",
+            "2026-12-16:GSW:IND",
+            "2026-12-13:DET:IND",
+            "2026-12-10:IND:WAS",
+            "2026-12-07:MIA:IND"
+          ]
+        },
+        "20": {
+          "PF": 115.05,
+          "PA": 113.55,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-07",
+          "game_keys": [
+            "401910167",
+            "2026-12-20:IND:LAC",
+            "2026-12-17:POR:IND",
+            "2026-12-16:GSW:IND",
+            "2026-12-13:DET:IND",
+            "2026-12-10:IND:WAS",
+            "2026-12-07:MIA:IND",
+            "2026-12-02:IND:ATL",
+            "2026-12-01:IND:CLE",
+            "2026-11-28:IND:CHI",
+            "2026-11-27:PHI:IND",
+            "2026-11-23:OKC:IND",
+            "2026-11-22:IND:NYK",
+            "2026-11-20:IND:CLE",
+            "2026-11-18:HOU:IND",
+            "2026-11-15:IND:PHI",
+            "2026-11-13:NYK:IND",
+            "2026-11-11:WAS:IND",
+            "2026-11-09:IND:DAL",
+            "2026-11-07:DEN:IND"
+          ]
+        }
+      },
+      "LAC": {
+        "observed_games_before_target": 23,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 103.85714285714286,
+          "PA": 118.14285714285714,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-06",
+          "game_keys": [
+            "401910168",
+            "2026-12-20:IND:LAC",
+            "2026-12-18:LAC:MIA",
+            "2026-12-16:LAC:CHA",
+            "2026-12-13:LAC:SAS",
+            "2026-12-10:HOU:LAC",
+            "2026-12-06:LAC:MIN"
+          ]
+        },
+        "20": {
+          "PF": 107.75,
+          "PA": 116.25,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-08",
+          "game_keys": [
+            "401910168",
+            "2026-12-20:IND:LAC",
+            "2026-12-18:LAC:MIA",
+            "2026-12-16:LAC:CHA",
+            "2026-12-13:LAC:SAS",
+            "2026-12-10:HOU:LAC",
+            "2026-12-06:LAC:MIN",
+            "2026-12-02:MIN:LAC",
+            "2026-12-01:LAC:PHX",
+            "2026-11-29:LAC:GSW",
+            "2026-11-27:NOP:LAC",
+            "2026-11-25:LAC:MEM",
+            "2026-11-23:LAC:HOU",
+            "2026-11-21:LAC:DAL",
+            "2026-11-19:LAC:SAS",
+            "2026-11-17:UTA:LAC",
+            "2026-11-15:CHA:LAC",
+            "2026-11-13:OKC:LAC",
+            "2026-11-10:LAC:PHX",
+            "2026-11-08:NOP:LAC"
+          ]
+        }
+      },
+      "LAL": {
+        "observed_games_before_target": 23,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 117.42857142857143,
+          "PA": 112.0,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-06",
+          "game_keys": [
+            "401910167",
+            "2026-12-19:LAL:DEN",
+            "2026-12-18:LAL:MIN",
+            "2026-12-16:LAL:MIN",
+            "2026-12-14:NOP:LAL",
+            "2026-12-10:UTA:LAL",
+            "2026-12-06:LAL:OKC"
+          ]
+        },
+        "20": {
+          "PF": 115.4,
+          "PA": 110.75,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-06",
+          "game_keys": [
+            "401910167",
+            "2026-12-19:LAL:DEN",
+            "2026-12-18:LAL:MIN",
+            "2026-12-16:LAL:MIN",
+            "2026-12-14:NOP:LAL",
+            "2026-12-10:UTA:LAL",
+            "2026-12-06:LAL:OKC",
+            "2026-12-02:LAL:NOP",
+            "2026-11-30:LAL:HOU",
+            "2026-11-29:LAL:MEM",
+            "2026-11-27:LAL:SAS",
+            "2026-11-23:UTA:LAL",
+            "2026-11-20:SAC:LAL",
+            "2026-11-18:UTA:LAL",
+            "2026-11-17:CHA:LAL",
+            "2026-11-15:LAL:PHX",
+            "2026-11-11:LAL:MIL",
+            "2026-11-09:LAL:ATL",
+            "2026-11-08:LAL:DET",
+            "2026-11-06:POR:LAL"
+          ]
+        }
+      },
+      "MEM": {
+        "observed_games_before_target": 25,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 111.0,
+          "PA": 110.42857142857143,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-08",
+          "game_keys": [
+            "401910165",
+            "2026-12-20:PHX:MEM",
+            "2026-12-18:HOU:MEM",
+            "2026-12-16:MIA:MEM",
+            "2026-12-14:GSW:MEM",
+            "2026-12-12:MIL:MEM",
+            "2026-12-08:SAS:MEM"
+          ]
+        },
+        "20": {
+          "PF": 112.9,
+          "PA": 107.25,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-13",
+          "game_keys": [
+            "401910165",
+            "2026-12-20:PHX:MEM",
+            "2026-12-18:HOU:MEM",
+            "2026-12-16:MIA:MEM",
+            "2026-12-14:GSW:MEM",
+            "2026-12-12:MIL:MEM",
+            "2026-12-08:SAS:MEM",
+            "2026-12-05:MEM:POR",
+            "2026-12-02:MEM:DET",
+            "2026-12-01:MEM:PHI",
+            "2026-11-29:LAL:MEM",
+            "2026-11-27:MEM:MIN",
+            "2026-11-25:LAC:MEM",
+            "2026-11-23:MEM:CHA",
+            "2026-11-21:MEM:MIN",
+            "2026-11-19:GSW:MEM",
+            "2026-11-18:MEM:CLE",
+            "2026-11-16:MEM:WAS",
+            "2026-11-14:BKN:MEM",
+            "2026-11-13:MEM:NOP"
+          ]
+        }
+      },
+      "MIA": {
+        "observed_games_before_target": 23,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 119.71428571428571,
+          "PA": 107.85714285714286,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910163",
+            "2026-12-20:SAC:MIA",
+            "2026-12-18:LAC:MIA",
+            "2026-12-16:MIA:MEM",
+            "2026-12-14:MIA:CHI",
+            "2026-12-12:NYK:MIA",
+            "2026-12-10:CLE:MIA"
+          ]
+        },
+        "20": {
+          "PF": 120.05,
+          "PA": 112.85,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-08",
+          "game_keys": [
+            "401910163",
+            "2026-12-20:SAC:MIA",
+            "2026-12-18:LAC:MIA",
+            "2026-12-16:MIA:MEM",
+            "2026-12-14:MIA:CHI",
+            "2026-12-12:NYK:MIA",
+            "2026-12-10:CLE:MIA",
+            "2026-12-07:MIA:IND",
+            "2026-12-03:WAS:MIA",
+            "2026-12-01:ATL:MIA",
+            "2026-11-29:MIA:CLE",
+            "2026-11-27:MIA:NYK",
+            "2026-11-25:MIA:PHI",
+            "2026-11-22:OKC:MIA",
+            "2026-11-18:MIL:MIA",
+            "2026-11-16:HOU:MIA",
+            "2026-11-14:DET:MIA",
+            "2026-11-13:CLE:MIA",
+            "2026-11-10:MIA:UTA",
+            "2026-11-08:MIA:SAC"
+          ]
+        }
+      },
+      "MIL": {
+        "observed_games_before_target": 25,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 107.71428571428571,
+          "PA": 122.85714285714286,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910166",
+            "2026-12-20:GSW:MIL",
+            "2026-12-18:PHX:MIL",
+            "2026-12-16:MIL:HOU",
+            "2026-12-14:MIL:DAL",
+            "2026-12-12:MIL:MEM",
+            "2026-12-10:TOR:MIL"
+          ]
+        },
+        "20": {
+          "PF": 111.45,
+          "PA": 119.95,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-11",
+          "game_keys": [
+            "401910166",
+            "2026-12-20:GSW:MIL",
+            "2026-12-18:PHX:MIL",
+            "2026-12-16:MIL:HOU",
+            "2026-12-14:MIL:DAL",
+            "2026-12-12:MIL:MEM",
+            "2026-12-10:TOR:MIL",
+            "2026-12-06:MIL:UTA",
+            "2026-12-02:NYK:MIL",
+            "2026-11-30:SAS:MIL",
+            "2026-11-28:OKC:MIL",
+            "2026-11-27:MIL:DET",
+            "2026-11-25:BKN:MIL",
+            "2026-11-23:MIL:TOR",
+            "2026-11-21:MIL:PHI",
+            "2026-11-19:POR:MIL",
+            "2026-11-18:MIL:MIA",
+            "2026-11-15:ATL:MIL",
+            "2026-11-13:MIL:ORL",
+            "2026-11-11:LAL:MIL"
+          ]
+        }
+      },
+      "MIN": {
+        "observed_games_before_target": 23,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 115.42857142857143,
+          "PA": 116.85714285714286,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-06",
+          "game_keys": [
+            "401910164",
+            "2026-12-18:LAL:MIN",
+            "2026-12-16:LAL:MIN",
+            "2026-12-14:MIN:UTA",
+            "2026-12-12:MIN:PHX",
+            "2026-12-10:MIN:SAC",
+            "2026-12-06:LAC:MIN"
+          ]
+        },
+        "20": {
+          "PF": 114.7,
+          "PA": 109.45,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-08",
+          "game_keys": [
+            "401910164",
+            "2026-12-18:LAL:MIN",
+            "2026-12-16:LAL:MIN",
+            "2026-12-14:MIN:UTA",
+            "2026-12-12:MIN:PHX",
+            "2026-12-10:MIN:SAC",
+            "2026-12-06:LAC:MIN",
+            "2026-12-02:MIN:LAC",
+            "2026-12-01:MIN:POR",
+            "2026-11-29:MIN:SAC",
+            "2026-11-27:MEM:MIN",
+            "2026-11-25:MIN:OKC",
+            "2026-11-23:BKN:MIN",
+            "2026-11-21:MEM:MIN",
+            "2026-11-19:NYK:MIN",
+            "2026-11-17:POR:MIN",
+            "2026-11-16:POR:MIN",
+            "2026-11-14:CHI:MIN",
+            "2026-11-12:DAL:MIN",
+            "2026-11-08:UTA:MIN"
+          ]
+        }
+      },
+      "NOP": {
+        "observed_games_before_target": 25,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 107.42857142857143,
+          "PA": 112.85714285714286,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910165",
+            "2026-12-20:SAS:NOP",
+            "2026-12-18:SAC:NOP",
+            "2026-12-16:NYK:NOP",
+            "2026-12-14:NOP:LAL",
+            "2026-12-13:NOP:SAC",
+            "2026-12-10:NOP:BKN"
+          ]
+        },
+        "20": {
+          "PF": 110.25,
+          "PA": 117.1,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-11",
+          "game_keys": [
+            "401910165",
+            "2026-12-20:SAS:NOP",
+            "2026-12-18:SAC:NOP",
+            "2026-12-16:NYK:NOP",
+            "2026-12-14:NOP:LAL",
+            "2026-12-13:NOP:SAC",
+            "2026-12-10:NOP:BKN",
+            "2026-12-07:GSW:NOP",
+            "2026-12-02:LAL:NOP",
+            "2026-11-30:NOP:SAC",
+            "2026-11-29:NOP:POR",
+            "2026-11-27:NOP:LAC",
+            "2026-11-23:PHX:NOP",
+            "2026-11-21:NOP:SAS",
+            "2026-11-20:NOP:OKC",
+            "2026-11-18:DET:NOP",
+            "2026-11-16:GSW:NOP",
+            "2026-11-14:DEN:NOP",
+            "2026-11-13:MEM:NOP",
+            "2026-11-11:BKN:NOP"
+          ]
+        }
+      },
+      "NYK": {
+        "observed_games_before_target": 23,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 108.0,
+          "PA": 108.14285714285714,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-06",
+          "game_keys": [
+            "401910160",
+            "2026-12-18:NYK:WAS",
+            "2026-12-16:NYK:NOP",
+            "2026-12-14:NYK:HOU",
+            "2026-12-12:NYK:MIA",
+            "2026-12-10:NYK:CHA",
+            "2026-12-06:WAS:NYK"
+          ]
+        },
+        "20": {
+          "PF": 108.65,
+          "PA": 107.65,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-10",
+          "game_keys": [
+            "401910160",
+            "2026-12-18:NYK:WAS",
+            "2026-12-16:NYK:NOP",
+            "2026-12-14:NYK:HOU",
+            "2026-12-12:NYK:MIA",
+            "2026-12-10:NYK:CHA",
+            "2026-12-06:WAS:NYK",
+            "2026-12-02:NYK:MIL",
+            "2026-12-01:NYK:CHI",
+            "2026-11-29:ATL:NYK",
+            "2026-11-27:MIA:NYK",
+            "2026-11-25:CLE:NYK",
+            "2026-11-22:IND:NYK",
+            "2026-11-21:POR:NYK",
+            "2026-11-19:NYK:MIN",
+            "2026-11-17:NYK:TOR",
+            "2026-11-15:NYK:TOR",
+            "2026-11-13:NYK:IND",
+            "2026-11-11:CLE:NYK",
+            "2026-11-10:MIL:NYK"
+          ]
+        }
+      },
+      "OKC": {
+        "observed_games_before_target": 23,
+        "last_game_provider_date": "2026-12-22",
+        "calendar_days_between_games": 1,
+        "full_calendar_rest_days": 0,
+        "back_to_back_schedule": true,
+        "7": {
+          "PF": 115.85714285714286,
+          "PA": 113.0,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-06",
+          "game_keys": [
+            "401910170",
+            "2026-12-20:OKC:ATL",
+            "2026-12-18:OKC:CHA",
+            "2026-12-16:SAC:OKC",
+            "2026-12-13:TOR:OKC",
+            "2026-12-10:OKC:PHX",
+            "2026-12-06:LAL:OKC"
+          ]
+        },
+        "20": {
+          "PF": 114.05,
+          "PA": 113.0,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-07",
+          "game_keys": [
+            "401910170",
+            "2026-12-20:OKC:ATL",
+            "2026-12-18:OKC:CHA",
+            "2026-12-16:SAC:OKC",
+            "2026-12-13:TOR:OKC",
+            "2026-12-10:OKC:PHX",
+            "2026-12-06:LAL:OKC",
+            "2026-12-02:BKN:OKC",
+            "2026-11-30:OKC:BKN",
+            "2026-11-28:OKC:MIL",
+            "2026-11-25:MIN:OKC",
+            "2026-11-23:OKC:IND",
+            "2026-11-22:OKC:MIA",
+            "2026-11-20:NOP:OKC",
+            "2026-11-18:ATL:OKC",
+            "2026-11-15:OKC:SAC",
+            "2026-11-13:OKC:LAC",
+            "2026-11-11:OKC:POR",
+            "2026-11-10:OKC:POR",
+            "2026-11-07:WAS:OKC"
+          ]
+        }
+      },
+      "ORL": {
+        "observed_games_before_target": 23,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 113.14285714285714,
+          "PA": 105.14285714285714,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910161",
+            "2026-12-19:ORL:ATL",
+            "2026-12-18:ORL:BKN",
+            "2026-12-16:CLE:ORL",
+            "2026-12-14:PHI:ORL",
+            "2026-12-12:ORL:PHI",
+            "2026-12-10:CHI:ORL"
+          ]
+        },
+        "20": {
+          "PF": 111.0,
+          "PA": 105.95,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-07",
+          "game_keys": [
+            "401910161",
+            "2026-12-19:ORL:ATL",
+            "2026-12-18:ORL:BKN",
+            "2026-12-16:CLE:ORL",
+            "2026-12-14:PHI:ORL",
+            "2026-12-12:ORL:PHI",
+            "2026-12-10:CHI:ORL",
+            "2026-12-06:ORL:CLE",
+            "2026-12-02:ORL:DAL",
+            "2026-11-29:ORL:DET",
+            "2026-11-28:ORL:WAS",
+            "2026-11-24:DET:ORL",
+            "2026-11-22:ORL:WAS",
+            "2026-11-20:ORL:BKN",
+            "2026-11-18:PHI:ORL",
+            "2026-11-16:ORL:BOS",
+            "2026-11-13:MIL:ORL",
+            "2026-11-11:ORL:UTA",
+            "2026-11-10:ORL:SAC",
+            "2026-11-07:ORL:GSW"
+          ]
+        }
+      },
+      "PHI": {
+        "observed_games_before_target": 22,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 102.57142857142857,
+          "PA": 112.28571428571429,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-02",
+          "game_keys": [
+            "401910159",
+            "2026-12-17:DAL:PHI",
+            "2026-12-14:PHI:ORL",
+            "2026-12-12:ORL:PHI",
+            "2026-12-10:DET:PHI",
+            "2026-12-04:PHI:ATL",
+            "2026-12-02:DEN:PHI"
+          ]
+        },
+        "20": {
+          "PF": 110.6,
+          "PA": 115.0,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-06",
+          "game_keys": [
+            "401910159",
+            "2026-12-17:DAL:PHI",
+            "2026-12-14:PHI:ORL",
+            "2026-12-12:ORL:PHI",
+            "2026-12-10:DET:PHI",
+            "2026-12-04:PHI:ATL",
+            "2026-12-02:DEN:PHI",
+            "2026-12-01:MEM:PHI",
+            "2026-11-28:PHI:HOU",
+            "2026-11-27:PHI:IND",
+            "2026-11-25:MIA:PHI",
+            "2026-11-23:POR:PHI",
+            "2026-11-21:MIL:PHI",
+            "2026-11-18:PHI:ORL",
+            "2026-11-16:PHI:BKN",
+            "2026-11-15:IND:PHI",
+            "2026-11-12:TOR:PHI",
+            "2026-11-10:BOS:PHI",
+            "2026-11-08:PHI:CHI",
+            "2026-11-06:PHI:CLE"
+          ]
+        }
+      },
+      "PHX": {
+        "observed_games_before_target": 25,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 115.71428571428571,
+          "PA": 112.85714285714286,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910164",
+            "2026-12-20:PHX:MEM",
+            "2026-12-18:PHX:MIL",
+            "2026-12-16:PHX:DET",
+            "2026-12-14:ATL:PHX",
+            "2026-12-12:MIN:PHX",
+            "2026-12-10:OKC:PHX"
+          ]
+        },
+        "20": {
+          "PF": 114.2,
+          "PA": 111.3,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-10",
+          "game_keys": [
+            "401910164",
+            "2026-12-20:PHX:MEM",
+            "2026-12-18:PHX:MIL",
+            "2026-12-16:PHX:DET",
+            "2026-12-14:ATL:PHX",
+            "2026-12-12:MIN:PHX",
+            "2026-12-10:OKC:PHX",
+            "2026-12-06:PHX:HOU",
+            "2026-12-02:SAC:PHX",
+            "2026-12-01:LAC:PHX",
+            "2026-11-29:PHX:UTA",
+            "2026-11-27:DAL:PHX",
+            "2026-11-25:PHX:HOU",
+            "2026-11-23:PHX:NOP",
+            "2026-11-20:PHX:UTA",
+            "2026-11-18:PHX:SAC",
+            "2026-11-16:PHX:DEN",
+            "2026-11-15:LAL:PHX",
+            "2026-11-12:CHA:PHX",
+            "2026-11-10:LAC:PHX"
+          ]
+        }
+      },
+      "POR": {
+        "observed_games_before_target": 24,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 104.28571428571429,
+          "PA": 113.14285714285714,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-05",
+          "game_keys": [
+            "401910162",
+            "2026-12-19:POR:CHA",
+            "2026-12-17:POR:IND",
+            "2026-12-15:DEN:POR",
+            "2026-12-12:ATL:POR",
+            "2026-12-10:POR:DAL",
+            "2026-12-05:MEM:POR"
+          ]
+        },
+        "20": {
+          "PF": 110.4,
+          "PA": 109.0,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-10",
+          "game_keys": [
+            "401910162",
+            "2026-12-19:POR:CHA",
+            "2026-12-17:POR:IND",
+            "2026-12-15:DEN:POR",
+            "2026-12-12:ATL:POR",
+            "2026-12-10:POR:DAL",
+            "2026-12-05:MEM:POR",
+            "2026-12-03:UTA:POR",
+            "2026-12-01:MIN:POR",
+            "2026-11-29:NOP:POR",
+            "2026-11-27:GSW:POR",
+            "2026-11-25:SAS:POR",
+            "2026-11-23:POR:PHI",
+            "2026-11-21:POR:NYK",
+            "2026-11-19:POR:MIL",
+            "2026-11-17:POR:MIN",
+            "2026-11-16:POR:MIN",
+            "2026-11-13:POR:SAC",
+            "2026-11-11:OKC:POR",
+            "2026-11-10:OKC:POR"
+          ]
+        }
+      },
+      "SAC": {
+        "observed_games_before_target": 22,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 108.0,
+          "PA": 117.57142857142857,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-06",
+          "game_keys": [
+            "401910161",
+            "2026-12-20:SAC:MIA",
+            "2026-12-18:SAC:NOP",
+            "2026-12-16:SAC:OKC",
+            "2026-12-13:NOP:SAC",
+            "2026-12-10:MIN:SAC",
+            "2026-12-06:SAC:DEN"
+          ]
+        },
+        "20": {
+          "PF": 105.6,
+          "PA": 117.0,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-06",
+          "game_keys": [
+            "401910161",
+            "2026-12-20:SAC:MIA",
+            "2026-12-18:SAC:NOP",
+            "2026-12-16:SAC:OKC",
+            "2026-12-13:NOP:SAC",
+            "2026-12-10:MIN:SAC",
+            "2026-12-06:SAC:DEN",
+            "2026-12-02:SAC:PHX",
+            "2026-11-30:NOP:SAC",
+            "2026-11-29:MIN:SAC",
+            "2026-11-25:SAC:GSW",
+            "2026-11-23:SAS:SAC",
+            "2026-11-21:BOS:SAC",
+            "2026-11-20:SAC:LAL",
+            "2026-11-18:PHX:SAC",
+            "2026-11-15:OKC:SAC",
+            "2026-11-13:POR:SAC",
+            "2026-11-10:ORL:SAC",
+            "2026-11-08:MIA:SAC",
+            "2026-11-06:SAS:SAC"
+          ]
+        }
+      },
+      "SAS": {
+        "observed_games_before_target": 25,
+        "last_game_provider_date": "2026-12-21",
+        "calendar_days_between_games": 2,
+        "full_calendar_rest_days": 1,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 111.0,
+          "PA": 101.85714285714286,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-08",
+          "game_keys": [
+            "401910166",
+            "2026-12-20:SAS:NOP",
+            "2026-12-18:CHI:SAS",
+            "2026-12-16:SAS:TOR",
+            "2026-12-15:SAS:CLE",
+            "2026-12-13:LAC:SAS",
+            "2026-12-08:SAS:MEM"
+          ]
+        },
+        "20": {
+          "PF": 114.9,
+          "PA": 105.7,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-11",
+          "game_keys": [
+            "401910166",
+            "2026-12-20:SAS:NOP",
+            "2026-12-18:CHI:SAS",
+            "2026-12-16:SAS:TOR",
+            "2026-12-15:SAS:CLE",
+            "2026-12-13:LAC:SAS",
+            "2026-12-08:SAS:MEM",
+            "2026-12-04:SAS:DAL",
+            "2026-12-02:TOR:SAS",
+            "2026-11-30:SAS:MIL",
+            "2026-11-29:BOS:SAS",
+            "2026-11-27:LAL:SAS",
+            "2026-11-25:SAS:POR",
+            "2026-11-23:SAS:SAC",
+            "2026-11-21:NOP:SAS",
+            "2026-11-19:LAC:SAS",
+            "2026-11-17:DET:SAS",
+            "2026-11-15:SAS:UTA",
+            "2026-11-13:GSW:SAS",
+            "2026-11-11:SAS:CHI"
+          ]
+        }
+      },
+      "TOR": {
+        "observed_games_before_target": 24,
+        "last_game_provider_date": "2026-12-22",
+        "calendar_days_between_games": 1,
+        "full_calendar_rest_days": 0,
+        "back_to_back_schedule": true,
+        "7": {
+          "PF": 108.14285714285714,
+          "PA": 111.14285714285714,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910169",
+            "2026-12-20:HOU:TOR",
+            "2026-12-18:GSW:TOR",
+            "2026-12-16:SAS:TOR",
+            "2026-12-14:TOR:CHA",
+            "2026-12-13:TOR:OKC",
+            "2026-12-10:TOR:MIL"
+          ]
+        },
+        "20": {
+          "PF": 108.55,
+          "PA": 110.8,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-09",
+          "game_keys": [
+            "401910169",
+            "2026-12-20:HOU:TOR",
+            "2026-12-18:GSW:TOR",
+            "2026-12-16:SAS:TOR",
+            "2026-12-14:TOR:CHA",
+            "2026-12-13:TOR:OKC",
+            "2026-12-10:TOR:MIL",
+            "2026-12-07:CHA:TOR",
+            "2026-12-02:TOR:SAS",
+            "2026-12-01:TOR:HOU",
+            "2026-11-29:DEN:TOR",
+            "2026-11-27:BKN:TOR",
+            "2026-11-23:MIL:TOR",
+            "2026-11-20:TOR:DET",
+            "2026-11-18:WAS:TOR",
+            "2026-11-17:NYK:TOR",
+            "2026-11-15:NYK:TOR",
+            "2026-11-12:TOR:PHI",
+            "2026-11-11:BOS:TOR",
+            "2026-11-09:MEM:TOR"
+          ]
+        }
+      },
+      "UTA": {
+        "observed_games_before_target": 24,
+        "last_game_provider_date": "2026-12-20",
+        "calendar_days_between_games": 3,
+        "full_calendar_rest_days": 2,
+        "back_to_back_schedule": false,
+        "7": {
+          "PF": 119.14285714285714,
+          "PA": 125.42857142857143,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-06",
+          "game_keys": [
+            "2026-12-20:UTA:CLE",
+            "2026-12-18:UTA:BOS",
+            "2026-12-16:UTA:CHI",
+            "2026-12-14:MIN:UTA",
+            "2026-12-12:DEN:UTA",
+            "2026-12-10:UTA:LAL",
+            "2026-12-06:MIL:UTA"
+          ]
+        },
+        "20": {
+          "PF": 113.15,
+          "PA": 117.2,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-10",
+          "game_keys": [
+            "2026-12-20:UTA:CLE",
+            "2026-12-18:UTA:BOS",
+            "2026-12-16:UTA:CHI",
+            "2026-12-14:MIN:UTA",
+            "2026-12-12:DEN:UTA",
+            "2026-12-10:UTA:LAL",
+            "2026-12-06:MIL:UTA",
+            "2026-12-03:UTA:POR",
+            "2026-12-01:UTA:GSW",
+            "2026-11-29:PHX:UTA",
+            "2026-11-27:DEN:UTA",
+            "2026-11-23:UTA:LAL",
+            "2026-11-22:DAL:UTA",
+            "2026-11-20:PHX:UTA",
+            "2026-11-18:UTA:LAL",
+            "2026-11-17:UTA:LAC",
+            "2026-11-15:SAS:UTA",
+            "2026-11-13:UTA:HOU",
+            "2026-11-11:ORL:UTA",
+            "2026-11-10:MIA:UTA"
+          ]
+        }
+      },
+      "WAS": {
+        "observed_games_before_target": 24,
+        "last_game_provider_date": "2026-12-22",
+        "calendar_days_between_games": 1,
+        "full_calendar_rest_days": 0,
+        "back_to_back_schedule": true,
+        "7": {
+          "PF": 104.57142857142857,
+          "PA": 109.42857142857143,
+          "sample_count": 7,
+          "oldest_provider_date": "2026-12-10",
+          "game_keys": [
+            "401910169",
+            "2026-12-20:WAS:BKN",
+            "2026-12-18:NYK:WAS",
+            "2026-12-16:WAS:BOS",
+            "2026-12-14:WAS:BOS",
+            "2026-12-12:CHA:WAS",
+            "2026-12-10:IND:WAS"
+          ]
+        },
+        "20": {
+          "PF": 109.3,
+          "PA": 115.85,
+          "sample_count": 20,
+          "oldest_provider_date": "2026-11-09",
+          "game_keys": [
+            "401910169",
+            "2026-12-20:WAS:BKN",
+            "2026-12-18:NYK:WAS",
+            "2026-12-16:WAS:BOS",
+            "2026-12-14:WAS:BOS",
+            "2026-12-12:CHA:WAS",
+            "2026-12-10:IND:WAS",
+            "2026-12-06:WAS:NYK",
+            "2026-12-03:WAS:MIA",
+            "2026-11-30:WAS:CHA",
+            "2026-11-28:ORL:WAS",
+            "2026-11-24:BOS:WAS",
+            "2026-11-22:ORL:WAS",
+            "2026-11-20:WAS:CHI",
+            "2026-11-18:WAS:TOR",
+            "2026-11-16:MEM:WAS",
+            "2026-11-15:HOU:WAS",
+            "2026-11-12:DET:WAS",
+            "2026-11-11:WAS:IND",
+            "2026-11-09:WAS:DET"
+          ]
+        }
+      }
+    },
+    "limitations": [
+      "Older 336 rows manually transcribed in archived R2; independent source audit and schedule completeness unverified.",
+      "Date-level history includes no exact original final-publication timestamps and synthetic event keys for older rows.",
+      "Original A1 file not available in current workspace; this executes a transparent arithmetic reimplementation only.",
+      "No actual HT histories, quantified injuries/lineups/replacement, rotation, home advantage, opponent-adjusted efficiency or pace.",
+      "7-game history is contained within 20-game history; agreement is correlated and is not independent evidence.",
+      "No model probabilities, betting advantage, confidence grading or uncertainty intervals are established.",
+      "Rest values are provider-calendar gaps, not actual travel or fatigue; no numerical adjustment is applied."
+    ]
+  },
+  "injury_report_metadata": {
+    "schema_version": 1,
+    "captured_at_utc": "2026-12-23T18:01:25Z",
+    "captured_at_vietnam": "2026-12-24T01:01:25+07:00",
+    "report_at_et": "2026-12-23T12:45:00-05:00",
+    "report_at_vietnam": "2026-12-24T00:45:00+07:00",
+    "previous_report_at_et": "2026-12-23T12:15:00-05:00",
+    "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_45PM.pdf",
+    "source_ref": "turn307584019view0",
+    "retrieval_method": "Clicked actual index link151 from root-observed turn165394143view2",
+    "report_scope": "Selected decision-relevant statuses, not exhaustive injury roster",
+    "missing_report_teams": [
+      "DET",
+      "OKC",
+      "TOR",
+      "DAL",
+      "GSW"
+    ],
+    "lineup_evidence": {
+      "state": "CONFIRMED_STARTERS_NOT_OBSERVED",
+      "source_url": "https://www.nba.com/players/todays-lineups",
+      "source_ref": "turn294732922view2",
+      "observed_text": "Projected NBA Daily Lineups",
+      "limit": "Retrieved content contained no player lineup rows; no claim that every external source was searched or that none has announced a lineup"
+    }
+  },
+  "prior_P10_context": {
+    "status": "all_10_scored_provisional_primary_audit_pending",
+    "R2_FT_metrics": {
+      "n": 10,
+      "home": {
+        "MAE": 9.589285715,
+        "RMSE": 13.433690799482395,
+        "bias_pred_minus_actual": 2.2589285709999998
+      },
+      "away": {
+        "MAE": 9.341428572999998,
+        "RMSE": 10.149802389673425,
+        "bias_pred_minus_actual": 4.417857144999999
+      },
+      "total": {
+        "MAE": 15.888571429,
+        "RMSE": 17.731526209234783,
+        "bias_pred_minus_actual": 6.676785714999999
+      },
+      "margin": {
+        "MAE": 12.015714286,
+        "RMSE": 15.892075141214685,
+        "bias_pred_minus_actual": -2.1589285719999993
+      },
+      "team_score_MAE": 9.465357143999999
+    },
+    "R2_FT_market_counts": {
+      "W": 10,
+      "L": 10,
+      "PUSH": 0,
+      "PENDING": 0,
+      "NO_DIRECTION": 0,
+      "decisive_rate": 0.5
+    },
+    "source": "archive/research/B010/P10-complete-scoring-2.json"
+  },
+  "independent_primary_score_checks": [
+    {
+      "provider_date": "2026-12-22",
+      "home": "WAS",
+      "away": "TOR",
+      "home_score": 109,
+      "away_score": 102,
+      "url": "https://statsdmz.nba.com/pdfs/20261222/20261222_TORWAS_book.pdf#page=20"
+    },
+    {
+      "provider_date": "2026-12-22",
+      "home": "OKC",
+      "away": "DET",
+      "home_score": 117,
+      "away_score": 127,
+      "url": "https://statsdmz.nba.com/pdfs/20261222/20261222_DETOKC_book.pdf#page=17"
+    },
+    {
+      "provider_date": "2026-12-22",
+      "home": "GSW",
+      "away": "DAL",
+      "home_score": 118,
+      "away_score": 128,
+      "url": "https://www.nba.com/warriors/news/gameday-recap-20261222"
+    }
+  ],
+  "quote_refresh_attempt": {
+    "provider": "ESPN game pages",
+    "fixtures": [
+      "ORL-CHA",
+      "MIA-CHI",
+      "WAS-CLE"
+    ],
+    "result": "JavaScript robot-verification page; no current bookmaker quote verified. User prices preserved unchanged."
+  },
+  "independent_QA": {
+    "all_15_fixture_joins": true,
+    "all_120_user_prices": true,
+    "all_60_market_lines": true,
+    "all_30_FT_direction_signs": true,
+    "all_30_codes_unique": true,
+    "no_HT_forecast_fabricated": true
+  },
+  "games": [
+    {
+      "fixture_id": 401910173,
+      "home": "ORL",
+      "away": "CHA",
+      "home_name": "Orlando Magic",
+      "away_name": "Charlotte Hornets",
+      "tipoff_utc": "2026-12-24T00:00Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 107.5,
+        "away": 106.42857142857143,
+        "total": 213.92857142857142,
+        "margin": 1.0714285714285714
+      },
+      "FT_20": {
+        "home": 109.7,
+        "away": 106.25,
+        "total": 215.95,
+        "margin": 3.45
+      },
+      "FT_R2_formula": {
+        "home": 108.6,
+        "away": 106.33928571428571,
+        "total": 214.93928571428572,
+        "margin": 2.2607142857142857
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 1,
+      "audit_id": "B011-R1-G01",
+      "user_quote": {
+        "FT": [
+          207,
+          0.96,
+          0.98,
+          -3.5,
+          0.93,
+          1.01
+        ],
+        "HT": [
+          106,
+          0.92,
+          0.99,
+          -2,
+          1.01,
+          0.92
+        ]
+      },
+      "injury_context": {
+        "home": "ORL",
+        "away": "CHA",
+        "tipoff_vietnam": "2026-12-24T07:00:00+07:00",
+        "home_status": {
+          "Paolo Banchero": "Out",
+          "Franz Wagner": "Out"
+        },
+        "away_status": {
+          "Kon Knueppel": "Out",
+          "Moussa Diabate": "Out"
+        },
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "ORL": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        },
+        "CHA": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 207,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.96,
+                0.98
+              ],
+              "decimal": [
+                1.96,
+                1.98
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5102040816326531,
+                0.5050505050505051
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5025380710659898,
+                0.49746192893401014
+              ],
+              "inverse_odds_overround": 0.015254586683158156
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 6.928571428571416,
+              "FT_20": 8.949999999999989,
+              "FT_R2_formula": 7.939285714285717
+            },
+            "shadow_direction": "OVER",
+            "shadow_line": 207,
+            "shadow_odds_hk": 0.96,
+            "shadow_code": "B011-R1-G01-FT-OU-OVER-207",
+            "selected_side_arithmetic_gap_points": 7.939285714285717,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 6.928571428571416,
+            "minimum_gap_when_windows_agree_points": 6.928571428571416,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": -3.5,
+            "away_line": 3.5,
+            "price_order": [
+              "ORL",
+              "CHA"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.93,
+                1.01
+              ],
+              "decimal": [
+                1.9300000000000002,
+                2.01
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5181347150259067,
+                0.49751243781094534
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5101522842639593,
+                0.4898477157360407
+              ],
+              "inverse_odds_overround": 0.01564715283685203
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -2.428571428571429,
+              "FT_20": -0.04999999999999982,
+              "FT_R2_formula": -1.2392857142857143
+            },
+            "shadow_direction": "CHA",
+            "shadow_line": 3.5,
+            "shadow_odds_hk": 1.01,
+            "shadow_code": "B011-R1-G01-FT-AH-CHA-3.5",
+            "selected_side_arithmetic_gap_points": 1.2392857142857143,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 0.04999999999999982,
+            "minimum_gap_when_windows_agree_points": 0.04999999999999982,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 106,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.92,
+                0.99
+              ],
+              "decimal": [
+                1.92,
+                1.99
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5208333333333334,
+                0.5025125628140703
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5089514066496164,
+                0.49104859335038353
+              ],
+              "inverse_odds_overround": 0.02334589614740379
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": -2,
+            "away_line": 2,
+            "price_order": [
+              "ORL",
+              "CHA"
+            ],
+            "prices": {
+              "hong_kong": [
+                1.01,
+                0.92
+              ],
+              "decimal": [
+                2.01,
+                1.92
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.49751243781094534,
+                0.5208333333333334
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.4885496183206107,
+                0.5114503816793893
+              ],
+              "inverse_odds_overround": 0.01834577114427871
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED"
+      ]
+    },
+    {
+      "fixture_id": 401910174,
+      "home": "WAS",
+      "away": "CLE",
+      "home_name": "Washington Wizards",
+      "away_name": "Cleveland Cavaliers",
+      "tipoff_utc": "2026-12-24T00:00Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 110.64285714285714,
+        "away": 109.92857142857143,
+        "total": 220.57142857142858,
+        "margin": 0.7142857142857143
+      },
+      "FT_20": {
+        "home": 113.875,
+        "away": 114.925,
+        "total": 228.8,
+        "margin": -1.05
+      },
+      "FT_R2_formula": {
+        "home": 112.25892857142857,
+        "away": 112.42678571428571,
+        "total": 224.68571428571428,
+        "margin": -0.16785714285714284
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 2,
+      "audit_id": "B011-R1-G02",
+      "user_quote": {
+        "FT": [
+          226,
+          0.97,
+          0.97,
+          8.5,
+          0.96,
+          0.98
+        ],
+        "HT": [
+          109.5,
+          1,
+          0.91,
+          4,
+          0.99,
+          0.95
+        ]
+      },
+      "injury_context": {
+        "home": "WAS",
+        "away": "CLE",
+        "tipoff_vietnam": "2026-12-24T07:00:00+07:00",
+        "home_status": {
+          "Anthony Davis": "Questionable",
+          "Justin Champagnie": "Out",
+          "Tristan Vukcevic": "Out",
+          "Jamir Watkins": "Out"
+        },
+        "away_status": {
+          "Jaylon Tyson": "Questionable",
+          "Peyton Watson": "Questionable"
+        },
+        "changes": [
+          {
+            "team": "WAS",
+            "kind": "report_submission",
+            "from": "NOT YET SUBMITTED",
+            "to": "SUBMITTED"
+          },
+          {
+            "team": "WAS",
+            "player": "Anthony Davis",
+            "from": "UNKNOWN_NOT_SUBMITTED",
+            "to": "Questionable",
+            "reason": "Mid back soreness"
+          },
+          {
+            "team": "WAS",
+            "players": [
+              "Justin Champagnie",
+              "Tristan Vukcevic",
+              "Jamir Watkins"
+            ],
+            "from": "UNKNOWN_NOT_SUBMITTED",
+            "to": "Out"
+          }
+        ]
+      },
+      "calendar_rest_context": {
+        "WAS": {
+          "last_game_provider_date": "2026-12-22",
+          "calendar_days_between_games": 1,
+          "full_calendar_rest_days": 0,
+          "back_to_back_schedule": true
+        },
+        "CLE": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 226,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.97,
+                0.97
+              ],
+              "decimal": [
+                1.97,
+                1.97
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5076142131979695,
+                0.5076142131979695
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5,
+                0.5
+              ],
+              "inverse_odds_overround": 0.015228426395939021
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -5.428571428571416,
+              "FT_20": 2.8000000000000114,
+              "FT_R2_formula": -1.3142857142857167
+            },
+            "shadow_direction": "UNDER",
+            "shadow_line": 226,
+            "shadow_odds_hk": 0.97,
+            "shadow_code": "B011-R1-G02-FT-OU-UNDER-226",
+            "selected_side_arithmetic_gap_points": 1.3142857142857167,
+            "window_sign_agreement": false,
+            "minimum_absolute_window_gap_points": 2.8000000000000114,
+            "minimum_gap_when_windows_agree_points": 0,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": 8.5,
+            "away_line": -8.5,
+            "price_order": [
+              "WAS",
+              "CLE"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.96,
+                0.98
+              ],
+              "decimal": [
+                1.96,
+                1.98
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5102040816326531,
+                0.5050505050505051
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5025380710659898,
+                0.49746192893401014
+              ],
+              "inverse_odds_overround": 0.015254586683158156
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 9.214285714285714,
+              "FT_20": 7.45,
+              "FT_R2_formula": 8.332142857142857
+            },
+            "shadow_direction": "WAS",
+            "shadow_line": 8.5,
+            "shadow_odds_hk": 0.96,
+            "shadow_code": "B011-R1-G02-FT-AH-WAS-8.5",
+            "selected_side_arithmetic_gap_points": 8.332142857142857,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 7.45,
+            "minimum_gap_when_windows_agree_points": 7.45,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 109.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                1,
+                0.91
+              ],
+              "decimal": [
+                2,
+                1.9100000000000001
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5,
+                0.5235602094240838
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.48849104859335046,
+                0.5115089514066496
+              ],
+              "inverse_odds_overround": 0.023560209424083656
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": 4,
+            "away_line": -4,
+            "price_order": [
+              "WAS",
+              "CLE"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.99,
+                0.95
+              ],
+              "decimal": [
+                1.99,
+                1.95
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5025125628140703,
+                0.5128205128205129
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.4949238578680203,
+                0.5050761421319798
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED"
+      ]
+    },
+    {
+      "fixture_id": 401910172,
+      "home": "ATL",
+      "away": "DET",
+      "home_name": "Atlanta Hawks",
+      "away_name": "Detroit Pistons",
+      "tipoff_utc": "2026-12-24T00:00Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 110.64285714285714,
+        "away": 111.78571428571429,
+        "total": 222.42857142857142,
+        "margin": -1.1428571428571428
+      },
+      "FT_20": {
+        "home": 111.2,
+        "away": 111.225,
+        "total": 222.425,
+        "margin": -0.025
+      },
+      "FT_R2_formula": {
+        "home": 110.92142857142858,
+        "away": 111.50535714285714,
+        "total": 222.42678571428573,
+        "margin": -0.5839285714285715
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 3,
+      "audit_id": "B011-R1-G03",
+      "user_quote": {
+        "FT": [
+          219,
+          0.95,
+          0.99,
+          -2.5,
+          0.97,
+          0.97
+        ],
+        "HT": [
+          112.5,
+          0.92,
+          0.99,
+          -1,
+          0.95,
+          0.99
+        ]
+      },
+      "injury_context": {
+        "home": "ATL",
+        "away": "DET",
+        "tipoff_vietnam": "2026-12-24T07:00:00+07:00",
+        "home_status": {
+          "Jalen Johnson": "Out",
+          "CJ McCollum": "Out",
+          "Aaron Wiggins": "Out"
+        },
+        "away_report": "NOT YET SUBMITTED",
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "ATL": {
+          "last_game_provider_date": "2026-12-20",
+          "calendar_days_between_games": 3,
+          "full_calendar_rest_days": 2,
+          "back_to_back_schedule": false
+        },
+        "DET": {
+          "last_game_provider_date": "2026-12-22",
+          "calendar_days_between_games": 1,
+          "full_calendar_rest_days": 0,
+          "back_to_back_schedule": true
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 219,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.95,
+                0.99
+              ],
+              "decimal": [
+                1.95,
+                1.99
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5128205128205129,
+                0.5025125628140703
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5050761421319798,
+                0.4949238578680203
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 3.4285714285714164,
+              "FT_20": 3.4250000000000114,
+              "FT_R2_formula": 3.426785714285728
+            },
+            "shadow_direction": "OVER",
+            "shadow_line": 219,
+            "shadow_odds_hk": 0.95,
+            "shadow_code": "B011-R1-G03-FT-OU-OVER-219",
+            "selected_side_arithmetic_gap_points": 3.426785714285728,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 3.4250000000000114,
+            "minimum_gap_when_windows_agree_points": 3.4250000000000114,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": -2.5,
+            "away_line": 2.5,
+            "price_order": [
+              "ATL",
+              "DET"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.97,
+                0.97
+              ],
+              "decimal": [
+                1.97,
+                1.97
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5076142131979695,
+                0.5076142131979695
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5,
+                0.5
+              ],
+              "inverse_odds_overround": 0.015228426395939021
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -3.642857142857143,
+              "FT_20": -2.525,
+              "FT_R2_formula": -3.0839285714285714
+            },
+            "shadow_direction": "DET",
+            "shadow_line": 2.5,
+            "shadow_odds_hk": 0.97,
+            "shadow_code": "B011-R1-G03-FT-AH-DET-2.5",
+            "selected_side_arithmetic_gap_points": 3.0839285714285714,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 2.525,
+            "minimum_gap_when_windows_agree_points": 2.525,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 112.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.92,
+                0.99
+              ],
+              "decimal": [
+                1.92,
+                1.99
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5208333333333334,
+                0.5025125628140703
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5089514066496164,
+                0.49104859335038353
+              ],
+              "inverse_odds_overround": 0.02334589614740379
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": -1,
+            "away_line": 1,
+            "price_order": [
+              "ATL",
+              "DET"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.95,
+                0.99
+              ],
+              "decimal": [
+                1.95,
+                1.99
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5128205128205129,
+                0.5025125628140703
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5050761421319798,
+                0.4949238578680203
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED",
+        "INJURY_REPORT_NOT_SUBMITTED_FOR_AT_LEAST_ONE_TEAM"
+      ]
+    },
+    {
+      "fixture_id": 401910175,
+      "home": "BOS",
+      "away": "POR",
+      "home_name": "Boston Celtics",
+      "away_name": "Portland Trail Blazers",
+      "tipoff_utc": "2026-12-24T00:30Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 117.85714285714286,
+        "away": 106.85714285714286,
+        "total": 224.71428571428572,
+        "margin": 11.0
+      },
+      "FT_20": {
+        "home": 111.2,
+        "away": 107.325,
+        "total": 218.525,
+        "margin": 3.875
+      },
+      "FT_R2_formula": {
+        "home": 114.52857142857142,
+        "away": 107.09107142857142,
+        "total": 221.61964285714285,
+        "margin": 7.4375
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 4,
+      "audit_id": "B011-R1-G04",
+      "user_quote": {
+        "FT": [
+          217,
+          0.97,
+          0.97,
+          -10,
+          1.01,
+          0.93
+        ],
+        "HT": [
+          111.5,
+          0.95,
+          0.97,
+          -6,
+          1.01,
+          0.92
+        ]
+      },
+      "injury_context": {
+        "home": "BOS",
+        "away": "POR",
+        "tipoff_vietnam": "2026-12-24T07:30:00+07:00",
+        "home_status": {
+          "Neemias Queta": "Probable"
+        },
+        "away_status": {
+          "Damian Lillard": "Out",
+          "Shaedon Sharpe": "Out",
+          "Ja Morant": "Doubtful",
+          "Robert Williams III": "Questionable"
+        },
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "BOS": {
+          "last_game_provider_date": "2026-12-20",
+          "calendar_days_between_games": 3,
+          "full_calendar_rest_days": 2,
+          "back_to_back_schedule": false
+        },
+        "POR": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 217,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.97,
+                0.97
+              ],
+              "decimal": [
+                1.97,
+                1.97
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5076142131979695,
+                0.5076142131979695
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5,
+                0.5
+              ],
+              "inverse_odds_overround": 0.015228426395939021
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 7.714285714285722,
+              "FT_20": 1.5250000000000057,
+              "FT_R2_formula": 4.61964285714285
+            },
+            "shadow_direction": "OVER",
+            "shadow_line": 217,
+            "shadow_odds_hk": 0.97,
+            "shadow_code": "B011-R1-G04-FT-OU-OVER-217",
+            "selected_side_arithmetic_gap_points": 4.61964285714285,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 1.5250000000000057,
+            "minimum_gap_when_windows_agree_points": 1.5250000000000057,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": -10,
+            "away_line": 10,
+            "price_order": [
+              "BOS",
+              "POR"
+            ],
+            "prices": {
+              "hong_kong": [
+                1.01,
+                0.93
+              ],
+              "decimal": [
+                2.01,
+                1.9300000000000002
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.49751243781094534,
+                0.5181347150259067
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.4898477157360407,
+                0.5101522842639593
+              ],
+              "inverse_odds_overround": 0.01564715283685203
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 1.0,
+              "FT_20": -6.125,
+              "FT_R2_formula": -2.5625
+            },
+            "shadow_direction": "POR",
+            "shadow_line": 10,
+            "shadow_odds_hk": 0.93,
+            "shadow_code": "B011-R1-G04-FT-AH-POR-10",
+            "selected_side_arithmetic_gap_points": 2.5625,
+            "window_sign_agreement": false,
+            "minimum_absolute_window_gap_points": 1.0,
+            "minimum_gap_when_windows_agree_points": 0,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 111.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.95,
+                0.97
+              ],
+              "decimal": [
+                1.95,
+                1.97
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5128205128205129,
+                0.5076142131979695
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5025510204081632,
+                0.49744897959183665
+              ],
+              "inverse_odds_overround": 0.020434726018482507
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": -6,
+            "away_line": 6,
+            "price_order": [
+              "BOS",
+              "POR"
+            ],
+            "prices": {
+              "hong_kong": [
+                1.01,
+                0.92
+              ],
+              "decimal": [
+                2.01,
+                1.92
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.49751243781094534,
+                0.5208333333333334
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.4885496183206107,
+                0.5114503816793893
+              ],
+              "inverse_odds_overround": 0.01834577114427871
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED"
+      ]
+    },
+    {
+      "fixture_id": 401910176,
+      "home": "BKN",
+      "away": "SAS",
+      "home_name": "Brooklyn Nets",
+      "away_name": "San Antonio Spurs",
+      "tipoff_utc": "2026-12-24T00:30Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 105.64285714285714,
+        "away": 109.71428571428571,
+        "total": 215.35714285714286,
+        "margin": -4.071428571428571
+      },
+      "FT_20": {
+        "home": 108.625,
+        "away": 115.05,
+        "total": 223.675,
+        "margin": -6.425
+      },
+      "FT_R2_formula": {
+        "home": 107.13392857142857,
+        "away": 112.38214285714285,
+        "total": 219.51607142857142,
+        "margin": -5.248214285714286
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 5,
+      "audit_id": "B011-R1-G05",
+      "user_quote": {
+        "FT": [
+          215.5,
+          0.97,
+          0.97,
+          11,
+          1,
+          0.94
+        ],
+        "HT": [
+          111,
+          0.99,
+          0.92,
+          6.5,
+          1.01,
+          0.92
+        ]
+      },
+      "injury_context": {
+        "home": "BKN",
+        "away": "SAS",
+        "tipoff_vietnam": "2026-12-24T07:30:00+07:00",
+        "home_status": {
+          "Day'Ron Sharpe": "Available",
+          "Nolan Traore": "Out"
+        },
+        "away_status": {
+          "De'Aaron Fox": "Out",
+          "Keldon Johnson": "Out"
+        },
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "BKN": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        },
+        "SAS": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 215.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.97,
+                0.97
+              ],
+              "decimal": [
+                1.97,
+                1.97
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5076142131979695,
+                0.5076142131979695
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5,
+                0.5
+              ],
+              "inverse_odds_overround": 0.015228426395939021
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -0.1428571428571388,
+              "FT_20": 8.175000000000011,
+              "FT_R2_formula": 4.016071428571422
+            },
+            "shadow_direction": "OVER",
+            "shadow_line": 215.5,
+            "shadow_odds_hk": 0.97,
+            "shadow_code": "B011-R1-G05-FT-OU-OVER-215.5",
+            "selected_side_arithmetic_gap_points": 4.016071428571422,
+            "window_sign_agreement": false,
+            "minimum_absolute_window_gap_points": 0.1428571428571388,
+            "minimum_gap_when_windows_agree_points": 0,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": 11,
+            "away_line": -11,
+            "price_order": [
+              "BKN",
+              "SAS"
+            ],
+            "prices": {
+              "hong_kong": [
+                1,
+                0.94
+              ],
+              "decimal": [
+                2,
+                1.94
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5,
+                0.5154639175257733
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.4923857868020305,
+                0.5076142131979696
+              ],
+              "inverse_odds_overround": 0.015463917525773141
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 6.928571428571429,
+              "FT_20": 4.575,
+              "FT_R2_formula": 5.751785714285714
+            },
+            "shadow_direction": "BKN",
+            "shadow_line": 11,
+            "shadow_odds_hk": 1,
+            "shadow_code": "B011-R1-G05-FT-AH-BKN-11",
+            "selected_side_arithmetic_gap_points": 5.751785714285714,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 4.575,
+            "minimum_gap_when_windows_agree_points": 4.575,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 111,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.99,
+                0.92
+              ],
+              "decimal": [
+                1.99,
+                1.92
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5025125628140703,
+                0.5208333333333334
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.49104859335038353,
+                0.5089514066496164
+              ],
+              "inverse_odds_overround": 0.02334589614740379
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": 6.5,
+            "away_line": -6.5,
+            "price_order": [
+              "BKN",
+              "SAS"
+            ],
+            "prices": {
+              "hong_kong": [
+                1.01,
+                0.92
+              ],
+              "decimal": [
+                2.01,
+                1.92
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.49751243781094534,
+                0.5208333333333334
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.4885496183206107,
+                0.5114503816793893
+              ],
+              "inverse_odds_overround": 0.01834577114427871
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED"
+      ]
+    },
+    {
+      "fixture_id": 401910179,
+      "home": "PHI",
+      "away": "HOU",
+      "home_name": "Philadelphia 76ers",
+      "away_name": "Houston Rockets",
+      "tipoff_utc": "2026-12-24T00:30Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 106.57142857142857,
+        "away": 114.78571428571429,
+        "total": 221.35714285714286,
+        "margin": -8.214285714285714
+      },
+      "FT_20": {
+        "home": 110.45,
+        "away": 116.55,
+        "total": 227.0,
+        "margin": -6.1
+      },
+      "FT_R2_formula": {
+        "home": 108.51071428571429,
+        "away": 115.66785714285714,
+        "total": 224.17857142857142,
+        "margin": -7.1571428571428575
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 6,
+      "audit_id": "B011-R1-G06",
+      "user_quote": {
+        "FT": [
+          223.5,
+          0.99,
+          0.95,
+          6,
+          0.95,
+          0.99
+        ],
+        "HT": [
+          109,
+          0.99,
+          0.92,
+          3,
+          1.01,
+          0.92
+        ]
+      },
+      "injury_context": {
+        "home": "PHI",
+        "away": "HOU",
+        "tipoff_vietnam": "2026-12-24T07:30:00+07:00",
+        "home_status": {
+          "Joel Embiid": "Out",
+          "LeBron James": "Out"
+        },
+        "away_status": {
+          "Jabari Smith Jr.": "Out",
+          "Tari Eason": "Questionable",
+          "Marcus Smart": "Questionable"
+        },
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "PHI": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        },
+        "HOU": {
+          "last_game_provider_date": "2026-12-20",
+          "calendar_days_between_games": 3,
+          "full_calendar_rest_days": 2,
+          "back_to_back_schedule": false
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 223.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.99,
+                0.95
+              ],
+              "decimal": [
+                1.99,
+                1.95
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5025125628140703,
+                0.5128205128205129
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.4949238578680203,
+                0.5050761421319798
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -2.142857142857139,
+              "FT_20": 3.5,
+              "FT_R2_formula": 0.6785714285714164
+            },
+            "shadow_direction": "OVER",
+            "shadow_line": 223.5,
+            "shadow_odds_hk": 0.99,
+            "shadow_code": "B011-R1-G06-FT-OU-OVER-223.5",
+            "selected_side_arithmetic_gap_points": 0.6785714285714164,
+            "window_sign_agreement": false,
+            "minimum_absolute_window_gap_points": 2.142857142857139,
+            "minimum_gap_when_windows_agree_points": 0,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": 6,
+            "away_line": -6,
+            "price_order": [
+              "PHI",
+              "HOU"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.95,
+                0.99
+              ],
+              "decimal": [
+                1.95,
+                1.99
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5128205128205129,
+                0.5025125628140703
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5050761421319798,
+                0.4949238578680203
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -2.2142857142857135,
+              "FT_20": -0.09999999999999964,
+              "FT_R2_formula": -1.1571428571428575
+            },
+            "shadow_direction": "HOU",
+            "shadow_line": -6,
+            "shadow_odds_hk": 0.99,
+            "shadow_code": "B011-R1-G06-FT-AH-HOU--6",
+            "selected_side_arithmetic_gap_points": 1.1571428571428575,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 0.09999999999999964,
+            "minimum_gap_when_windows_agree_points": 0.09999999999999964,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 109,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.99,
+                0.92
+              ],
+              "decimal": [
+                1.99,
+                1.92
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5025125628140703,
+                0.5208333333333334
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.49104859335038353,
+                0.5089514066496164
+              ],
+              "inverse_odds_overround": 0.02334589614740379
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": 3,
+            "away_line": -3,
+            "price_order": [
+              "PHI",
+              "HOU"
+            ],
+            "prices": {
+              "hong_kong": [
+                1.01,
+                0.92
+              ],
+              "decimal": [
+                2.01,
+                1.92
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.49751243781094534,
+                0.5208333333333334
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.4885496183206107,
+                0.5114503816793893
+              ],
+              "inverse_odds_overround": 0.01834577114427871
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED"
+      ]
+    },
+    {
+      "fixture_id": 401910177,
+      "home": "MIA",
+      "away": "CHI",
+      "home_name": "Miami Heat",
+      "away_name": "Chicago Bulls",
+      "tipoff_utc": "2026-12-24T00:30Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 116.42857142857143,
+        "away": 111.92857142857143,
+        "total": 228.35714285714286,
+        "margin": 4.5
+      },
+      "FT_20": {
+        "home": 117.325,
+        "away": 114.4,
+        "total": 231.725,
+        "margin": 2.925
+      },
+      "FT_R2_formula": {
+        "home": 116.87678571428572,
+        "away": 113.16428571428571,
+        "total": 230.04107142857143,
+        "margin": 3.7125
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 7,
+      "audit_id": "B011-R1-G07",
+      "user_quote": {
+        "FT": [
+          237.5,
+          0.95,
+          0.99,
+          -9,
+          0.95,
+          0.99
+        ],
+        "HT": [
+          116.5,
+          0.98,
+          0.94,
+          -5.5,
+          0.98,
+          0.96
+        ]
+      },
+      "injury_context": {
+        "home": "MIA",
+        "away": "CHI",
+        "tipoff_vietnam": "2026-12-24T07:30:00+07:00",
+        "home_status": {
+          "Andrew Wiggins": "Available"
+        },
+        "away_status": {
+          "Jalen Smith": "Out",
+          "Patrick Williams": "Questionable",
+          "Noa Essengue": "Doubtful"
+        },
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "MIA": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        },
+        "CHI": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 237.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.95,
+                0.99
+              ],
+              "decimal": [
+                1.95,
+                1.99
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5128205128205129,
+                0.5025125628140703
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5050761421319798,
+                0.4949238578680203
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -9.142857142857139,
+              "FT_20": -5.775000000000006,
+              "FT_R2_formula": -7.458928571428572
+            },
+            "shadow_direction": "UNDER",
+            "shadow_line": 237.5,
+            "shadow_odds_hk": 0.99,
+            "shadow_code": "B011-R1-G07-FT-OU-UNDER-237.5",
+            "selected_side_arithmetic_gap_points": 7.458928571428572,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 5.775000000000006,
+            "minimum_gap_when_windows_agree_points": 5.775000000000006,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": -9,
+            "away_line": 9,
+            "price_order": [
+              "MIA",
+              "CHI"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.95,
+                0.99
+              ],
+              "decimal": [
+                1.95,
+                1.99
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5128205128205129,
+                0.5025125628140703
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5050761421319798,
+                0.4949238578680203
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -4.5,
+              "FT_20": -6.075,
+              "FT_R2_formula": -5.2875
+            },
+            "shadow_direction": "CHI",
+            "shadow_line": 9,
+            "shadow_odds_hk": 0.99,
+            "shadow_code": "B011-R1-G07-FT-AH-CHI-9",
+            "selected_side_arithmetic_gap_points": 5.2875,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 4.5,
+            "minimum_gap_when_windows_agree_points": 4.5,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 116.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.98,
+                0.94
+              ],
+              "decimal": [
+                1.98,
+                1.94
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5050505050505051,
+                0.5154639175257733
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.49489795918367346,
+                0.5051020408163266
+              ],
+              "inverse_odds_overround": 0.020514422576278335
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": -5.5,
+            "away_line": 5.5,
+            "price_order": [
+              "MIA",
+              "CHI"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.98,
+                0.96
+              ],
+              "decimal": [
+                1.98,
+                1.96
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5050505050505051,
+                0.5102040816326531
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.49746192893401014,
+                0.5025380710659898
+              ],
+              "inverse_odds_overround": 0.015254586683158156
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED"
+      ]
+    },
+    {
+      "fixture_id": 401910178,
+      "home": "NYK",
+      "away": "UTA",
+      "home_name": "New York Knicks",
+      "away_name": "Utah Jazz",
+      "tipoff_utc": "2026-12-24T00:30Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 116.71428571428571,
+        "away": 113.64285714285714,
+        "total": 230.35714285714286,
+        "margin": 3.0714285714285716
+      },
+      "FT_20": {
+        "home": 112.925,
+        "away": 110.4,
+        "total": 223.325,
+        "margin": 2.525
+      },
+      "FT_R2_formula": {
+        "home": 114.81964285714285,
+        "away": 112.02142857142857,
+        "total": 226.84107142857144,
+        "margin": 2.7982142857142858
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 8,
+      "audit_id": "B011-R1-G08",
+      "user_quote": {
+        "FT": [
+          224,
+          0.97,
+          0.97,
+          -6,
+          0.96,
+          0.98
+        ],
+        "HT": [
+          109.5,
+          0.96,
+          0.96,
+          -3.5,
+          0.99,
+          0.95
+        ]
+      },
+      "injury_context": {
+        "home": "NYK",
+        "away": "UTA",
+        "tipoff_vietnam": "2026-12-24T07:30:00+07:00",
+        "home_status": {
+          "Jalen Brunson": "Questionable",
+          "Miles McBride": "Out",
+          "Jordan Clarkson": "Out"
+        },
+        "away_status": {
+          "Darryn Peterson": "Out"
+        },
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "NYK": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        },
+        "UTA": {
+          "last_game_provider_date": "2026-12-20",
+          "calendar_days_between_games": 3,
+          "full_calendar_rest_days": 2,
+          "back_to_back_schedule": false
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 224,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.97,
+                0.97
+              ],
+              "decimal": [
+                1.97,
+                1.97
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5076142131979695,
+                0.5076142131979695
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5,
+                0.5
+              ],
+              "inverse_odds_overround": 0.015228426395939021
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 6.357142857142861,
+              "FT_20": -0.6750000000000114,
+              "FT_R2_formula": 2.841071428571439
+            },
+            "shadow_direction": "OVER",
+            "shadow_line": 224,
+            "shadow_odds_hk": 0.97,
+            "shadow_code": "B011-R1-G08-FT-OU-OVER-224",
+            "selected_side_arithmetic_gap_points": 2.841071428571439,
+            "window_sign_agreement": false,
+            "minimum_absolute_window_gap_points": 0.6750000000000114,
+            "minimum_gap_when_windows_agree_points": 0,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": -6,
+            "away_line": 6,
+            "price_order": [
+              "NYK",
+              "UTA"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.96,
+                0.98
+              ],
+              "decimal": [
+                1.96,
+                1.98
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5102040816326531,
+                0.5050505050505051
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5025380710659898,
+                0.49746192893401014
+              ],
+              "inverse_odds_overround": 0.015254586683158156
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -2.9285714285714284,
+              "FT_20": -3.475,
+              "FT_R2_formula": -3.2017857142857142
+            },
+            "shadow_direction": "UTA",
+            "shadow_line": 6,
+            "shadow_odds_hk": 0.98,
+            "shadow_code": "B011-R1-G08-FT-AH-UTA-6",
+            "selected_side_arithmetic_gap_points": 3.2017857142857142,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 2.9285714285714284,
+            "minimum_gap_when_windows_agree_points": 2.9285714285714284,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 109.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.96,
+                0.96
+              ],
+              "decimal": [
+                1.96,
+                1.96
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5102040816326531,
+                0.5102040816326531
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5,
+                0.5
+              ],
+              "inverse_odds_overround": 0.020408163265306145
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": -3.5,
+            "away_line": 3.5,
+            "price_order": [
+              "NYK",
+              "UTA"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.99,
+                0.95
+              ],
+              "decimal": [
+                1.99,
+                1.95
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5025125628140703,
+                0.5128205128205129
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.4949238578680203,
+                0.5050761421319798
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED"
+      ]
+    },
+    {
+      "fixture_id": 401910180,
+      "home": "MEM",
+      "away": "TOR",
+      "home_name": "Memphis Grizzlies",
+      "away_name": "Toronto Raptors",
+      "tipoff_utc": "2026-12-24T01:00Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 111.07142857142857,
+        "away": 109.28571428571429,
+        "total": 220.35714285714286,
+        "margin": 1.7857142857142858
+      },
+      "FT_20": {
+        "home": 111.85,
+        "away": 107.9,
+        "total": 219.75,
+        "margin": 3.95
+      },
+      "FT_R2_formula": {
+        "home": 111.46071428571429,
+        "away": 108.59285714285714,
+        "total": 220.05357142857142,
+        "margin": 2.867857142857143
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 9,
+      "audit_id": "B011-R1-G09",
+      "user_quote": {
+        "FT": [
+          217,
+          0.98,
+          0.96,
+          -7,
+          0.99,
+          0.95
+        ],
+        "HT": [
+          105.5,
+          0.91,
+          1,
+          -4,
+          0.97,
+          0.97
+        ]
+      },
+      "injury_context": {
+        "home": "MEM",
+        "away": "TOR",
+        "tipoff_vietnam": "2026-12-24T08:00:00+07:00",
+        "home_status": {
+          "Cedric Coward": "Questionable",
+          "Jaylen Wells": "Doubtful",
+          "Ty Jerome": "Out"
+        },
+        "away_report": "NOT YET SUBMITTED",
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "MEM": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        },
+        "TOR": {
+          "last_game_provider_date": "2026-12-22",
+          "calendar_days_between_games": 1,
+          "full_calendar_rest_days": 0,
+          "back_to_back_schedule": true
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 217,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.98,
+                0.96
+              ],
+              "decimal": [
+                1.98,
+                1.96
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5050505050505051,
+                0.5102040816326531
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.49746192893401014,
+                0.5025380710659898
+              ],
+              "inverse_odds_overround": 0.015254586683158156
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 3.357142857142861,
+              "FT_20": 2.75,
+              "FT_R2_formula": 3.0535714285714164
+            },
+            "shadow_direction": "OVER",
+            "shadow_line": 217,
+            "shadow_odds_hk": 0.98,
+            "shadow_code": "B011-R1-G09-FT-OU-OVER-217",
+            "selected_side_arithmetic_gap_points": 3.0535714285714164,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 2.75,
+            "minimum_gap_when_windows_agree_points": 2.75,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": -7,
+            "away_line": 7,
+            "price_order": [
+              "MEM",
+              "TOR"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.99,
+                0.95
+              ],
+              "decimal": [
+                1.99,
+                1.95
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5025125628140703,
+                0.5128205128205129
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.4949238578680203,
+                0.5050761421319798
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -5.214285714285714,
+              "FT_20": -3.05,
+              "FT_R2_formula": -4.132142857142857
+            },
+            "shadow_direction": "TOR",
+            "shadow_line": 7,
+            "shadow_odds_hk": 0.95,
+            "shadow_code": "B011-R1-G09-FT-AH-TOR-7",
+            "selected_side_arithmetic_gap_points": 4.132142857142857,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 3.05,
+            "minimum_gap_when_windows_agree_points": 3.05,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 105.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.91,
+                1
+              ],
+              "decimal": [
+                1.9100000000000001,
+                2
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5235602094240838,
+                0.5
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5115089514066496,
+                0.48849104859335046
+              ],
+              "inverse_odds_overround": 0.023560209424083656
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": -4,
+            "away_line": 4,
+            "price_order": [
+              "MEM",
+              "TOR"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.97,
+                0.97
+              ],
+              "decimal": [
+                1.97,
+                1.97
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5076142131979695,
+                0.5076142131979695
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5,
+                0.5
+              ],
+              "inverse_odds_overround": 0.015228426395939021
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED",
+        "INJURY_REPORT_NOT_SUBMITTED_FOR_AT_LEAST_ONE_TEAM"
+      ]
+    },
+    {
+      "fixture_id": 401910181,
+      "home": "MIL",
+      "away": "MIN",
+      "home_name": "Milwaukee Bucks",
+      "away_name": "Minnesota Timberwolves",
+      "tipoff_utc": "2026-12-24T01:00Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 112.28571428571429,
+        "away": 119.14285714285714,
+        "total": 231.42857142857142,
+        "margin": -6.857142857142857
+      },
+      "FT_20": {
+        "home": 110.45,
+        "away": 117.325,
+        "total": 227.775,
+        "margin": -6.875
+      },
+      "FT_R2_formula": {
+        "home": 111.36785714285715,
+        "away": 118.23392857142858,
+        "total": 229.6017857142857,
+        "margin": -6.866071428571429
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 10,
+      "audit_id": "B011-R1-G10",
+      "user_quote": {
+        "FT": [
+          229,
+          0.97,
+          0.97,
+          10.5,
+          0.95,
+          0.99
+        ],
+        "HT": [
+          111,
+          0.94,
+          0.98,
+          6.5,
+          0.92,
+          1.01
+        ]
+      },
+      "injury_context": {
+        "home": "MIL",
+        "away": "MIN",
+        "tipoff_vietnam": "2026-12-24T08:00:00+07:00",
+        "home_status": {
+          "Tyler Herro": "Questionable",
+          "Myles Turner": "Out"
+        },
+        "away_status": {
+          "Anthony Edwards": "Out",
+          "Donte DiVincenzo": "Out",
+          "Bones Hyland": "Questionable"
+        },
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "MIL": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        },
+        "MIN": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 229,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.97,
+                0.97
+              ],
+              "decimal": [
+                1.97,
+                1.97
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5076142131979695,
+                0.5076142131979695
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5,
+                0.5
+              ],
+              "inverse_odds_overround": 0.015228426395939021
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 2.4285714285714164,
+              "FT_20": -1.2249999999999943,
+              "FT_R2_formula": 0.601785714285711
+            },
+            "shadow_direction": "OVER",
+            "shadow_line": 229,
+            "shadow_odds_hk": 0.97,
+            "shadow_code": "B011-R1-G10-FT-OU-OVER-229",
+            "selected_side_arithmetic_gap_points": 0.601785714285711,
+            "window_sign_agreement": false,
+            "minimum_absolute_window_gap_points": 1.2249999999999943,
+            "minimum_gap_when_windows_agree_points": 0,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": 10.5,
+            "away_line": -10.5,
+            "price_order": [
+              "MIL",
+              "MIN"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.95,
+                0.99
+              ],
+              "decimal": [
+                1.95,
+                1.99
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5128205128205129,
+                0.5025125628140703
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5050761421319798,
+                0.4949238578680203
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 3.6428571428571432,
+              "FT_20": 3.625,
+              "FT_R2_formula": 3.633928571428571
+            },
+            "shadow_direction": "MIL",
+            "shadow_line": 10.5,
+            "shadow_odds_hk": 0.95,
+            "shadow_code": "B011-R1-G10-FT-AH-MIL-10.5",
+            "selected_side_arithmetic_gap_points": 3.633928571428571,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 3.625,
+            "minimum_gap_when_windows_agree_points": 3.625,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 111,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.94,
+                0.98
+              ],
+              "decimal": [
+                1.94,
+                1.98
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5154639175257733,
+                0.5050505050505051
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5051020408163266,
+                0.49489795918367346
+              ],
+              "inverse_odds_overround": 0.020514422576278335
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": 6.5,
+            "away_line": -6.5,
+            "price_order": [
+              "MIL",
+              "MIN"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.92,
+                1.01
+              ],
+              "decimal": [
+                1.92,
+                2.01
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5208333333333334,
+                0.49751243781094534
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5114503816793893,
+                0.4885496183206107
+              ],
+              "inverse_odds_overround": 0.01834577114427871
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED"
+      ]
+    },
+    {
+      "fixture_id": 401910182,
+      "home": "NOP",
+      "away": "OKC",
+      "home_name": "New Orleans Pelicans",
+      "away_name": "Oklahoma City Thunder",
+      "tipoff_utc": "2026-12-24T01:00Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 110.21428571428571,
+        "away": 114.35714285714286,
+        "total": 224.57142857142858,
+        "margin": -4.142857142857143
+      },
+      "FT_20": {
+        "home": 111.625,
+        "away": 115.575,
+        "total": 227.2,
+        "margin": -3.95
+      },
+      "FT_R2_formula": {
+        "home": 110.91964285714286,
+        "away": 114.96607142857142,
+        "total": 225.88571428571427,
+        "margin": -4.046428571428572
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 11,
+      "audit_id": "B011-R1-G11",
+      "user_quote": {
+        "FT": [
+          226.5,
+          0.97,
+          0.97,
+          2,
+          0.95,
+          0.99
+        ],
+        "HT": [
+          110.5,
+          0.91,
+          1,
+          0.5,
+          0.9,
+          1.03
+        ]
+      },
+      "injury_context": {
+        "home": "NOP",
+        "away": "OKC",
+        "tipoff_vietnam": "2026-12-24T08:00:00+07:00",
+        "home_status": {
+          "Bennedict Mathurin": "Out",
+          "Karlo Matkovic": "Out",
+          "Zion Williamson": "Out"
+        },
+        "away_report": "NOT YET SUBMITTED",
+        "changes": [
+          {
+            "team": "NOP",
+            "player": "Karlo Matkovic",
+            "from": "Questionable",
+            "to": "Out"
+          },
+          {
+            "team": "NOP",
+            "player": "Zion Williamson",
+            "from": "NOT_LISTED_IN_PRIOR_REPORT",
+            "to": "Out",
+            "reason": "Personal reasons"
+          }
+        ]
+      },
+      "calendar_rest_context": {
+        "NOP": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        },
+        "OKC": {
+          "last_game_provider_date": "2026-12-22",
+          "calendar_days_between_games": 1,
+          "full_calendar_rest_days": 0,
+          "back_to_back_schedule": true
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 226.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.97,
+                0.97
+              ],
+              "decimal": [
+                1.97,
+                1.97
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5076142131979695,
+                0.5076142131979695
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5,
+                0.5
+              ],
+              "inverse_odds_overround": 0.015228426395939021
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -1.9285714285714164,
+              "FT_20": 0.6999999999999886,
+              "FT_R2_formula": -0.6142857142857281
+            },
+            "shadow_direction": "UNDER",
+            "shadow_line": 226.5,
+            "shadow_odds_hk": 0.97,
+            "shadow_code": "B011-R1-G11-FT-OU-UNDER-226.5",
+            "selected_side_arithmetic_gap_points": 0.6142857142857281,
+            "window_sign_agreement": false,
+            "minimum_absolute_window_gap_points": 0.6999999999999886,
+            "minimum_gap_when_windows_agree_points": 0,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": 2,
+            "away_line": -2,
+            "price_order": [
+              "NOP",
+              "OKC"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.95,
+                0.99
+              ],
+              "decimal": [
+                1.95,
+                1.99
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5128205128205129,
+                0.5025125628140703
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5050761421319798,
+                0.4949238578680203
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -2.1428571428571432,
+              "FT_20": -1.9500000000000002,
+              "FT_R2_formula": -2.0464285714285717
+            },
+            "shadow_direction": "OKC",
+            "shadow_line": -2,
+            "shadow_odds_hk": 0.99,
+            "shadow_code": "B011-R1-G11-FT-AH-OKC--2",
+            "selected_side_arithmetic_gap_points": 2.0464285714285717,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 1.9500000000000002,
+            "minimum_gap_when_windows_agree_points": 1.9500000000000002,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 110.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.91,
+                1
+              ],
+              "decimal": [
+                1.9100000000000001,
+                2
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5235602094240838,
+                0.5
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5115089514066496,
+                0.48849104859335046
+              ],
+              "inverse_odds_overround": 0.023560209424083656
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": 0.5,
+            "away_line": -0.5,
+            "price_order": [
+              "NOP",
+              "OKC"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.9,
+                1.03
+              ],
+              "decimal": [
+                1.9,
+                2.0300000000000002
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5263157894736842,
+                0.4926108374384236
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5165394402035624,
+                0.48346055979643765
+              ],
+              "inverse_odds_overround": 0.01892662691210778
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED",
+        "INJURY_REPORT_NOT_SUBMITTED_FOR_AT_LEAST_ONE_TEAM"
+      ]
+    },
+    {
+      "fixture_id": 401910183,
+      "home": "PHX",
+      "away": "IND",
+      "home_name": "Phoenix Suns",
+      "away_name": "Indiana Pacers",
+      "tipoff_utc": "2026-12-24T02:00Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 112.92857142857143,
+        "away": 116.0,
+        "total": 228.92857142857142,
+        "margin": -3.0714285714285716
+      },
+      "FT_20": {
+        "home": 113.875,
+        "away": 113.175,
+        "total": 227.05,
+        "margin": 0.7
+      },
+      "FT_R2_formula": {
+        "home": 113.40178571428571,
+        "away": 114.5875,
+        "total": 227.98928571428573,
+        "margin": -1.1857142857142857
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 12,
+      "audit_id": "B011-R1-G12",
+      "user_quote": {
+        "FT": [
+          225,
+          0.98,
+          0.96,
+          -2.5,
+          0.99,
+          0.95
+        ],
+        "HT": [
+          109.5,
+          0.94,
+          0.98,
+          -1,
+          0.93,
+          1
+        ]
+      },
+      "injury_context": {
+        "home": "PHX",
+        "away": "IND",
+        "tipoff_vietnam": "2026-12-24T09:00:00+07:00",
+        "home_status": {
+          "Miles Bridges": "Questionable",
+          "Dillon Brooks": "Out",
+          "Mark Williams": "Out",
+          "Collin Gillespie": "Questionable"
+        },
+        "away_status": {
+          "Tyrese Haliburton": "Out",
+          "T.J. McConnell": "Questionable",
+          "Ivica Zubac": "Questionable"
+        },
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "PHX": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        },
+        "IND": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 225,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.98,
+                0.96
+              ],
+              "decimal": [
+                1.98,
+                1.96
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5050505050505051,
+                0.5102040816326531
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.49746192893401014,
+                0.5025380710659898
+              ],
+              "inverse_odds_overround": 0.015254586683158156
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 3.9285714285714164,
+              "FT_20": 2.0500000000000114,
+              "FT_R2_formula": 2.989285714285728
+            },
+            "shadow_direction": "OVER",
+            "shadow_line": 225,
+            "shadow_odds_hk": 0.98,
+            "shadow_code": "B011-R1-G12-FT-OU-OVER-225",
+            "selected_side_arithmetic_gap_points": 2.989285714285728,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 2.0500000000000114,
+            "minimum_gap_when_windows_agree_points": 2.0500000000000114,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": -2.5,
+            "away_line": 2.5,
+            "price_order": [
+              "PHX",
+              "IND"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.99,
+                0.95
+              ],
+              "decimal": [
+                1.99,
+                1.95
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5025125628140703,
+                0.5128205128205129
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.4949238578680203,
+                0.5050761421319798
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -5.571428571428571,
+              "FT_20": -1.8,
+              "FT_R2_formula": -3.685714285714286
+            },
+            "shadow_direction": "IND",
+            "shadow_line": 2.5,
+            "shadow_odds_hk": 0.95,
+            "shadow_code": "B011-R1-G12-FT-AH-IND-2.5",
+            "selected_side_arithmetic_gap_points": 3.685714285714286,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 1.8,
+            "minimum_gap_when_windows_agree_points": 1.8,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 109.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.94,
+                0.98
+              ],
+              "decimal": [
+                1.94,
+                1.98
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5154639175257733,
+                0.5050505050505051
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5051020408163266,
+                0.49489795918367346
+              ],
+              "inverse_odds_overround": 0.020514422576278335
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": -1,
+            "away_line": 1,
+            "price_order": [
+              "PHX",
+              "IND"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.93,
+                1
+              ],
+              "decimal": [
+                1.9300000000000002,
+                2
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5181347150259067,
+                0.5
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5089058524173027,
+                0.49109414758269715
+              ],
+              "inverse_odds_overround": 0.0181347150259068
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED"
+      ]
+    },
+    {
+      "fixture_id": 401910184,
+      "home": "LAL",
+      "away": "DEN",
+      "home_name": "Los Angeles Lakers",
+      "away_name": "Denver Nuggets",
+      "tipoff_utc": "2026-12-24T03:00Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 116.0,
+        "away": 115.71428571428571,
+        "total": 231.71428571428572,
+        "margin": 0.2857142857142857
+      },
+      "FT_20": {
+        "home": 115.275,
+        "away": 113.15,
+        "total": 228.425,
+        "margin": 2.125
+      },
+      "FT_R2_formula": {
+        "home": 115.6375,
+        "away": 114.43214285714286,
+        "total": 230.06964285714287,
+        "margin": 1.2053571428571428
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 13,
+      "audit_id": "B011-R1-G13",
+      "user_quote": {
+        "FT": [
+          234,
+          0.96,
+          0.98,
+          -3.5,
+          0.96,
+          0.98
+        ],
+        "HT": [
+          114.5,
+          0.96,
+          0.96,
+          -2,
+          0.97,
+          0.97
+        ]
+      },
+      "injury_context": {
+        "home": "LAL",
+        "away": "DEN",
+        "tipoff_vietnam": "2026-12-24T10:00:00+07:00",
+        "home_status": {
+          "Quentin Grimes": "Available",
+          "Adou Thiero": "Questionable"
+        },
+        "away_status": {
+          "Trevon Brazile": "Out",
+          "Cam Whitmore": "Out"
+        },
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "LAL": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        },
+        "DEN": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 234,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.96,
+                0.98
+              ],
+              "decimal": [
+                1.96,
+                1.98
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5102040816326531,
+                0.5050505050505051
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5025380710659898,
+                0.49746192893401014
+              ],
+              "inverse_odds_overround": 0.015254586683158156
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -2.2857142857142776,
+              "FT_20": -5.574999999999989,
+              "FT_R2_formula": -3.930357142857133
+            },
+            "shadow_direction": "UNDER",
+            "shadow_line": 234,
+            "shadow_odds_hk": 0.98,
+            "shadow_code": "B011-R1-G13-FT-OU-UNDER-234",
+            "selected_side_arithmetic_gap_points": 3.930357142857133,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 2.2857142857142776,
+            "minimum_gap_when_windows_agree_points": 2.2857142857142776,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": -3.5,
+            "away_line": 3.5,
+            "price_order": [
+              "LAL",
+              "DEN"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.96,
+                0.98
+              ],
+              "decimal": [
+                1.96,
+                1.98
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5102040816326531,
+                0.5050505050505051
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5025380710659898,
+                0.49746192893401014
+              ],
+              "inverse_odds_overround": 0.015254586683158156
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -3.2142857142857144,
+              "FT_20": -1.375,
+              "FT_R2_formula": -2.294642857142857
+            },
+            "shadow_direction": "DEN",
+            "shadow_line": 3.5,
+            "shadow_odds_hk": 0.98,
+            "shadow_code": "B011-R1-G13-FT-AH-DEN-3.5",
+            "selected_side_arithmetic_gap_points": 2.294642857142857,
+            "window_sign_agreement": true,
+            "minimum_absolute_window_gap_points": 1.375,
+            "minimum_gap_when_windows_agree_points": 1.375,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 114.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.96,
+                0.96
+              ],
+              "decimal": [
+                1.96,
+                1.96
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5102040816326531,
+                0.5102040816326531
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5,
+                0.5
+              ],
+              "inverse_odds_overround": 0.020408163265306145
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": -2,
+            "away_line": 2,
+            "price_order": [
+              "LAL",
+              "DEN"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.97,
+                0.97
+              ],
+              "decimal": [
+                1.97,
+                1.97
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5076142131979695,
+                0.5076142131979695
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5,
+                0.5
+              ],
+              "inverse_odds_overround": 0.015228426395939021
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED"
+      ]
+    },
+    {
+      "fixture_id": 401910185,
+      "home": "SAC",
+      "away": "DAL",
+      "home_name": "Sacramento Kings",
+      "away_name": "Dallas Mavericks",
+      "tipoff_utc": "2026-12-24T03:00Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 109.85714285714286,
+        "away": 120.07142857142857,
+        "total": 229.92857142857142,
+        "margin": -10.214285714285714
+      },
+      "FT_20": {
+        "home": 108.675,
+        "away": 116.05,
+        "total": 224.725,
+        "margin": -7.375
+      },
+      "FT_R2_formula": {
+        "home": 109.26607142857142,
+        "away": 118.06071428571428,
+        "total": 227.3267857142857,
+        "margin": -8.794642857142858
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 14,
+      "audit_id": "B011-R1-G14",
+      "user_quote": {
+        "FT": [
+          227.5,
+          0.95,
+          0.99,
+          8,
+          0.94,
+          1
+        ],
+        "HT": [
+          117,
+          0.94,
+          0.98,
+          3.5,
+          1.01,
+          0.92
+        ]
+      },
+      "injury_context": {
+        "home": "SAC",
+        "away": "DAL",
+        "tipoff_vietnam": "2026-12-24T10:00:00+07:00",
+        "home_status": {
+          "Domantas Sabonis": "Questionable",
+          "Keegan Murray": "Out"
+        },
+        "away_report": "NOT YET SUBMITTED",
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "SAC": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        },
+        "DAL": {
+          "last_game_provider_date": "2026-12-22",
+          "calendar_days_between_games": 1,
+          "full_calendar_rest_days": 0,
+          "back_to_back_schedule": true
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 227.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.95,
+                0.99
+              ],
+              "decimal": [
+                1.95,
+                1.99
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5128205128205129,
+                0.5025125628140703
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5050761421319798,
+                0.4949238578680203
+              ],
+              "inverse_odds_overround": 0.015333075634583082
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 2.4285714285714164,
+              "FT_20": -2.7750000000000057,
+              "FT_R2_formula": -0.17321428571429465
+            },
+            "shadow_direction": "UNDER",
+            "shadow_line": 227.5,
+            "shadow_odds_hk": 0.99,
+            "shadow_code": "B011-R1-G14-FT-OU-UNDER-227.5",
+            "selected_side_arithmetic_gap_points": 0.17321428571429465,
+            "window_sign_agreement": false,
+            "minimum_absolute_window_gap_points": 2.4285714285714164,
+            "minimum_gap_when_windows_agree_points": 0,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": 8,
+            "away_line": -8,
+            "price_order": [
+              "SAC",
+              "DAL"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.94,
+                1
+              ],
+              "decimal": [
+                1.94,
+                2
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5154639175257733,
+                0.5
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5076142131979696,
+                0.4923857868020305
+              ],
+              "inverse_odds_overround": 0.015463917525773141
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -2.2142857142857135,
+              "FT_20": 0.625,
+              "FT_R2_formula": -0.7946428571428577
+            },
+            "shadow_direction": "DAL",
+            "shadow_line": -8,
+            "shadow_odds_hk": 1,
+            "shadow_code": "B011-R1-G14-FT-AH-DAL--8",
+            "selected_side_arithmetic_gap_points": 0.7946428571428577,
+            "window_sign_agreement": false,
+            "minimum_absolute_window_gap_points": 0.625,
+            "minimum_gap_when_windows_agree_points": 0,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 117,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.94,
+                0.98
+              ],
+              "decimal": [
+                1.94,
+                1.98
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5154639175257733,
+                0.5050505050505051
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5051020408163266,
+                0.49489795918367346
+              ],
+              "inverse_odds_overround": 0.020514422576278335
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": 3.5,
+            "away_line": -3.5,
+            "price_order": [
+              "SAC",
+              "DAL"
+            ],
+            "prices": {
+              "hong_kong": [
+                1.01,
+                0.92
+              ],
+              "decimal": [
+                2.01,
+                1.92
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.49751243781094534,
+                0.5208333333333334
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.4885496183206107,
+                0.5114503816793893
+              ],
+              "inverse_odds_overround": 0.01834577114427871
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED",
+        "INJURY_REPORT_NOT_SUBMITTED_FOR_AT_LEAST_ONE_TEAM"
+      ]
+    },
+    {
+      "fixture_id": 401910186,
+      "home": "LAC",
+      "away": "GSW",
+      "home_name": "LA Clippers",
+      "away_name": "Golden State Warriors",
+      "tipoff_utc": "2026-12-24T03:30Z",
+      "provider_date": "2026-12-23",
+      "scheduled_status_at_source_snapshot": "STATUS_SCHEDULED",
+      "FT_7": {
+        "home": 111.28571428571429,
+        "away": 119.0,
+        "total": 230.28571428571428,
+        "margin": -7.714285714285714
+      },
+      "FT_20": {
+        "home": 110.9,
+        "away": 113.825,
+        "total": 224.725,
+        "margin": -2.925
+      },
+      "FT_R2_formula": {
+        "home": 111.09285714285714,
+        "away": 116.4125,
+        "total": 227.50535714285715,
+        "margin": -5.319642857142857
+      },
+      "HT_status": "NOT_READY",
+      "HT_reason": "No observed HT 7/20 histories; FT is not divided by two.",
+      "probabilities": null,
+      "uncertainty_interval": null,
+      "roster_adjustment": null,
+      "betting_grade": null,
+      "model_status": "diagnostic_formula_reimplementation_not_original_A1_execution",
+      "user_order": 15,
+      "audit_id": "B011-R1-G15",
+      "user_quote": {
+        "FT": [
+          229.5,
+          0.97,
+          0.97,
+          4.5,
+          0.93,
+          1.01
+        ],
+        "HT": [
+          112,
+          0.94,
+          0.98,
+          2.5,
+          0.92,
+          1.01
+        ]
+      },
+      "injury_context": {
+        "home": "LAC",
+        "away": "GSW",
+        "tipoff_vietnam": "2026-12-24T10:30:00+07:00",
+        "home_status": {
+          "Bradley Beal": "Out",
+          "Isaiah Jackson": "Out"
+        },
+        "away_report": "NOT YET SUBMITTED",
+        "changes": []
+      },
+      "calendar_rest_context": {
+        "LAC": {
+          "last_game_provider_date": "2026-12-21",
+          "calendar_days_between_games": 2,
+          "full_calendar_rest_days": 1,
+          "back_to_back_schedule": false
+        },
+        "GSW": {
+          "last_game_provider_date": "2026-12-22",
+          "calendar_days_between_games": 1,
+          "full_calendar_rest_days": 0,
+          "back_to_back_schedule": true
+        }
+      },
+      "markets": {
+        "FT": {
+          "total": {
+            "line": 229.5,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.97,
+                0.97
+              ],
+              "decimal": [
+                1.97,
+                1.97
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5076142131979695,
+                0.5076142131979695
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5,
+                0.5
+              ],
+              "inverse_odds_overround": 0.015228426395939021
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": 0.7857142857142776,
+              "FT_20": -4.775000000000006,
+              "FT_R2_formula": -1.9946428571428498
+            },
+            "shadow_direction": "UNDER",
+            "shadow_line": 229.5,
+            "shadow_odds_hk": 0.97,
+            "shadow_code": "B011-R1-G15-FT-OU-UNDER-229.5",
+            "selected_side_arithmetic_gap_points": 1.9946428571428498,
+            "window_sign_agreement": false,
+            "minimum_absolute_window_gap_points": 0.7857142857142776,
+            "minimum_gap_when_windows_agree_points": 0,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          },
+          "spread": {
+            "home_line": 4.5,
+            "away_line": -4.5,
+            "price_order": [
+              "LAC",
+              "GSW"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.93,
+                1.01
+              ],
+              "decimal": [
+                1.9300000000000002,
+                2.01
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5181347150259067,
+                0.49751243781094534
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5101522842639593,
+                0.4898477157360407
+              ],
+              "inverse_odds_overround": 0.01564715283685203
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "DESCRIPTIVE_R2_FORMULA_ONLY",
+            "signed_gap_over_or_home": {
+              "FT_7": -3.2142857142857144,
+              "FT_20": 1.5750000000000002,
+              "FT_R2_formula": -0.8196428571428571
+            },
+            "shadow_direction": "GSW",
+            "shadow_line": -4.5,
+            "shadow_odds_hk": 1.01,
+            "shadow_code": "B011-R1-G15-FT-AH-GSW--4.5",
+            "selected_side_arithmetic_gap_points": 0.8196428571428571,
+            "window_sign_agreement": false,
+            "minimum_absolute_window_gap_points": 1.5750000000000002,
+            "minimum_gap_when_windows_agree_points": 0,
+            "arithmetic_gap_is_not_probability_or_expected_profit": true
+          }
+        },
+        "HT": {
+          "total": {
+            "line": 112,
+            "price_order": [
+              "OVER",
+              "UNDER"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.94,
+                0.98
+              ],
+              "decimal": [
+                1.94,
+                1.98
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5154639175257733,
+                0.5050505050505051
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5051020408163266,
+                0.49489795918367346
+              ],
+              "inverse_odds_overround": 0.020514422576278335
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          },
+          "spread": {
+            "home_line": 2.5,
+            "away_line": -2.5,
+            "price_order": [
+              "LAC",
+              "GSW"
+            ],
+            "prices": {
+              "hong_kong": [
+                0.92,
+                1.01
+              ],
+              "decimal": [
+                1.92,
+                2.01
+              ],
+              "breakeven_conditional_on_non_push": [
+                0.5208333333333334,
+                0.49751243781094534
+              ],
+              "market_normalized_inverse_odds_not_true_probabilities": [
+                0.5114503816793893,
+                0.4885496183206107
+              ],
+              "inverse_odds_overround": 0.01834577114427871
+            },
+            "real_money_recommendation": "NO_BET",
+            "official_selection": null,
+            "calibrated_probability": null,
+            "expected_value": null,
+            "betting_grade": null,
+            "forecast_status": "NOT_READY_NO_OBSERVED_HT_HISTORY",
+            "shadow_direction": null
+          }
+        }
+      },
+      "official_selection": null,
+      "real_money_recommendation": "NO_BET",
+      "recommended_stake_units": 0,
+      "actual_user_bet": null,
+      "blocking_reasons": [
+        "MODEL_NOT_CALIBRATED_OR_OUT_OF_SAMPLE_VALIDATED",
+        "CONFIRMED_STARTERS_NOT_OBSERVED",
+        "OLDER_HISTORY_SOURCE_COMPLETENESS_UNVERIFIED",
+        "QUOTE_SOURCE_TIME_AND_SETTLEMENT_RULE_UNCONFIRMED",
+        "INJURY_REPORT_NOT_SUBMITTED_FOR_AT_LEAST_ONE_TEAM"
+      ]
+    }
+  ],
+  "coverage": {
+    "fixtures": 15,
+    "quoted_markets": 60,
+    "quoted_prices": 120,
+    "FT_descriptive_market_directions": 30,
+    "HT_markets_not_ready": 30,
+    "official_selections": 0,
+    "confirmed_lineups_observed": 0,
+    "known_actual_user_bets": 0
+  },
+  "decision": {
+    "real_money_recommendation": "NO_BET_ALL_15_AT_THIS_SNAPSHOT",
+    "official_selections": [],
+    "official_tickets": [],
+    "reason": "A descriptive score average is not a calibrated estimate of cover probability or betting EV."
+  },
+  "postmortem_rule": "Preserve all 30 FT diagnostic directions, exact lines/prices and both window variants. Grade future results separately from actual user bets. Do not infer a placed bet from this report. HT has no prediction to grade. Revisions of a fixture are not independent samples.",
+  "source_data_integrity": {
+    "normalized_history_sha256": "af38cd115106c234af1f27b4f7ee326dc12167e7d929d915d653cd2eed1bd7e4"
+  },
+  "next_postmortem": "P11"
+}
