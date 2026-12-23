@@ -1,0 +1,63 @@
+{
+  "effective_date": "2026-12-23",
+  "scope": "B1.4.4 basketball research project",
+  "state_reference": {
+    "path": "archive/research/B010/P10-complete-scoring-2.json",
+    "blob_sha": "010d647d78684d5b14f1e61a0f97b1d603abfcc1",
+    "next_batch": "B011",
+    "next_postmortem": "P11",
+    "P10_primary_audit": "pending"
+  },
+  "context_handoff": {
+    "desired_warning": "approximately 90% of usable chat context",
+    "exact_context_utilization_available": false,
+    "warning_policy": "Best effort during active responses, especially at batch boundaries and before large new tasks. Warn when context continuity is at risk; no fabricated percentage, no guaranteed warning or background monitoring.",
+    "command": "[xuất dữ liệu]",
+    "handoff_contents": [
+      "current state and version pointers",
+      "approved rules and pending proposals",
+      "frozen forecasts and pending postmortems",
+      "matched error metrics and source provenance",
+      "GitHub paths and commit/blob identifiers",
+      "known data and implementation blockers"
+    ],
+    "storage": "Private repository is durable project source; do not rely on expired chat attachments or re-upload old ZIPs."
+  },
+  "analysis_command": {
+    "trigger": "[phân tích]",
+    "mode": "on_demand_only",
+    "window_interpretation": "Upcoming pregame fixtures from command time through +120 minutes, Asia/Ho_Chi_Minh. Exclude started games. Interpretation of user wording; no retrospective pregame forecast.",
+    "leagues": [
+      "NBA",
+      "CBA",
+      "KBL",
+      "NBL"
+    ],
+    "lineups": "Prioritize confirmed lineups and timestamped availability. Explicitly distinguish projected from confirmed; if lineup is unconfirmed, mark not-ready for the full requested analysis.",
+    "odds": {
+      "policy": "Collect independently when accessible from permitted public sources and existing tools. No manual KU input required for autonomous mode. Preserve bookmaker, source, timestamp, line, odds convention, market period and OT/push settlement. Never label a different bookmaker as KU. Distinguish first observed snapshot from opening odds. No fabricated quotes, no paid API, no access-control circumvention.",
+      "preferred_markets": [
+        "FT total",
+        "FT handicap",
+        "HT total",
+        "HT handicap"
+      ],
+      "missing": "No grade on missing or mismatched markets; report coverage, not forced predictions."
+    },
+    "engine": "Use only actually executed components with cutoff-safe inputs; no invented player adjustments, probabilities or grades; retain research-only diagnostics and official ledger separation. Apply existing ticket limits only when valid, never force selections. No betting transactions.",
+    "output": "Report fixtures checked and exclusions, lineup status, odds provenance, forecast version, quantitative outputs and missing components. Freeze immutable-by-policy new records without retroactive overwrites; avoid duplicating fixture across revisions or grading the same forecast twice.",
+    "postmortem": "User-triggered update: show per fixture original code, period, line, odds, HT and FT actuals, W/L/PUSH, signed margin, each frozen group leg, metrics and source audit. Preserve original odds and timestamps."
+  },
+  "capability_status": {
+    "confirmed": "GitHub reads and writes; prior basic odds library import; daily scoreboard collector configured",
+    "not_yet_verified": [
+      "OddsHarvester end-to-end fetch for all four leagues and HT/FT markets",
+      "GitHub Actions on-demand dispatch from current connector",
+      "confirmed lineup feed availability in each league",
+      "full C1 executable and calibrated probabilities"
+    ],
+    "fallback": "Use accessible current sources during the turn; report unavailable data honestly. Additional GitHub configuration only if demonstrated necessary. No daily manual action requested."
+  },
+  "changes_to_existing_models": "none",
+  "status": "standing user workflow requirement; not an implemented or tested odds-collection automation"
+}
