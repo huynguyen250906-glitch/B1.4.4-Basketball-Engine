@@ -1,35 +1,13 @@
 {
-  "path": "archive/daily/run-51387415118-1",
-  "collected_at": "2026-12-23T16:55:16.919451+00:00",
+  "path": "archive/daily/run-51521807682-1",
+  "collected_at": "2026-12-24T05:55:50.979373+00:00",
   "date_basis": "provider_calendar",
   "results": {
-    "2026-12-22": {
-      "NBA": {
-        "status": "OK",
-        "rows": 3,
-        "sha256": "62d85258eb1027cea291f71f1ac863900126b84eb4c233593359ad6d1ee2b9b5"
-      },
-      "CBA": {
-        "status": "OK",
-        "rows": 2,
-        "sha256": "b3073d2d41a1c150a425f4e7f6e7622b02820b013f1b83ff7618f773d507a025"
-      },
-      "KBL": {
-        "status": "OK",
-        "rows": 3,
-        "sha256": "d9e2b09df623092d39dd55edd541b89e19863bf0dd2efa7da62a703f1f7077c1"
-      },
-      "NBL": {
-        "status": "OK",
-        "rows": 1,
-        "sha256": "3a5d99fccf715c42b7713d3adcc84e3659f7f00562f9c1ed153178d8a95a302b"
-      }
-    },
     "2026-12-23": {
       "NBA": {
         "status": "OK",
         "rows": 15,
-        "sha256": "d4786183a7ee0d39c862dadb2bd97ec0cc00ce2b03d5f02a618bfb05b19604a5"
+        "sha256": "e623a4e7e5270faa6dbfe8fa56d3d67f01031dd1560e7bb4c389756a9c9ba5b7"
       },
       "CBA": {
         "status": "OK",
@@ -45,6 +23,28 @@
         "status": "OK",
         "rows": 1,
         "sha256": "bac99601cbc9089b369af776c61e301bf65287a67aa47d947243249fa10d42c6"
+      }
+    },
+    "2026-12-24": {
+      "NBA": {
+        "status": "EMPTY_UNVERIFIED",
+        "rows": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "CBA": {
+        "status": "OK",
+        "rows": 1,
+        "sha256": "2eedf977c6d816bb8c88b6dbb1c39a677cf2277920a0c7e5acc25c336a12bcd0"
+      },
+      "KBL": {
+        "status": "OK",
+        "rows": 2,
+        "sha256": "52c72364731694bea664f97ecd0d633b3e0a075012a14aa2456f5db4c3669e0f"
+      },
+      "NBL": {
+        "status": "OK",
+        "rows": 1,
+        "sha256": "b8cfbff6bdc78c5b02915534017bca3ea49e0b7d1d4fd8dcae4e1b036eea1ce6"
       }
     }
   }
