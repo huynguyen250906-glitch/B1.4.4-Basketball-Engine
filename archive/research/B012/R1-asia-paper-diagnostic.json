@@ -1,0 +1,1937 @@
+{
+  "schema_version": 1,
+  "batch": "B012",
+  "revision": "R1-asia-paper-diagnostic",
+  "clock_checked_vn": "2026-12-24T15:48:39+07:00",
+  "mode": "paper_research_only",
+  "source_schedule": {
+    "archive": "archive/daily/run-51521807682-1/2026-12-24/",
+    "CBA_blob": "25701f5964fdcd91753a770a1113d30f79f6a9a6",
+    "KBL_blob": "51eb4581956e44ab00195e1fa6494603b85587df",
+    "collected_utc": "2026-12-24T05:55:50.979373+00:00"
+  },
+  "source_odds": {
+    "source": "user quote in current conversation",
+    "format": "HK assumed",
+    "bookmaker": null,
+    "quote_time": null,
+    "settlement_OT_rule": null,
+    "fields": [
+      "total",
+      "over_hk",
+      "under_hk",
+      "home_handicap",
+      "home_hk",
+      "away_hk"
+    ]
+  },
+  "history": {
+    "team_row_fields": [
+      "month_day_2026",
+      "opponent",
+      "venue",
+      "FT_PF",
+      "FT_PA",
+      "HT_PF",
+      "HT_PA",
+      "source_game_id"
+    ],
+    "season_fields": [
+      "games",
+      "PF_sum",
+      "PA_sum"
+    ],
+    "teams": {
+      "BRF": {
+        "league": "CBA",
+        "season": [
+          16,
+          1565,
+          1362
+        ],
+        "recent": [
+          [
+            "12-21",
+            "ZGL",
+            "H",
+            68,
+            83,
+            26,
+            43,
+            22645
+          ],
+          [
+            "12-19",
+            "GDT",
+            "A",
+            98,
+            103,
+            51,
+            57,
+            22638
+          ],
+          [
+            "12-17",
+            "FUJ",
+            "A",
+            98,
+            82,
+            64,
+            49,
+            22628
+          ],
+          [
+            "12-14",
+            "GZ",
+            "A",
+            105,
+            104,
+            59,
+            51,
+            22615
+          ],
+          [
+            "12-11",
+            "ZGL",
+            "A",
+            110,
+            79,
+            63,
+            48,
+            22605
+          ],
+          [
+            "12-09",
+            "FUJ",
+            "H",
+            98,
+            75,
+            55,
+            46,
+            22593
+          ],
+          [
+            "12-07",
+            "SC",
+            "H",
+            106,
+            80,
+            55,
+            32,
+            22586
+          ]
+        ]
+      },
+      "QDE": {
+        "league": "CBA",
+        "season": [
+          16,
+          1459,
+          1384
+        ],
+        "recent": [
+          [
+            "12-20",
+            "NGB",
+            "H",
+            107,
+            76,
+            63,
+            30,
+            22641
+          ],
+          [
+            "12-18",
+            "SZ",
+            "H",
+            95,
+            76,
+            51,
+            37,
+            22631
+          ],
+          [
+            "12-15",
+            "XJ",
+            "H",
+            90,
+            75,
+            46,
+            34,
+            22620
+          ],
+          [
+            "12-13",
+            "SX",
+            "A",
+            83,
+            92,
+            50,
+            42,
+            22612
+          ],
+          [
+            "12-11",
+            "GZ",
+            "A",
+            82,
+            84,
+            45,
+            52,
+            22602
+          ],
+          [
+            "12-09",
+            "NJ",
+            "H",
+            102,
+            82,
+            60,
+            46,
+            22595
+          ],
+          [
+            "12-07",
+            "XJ",
+            "A",
+            75,
+            81,
+            40,
+            45,
+            22589
+          ]
+        ]
+      },
+      "KCC": {
+        "league": "KBL",
+        "season": [
+          24,
+          2073,
+          2136
+        ],
+        "recent": [
+          [
+            "12-21",
+            "LG",
+            "H",
+            86,
+            90,
+            48,
+            46,
+            110
+          ],
+          [
+            "12-19",
+            "MOB",
+            "H",
+            80,
+            96,
+            39,
+            49,
+            104
+          ],
+          [
+            "12-16",
+            "ANY",
+            "H",
+            90,
+            80,
+            51,
+            48,
+            101
+          ],
+          [
+            "12-13",
+            "KOG",
+            "H",
+            79,
+            100,
+            40,
+            48,
+            98
+          ],
+          [
+            "12-11",
+            "SK",
+            "A",
+            81,
+            87,
+            36,
+            41,
+            92
+          ],
+          [
+            "12-09",
+            "SAM",
+            "A",
+            86,
+            78,
+            51,
+            42,
+            90
+          ],
+          [
+            "12-06",
+            "KT",
+            "A",
+            102,
+            101,
+            45,
+            47,
+            85
+          ]
+        ]
+      },
+      "DB": {
+        "league": "KBL",
+        "season": [
+          22,
+          1895,
+          1882
+        ],
+        "recent": [
+          [
+            "12-19",
+            "SK",
+            "A",
+            83,
+            85,
+            42,
+            39,
+            105
+          ],
+          [
+            "12-17",
+            "MOB",
+            "A",
+            70,
+            67,
+            35,
+            37,
+            102
+          ],
+          [
+            "12-12",
+            "SAM",
+            "A",
+            92,
+            73,
+            50,
+            33,
+            95
+          ],
+          [
+            "12-10",
+            "KOG",
+            "A",
+            81,
+            86,
+            44,
+            56,
+            91
+          ],
+          [
+            "12-06",
+            "MOB",
+            "H",
+            79,
+            74,
+            34,
+            34,
+            87
+          ],
+          [
+            "12-05",
+            "SK",
+            "H",
+            65,
+            82,
+            38,
+            39,
+            84
+          ],
+          [
+            "11-17",
+            "ANY",
+            "H",
+            77,
+            82,
+            48,
+            43,
+            74
+          ]
+        ]
+      },
+      "KT": {
+        "league": "KBL",
+        "season": [
+          22,
+          1886,
+          1901
+        ],
+        "recent": [
+          [
+            "12-20",
+            "SAM",
+            "A",
+            76,
+            82,
+            34,
+            49,
+            109
+          ],
+          [
+            "12-19",
+            "LG",
+            "H",
+            90,
+            101,
+            56,
+            50,
+            106
+          ],
+          [
+            "12-15",
+            "SK",
+            "A",
+            92,
+            75,
+            50,
+            41,
+            100
+          ],
+          [
+            "12-13",
+            "MOB",
+            "A",
+            88,
+            96,
+            46,
+            57,
+            97
+          ],
+          [
+            "12-06",
+            "KCC",
+            "H",
+            101,
+            102,
+            47,
+            45,
+            85
+          ],
+          [
+            "12-04",
+            "MOB",
+            "H",
+            85,
+            69,
+            45,
+            37,
+            81
+          ],
+          [
+            "11-19",
+            "SK",
+            "H",
+            85,
+            75,
+            36,
+            39,
+            77
+          ]
+        ]
+      },
+      "ANY": {
+        "league": "KBL",
+        "season": [
+          23,
+          1913,
+          1819
+        ],
+        "recent": [
+          [
+            "12-20",
+            "KOG",
+            "H",
+            92,
+            99,
+            50,
+            47,
+            107
+          ],
+          [
+            "12-16",
+            "KCC",
+            "A",
+            80,
+            90,
+            48,
+            51,
+            101
+          ],
+          [
+            "12-13",
+            "SK",
+            "A",
+            64,
+            69,
+            39,
+            42,
+            96
+          ],
+          [
+            "12-12",
+            "GOY",
+            "H",
+            81,
+            76,
+            43,
+            35,
+            94
+          ],
+          [
+            "12-08",
+            "MOB",
+            "H",
+            86,
+            70,
+            44,
+            28,
+            89
+          ],
+          [
+            "12-05",
+            "GOY",
+            "A",
+            91,
+            68,
+            48,
+            32,
+            82
+          ],
+          [
+            "12-03",
+            "LG",
+            "A",
+            79,
+            82,
+            40,
+            46,
+            79
+          ]
+        ]
+      }
+    },
+    "unique_games": {
+      "CBA:22645": {
+        "date": "2026-12-21",
+        "home": "BRF",
+        "away": "ZGL",
+        "FT": [
+          68,
+          83
+        ],
+        "HT": [
+          26,
+          43
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22645/"
+      },
+      "CBA:22638": {
+        "date": "2026-12-19",
+        "home": "GDT",
+        "away": "BRF",
+        "FT": [
+          103,
+          98
+        ],
+        "HT": [
+          57,
+          51
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22638/"
+      },
+      "CBA:22628": {
+        "date": "2026-12-17",
+        "home": "FUJ",
+        "away": "BRF",
+        "FT": [
+          82,
+          98
+        ],
+        "HT": [
+          49,
+          64
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22628/"
+      },
+      "CBA:22615": {
+        "date": "2026-12-14",
+        "home": "GZ",
+        "away": "BRF",
+        "FT": [
+          104,
+          105
+        ],
+        "HT": [
+          51,
+          59
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22615/"
+      },
+      "CBA:22605": {
+        "date": "2026-12-11",
+        "home": "ZGL",
+        "away": "BRF",
+        "FT": [
+          79,
+          110
+        ],
+        "HT": [
+          48,
+          63
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22605/"
+      },
+      "CBA:22593": {
+        "date": "2026-12-09",
+        "home": "BRF",
+        "away": "FUJ",
+        "FT": [
+          98,
+          75
+        ],
+        "HT": [
+          55,
+          46
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22593/"
+      },
+      "CBA:22586": {
+        "date": "2026-12-07",
+        "home": "BRF",
+        "away": "SC",
+        "FT": [
+          106,
+          80
+        ],
+        "HT": [
+          55,
+          32
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22586/"
+      },
+      "CBA:22641": {
+        "date": "2026-12-20",
+        "home": "QDE",
+        "away": "NGB",
+        "FT": [
+          107,
+          76
+        ],
+        "HT": [
+          63,
+          30
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22641/"
+      },
+      "CBA:22631": {
+        "date": "2026-12-18",
+        "home": "QDE",
+        "away": "SZ",
+        "FT": [
+          95,
+          76
+        ],
+        "HT": [
+          51,
+          37
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22631/"
+      },
+      "CBA:22620": {
+        "date": "2026-12-15",
+        "home": "QDE",
+        "away": "XJ",
+        "FT": [
+          90,
+          75
+        ],
+        "HT": [
+          46,
+          34
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22620/"
+      },
+      "CBA:22612": {
+        "date": "2026-12-13",
+        "home": "SX",
+        "away": "QDE",
+        "FT": [
+          92,
+          83
+        ],
+        "HT": [
+          42,
+          50
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22612/"
+      },
+      "CBA:22602": {
+        "date": "2026-12-11",
+        "home": "GZ",
+        "away": "QDE",
+        "FT": [
+          84,
+          82
+        ],
+        "HT": [
+          52,
+          45
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22602/"
+      },
+      "CBA:22595": {
+        "date": "2026-12-09",
+        "home": "QDE",
+        "away": "NJ",
+        "FT": [
+          102,
+          82
+        ],
+        "HT": [
+          60,
+          46
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22595/"
+      },
+      "CBA:22589": {
+        "date": "2026-12-07",
+        "home": "XJ",
+        "away": "QDE",
+        "FT": [
+          81,
+          75
+        ],
+        "HT": [
+          45,
+          40
+        ],
+        "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22589/"
+      },
+      "KBL:110": {
+        "date": "2026-12-21",
+        "home": "KCC",
+        "away": "LG",
+        "FT": [
+          86,
+          90
+        ],
+        "HT": [
+          48,
+          46
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N110"
+      },
+      "KBL:104": {
+        "date": "2026-12-19",
+        "home": "KCC",
+        "away": "MOB",
+        "FT": [
+          80,
+          96
+        ],
+        "HT": [
+          39,
+          49
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N104"
+      },
+      "KBL:101": {
+        "date": "2026-12-16",
+        "home": "KCC",
+        "away": "ANY",
+        "FT": [
+          90,
+          80
+        ],
+        "HT": [
+          51,
+          48
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N101"
+      },
+      "KBL:98": {
+        "date": "2026-12-13",
+        "home": "KCC",
+        "away": "KOG",
+        "FT": [
+          79,
+          100
+        ],
+        "HT": [
+          40,
+          48
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N98"
+      },
+      "KBL:92": {
+        "date": "2026-12-11",
+        "home": "SK",
+        "away": "KCC",
+        "FT": [
+          87,
+          81
+        ],
+        "HT": [
+          41,
+          36
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N92"
+      },
+      "KBL:90": {
+        "date": "2026-12-09",
+        "home": "SAM",
+        "away": "KCC",
+        "FT": [
+          78,
+          86
+        ],
+        "HT": [
+          42,
+          51
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N90"
+      },
+      "KBL:85": {
+        "date": "2026-12-06",
+        "home": "KT",
+        "away": "KCC",
+        "FT": [
+          101,
+          102
+        ],
+        "HT": [
+          47,
+          45
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N85"
+      },
+      "KBL:105": {
+        "date": "2026-12-19",
+        "home": "SK",
+        "away": "DB",
+        "FT": [
+          85,
+          83
+        ],
+        "HT": [
+          39,
+          42
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N105"
+      },
+      "KBL:102": {
+        "date": "2026-12-17",
+        "home": "MOB",
+        "away": "DB",
+        "FT": [
+          67,
+          70
+        ],
+        "HT": [
+          37,
+          35
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N102"
+      },
+      "KBL:95": {
+        "date": "2026-12-12",
+        "home": "SAM",
+        "away": "DB",
+        "FT": [
+          73,
+          92
+        ],
+        "HT": [
+          33,
+          50
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N95"
+      },
+      "KBL:91": {
+        "date": "2026-12-10",
+        "home": "KOG",
+        "away": "DB",
+        "FT": [
+          86,
+          81
+        ],
+        "HT": [
+          56,
+          44
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N91"
+      },
+      "KBL:87": {
+        "date": "2026-12-06",
+        "home": "DB",
+        "away": "MOB",
+        "FT": [
+          79,
+          74
+        ],
+        "HT": [
+          34,
+          34
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N87"
+      },
+      "KBL:84": {
+        "date": "2026-12-05",
+        "home": "DB",
+        "away": "SK",
+        "FT": [
+          65,
+          82
+        ],
+        "HT": [
+          38,
+          39
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N84"
+      },
+      "KBL:74": {
+        "date": "2026-11-17",
+        "home": "DB",
+        "away": "ANY",
+        "FT": [
+          77,
+          82
+        ],
+        "HT": [
+          48,
+          43
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N74"
+      },
+      "KBL:109": {
+        "date": "2026-12-20",
+        "home": "SAM",
+        "away": "KT",
+        "FT": [
+          82,
+          76
+        ],
+        "HT": [
+          49,
+          34
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N109"
+      },
+      "KBL:106": {
+        "date": "2026-12-19",
+        "home": "KT",
+        "away": "LG",
+        "FT": [
+          90,
+          101
+        ],
+        "HT": [
+          56,
+          50
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N106"
+      },
+      "KBL:100": {
+        "date": "2026-12-15",
+        "home": "SK",
+        "away": "KT",
+        "FT": [
+          75,
+          92
+        ],
+        "HT": [
+          41,
+          50
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N100"
+      },
+      "KBL:97": {
+        "date": "2026-12-13",
+        "home": "MOB",
+        "away": "KT",
+        "FT": [
+          96,
+          88
+        ],
+        "HT": [
+          57,
+          46
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N97"
+      },
+      "KBL:81": {
+        "date": "2026-12-04",
+        "home": "KT",
+        "away": "MOB",
+        "FT": [
+          85,
+          69
+        ],
+        "HT": [
+          45,
+          37
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N81"
+      },
+      "KBL:77": {
+        "date": "2026-11-19",
+        "home": "KT",
+        "away": "SK",
+        "FT": [
+          85,
+          75
+        ],
+        "HT": [
+          36,
+          39
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N77"
+      },
+      "KBL:107": {
+        "date": "2026-12-20",
+        "home": "ANY",
+        "away": "KOG",
+        "FT": [
+          92,
+          99
+        ],
+        "HT": [
+          50,
+          47
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N107"
+      },
+      "KBL:96": {
+        "date": "2026-12-13",
+        "home": "SK",
+        "away": "ANY",
+        "FT": [
+          69,
+          64
+        ],
+        "HT": [
+          42,
+          39
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N96"
+      },
+      "KBL:94": {
+        "date": "2026-12-12",
+        "home": "ANY",
+        "away": "GOY",
+        "FT": [
+          81,
+          76
+        ],
+        "HT": [
+          43,
+          35
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N94"
+      },
+      "KBL:89": {
+        "date": "2026-12-08",
+        "home": "ANY",
+        "away": "MOB",
+        "FT": [
+          86,
+          70
+        ],
+        "HT": [
+          44,
+          28
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N89"
+      },
+      "KBL:82": {
+        "date": "2026-12-05",
+        "home": "GOY",
+        "away": "ANY",
+        "FT": [
+          68,
+          91
+        ],
+        "HT": [
+          32,
+          48
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N82"
+      },
+      "KBL:79": {
+        "date": "2026-12-03",
+        "home": "LG",
+        "away": "ANY",
+        "FT": [
+          82,
+          79
+        ],
+        "HT": [
+          46,
+          40
+        ],
+        "url": "https://statgg.com/en/kbl/matches/S49G01N79"
+      }
+    },
+    "season_sources": {
+      "CBA": [
+        "https://www.sportsgambler.com/betting-tips/basketball/beijing-royal-fighters-vs-qingdao-eagles-prediction-odds-2026-12-24/",
+        "https://sportswikii.com/basketball/match/beijing-royal-fighters-vs-qingdao-eagles-2026-12-24/"
+      ],
+      "KBL": [
+        "https://live4sport.net/basketball/match/suwon-kt-16297-vs-anyang-jungkwanjang-17891/",
+        "https://statgg.com/en/kbl",
+        "https://www.tokti.ai/betscore/proto/match/2026/152/125?lang=en"
+      ]
+    },
+    "schedule_crosschecks": [
+      "https://matchstat.com/predictions-tips/basketball/qingdao-eagles/beijing-royal-fighters/130128/181738/",
+      "https://beaverstats.com/kbl/lab/gameLab?gameCd=2026122460164901113",
+      "https://beaverstats.com/kbl/lab/gameLab?gameCd=2026122406704901114",
+      "https://pro-basket.com/en/game/287370/",
+      "https://pro-basket.com/ru/game/287369/"
+    ],
+    "note": "Recent team rows manually transcribed from observed pre-target regular season FT and actual Q1+Q2. Some older game lists are stale; KCC latest Dec21 separately checked. 42 team observations, 40 unique games; not fully independently audited. Season aggregate not exact last20 within 60 days. OT included in FT."
+  },
+  "team_inputs": {
+    "BRF": {
+      "FT7": {
+        "PF": 97.57142857142857,
+        "PA": 86.57142857142857,
+        "n": 7
+      },
+      "FTseason": {
+        "n": 16,
+        "PF": 97.8125,
+        "PA": 85.125
+      },
+      "HT7": {
+        "PF": 53.285714285714285,
+        "PA": 46.57142857142857,
+        "n": 7
+      },
+      "HT5": {
+        "PF": 52.6,
+        "PA": 49.6,
+        "n": 5
+      }
+    },
+    "QDE": {
+      "FT7": {
+        "PF": 90.57142857142857,
+        "PA": 80.85714285714286,
+        "n": 7
+      },
+      "FTseason": {
+        "n": 16,
+        "PF": 91.1875,
+        "PA": 86.5
+      },
+      "HT7": {
+        "PF": 50.714285714285715,
+        "PA": 40.857142857142854,
+        "n": 7
+      },
+      "HT5": {
+        "PF": 51,
+        "PA": 39,
+        "n": 5
+      }
+    },
+    "KCC": {
+      "FT7": {
+        "PF": 86.28571428571429,
+        "PA": 90.28571428571429,
+        "n": 7
+      },
+      "FTseason": {
+        "n": 24,
+        "PF": 86.375,
+        "PA": 89
+      },
+      "HT7": {
+        "PF": 44.285714285714285,
+        "PA": 45.857142857142854,
+        "n": 7
+      },
+      "HT5": {
+        "PF": 42.8,
+        "PA": 46.4,
+        "n": 5
+      }
+    },
+    "DB": {
+      "FT7": {
+        "PF": 78.14285714285714,
+        "PA": 78.42857142857143,
+        "n": 7
+      },
+      "FTseason": {
+        "n": 22,
+        "PF": 86.13636363636364,
+        "PA": 85.54545454545455
+      },
+      "HT7": {
+        "PF": 41.57142857142857,
+        "PA": 40.142857142857146,
+        "n": 7
+      },
+      "HT5": {
+        "PF": 41,
+        "PA": 39.8,
+        "n": 5
+      }
+    },
+    "KT": {
+      "FT7": {
+        "PF": 88.14285714285714,
+        "PA": 85.71428571428571,
+        "n": 7
+      },
+      "FTseason": {
+        "n": 22,
+        "PF": 85.72727272727273,
+        "PA": 86.4090909090909
+      },
+      "HT7": {
+        "PF": 44.857142857142854,
+        "PA": 45.42857142857143,
+        "n": 7
+      },
+      "HT5": {
+        "PF": 46.6,
+        "PA": 48.4,
+        "n": 5
+      }
+    },
+    "ANY": {
+      "FT7": {
+        "PF": 81.85714285714286,
+        "PA": 79.14285714285714,
+        "n": 7
+      },
+      "FTseason": {
+        "n": 23,
+        "PF": 83.17391304347827,
+        "PA": 79.08695652173913
+      },
+      "HT7": {
+        "PF": 44.57142857142857,
+        "PA": 40.142857142857146,
+        "n": 7
+      },
+      "HT5": {
+        "PF": 44.8,
+        "PA": 40.6,
+        "n": 5
+      }
+    }
+  },
+  "formula": {
+    "FT": "average of recent7 and season matchup PF/PA arithmetic",
+    "HT": "average of recent7 and recent5 matchup PF/PA arithmetic based on actual halftime points",
+    "same_matchup_formula": "H=(PF_H+PA_A)/2; A=(PF_A+PA_H)/2",
+    "normalization": "Exploratory score = minimum abs signed market gap if variant signs agree / sqrt((sample_var_H+sample_var_A)/2), where each variance is from last7 observed actual game totals or team margins in the same period and market. Observed game volatility is not forecast residual variance; not probability, calibration, or permanent C16 adoption. Overlapping windows not independent.",
+    "selection_rule": "One concordant market with max exploratory normalized score per fixture, ties by raw min gap then code. Same 3 choices as raw min gap max. One paper group of three unique fixtures by 5-10-15. No minimum floor beyond positive agreement. Predeclared before outcomes, not validated."
+  },
+  "games": [
+    {
+      "id": "100110875",
+      "league": "CBA",
+      "home": "BRF",
+      "away": "QDE",
+      "tipoff_vn": "2026-12-24T18:35:00+07:00",
+      "user_quote": {
+        "FT": [
+          175,
+          0.95,
+          0.95,
+          -5.5,
+          0.99,
+          0.91
+        ],
+        "HT": [
+          89.5,
+          0.93,
+          0.96,
+          -3,
+          0.92,
+          0.97
+        ]
+      },
+      "variants": {
+        "FT": {
+          "recent7": {
+            "home": 89.21428571428572,
+            "away": 88.57142857142857,
+            "total": 177.78571428571428,
+            "margin": 0.642857142857153
+          },
+          "season": {
+            "home": 92.15625,
+            "away": 88.15625,
+            "total": 180.3125,
+            "margin": 4
+          },
+          "blend": {
+            "home": 90.68526785714286,
+            "away": 88.36383928571428,
+            "total": 179.04910714285714,
+            "margin": 2.3214285714285765
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 47.07142857142857,
+            "away": 48.64285714285714,
+            "total": 95.71428571428571,
+            "margin": -1.5714285714285694
+          },
+          "recent5": {
+            "home": 45.8,
+            "away": 50.3,
+            "total": 96.1,
+            "margin": -4.5
+          },
+          "blend": {
+            "home": 46.43571428571428,
+            "away": 49.47142857142857,
+            "total": 95.90714285714284,
+            "margin": -3.0357142857142847
+          }
+        }
+      },
+      "markets": [
+        {
+          "code": "B012-R1-G01-FT-OU-OVER-175",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "line": 175,
+          "odds_hk": 0.95,
+          "signed_gaps": [
+            2.7857142857142776,
+            5.3125
+          ],
+          "mean_signed_gap": 4.049107142857139,
+          "agreement": true,
+          "min_gap": 2.7857142857142776,
+          "pooled_observed_sd": 15.227637780724638,
+          "normalized_diagnostic": 0.18293804500921834,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        {
+          "code": "B012-R1-G01-FT-AH-QDE-5.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "QDE",
+          "line": 5.5,
+          "odds_hk": 0.91,
+          "signed_gaps": [
+            -4.857142857142847,
+            -1.5
+          ],
+          "mean_signed_gap": -3.1785714285714235,
+          "agreement": true,
+          "min_gap": 1.5,
+          "pooled_observed_sd": 16.415004750300287,
+          "normalized_diagnostic": 0.09137980907209667,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        {
+          "code": "B012-R1-G01-HT-OU-OVER-89.5",
+          "period": "HT",
+          "market": "total",
+          "side": "OVER",
+          "line": 89.5,
+          "odds_hk": 0.93,
+          "signed_gaps": [
+            6.214285714285708,
+            6.599999999999994
+          ],
+          "mean_signed_gap": 6.407142857142851,
+          "agreement": true,
+          "min_gap": 6.214285714285708,
+          "pooled_observed_sd": 12.956888221365206,
+          "normalized_diagnostic": 0.47961251251968723,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        {
+          "code": "B012-R1-G01-HT-AH-QDE-3",
+          "period": "HT",
+          "market": "spread",
+          "side": "QDE",
+          "line": 3,
+          "odds_hk": 0.97,
+          "signed_gaps": [
+            -4.571428571428569,
+            -7.5
+          ],
+          "mean_signed_gap": -6.035714285714285,
+          "agreement": true,
+          "min_gap": 4.571428571428569,
+          "pooled_observed_sd": 13.590087423945299,
+          "normalized_diagnostic": 0.33637962941826693,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        }
+      ],
+      "selected": {
+        "code": "B012-R1-G01-HT-OU-OVER-89.5",
+        "period": "HT",
+        "market": "total",
+        "side": "OVER",
+        "line": 89.5,
+        "odds_hk": 0.93,
+        "signed_gaps": [
+          6.214285714285708,
+          6.599999999999994
+        ],
+        "mean_signed_gap": 6.407142857142851,
+        "agreement": true,
+        "min_gap": 6.214285714285708,
+        "pooled_observed_sd": 12.956888221365206,
+        "normalized_diagnostic": 0.47961251251968723,
+        "grade": "U",
+        "probability": null,
+        "EV": null
+      },
+      "confirmed_lineup": false,
+      "official_selection": null
+    },
+    {
+      "id": "S49G01N113",
+      "league": "KBL",
+      "home": "KCC",
+      "away": "DB",
+      "tipoff_vn": "2026-12-24T17:00:00+07:00",
+      "user_quote": {
+        "FT": [
+          173.5,
+          0.92,
+          0.97,
+          2,
+          0.94,
+          0.96
+        ],
+        "HT": [
+          88.5,
+          0.96,
+          0.93,
+          1,
+          0.95,
+          0.95
+        ]
+      },
+      "variants": {
+        "FT": {
+          "recent7": {
+            "home": 82.35714285714286,
+            "away": 84.21428571428572,
+            "total": 166.57142857142858,
+            "margin": -1.8571428571428612
+          },
+          "season": {
+            "home": 85.96022727272728,
+            "away": 87.56818181818181,
+            "total": 173.5284090909091,
+            "margin": -1.6079545454545325
+          },
+          "blend": {
+            "home": 84.15868506493507,
+            "away": 85.89123376623377,
+            "total": 170.04991883116884,
+            "margin": -1.7325487012986969
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 42.214285714285715,
+            "away": 43.71428571428571,
+            "total": 85.92857142857142,
+            "margin": -1.499999999999993
+          },
+          "recent5": {
+            "home": 41.3,
+            "away": 43.7,
+            "total": 85,
+            "margin": -2.4000000000000057
+          },
+          "blend": {
+            "home": 41.75714285714285,
+            "away": 43.707142857142856,
+            "total": 85.46428571428571,
+            "margin": -1.9499999999999993
+          }
+        }
+      },
+      "markets": [
+        {
+          "code": "B012-R1-G02-FT-OU-UNDER-173.5",
+          "period": "FT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 173.5,
+          "odds_hk": 0.97,
+          "signed_gaps": [
+            -6.928571428571416,
+            0.028409090909093493
+          ],
+          "mean_signed_gap": -3.4500811688311614,
+          "agreement": false,
+          "min_gap": 0,
+          "pooled_observed_sd": 12.190941211368695,
+          "normalized_diagnostic": 0,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        {
+          "code": "B012-R1-G02-FT-AH-KCC-2",
+          "period": "FT",
+          "market": "spread",
+          "side": "KCC",
+          "line": 2,
+          "odds_hk": 0.94,
+          "signed_gaps": [
+            0.1428571428571388,
+            0.39204545454546746
+          ],
+          "mean_signed_gap": 0.26745129870130313,
+          "agreement": true,
+          "min_gap": 0.1428571428571388,
+          "pooled_observed_sd": 11.326328367379885,
+          "normalized_diagnostic": 0.012612837825589713,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        {
+          "code": "B012-R1-G02-HT-OU-UNDER-88.5",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 88.5,
+          "odds_hk": 0.93,
+          "signed_gaps": [
+            -2.5714285714285836,
+            -3.5
+          ],
+          "mean_signed_gap": -3.035714285714292,
+          "agreement": true,
+          "min_gap": 2.5714285714285836,
+          "pooled_observed_sd": 9.193683131575154,
+          "normalized_diagnostic": 0.2796951487915834,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        {
+          "code": "B012-R1-G02-HT-AH-DB--1",
+          "period": "HT",
+          "market": "spread",
+          "side": "DB",
+          "line": -1,
+          "odds_hk": 0.95,
+          "signed_gaps": [
+            -0.4999999999999929,
+            -1.4000000000000057
+          ],
+          "mean_signed_gap": -0.9499999999999993,
+          "agreement": true,
+          "min_gap": 0.4999999999999929,
+          "pooled_observed_sd": 7.785823502947369,
+          "normalized_diagnostic": 0.06421928262446676,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        }
+      ],
+      "selected": {
+        "code": "B012-R1-G02-HT-OU-UNDER-88.5",
+        "period": "HT",
+        "market": "total",
+        "side": "UNDER",
+        "line": 88.5,
+        "odds_hk": 0.93,
+        "signed_gaps": [
+          -2.5714285714285836,
+          -3.5
+        ],
+        "mean_signed_gap": -3.035714285714292,
+        "agreement": true,
+        "min_gap": 2.5714285714285836,
+        "pooled_observed_sd": 9.193683131575154,
+        "normalized_diagnostic": 0.2796951487915834,
+        "grade": "U",
+        "probability": null,
+        "EV": null
+      },
+      "confirmed_lineup": false,
+      "official_selection": null
+    },
+    {
+      "id": "S49G01N114",
+      "league": "KBL",
+      "home": "KT",
+      "away": "ANY",
+      "tipoff_vn": "2026-12-24T17:00:00+07:00",
+      "user_quote": {
+        "FT": [
+          165.5,
+          0.94,
+          0.96,
+          -3.5,
+          0.97,
+          0.93
+        ],
+        "HT": [
+          84,
+          0.96,
+          0.93,
+          -1.5,
+          0.91,
+          0.98
+        ]
+      },
+      "variants": {
+        "FT": {
+          "recent7": {
+            "home": 83.64285714285714,
+            "away": 83.78571428571428,
+            "total": 167.42857142857142,
+            "margin": -0.1428571428571388
+          },
+          "season": {
+            "home": 82.40711462450594,
+            "away": 84.7915019762846,
+            "total": 167.19861660079053,
+            "margin": -2.3843873517786562
+          },
+          "blend": {
+            "home": 83.02498588368154,
+            "away": 84.28860813099944,
+            "total": 167.31359401468097,
+            "margin": -1.2636222473178975
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 42.5,
+            "away": 45,
+            "total": 87.5,
+            "margin": -2.5
+          },
+          "recent5": {
+            "home": 43.6,
+            "away": 46.599999999999994,
+            "total": 90.19999999999999,
+            "margin": -2.999999999999993
+          },
+          "blend": {
+            "home": 43.05,
+            "away": 45.8,
+            "total": 88.85,
+            "margin": -2.7499999999999964
+          }
+        }
+      },
+      "markets": [
+        {
+          "code": "B012-R1-G03-FT-OU-OVER-165.5",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "line": 165.5,
+          "odds_hk": 0.94,
+          "signed_gaps": [
+            1.9285714285714164,
+            1.6986166007905297
+          ],
+          "mean_signed_gap": 1.813594014680973,
+          "agreement": true,
+          "min_gap": 1.6986166007905297,
+          "pooled_observed_sd": 18.121941449656045,
+          "normalized_diagnostic": 0.09373259512560501,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        {
+          "code": "B012-R1-G03-FT-AH-ANY-3.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "ANY",
+          "line": 3.5,
+          "odds_hk": 0.93,
+          "signed_gaps": [
+            -3.642857142857139,
+            -5.884387351778656
+          ],
+          "mean_signed_gap": -4.7636222473178975,
+          "agreement": true,
+          "min_gap": 3.642857142857139,
+          "pooled_observed_sd": 12.13515161676626,
+          "normalized_diagnostic": 0.30019049270254416,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        {
+          "code": "B012-R1-G03-HT-OU-OVER-84",
+          "period": "HT",
+          "market": "total",
+          "side": "OVER",
+          "line": 84,
+          "odds_hk": 0.96,
+          "signed_gaps": [
+            3.5,
+            6.199999999999989
+          ],
+          "mean_signed_gap": 4.849999999999994,
+          "agreement": true,
+          "min_gap": 3.5,
+          "pooled_observed_sd": 10.672617387724621,
+          "normalized_diagnostic": 0.32794204765792623,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        {
+          "code": "B012-R1-G03-HT-AH-ANY-1.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "ANY",
+          "line": 1.5,
+          "odds_hk": 0.98,
+          "signed_gaps": [
+            -4,
+            -4.499999999999993
+          ],
+          "mean_signed_gap": -4.2499999999999964,
+          "agreement": true,
+          "min_gap": 4,
+          "pooled_observed_sd": 9.306935457982268,
+          "normalized_diagnostic": 0.4297870140024797,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        }
+      ],
+      "selected": {
+        "code": "B012-R1-G03-HT-AH-ANY-1.5",
+        "period": "HT",
+        "market": "spread",
+        "side": "ANY",
+        "line": 1.5,
+        "odds_hk": 0.98,
+        "signed_gaps": [
+          -4,
+          -4.499999999999993
+        ],
+        "mean_signed_gap": -4.2499999999999964,
+        "agreement": true,
+        "min_gap": 4,
+        "pooled_observed_sd": 9.306935457982268,
+        "normalized_diagnostic": 0.4297870140024797,
+        "grade": "U",
+        "probability": null,
+        "EV": null
+      },
+      "confirmed_lineup": false,
+      "official_selection": null
+    }
+  ],
+  "context": {
+    "BRF_QDE": {
+      "season_home_away_sensitivity": {
+        "home_inputs": {
+          "PF": 95.9,
+          "PA": 83.1,
+          "n": 8
+        },
+        "away_inputs": {
+          "PF": 85.4,
+          "PA": 90.1,
+          "n": 7
+        },
+        "forecast": {
+          "home": 93,
+          "away": 84.25,
+          "total": 177.25,
+          "margin": 8.75
+        },
+        "source": "https://matchstat.com/predictions-tips/basketball/qingdao-eagles/beijing-royal-fighters/130128/181738/",
+        "note": "Away spread direction flips; no independent injury-adjusted model."
+      },
+      "roster": "Dongqiudi preview expected starters based on season start counts; no confirmed lineups; current rotation may differ. Last completed game BRF 68-83 ZGL, QDE 107-76 NGB.",
+      "source": "https://m.dongqiudi.com/xinwen/491332",
+      "H2H": "March 30 2026 QDE 105-80 BRF; Jan30 BRF 69-64 QDE, older than 60d."
+    },
+    "KCC_DB": {
+      "rest_full_calendar_days": {
+        "KCC": 2,
+        "DB": 4
+      },
+      "H2H": [
+        [
+          79,
+          85
+        ],
+        [
+          90,
+          74
+        ]
+      ],
+      "roster": "Coach interview Dec19 confirms Ellenson and Lee Chae-hyung missed previous SK game; no confirmation for Dec24. Newspim AI-assisted preview reports uncertain status; no quantitative injury adjustment.",
+      "sources": [
+        "https://www.jumpball.co.kr/news/newsview.php?ncode=1065588857338268",
+        "https://www.newspim.com/news/view/20261223001067",
+        "https://statgg.com/en/kbl/matches/S49G01N113"
+      ]
+    },
+    "KT_ANY": {
+      "rest_full_calendar_days": {
+        "KT": 3,
+        "ANY": 3
+      },
+      "H2H": [
+        [
+          69,
+          89
+        ],
+        [
+          92,
+          90
+        ]
+      ],
+      "roster": "Jumpball Dec24: Paris Bass 29.9 PPG, 22.0 vs Anyang in two games; Anyang multiple injuries, signed D. Hernandez Dec23; Kim Sunhyung returned. No confirmed five or injury value model.",
+      "sources": [
+        "https://jumpball.co.kr/news/newsview.php?ncode=1065541385100608",
+        "https://www.jemin.com/news/articleView.html?idxno=854160",
+        "https://mobile2.newspim.com/news/view/20261223001320"
+      ]
+    }
+  },
+  "paper_groups": [
+    {
+      "id": "B012-R1-D1",
+      "legs": [
+        {
+          "code": "B012-R1-G01-HT-OU-OVER-89.5",
+          "period": "HT",
+          "market": "total",
+          "side": "OVER",
+          "line": 89.5,
+          "odds_hk": 0.93,
+          "signed_gaps": [
+            6.214285714285708,
+            6.599999999999994
+          ],
+          "mean_signed_gap": 6.407142857142851,
+          "agreement": true,
+          "min_gap": 6.214285714285708,
+          "pooled_observed_sd": 12.956888221365206,
+          "normalized_diagnostic": 0.47961251251968723,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "fixture_id": "100110875",
+          "fixture": "BRF-QDE"
+        },
+        {
+          "code": "B012-R1-G03-HT-AH-ANY-1.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "ANY",
+          "line": 1.5,
+          "odds_hk": 0.98,
+          "signed_gaps": [
+            -4,
+            -4.499999999999993
+          ],
+          "mean_signed_gap": -4.2499999999999964,
+          "agreement": true,
+          "min_gap": 4,
+          "pooled_observed_sd": 9.306935457982268,
+          "normalized_diagnostic": 0.4297870140024797,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "fixture_id": "S49G01N114",
+          "fixture": "KT-ANY"
+        },
+        {
+          "code": "B012-R1-G02-HT-OU-UNDER-88.5",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 88.5,
+          "odds_hk": 0.93,
+          "signed_gaps": [
+            -2.5714285714285836,
+            -3.5
+          ],
+          "mean_signed_gap": -3.035714285714292,
+          "agreement": true,
+          "min_gap": 2.5714285714285836,
+          "pooled_observed_sd": 9.193683131575154,
+          "normalized_diagnostic": 0.2796951487915834,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "fixture_id": "S49G01N113",
+          "fixture": "KCC-DB"
+        }
+      ],
+      "grade": "U",
+      "probability": null,
+      "paper_only": true,
+      "status": "pending"
+    }
+  ],
+  "coverage": {
+    "fixtures": 3,
+    "history_team_rows": 42,
+    "unique_historical_games": 40,
+    "quoted_markets": 12,
+    "quoted_prices": 24,
+    "diagnostic_markets": 12,
+    "confirmed_lineups": 0,
+    "official_selections": 0,
+    "paper_groups": 1
+  },
+  "decision": {
+    "official_cash_selections": [],
+    "official_cash_tickets": [],
+    "cash_recommendation": "no basis for real-money action",
+    "C1_full_executed": false,
+    "weights_changed": false,
+    "classification": "U",
+    "HAR_PLAY_verified": false,
+    "KU_book_confirmed": false
+  },
+  "postmortem": {
+    "next": "P12",
+    "rule": "Grade all 12 frozen directional diagnostic codes with original line/odds and signed settlement margin; selected 3 and D1 separately; actual HT/FT and score residuals by period/league; no pooling with NBA calibration or P11 counts; source and OT audit; no model promotion or retrospective changes."
+  }
+}
