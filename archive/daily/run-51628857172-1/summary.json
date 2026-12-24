@@ -1,0 +1,50 @@
+{
+  "collected_at": "2026-12-24T16:53:41.073507+00:00",
+  "date_basis": "provider_calendar",
+  "results": {
+    "2026-12-23": {
+      "NBA": {
+        "status": "OK",
+        "rows": 15,
+        "sha256": "43feac04eccd64740d922aaf66610d8a417326be9e8fa8d742f06e9b84a75982"
+      },
+      "CBA": {
+        "status": "OK",
+        "rows": 7,
+        "sha256": "3f452980496d63ddec9ad18a7d28b67b60b7d21564aef5de0456ebf5d12c2f09"
+      },
+      "KBL": {
+        "status": "OK",
+        "rows": 1,
+        "sha256": "65ec38ac943103b9ddf825b95a10d7ef07f6ee8c265622273eef1041941f6cb6"
+      },
+      "NBL": {
+        "status": "OK",
+        "rows": 1,
+        "sha256": "bac99601cbc9089b369af776c61e301bf65287a67aa47d947243249fa10d42c6"
+      }
+    },
+    "2026-12-24": {
+      "NBA": {
+        "status": "EMPTY_UNVERIFIED",
+        "rows": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "CBA": {
+        "status": "OK",
+        "rows": 1,
+        "sha256": "2ee0d3d2308fda6d2efdbc973cd32eda9f52923baf1a16b2d80527f1a1e707db"
+      },
+      "KBL": {
+        "status": "OK",
+        "rows": 2,
+        "sha256": "f197b957c69b484b509ff6c3e4ced0861031ac9834d11afca06cb778a398a228"
+      },
+      "NBL": {
+        "status": "OK",
+        "rows": 1,
+        "sha256": "8851407251a147362557bac34f15bd8f57f12135f67d642c82d2f0118613ec01"
+      }
+    }
+  }
+}
