@@ -1,0 +1,1674 @@
+{
+  "batch": "B012",
+  "postmortem": "P12",
+  "revision": "complete-scoring-2",
+  "request_time_vn": "2026-12-25T00:31:00+07:00",
+  "status": "all_3_scored_league_FT_reconciled_secondary_HT",
+  "frozen": {
+    "path": "archive/research/B012/R1-asia-paper-diagnostic.json",
+    "sha": "f6194731b7484b0d5dfaa880af26f9a51f196f7b",
+    "clock_checked_vn": "2026-12-24T15:48:39+07:00"
+  },
+  "coverage": {
+    "fixtures": 3,
+    "FT_reported": 3,
+    "HT_reported": 3,
+    "primary_confirmed": 3,
+    "primary_confirmed_definition": "league schedule/score archives confirming FT only; official HT quarter tables not retrieved",
+    "markets_scored": 12,
+    "markets_pending": 0,
+    "group_results_known": 1,
+    "group_legs_pending": 0
+  },
+  "rows": [
+    {
+      "id": "100110875",
+      "league": "CBA",
+      "home": "BRF",
+      "away": "QDE",
+      "actual": {
+        "status": "FINAL_CONFIRMED",
+        "HT": {
+          "home": 60,
+          "away": 55,
+          "total": 115,
+          "margin": 5
+        },
+        "FT": {
+          "home": 96,
+          "away": 109,
+          "total": 205,
+          "margin": -13
+        },
+        "quarters": [
+          [
+            25,
+            35,
+            16,
+            20
+          ],
+          [
+            30,
+            25,
+            33,
+            21
+          ]
+        ],
+        "live_observation": null,
+        "source_urls": [
+          "https://cba.sports.sina.com.cn/cba/schedule/show/22659/",
+          "https://www.sofascore.com/basketball/match/beijing-royal-fighters-qingdao-eagles/DccbsNJxb",
+          "https://www.livescore.com/en/basketball/china/cba/beijing-royal-fighters-vs-qingdao-eagles/1895789/",
+          "https://www.jingcai.com/live/basketballdetail-3941208.html",
+          "https://www.dongqiudi.com/articles/6781539.html",
+          "https://m.qiumiwu.com/game/stat-118856953831",
+          "https://playsift.com/match/fc995dad-cca7-4bf8-bdb9-6d5282a9dcc0/basketball/china-cba/beijing-royal-fighters-vs-qingdao-eagles"
+        ],
+        "source_quality": "CBA league archive final status + matching published quarter tables and postgame article; no official league quarter table retrieved",
+        "previous_live_observation": {
+          "period": "Q2_in_progress",
+          "score": [
+            36,
+            38
+          ],
+          "Q1": [
+            25,
+            30
+          ],
+          "Q2_partial": [
+            11,
+            8
+          ],
+          "source": "https://playsift.com/match/fc995dad-cca7-4bf8-bdb9-6d5282a9dcc0/basketball/china-cba/beijing-royal-fighters-vs-qingdao-eagles",
+          "timestamp": null,
+          "note": "Search result only; direct open failed; not final HT or current clock guarantee"
+        },
+        "OT": false,
+        "archive_confirmation": {
+          "path": "archive/daily/run-51628857172-1/2026-12-24/CBA.json",
+          "sha": "a92ccec853ffe1dff19dc0a05c80f96f37d64cd8",
+          "status": 4,
+          "score": [
+            96,
+            109
+          ],
+          "collected_utc": "2026-12-24T16:53:41.073507+00:00"
+        },
+        "boxscore_notes": {
+          "half_split": {
+            "first": [
+              60,
+              55
+            ],
+            "second": [
+              36,
+              54
+            ]
+          },
+          "Q3": [
+            16,
+            33
+          ],
+          "reported_player_points": {
+            "BRF": {
+              "Grant_Riller": 32,
+              "Harry_Giles": 20,
+              "Liao_Sanning": 16
+            },
+            "QDE": {
+              "Quinndary_Weatherspoon": 25,
+              "Duan_Angjun": 24,
+              "Jordan_Mickey": 23
+            }
+          },
+          "postgame_lineups": {
+            "BRF": [
+              "Harry Giles",
+              "Liao Sanning",
+              "Javonte Cook",
+              "Zhang Fan",
+              "Zhao Jiayi"
+            ],
+            "QDE": [
+              "Quinndary Weatherspoon",
+              "Duan Angjun",
+              "Jordan Mickey",
+              "Wang Ruize",
+              "Ji Zhuo"
+            ]
+          },
+          "source": "https://www.dongqiudi.com/articles/6781539.html"
+        }
+      },
+      "forecasts": {
+        "FT": {
+          "recent7": {
+            "home": 89.21428571428572,
+            "away": 88.57142857142857,
+            "total": 177.78571428571428,
+            "margin": 0.642857142857153
+          },
+          "season": {
+            "home": 92.15625,
+            "away": 88.15625,
+            "total": 180.3125,
+            "margin": 4
+          },
+          "blend": {
+            "home": 90.68526785714286,
+            "away": 88.36383928571428,
+            "total": 179.04910714285714,
+            "margin": 2.3214285714285765
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 47.07142857142857,
+            "away": 48.64285714285714,
+            "total": 95.71428571428571,
+            "margin": -1.5714285714285694
+          },
+          "recent5": {
+            "home": 45.8,
+            "away": 50.3,
+            "total": 96.1,
+            "margin": -4.5
+          },
+          "blend": {
+            "home": 46.43571428571428,
+            "away": 49.47142857142857,
+            "total": 95.90714285714284,
+            "margin": -3.0357142857142847
+          }
+        }
+      },
+      "original_quote": {
+        "FT": [
+          175,
+          0.95,
+          0.95,
+          -5.5,
+          0.99,
+          0.91
+        ],
+        "HT": [
+          89.5,
+          0.93,
+          0.96,
+          -3,
+          0.92,
+          0.97
+        ]
+      },
+      "markets": [
+        {
+          "code": "B012-R1-G01-FT-OU-OVER-175",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "line": 175,
+          "odds_hk": 0.95,
+          "signed_gaps": [
+            2.7857142857142776,
+            5.3125
+          ],
+          "mean_signed_gap": 4.049107142857139,
+          "agreement": true,
+          "min_gap": 2.7857142857142776,
+          "pooled_observed_sd": 15.227637780724638,
+          "normalized_diagnostic": 0.18293804500921834,
+          "grade": "W",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": 30,
+          "chosen": false
+        },
+        {
+          "code": "B012-R1-G01-FT-AH-QDE-5.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "QDE",
+          "line": 5.5,
+          "odds_hk": 0.91,
+          "signed_gaps": [
+            -4.857142857142847,
+            -1.5
+          ],
+          "mean_signed_gap": -3.1785714285714235,
+          "agreement": true,
+          "min_gap": 1.5,
+          "pooled_observed_sd": 16.415004750300287,
+          "normalized_diagnostic": 0.09137980907209667,
+          "grade": "W",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": 18.5,
+          "chosen": false
+        },
+        {
+          "code": "B012-R1-G01-HT-OU-OVER-89.5",
+          "period": "HT",
+          "market": "total",
+          "side": "OVER",
+          "line": 89.5,
+          "odds_hk": 0.93,
+          "signed_gaps": [
+            6.214285714285708,
+            6.599999999999994
+          ],
+          "mean_signed_gap": 6.407142857142851,
+          "agreement": true,
+          "min_gap": 6.214285714285708,
+          "pooled_observed_sd": 12.956888221365206,
+          "normalized_diagnostic": 0.47961251251968723,
+          "grade": "W",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": 25.5,
+          "chosen": true
+        },
+        {
+          "code": "B012-R1-G01-HT-AH-QDE-3",
+          "period": "HT",
+          "market": "spread",
+          "side": "QDE",
+          "line": 3,
+          "odds_hk": 0.97,
+          "signed_gaps": [
+            -4.571428571428569,
+            -7.5
+          ],
+          "mean_signed_gap": -6.035714285714285,
+          "agreement": true,
+          "min_gap": 4.571428571428569,
+          "pooled_observed_sd": 13.590087423945299,
+          "normalized_diagnostic": 0.33637962941826693,
+          "grade": "L",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": -2,
+          "chosen": false
+        }
+      ],
+      "selected": {
+        "code": "B012-R1-G01-HT-OU-OVER-89.5",
+        "period": "HT",
+        "market": "total",
+        "side": "OVER",
+        "line": 89.5,
+        "odds_hk": 0.93,
+        "signed_gaps": [
+          6.214285714285708,
+          6.599999999999994
+        ],
+        "mean_signed_gap": 6.407142857142851,
+        "agreement": true,
+        "min_gap": 6.214285714285708,
+        "pooled_observed_sd": 12.956888221365206,
+        "normalized_diagnostic": 0.47961251251968723,
+        "grade": "W",
+        "probability": null,
+        "EV": null,
+        "classification": "U",
+        "settlement_margin": 25.5,
+        "chosen": true
+      },
+      "errors": {
+        "HT": {
+          "recent7": {
+            "home": -12.92857142857143,
+            "away": -6.357142857142861,
+            "total": -19.285714285714292,
+            "margin": -6.571428571428569
+          },
+          "recent5": {
+            "home": -14.200000000000003,
+            "away": -4.700000000000003,
+            "total": -18.900000000000006,
+            "margin": -9.5
+          },
+          "blend": {
+            "home": -13.564285714285717,
+            "away": -5.528571428571432,
+            "total": -19.092857142857156,
+            "margin": -8.035714285714285
+          },
+          "market_line": {
+            "home": -13.75,
+            "away": -11.75,
+            "total": -25.5,
+            "margin": -2
+          }
+        },
+        "FT": {
+          "recent7": {
+            "home": -6.785714285714278,
+            "away": -20.42857142857143,
+            "total": -27.214285714285722,
+            "margin": 13.642857142857153
+          },
+          "season": {
+            "home": -3.84375,
+            "away": -20.84375,
+            "total": -24.6875,
+            "margin": 17
+          },
+          "blend": {
+            "home": -5.314732142857139,
+            "away": -20.636160714285722,
+            "total": -25.95089285714286,
+            "margin": 15.321428571428577
+          },
+          "market_line": {
+            "home": -5.75,
+            "away": -24.25,
+            "total": -30,
+            "margin": 18.5
+          }
+        }
+      }
+    },
+    {
+      "id": "S49G01N113",
+      "league": "KBL",
+      "home": "KCC",
+      "away": "DB",
+      "actual": {
+        "status": "FINAL_CONFIRMED",
+        "HT": {
+          "home": 44,
+          "away": 49,
+          "total": 93,
+          "margin": -5
+        },
+        "FT": {
+          "home": 101,
+          "away": 84,
+          "total": 185,
+          "margin": 17
+        },
+        "quarters": [
+          [
+            23,
+            21,
+            29,
+            28
+          ],
+          [
+            16,
+            33,
+            22,
+            13
+          ]
+        ],
+        "source_urls": [
+          "https://statgg.com/en/kbl/matches/S49G01N113",
+          "https://www.kbl.or.kr/match/record/S49G01N113/20261224"
+        ],
+        "source_quality": "KBL league archive confirms FT; StatGG quarter table and boxscore confirm HT; official quarter table not retrieved",
+        "OT": false,
+        "boxscore_notes": {
+          "KCC_3P": "16/29",
+          "Heo_Hoon": {
+            "points": 27,
+            "three_pointers": "6/10"
+          },
+          "Henry_Ellenson": {
+            "points": 22,
+            "note": "played after missing previous game; availability was unresolved in frozen R1"
+          },
+          "half_split": {
+            "first": [
+              44,
+              49
+            ],
+            "second": [
+              57,
+              35
+            ]
+          }
+        },
+        "archive_confirmation": {
+          "path": "archive/daily/run-51628857172-1/2026-12-24/KBL.json",
+          "sha": "79119e17c117f50dc54a51443eb9a2199572a1fb",
+          "is_ended": 1,
+          "score": [
+            101,
+            84
+          ],
+          "collected_utc": "2026-12-24T16:53:41.073507+00:00"
+        }
+      },
+      "forecasts": {
+        "FT": {
+          "recent7": {
+            "home": 82.35714285714286,
+            "away": 84.21428571428572,
+            "total": 166.57142857142858,
+            "margin": -1.8571428571428612
+          },
+          "season": {
+            "home": 85.96022727272728,
+            "away": 87.56818181818181,
+            "total": 173.5284090909091,
+            "margin": -1.6079545454545325
+          },
+          "blend": {
+            "home": 84.15868506493507,
+            "away": 85.89123376623377,
+            "total": 170.04991883116884,
+            "margin": -1.7325487012986969
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 42.214285714285715,
+            "away": 43.71428571428571,
+            "total": 85.92857142857142,
+            "margin": -1.499999999999993
+          },
+          "recent5": {
+            "home": 41.3,
+            "away": 43.7,
+            "total": 85,
+            "margin": -2.4000000000000057
+          },
+          "blend": {
+            "home": 41.75714285714285,
+            "away": 43.707142857142856,
+            "total": 85.46428571428571,
+            "margin": -1.9499999999999993
+          }
+        }
+      },
+      "original_quote": {
+        "FT": [
+          173.5,
+          0.92,
+          0.97,
+          2,
+          0.94,
+          0.96
+        ],
+        "HT": [
+          88.5,
+          0.96,
+          0.93,
+          1,
+          0.95,
+          0.95
+        ]
+      },
+      "markets": [
+        {
+          "code": "B012-R1-G02-FT-OU-UNDER-173.5",
+          "period": "FT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 173.5,
+          "odds_hk": 0.97,
+          "signed_gaps": [
+            -6.928571428571416,
+            0.028409090909093493
+          ],
+          "mean_signed_gap": -3.4500811688311614,
+          "agreement": false,
+          "min_gap": 0,
+          "pooled_observed_sd": 12.190941211368695,
+          "normalized_diagnostic": 0,
+          "grade": "L",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": -11.5,
+          "chosen": false
+        },
+        {
+          "code": "B012-R1-G02-FT-AH-KCC-2",
+          "period": "FT",
+          "market": "spread",
+          "side": "KCC",
+          "line": 2,
+          "odds_hk": 0.94,
+          "signed_gaps": [
+            0.1428571428571388,
+            0.39204545454546746
+          ],
+          "mean_signed_gap": 0.26745129870130313,
+          "agreement": true,
+          "min_gap": 0.1428571428571388,
+          "pooled_observed_sd": 11.326328367379885,
+          "normalized_diagnostic": 0.012612837825589713,
+          "grade": "W",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": 19,
+          "chosen": false
+        },
+        {
+          "code": "B012-R1-G02-HT-OU-UNDER-88.5",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 88.5,
+          "odds_hk": 0.93,
+          "signed_gaps": [
+            -2.5714285714285836,
+            -3.5
+          ],
+          "mean_signed_gap": -3.035714285714292,
+          "agreement": true,
+          "min_gap": 2.5714285714285836,
+          "pooled_observed_sd": 9.193683131575154,
+          "normalized_diagnostic": 0.2796951487915834,
+          "grade": "L",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": -4.5,
+          "chosen": true
+        },
+        {
+          "code": "B012-R1-G02-HT-AH-DB--1",
+          "period": "HT",
+          "market": "spread",
+          "side": "DB",
+          "line": -1,
+          "odds_hk": 0.95,
+          "signed_gaps": [
+            -0.4999999999999929,
+            -1.4000000000000057
+          ],
+          "mean_signed_gap": -0.9499999999999993,
+          "agreement": true,
+          "min_gap": 0.4999999999999929,
+          "pooled_observed_sd": 7.785823502947369,
+          "normalized_diagnostic": 0.06421928262446676,
+          "grade": "W",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": 4,
+          "chosen": false
+        }
+      ],
+      "selected": {
+        "code": "B012-R1-G02-HT-OU-UNDER-88.5",
+        "period": "HT",
+        "market": "total",
+        "side": "UNDER",
+        "line": 88.5,
+        "odds_hk": 0.93,
+        "signed_gaps": [
+          -2.5714285714285836,
+          -3.5
+        ],
+        "mean_signed_gap": -3.035714285714292,
+        "agreement": true,
+        "min_gap": 2.5714285714285836,
+        "pooled_observed_sd": 9.193683131575154,
+        "normalized_diagnostic": 0.2796951487915834,
+        "grade": "L",
+        "probability": null,
+        "EV": null,
+        "classification": "U",
+        "settlement_margin": -4.5,
+        "chosen": true
+      },
+      "errors": {
+        "HT": {
+          "recent7": {
+            "home": -1.7857142857142847,
+            "away": -5.285714285714292,
+            "total": -7.071428571428584,
+            "margin": 3.500000000000007
+          },
+          "recent5": {
+            "home": -2.700000000000003,
+            "away": -5.299999999999997,
+            "total": -8,
+            "margin": 2.5999999999999943
+          },
+          "blend": {
+            "home": -2.2428571428571473,
+            "away": -5.2928571428571445,
+            "total": -7.535714285714292,
+            "margin": 3.0500000000000007
+          },
+          "market_line": {
+            "home": -0.25,
+            "away": -4.25,
+            "total": -4.5,
+            "margin": 4
+          }
+        },
+        "FT": {
+          "recent7": {
+            "home": -18.64285714285714,
+            "away": 0.2142857142857224,
+            "total": -18.428571428571416,
+            "margin": -18.85714285714286
+          },
+          "season": {
+            "home": -15.03977272727272,
+            "away": 3.568181818181813,
+            "total": -11.471590909090907,
+            "margin": -18.607954545454533
+          },
+          "blend": {
+            "home": -16.84131493506493,
+            "away": 1.8912337662337677,
+            "total": -14.950081168831161,
+            "margin": -18.732548701298697
+          },
+          "market_line": {
+            "home": -15.25,
+            "away": 3.75,
+            "total": -11.5,
+            "margin": -19
+          }
+        }
+      }
+    },
+    {
+      "id": "S49G01N114",
+      "league": "KBL",
+      "home": "KT",
+      "away": "ANY",
+      "actual": {
+        "status": "FINAL_CONFIRMED",
+        "HT": {
+          "home": 41,
+          "away": 44,
+          "total": 85,
+          "margin": -3
+        },
+        "FT": {
+          "home": 70,
+          "away": 85,
+          "total": 155,
+          "margin": -15
+        },
+        "quarters": [
+          [
+            19,
+            22,
+            17,
+            12
+          ],
+          [
+            22,
+            22,
+            21,
+            20
+          ]
+        ],
+        "source_urls": [
+          "https://statgg.com/en/kbl/matches/S49G01N114",
+          "https://www.kbl.or.kr/match/record/S49G01N114/20261224"
+        ],
+        "source_quality": "KBL league archive confirms FT; StatGG quarter table and boxscore confirm HT; official quarter table not retrieved",
+        "OT": false,
+        "boxscore_notes": {
+          "KT_3P": "6/29",
+          "Paris_Bass": {
+            "points": 29,
+            "rebounds": 11
+          },
+          "Ha_Yun_Gi": {
+            "minutes": "14:22",
+            "points": 0
+          },
+          "Kim_Sunhyung": {
+            "minutes": "11:01",
+            "points": 4
+          },
+          "half_split": {
+            "first": [
+              41,
+              44
+            ],
+            "second": [
+              29,
+              41
+            ]
+          }
+        },
+        "archive_confirmation": {
+          "path": "archive/daily/run-51628857172-1/2026-12-24/KBL.json",
+          "sha": "79119e17c117f50dc54a51443eb9a2199572a1fb",
+          "is_ended": 1,
+          "score": [
+            70,
+            85
+          ],
+          "collected_utc": "2026-12-24T16:53:41.073507+00:00"
+        }
+      },
+      "forecasts": {
+        "FT": {
+          "recent7": {
+            "home": 83.64285714285714,
+            "away": 83.78571428571428,
+            "total": 167.42857142857142,
+            "margin": -0.1428571428571388
+          },
+          "season": {
+            "home": 82.40711462450594,
+            "away": 84.7915019762846,
+            "total": 167.19861660079053,
+            "margin": -2.3843873517786562
+          },
+          "blend": {
+            "home": 83.02498588368154,
+            "away": 84.28860813099944,
+            "total": 167.31359401468097,
+            "margin": -1.2636222473178975
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 42.5,
+            "away": 45,
+            "total": 87.5,
+            "margin": -2.5
+          },
+          "recent5": {
+            "home": 43.6,
+            "away": 46.599999999999994,
+            "total": 90.19999999999999,
+            "margin": -2.999999999999993
+          },
+          "blend": {
+            "home": 43.05,
+            "away": 45.8,
+            "total": 88.85,
+            "margin": -2.7499999999999964
+          }
+        }
+      },
+      "original_quote": {
+        "FT": [
+          165.5,
+          0.94,
+          0.96,
+          -3.5,
+          0.97,
+          0.93
+        ],
+        "HT": [
+          84,
+          0.96,
+          0.93,
+          -1.5,
+          0.91,
+          0.98
+        ]
+      },
+      "markets": [
+        {
+          "code": "B012-R1-G03-FT-OU-OVER-165.5",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "line": 165.5,
+          "odds_hk": 0.94,
+          "signed_gaps": [
+            1.9285714285714164,
+            1.6986166007905297
+          ],
+          "mean_signed_gap": 1.813594014680973,
+          "agreement": true,
+          "min_gap": 1.6986166007905297,
+          "pooled_observed_sd": 18.121941449656045,
+          "normalized_diagnostic": 0.09373259512560501,
+          "grade": "L",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": -10.5,
+          "chosen": false
+        },
+        {
+          "code": "B012-R1-G03-FT-AH-ANY-3.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "ANY",
+          "line": 3.5,
+          "odds_hk": 0.93,
+          "signed_gaps": [
+            -3.642857142857139,
+            -5.884387351778656
+          ],
+          "mean_signed_gap": -4.7636222473178975,
+          "agreement": true,
+          "min_gap": 3.642857142857139,
+          "pooled_observed_sd": 12.13515161676626,
+          "normalized_diagnostic": 0.30019049270254416,
+          "grade": "W",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": 18.5,
+          "chosen": false
+        },
+        {
+          "code": "B012-R1-G03-HT-OU-OVER-84",
+          "period": "HT",
+          "market": "total",
+          "side": "OVER",
+          "line": 84,
+          "odds_hk": 0.96,
+          "signed_gaps": [
+            3.5,
+            6.199999999999989
+          ],
+          "mean_signed_gap": 4.849999999999994,
+          "agreement": true,
+          "min_gap": 3.5,
+          "pooled_observed_sd": 10.672617387724621,
+          "normalized_diagnostic": 0.32794204765792623,
+          "grade": "W",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": 1,
+          "chosen": false
+        },
+        {
+          "code": "B012-R1-G03-HT-AH-ANY-1.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "ANY",
+          "line": 1.5,
+          "odds_hk": 0.98,
+          "signed_gaps": [
+            -4,
+            -4.499999999999993
+          ],
+          "mean_signed_gap": -4.2499999999999964,
+          "agreement": true,
+          "min_gap": 4,
+          "pooled_observed_sd": 9.306935457982268,
+          "normalized_diagnostic": 0.4297870140024797,
+          "grade": "W",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": 4.5,
+          "chosen": true
+        }
+      ],
+      "selected": {
+        "code": "B012-R1-G03-HT-AH-ANY-1.5",
+        "period": "HT",
+        "market": "spread",
+        "side": "ANY",
+        "line": 1.5,
+        "odds_hk": 0.98,
+        "signed_gaps": [
+          -4,
+          -4.499999999999993
+        ],
+        "mean_signed_gap": -4.2499999999999964,
+        "agreement": true,
+        "min_gap": 4,
+        "pooled_observed_sd": 9.306935457982268,
+        "normalized_diagnostic": 0.4297870140024797,
+        "grade": "W",
+        "probability": null,
+        "EV": null,
+        "classification": "U",
+        "settlement_margin": 4.5,
+        "chosen": true
+      },
+      "errors": {
+        "HT": {
+          "recent7": {
+            "home": 1.5,
+            "away": 1,
+            "total": 2.5,
+            "margin": 0.5
+          },
+          "recent5": {
+            "home": 2.6000000000000014,
+            "away": 2.5999999999999943,
+            "total": 5.199999999999989,
+            "margin": 7.105427357601002e-15
+          },
+          "blend": {
+            "home": 2.049999999999997,
+            "away": 1.7999999999999972,
+            "total": 3.8499999999999943,
+            "margin": 0.25000000000000355
+          },
+          "market_line": {
+            "home": 1.75,
+            "away": -2.75,
+            "total": -1,
+            "margin": 4.5
+          }
+        },
+        "FT": {
+          "recent7": {
+            "home": 13.642857142857139,
+            "away": -1.2142857142857224,
+            "total": 12.428571428571416,
+            "margin": 14.857142857142861
+          },
+          "season": {
+            "home": 12.407114624505937,
+            "away": -0.20849802371540704,
+            "total": 12.19861660079053,
+            "margin": 12.615612648221344
+          },
+          "blend": {
+            "home": 13.024985883681538,
+            "away": -0.7113918690005647,
+            "total": 12.313594014680973,
+            "margin": 13.736377752682102
+          },
+          "market_line": {
+            "home": 14.5,
+            "away": -4,
+            "total": 10.5,
+            "margin": 18.5
+          }
+        }
+      }
+    }
+  ],
+  "counts": {
+    "all": {
+      "W": 8,
+      "L": 4,
+      "PUSH": 0,
+      "PENDING": 0,
+      "n": 12,
+      "win_rate": 0.6666666666666666
+    },
+    "selected": {
+      "W": 2,
+      "L": 1,
+      "PUSH": 0,
+      "PENDING": 0,
+      "n": 3,
+      "win_rate": 0.6666666666666666
+    },
+    "unselected": {
+      "W": 6,
+      "L": 3,
+      "PUSH": 0,
+      "PENDING": 0,
+      "n": 9,
+      "win_rate": 0.6666666666666666
+    },
+    "HT": {
+      "W": 4,
+      "L": 2,
+      "PUSH": 0,
+      "PENDING": 0,
+      "n": 6,
+      "win_rate": 0.6666666666666666
+    },
+    "FT": {
+      "W": 4,
+      "L": 2,
+      "PUSH": 0,
+      "PENDING": 0,
+      "n": 6,
+      "win_rate": 0.6666666666666666
+    },
+    "total": {
+      "W": 3,
+      "L": 3,
+      "PUSH": 0,
+      "PENDING": 0,
+      "n": 6,
+      "win_rate": 0.5
+    },
+    "spread": {
+      "W": 5,
+      "L": 1,
+      "PUSH": 0,
+      "PENDING": 0,
+      "n": 6,
+      "win_rate": 0.8333333333333334
+    },
+    "agreement": {
+      "W": 8,
+      "L": 3,
+      "PUSH": 0,
+      "PENDING": 0,
+      "n": 11,
+      "win_rate": 0.7272727272727273
+    },
+    "disagreement": {
+      "W": 0,
+      "L": 1,
+      "PUSH": 0,
+      "PENDING": 0,
+      "n": 1,
+      "win_rate": 0
+    }
+  },
+  "groups": [
+    {
+      "id": "B012-R1-D1",
+      "legs": [
+        {
+          "code": "B012-R1-G01-HT-OU-OVER-89.5",
+          "period": "HT",
+          "market": "total",
+          "side": "OVER",
+          "line": 89.5,
+          "odds_hk": 0.93,
+          "signed_gaps": [
+            6.214285714285708,
+            6.599999999999994
+          ],
+          "mean_signed_gap": 6.407142857142851,
+          "agreement": true,
+          "min_gap": 6.214285714285708,
+          "pooled_observed_sd": 12.956888221365206,
+          "normalized_diagnostic": 0.47961251251968723,
+          "grade": "W",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": 25.5,
+          "chosen": true,
+          "fixture_id": "100110875",
+          "fixture": "BRF-QDE",
+          "actual_period": {
+            "home": 60,
+            "away": 55,
+            "total": 115,
+            "margin": 5
+          }
+        },
+        {
+          "code": "B012-R1-G03-HT-AH-ANY-1.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "ANY",
+          "line": 1.5,
+          "odds_hk": 0.98,
+          "signed_gaps": [
+            -4,
+            -4.499999999999993
+          ],
+          "mean_signed_gap": -4.2499999999999964,
+          "agreement": true,
+          "min_gap": 4,
+          "pooled_observed_sd": 9.306935457982268,
+          "normalized_diagnostic": 0.4297870140024797,
+          "grade": "W",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": 4.5,
+          "chosen": true,
+          "fixture_id": "S49G01N114",
+          "fixture": "KT-ANY",
+          "actual_period": {
+            "home": 41,
+            "away": 44,
+            "total": 85,
+            "margin": -3
+          }
+        },
+        {
+          "code": "B012-R1-G02-HT-OU-UNDER-88.5",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 88.5,
+          "odds_hk": 0.93,
+          "signed_gaps": [
+            -2.5714285714285836,
+            -3.5
+          ],
+          "mean_signed_gap": -3.035714285714292,
+          "agreement": true,
+          "min_gap": 2.5714285714285836,
+          "pooled_observed_sd": 9.193683131575154,
+          "normalized_diagnostic": 0.2796951487915834,
+          "grade": "L",
+          "probability": null,
+          "EV": null,
+          "classification": "U",
+          "settlement_margin": -4.5,
+          "chosen": true,
+          "fixture_id": "S49G01N113",
+          "fixture": "KCC-DB",
+          "actual_period": {
+            "home": 44,
+            "away": 49,
+            "total": 93,
+            "margin": -5
+          }
+        }
+      ],
+      "counts": {
+        "W": 2,
+        "L": 1,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 3,
+        "win_rate": 0.6666666666666666
+      },
+      "grade": "L",
+      "all_legs_settled": true,
+      "probability": null,
+      "paper_only": true
+    }
+  ],
+  "by_league": {
+    "CBA": {
+      "counts": {
+        "W": 3,
+        "L": 1,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 4,
+        "win_rate": 0.75
+      },
+      "selected": {
+        "W": 1,
+        "L": 0,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 1,
+        "win_rate": 1
+      },
+      "HT": {
+        "W": 1,
+        "L": 1,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 2,
+        "win_rate": 0.5
+      },
+      "FT": {
+        "W": 2,
+        "L": 0,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 2,
+        "win_rate": 1
+      },
+      "total": {
+        "W": 2,
+        "L": 0,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 2,
+        "win_rate": 1
+      },
+      "spread": {
+        "W": 1,
+        "L": 1,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 2,
+        "win_rate": 0.5
+      },
+      "metrics": {
+        "HT": {
+          "recent7": {
+            "n": 1,
+            "home": {
+              "MAE": 12.92857142857143,
+              "RMSE": 12.92857142857143,
+              "bias": -12.92857142857143
+            },
+            "away": {
+              "MAE": 6.357142857142861,
+              "RMSE": 6.357142857142861,
+              "bias": -6.357142857142861
+            },
+            "total": {
+              "MAE": 19.285714285714292,
+              "RMSE": 19.285714285714292,
+              "bias": -19.285714285714292
+            },
+            "margin": {
+              "MAE": 6.571428571428569,
+              "RMSE": 6.571428571428569,
+              "bias": -6.571428571428569
+            }
+          },
+          "recent5": {
+            "n": 1,
+            "home": {
+              "MAE": 14.200000000000003,
+              "RMSE": 14.200000000000003,
+              "bias": -14.200000000000003
+            },
+            "away": {
+              "MAE": 4.700000000000003,
+              "RMSE": 4.700000000000003,
+              "bias": -4.700000000000003
+            },
+            "total": {
+              "MAE": 18.900000000000006,
+              "RMSE": 18.900000000000006,
+              "bias": -18.900000000000006
+            },
+            "margin": {
+              "MAE": 9.5,
+              "RMSE": 9.5,
+              "bias": -9.5
+            }
+          },
+          "blend": {
+            "n": 1,
+            "home": {
+              "MAE": 13.564285714285717,
+              "RMSE": 13.564285714285717,
+              "bias": -13.564285714285717
+            },
+            "away": {
+              "MAE": 5.528571428571432,
+              "RMSE": 5.528571428571432,
+              "bias": -5.528571428571432
+            },
+            "total": {
+              "MAE": 19.092857142857156,
+              "RMSE": 19.092857142857156,
+              "bias": -19.092857142857156
+            },
+            "margin": {
+              "MAE": 8.035714285714285,
+              "RMSE": 8.035714285714285,
+              "bias": -8.035714285714285
+            }
+          },
+          "market_line": {
+            "n": 1,
+            "home": {
+              "MAE": 13.75,
+              "RMSE": 13.75,
+              "bias": -13.75
+            },
+            "away": {
+              "MAE": 11.75,
+              "RMSE": 11.75,
+              "bias": -11.75
+            },
+            "total": {
+              "MAE": 25.5,
+              "RMSE": 25.5,
+              "bias": -25.5
+            },
+            "margin": {
+              "MAE": 2,
+              "RMSE": 2,
+              "bias": -2
+            }
+          }
+        },
+        "FT": {
+          "recent7": {
+            "n": 1,
+            "home": {
+              "MAE": 6.785714285714278,
+              "RMSE": 6.785714285714278,
+              "bias": -6.785714285714278
+            },
+            "away": {
+              "MAE": 20.42857142857143,
+              "RMSE": 20.42857142857143,
+              "bias": -20.42857142857143
+            },
+            "total": {
+              "MAE": 27.214285714285722,
+              "RMSE": 27.214285714285722,
+              "bias": -27.214285714285722
+            },
+            "margin": {
+              "MAE": 13.642857142857153,
+              "RMSE": 13.642857142857153,
+              "bias": 13.642857142857153
+            }
+          },
+          "season": {
+            "n": 1,
+            "home": {
+              "MAE": 3.84375,
+              "RMSE": 3.84375,
+              "bias": -3.84375
+            },
+            "away": {
+              "MAE": 20.84375,
+              "RMSE": 20.84375,
+              "bias": -20.84375
+            },
+            "total": {
+              "MAE": 24.6875,
+              "RMSE": 24.6875,
+              "bias": -24.6875
+            },
+            "margin": {
+              "MAE": 17,
+              "RMSE": 17,
+              "bias": 17
+            }
+          },
+          "blend": {
+            "n": 1,
+            "home": {
+              "MAE": 5.314732142857139,
+              "RMSE": 5.314732142857139,
+              "bias": -5.314732142857139
+            },
+            "away": {
+              "MAE": 20.636160714285722,
+              "RMSE": 20.636160714285722,
+              "bias": -20.636160714285722
+            },
+            "total": {
+              "MAE": 25.95089285714286,
+              "RMSE": 25.95089285714286,
+              "bias": -25.95089285714286
+            },
+            "margin": {
+              "MAE": 15.321428571428577,
+              "RMSE": 15.321428571428577,
+              "bias": 15.321428571428577
+            }
+          },
+          "market_line": {
+            "n": 1,
+            "home": {
+              "MAE": 5.75,
+              "RMSE": 5.75,
+              "bias": -5.75
+            },
+            "away": {
+              "MAE": 24.25,
+              "RMSE": 24.25,
+              "bias": -24.25
+            },
+            "total": {
+              "MAE": 30,
+              "RMSE": 30,
+              "bias": -30
+            },
+            "margin": {
+              "MAE": 18.5,
+              "RMSE": 18.5,
+              "bias": 18.5
+            }
+          }
+        }
+      }
+    },
+    "KBL": {
+      "counts": {
+        "W": 5,
+        "L": 3,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 8,
+        "win_rate": 0.625
+      },
+      "selected": {
+        "W": 1,
+        "L": 1,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 2,
+        "win_rate": 0.5
+      },
+      "HT": {
+        "W": 3,
+        "L": 1,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 4,
+        "win_rate": 0.75
+      },
+      "FT": {
+        "W": 2,
+        "L": 2,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 4,
+        "win_rate": 0.5
+      },
+      "total": {
+        "W": 1,
+        "L": 3,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 4,
+        "win_rate": 0.25
+      },
+      "spread": {
+        "W": 4,
+        "L": 0,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 4,
+        "win_rate": 1
+      },
+      "metrics": {
+        "HT": {
+          "recent7": {
+            "n": 2,
+            "home": {
+              "MAE": 1.6428571428571423,
+              "RMSE": 1.6490566258021702,
+              "bias": -0.14285714285714235
+            },
+            "away": {
+              "MAE": 3.142857142857146,
+              "RMSE": 3.8038648444841034,
+              "bias": -2.142857142857146
+            },
+            "total": {
+              "MAE": 4.785714285714292,
+              "RMSE": 5.303541365956171,
+              "bias": -2.285714285714292
+            },
+            "margin": {
+              "MAE": 2.0000000000000036,
+              "RMSE": 2.500000000000005,
+              "bias": 2.0000000000000036
+            }
+          },
+          "recent5": {
+            "n": 2,
+            "home": {
+              "MAE": 2.650000000000002,
+              "RMSE": 2.6504716561397164,
+              "bias": -0.05000000000000071
+            },
+            "away": {
+              "MAE": 3.9499999999999957,
+              "RMSE": 4.174326292948357,
+              "bias": -1.3500000000000014
+            },
+            "total": {
+              "MAE": 6.599999999999994,
+              "RMSE": 6.746851117373196,
+              "bias": -1.4000000000000057
+            },
+            "margin": {
+              "MAE": 1.3000000000000007,
+              "RMSE": 1.8384776310850195,
+              "bias": 1.3000000000000007
+            }
+          },
+          "blend": {
+            "n": 2,
+            "home": {
+              "MAE": 2.1464285714285722,
+              "RMSE": 2.1485935124245015,
+              "bias": -0.09642857142857508
+            },
+            "away": {
+              "MAE": 3.546428571428571,
+              "RMSE": 3.9531213448801372,
+              "bias": -1.7464285714285737
+            },
+            "total": {
+              "MAE": 5.692857142857143,
+              "RMSE": 5.983706618640256,
+              "bias": -1.8428571428571487
+            },
+            "margin": {
+              "MAE": 1.6500000000000021,
+              "RMSE": 2.163908500838241,
+              "bias": 1.6500000000000021
+            }
+          },
+          "market_line": {
+            "n": 2,
+            "home": {
+              "MAE": 1,
+              "RMSE": 1.25,
+              "bias": 0.75
+            },
+            "away": {
+              "MAE": 3.5,
+              "RMSE": 3.5794552658190883,
+              "bias": -3.5
+            },
+            "total": {
+              "MAE": 2.75,
+              "RMSE": 3.2596012026013246,
+              "bias": -2.75
+            },
+            "margin": {
+              "MAE": 4.25,
+              "RMSE": 4.257346591481601,
+              "bias": 4.25
+            }
+          }
+        },
+        "FT": {
+          "recent7": {
+            "n": 2,
+            "home": {
+              "MAE": 16.14285714285714,
+              "RMSE": 16.335294204105836,
+              "bias": -2.5
+            },
+            "away": {
+              "MAE": 0.7142857142857224,
+              "RMSE": 0.8718968296952712,
+              "bias": -0.5
+            },
+            "total": {
+              "MAE": 15.428571428571416,
+              "RMSE": 15.717532132193345,
+              "bias": -3
+            },
+            "margin": {
+              "MAE": 16.85714285714286,
+              "RMSE": 16.97537231715766,
+              "bias": -2
+            }
+          },
+          "season": {
+            "n": 2,
+            "home": {
+              "MAE": 13.723443675889328,
+              "RMSE": 13.786429142342215,
+              "bias": -1.3163290513833914
+            },
+            "away": {
+              "MAE": 1.88833992094861,
+              "RMSE": 2.527389257069091,
+              "bias": 1.679841897233203
+            },
+            "total": {
+              "MAE": 11.835103754940718,
+              "RMSE": 11.840685051098594,
+              "bias": 0.3635128458498116
+            },
+            "margin": {
+              "MAE": 15.611783596837938,
+              "RMSE": 15.896692342365823,
+              "bias": -2.9961709486165944
+            }
+          },
+          "blend": {
+            "n": 2,
+            "home": {
+              "MAE": 14.933150409373233,
+              "RMSE": 15.0545698379619,
+              "bias": -1.9081645256916957
+            },
+            "away": {
+              "MAE": 1.3013128176171662,
+              "RMSE": 1.428783319790457,
+              "bias": 0.5899209486166015
+            },
+            "total": {
+              "MAE": 13.631837591756067,
+              "RMSE": 13.695428516717305,
+              "bias": -1.3182435770750942
+            },
+            "margin": {
+              "MAE": 16.2344632269904,
+              "RMSE": 16.425535830086446,
+              "bias": -2.498085474308297
+            }
+          },
+          "market_line": {
+            "n": 2,
+            "home": {
+              "MAE": 14.875,
+              "RMSE": 14.87972613995298,
+              "bias": -0.375
+            },
+            "away": {
+              "MAE": 3.875,
+              "RMSE": 3.877015604817706,
+              "bias": -0.125
+            },
+            "total": {
+              "MAE": 11,
+              "RMSE": 11.01135777277262,
+              "bias": -0.5
+            },
+            "margin": {
+              "MAE": 18.75,
+              "RMSE": 18.751666592599175,
+              "bias": -0.25
+            }
+          }
+        }
+      }
+    }
+  },
+  "notes": {
+    "B00": "All three FT reconciled to league collector archives. HT from matching public quarter tables for CBA, StatGG for KBL. All quarters sum to FT. Official league quarter tables not obtained.",
+    "B02": "Ellenson played; Heo Hoon 27 points and 6/10 threes; KT Bass 29/70 team points, Ha Yun Gi and Kim Sunhyung limited minutes. Postgame observations, not pregame causal adjustment. CBA postgame Qingdao Weatherspoon 25, Duan 24, Mickey 23; actual starters stored retrospectively, no lookahead.",
+    "B04": "KCC second half 57–35 vs first half 44–49; KT second half 29–41. Need actual period-specific pace and lineup information; not verified causal estimates. CBA 60–55 HT and 36–54 second half, Q3 16–33. Period changes visible but causes not identified from score alone.",
+    "C16": "Selected 2W1L, unselected 6W3L, equal rates; KBL 1W1L vs other 4W2L; CBA only one fixture. No demonstrated selection lift or calibration.",
+    "C19": "All U. No probability estimates, no official cash bets or calibrated group chance.",
+    "next": "P12 scoring complete. Official league quarter table audit remains outstanding; keep league-specific evidence, test residual-based normalization on independent historical data before promotion."
+  },
+  "state": {
+    "P12": "complete_scoring",
+    "next_batch": "B013",
+    "next_postmortem": "P13",
+    "master_unchanged": true,
+    "weights_changed": false,
+    "official_C1_increment": 0
+  },
+  "supersedes": {
+    "path": "archive/research/B012/P12-provisional-1.json",
+    "sha": "0fd17a174d3f8f28f683e605ad0679e05762db46"
+  }
+}
