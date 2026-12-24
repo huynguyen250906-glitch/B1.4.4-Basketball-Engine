@@ -1,0 +1,3248 @@
+{
+  "schema": "B1.4.4-handoff-checkpoint-1",
+  "checkpoint_id": "B1.4.4-P12-2026-12-25",
+  "date_vn": "2026-12-25",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "repository": "titnguyendinh3105-pixel/B1.4.4-Basketball-Engine",
+  "source_commit": "a8ecc36ebe942008d37b82b146d779921f7c19f3",
+  "source_manifest": "archive/handoffs/P12-2026-12-25/manifest.json",
+  "current_state": {
+    "official_engine": "B1.4.4",
+    "challenger": "B1.4.4-C1",
+    "baseline": "A1 proposed; date-level arithmetic reimplemented, not original executable",
+    "last_batch": "B012",
+    "last_postmortem": "P12",
+    "next_batch": "B013",
+    "next_postmortem": "P13",
+    "pending_unscored_frozen_markets": 0,
+    "champion_replaced": false,
+    "weights_changed": false,
+    "full_C1_executed": false,
+    "full_C1_validated": false,
+    "fitted": false,
+    "calibrated": false,
+    "actual_cash_bets_known": false,
+    "grade": "U",
+    "C1_P9_review_count": 10,
+    "C1_P9_review_count_note": "10 proxy research fixtures / first 30 checkpoint; not fully executed validated C1 sample. P10–P12 do not increment validated C1 count.",
+    "scope": [
+      "NBA",
+      "CBA",
+      "KBL",
+      "NBL"
+    ],
+    "separate_football_project": "F1.5; share generic libraries only, never mix data or weights."
+  },
+  "precedence": [
+    "Read this checkpoint for current state. MASTER P9 remains immutable historical source and still points to B010/P10. The old protocol file still points to B011/P11. Use B013/P13 for new work; old pointers are not current.",
+    "Preserve C1 approved changes C01–C14 as specification; no automatic promotion or deployment.",
+    "Current handoff is an index/continuation overlay, not a rewrite of any historical file or approval of C15–C19."
+  ],
+  "pointers": {
+    "master": {
+      "path": "B1.4.4_MASTER_P9_C1.json",
+      "git_blob_sha": "2d8ed5289ceae35fd9231ae26b0b9dc0f9170254",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "champion": {
+      "path": "B1.4.4_MASTER (1).json",
+      "git_blob_sha": "70fec53b87babbb5705c811fe1e75befa07b1c63",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "spec": {
+      "path": "B1.4.4_C1_SPEC.json",
+      "git_blob_sha": "13cb19d1739b73a35de6c5c28661460e7cfd4e79",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "R9": {
+      "path": "B1.4.4_B009_R1_snapshot.json",
+      "git_blob_sha": "a1988b2a621df0e8240300747fe6413491e04651",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "P9": {
+      "path": "B1.4.4_B009_P9.json",
+      "git_blob_sha": "00b9d8a73af7f8daecdea5db25eacb3bddbe8e3e",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "R10a": {
+      "path": "archive/research/B010/R1-diagnostic.json",
+      "git_blob_sha": "f27e1c3bd9547ce7f2b8ee1ea0b6409a9a47a335",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "R10b": {
+      "path": "archive/research/B010/R2-FT-window-audit.json",
+      "git_blob_sha": "b60fef823c5059b400bdc6db17c55947373ed6df",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "P10": {
+      "path": "archive/research/B010/P10-complete-scoring-2.json",
+      "git_blob_sha": "010d647d78684d5b14f1e61a0f97b1d603abfcc1",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "R11": {
+      "path": "archive/research/B011/R1-prelineup-diagnostic.json",
+      "git_blob_sha": "e9678a999f8c06a3b6ba7ed1961a18e95f87c7fc",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "G11": {
+      "path": "archive/research/B011/R1-paper-group-supplement.json",
+      "git_blob_sha": "1521de64946d93906484f7390b7042a6f1a37a55",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "P11": {
+      "path": "archive/research/B011/P11-complete-scoring-2.json",
+      "git_blob_sha": "9bf42d2d3a5844f9e24cc7a2475fe832ef9bf0bc",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "R12": {
+      "path": "archive/research/B012/R1-asia-paper-diagnostic.json",
+      "git_blob_sha": "f6194731b7484b0d5dfaa880af26f9a51f196f7b",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "P12": {
+      "path": "archive/research/B012/P12-complete-scoring-2.json",
+      "git_blob_sha": "e6c1bfacba1f86c658887feb8f44181bad175985",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "protocol": {
+      "path": "protocol/on-demand-analysis-and-handoff-2026-12-23.json",
+      "git_blob_sha": "3b55c59f3c5547b11f58f9d319f9b8b4921e4cc9",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "daily": {
+      "path": "archive/daily/latest-run.json",
+      "git_blob_sha": "d9344cebcf137270ef33e9410304c511106a103e",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    }
+  },
+  "read_order": [
+    "checkpoint.json",
+    "B1.4.4_C1_SPEC.json",
+    "B1.4.4_MASTER_P9_C1.json active_operating_state_P9, active_operating_spec_C1, postmortem_extensions and required historical subsets",
+    "protocol/on-demand-analysis-and-handoff-2026-12-23.json",
+    "archive/research/B012/R1-asia-paper-diagnostic.json",
+    "archive/research/B012/P12-complete-scoring-2.json",
+    "archive/research/B011/P11-complete-scoring-2.json and earlier files as needed",
+    "archive/daily/latest-run.json on current branch at the time of a new task (not necessarily source_commit)"
+  ],
+  "rules": {
+    "language": "Vietnamese, concise but complete, work as research colleagues; preserve evidence and challenge assumptions",
+    "existing": {
+      "legs_per_ticket": 3,
+      "max_tickets": "min(ceil(N/5),floor(N/3),floor(eligible_fixtures/3)) if N>=3; do not force",
+      "no_duplicate_fixture": true,
+      "N_less_than_3": "standalone simulated only, if eligible",
+      "target_ticket_win_rate_strictly_above": 0.3,
+      "target_roi": "positive; not demonstrated",
+      "money_tracking": "cash unknown; paper only"
+    },
+    "on_demand": {
+      "trigger": "[phân tích]",
+      "mode": "on_demand_only",
+      "window_interpretation": "Upcoming pregame fixtures from command time through +120 minutes, Asia/Ho_Chi_Minh. Exclude started games. Interpretation of user wording; no retrospective pregame forecast.",
+      "leagues": [
+        "NBA",
+        "CBA",
+        "KBL",
+        "NBL"
+      ],
+      "lineups": "Prioritize confirmed lineups and timestamped availability. Explicitly distinguish projected from confirmed; if lineup is unconfirmed, mark not-ready for the full requested analysis.",
+      "odds": {
+        "policy": "Collect independently when accessible from permitted public sources and existing tools. No manual KU input required for autonomous mode. Preserve bookmaker, source, timestamp, line, odds convention, market period and OT/push settlement. Never label a different bookmaker as KU. Distinguish first observed snapshot from opening odds. No fabricated quotes, no paid API, no access-control circumvention.",
+        "preferred_markets": [
+          "FT total",
+          "FT handicap",
+          "HT total",
+          "HT handicap"
+        ],
+        "missing": "No grade on missing or mismatched markets; report coverage, not forced predictions."
+      },
+      "engine": "Use only actually executed components with cutoff-safe inputs; no invented player adjustments, probabilities or grades; retain research-only diagnostics and official ledger separation. Apply existing ticket limits only when valid, never force selections. No betting transactions.",
+      "output": "Report fixtures checked and exclusions, lineup status, odds provenance, forecast version, quantitative outputs and missing components. Freeze immutable-by-policy new records without retroactive overwrites; avoid duplicating fixture across revisions or grading the same forecast twice.",
+      "postmortem": "User-triggered update: show per fixture original code, period, line, odds, HT and FT actuals, W/L/PUSH, signed margin, each frozen group leg, metrics and source audit. Preserve original odds and timestamps."
+    },
+    "handoff": {
+      "desired_warning": "approximately 90% of usable chat context",
+      "exact_context_utilization_available": false,
+      "warning_policy": "Best effort during active responses, especially at batch boundaries and before large new tasks. Warn when context continuity is at risk; no fabricated percentage, no guaranteed warning or background monitoring.",
+      "command": "[xuất dữ liệu]",
+      "handoff_contents": [
+        "current state and version pointers",
+        "approved rules and pending proposals",
+        "frozen forecasts and pending postmortems",
+        "matched error metrics and source provenance",
+        "GitHub paths and commit/blob identifiers",
+        "known data and implementation blockers"
+      ],
+      "storage": "Private repository is durable project source; do not rely on expired chat attachments or re-upload old ZIPs."
+    },
+    "additional_user_workflow": [
+      "No requirement to visit GitHub daily, install Python locally, buy API credits, or reupload old ZIP for routine work. Use private repository and permitted accessible sources.",
+      "No paid The Odds API. Original C1 tool catalog contains that sample repo historically; later user rule excludes it. Do not label unknown prices KU or claim HAR/PLAY ran.",
+      "Keep paper diagnostics distinct from real-money recommendations and historical official ledger; no transactions; no fabricated probabilities.",
+      "Report all available frozen diagnostics and group outcomes, including unselected codes; distinguish ranking points from probability grade. U until verified calibration.",
+      "Research groups from already locked historical batches remain separate, no retroactive grouping, no new count for duplicate revision. User requested paper group study even if no cash-grade selections. Preserve existing cap and one fixture per leg; do not force groups from absent data.",
+      "Use actual HT scoring separately; never infer HT as FT/2; no fabricated missing inputs.",
+      "Best-effort context warning near requested 90%, not an exact measurement. No background analysis promised."
+    ],
+    "postmortem": [
+      "P.1 Verify actual results and grade locked predictions, including OT/period scope; do not duplicate prior scoring.",
+      "P.2 Audit pregame data provenance, identity, freshness and missingness.",
+      "P.3 Audit evidence and assumptions for B00-B07 for all games.",
+      "P.4 Audit B08 aggregation, conflicting evidence, double counting and selection logic.",
+      "P.5 Distinguish observed game events, model error, data error, and unresolved causes.",
+      "P.6 Record candidate changes separately from deployed rules; do not adjust weights after a single loss.",
+      "P.7 Test candidates with chronological out-of-sample data, paired comparisons and regression checks.",
+      "P.8 Log actual tool contributions, limitations and test evidence.",
+      "P.9 Append new postmortem, scores and spec/version changes; preserve historical ledger and source files."
+    ],
+    "grade_policy": "S target >80% is aspiration, A+/A/A-, B+/B/B-, C+/C/C-, D+/D/D- plus U proposed; no calibrated thresholds or validated probabilities. C19 not approved."
+  },
+  "historical_main": {
+    "ledger": {
+      "main_wins": 12,
+      "main_losses": 20,
+      "main_pushes": 0,
+      "main_leg_rate": 0.375,
+      "tickets": 10,
+      "ticket_wins": 0,
+      "paper_roi": -1,
+      "paper_profit_units": -10,
+      "actual_cash_profit": null
+    },
+    "coverage": {
+      "target_fixtures": 52,
+      "target_ft_known": 51,
+      "target_ht_known": 52,
+      "target_complete_quarter_records": 39,
+      "quotes": 416,
+      "markets": 208,
+      "quotes_gradable": 412,
+      "main_legs": 32,
+      "main_tickets": 10,
+      "all_published_legs_including_revisions": 50,
+      "all_tickets_including_revisions": 16,
+      "B001_archive_team_game_rows": 80,
+      "B001_unique_games": 59,
+      "B001_box_rows_recovered": 69,
+      "B001_box_rows_identity_pass": 67,
+      "B001_target_box_complete_games_recovered": 7,
+      "B005_aggregate_team_rows": 52,
+      "B005_original_raw_520_rows_present": false,
+      "B006_ordered_team_score_rows": 120,
+      "H2H_score_rows": 135,
+      "player_game_snapshot_rows": 151,
+      "issues_logged": 18,
+      "H2H_P7_rolling_snapshot_rows_separate": 55,
+      "B007_ordered_team_score_rows": 440,
+      "B007_new_team_score_rows": 22,
+      "B007_pre_player_game_snapshot_rows": 30,
+      "B007_post_new_player_game_snapshot_rows": 6,
+      "B007_control_legs": 3,
+      "B007_control_tickets": 1
+    },
+    "version_history": [
+      {
+        "version": "B1.4.0",
+        "applies": "B001–B002",
+        "changes": "Independent NBA process; five-game sampling, descriptive ratings, price snapshots; 45/25/20/10 illustrative only; no trained model."
+      },
+      {
+        "version": "B1.4.1",
+        "applies": "B003",
+        "changes": "After P2: include actual Cup final workload, schedule verification, lineup/opponent representativeness."
+      },
+      {
+        "version": "B1.4.2",
+        "applies": "B004 and B005-R1",
+        "changes": "After P3: better player replacements, FT/HT separation, counterevidence; P4 retained version."
+      },
+      {
+        "version": "B1.4.3",
+        "applies": "B005-R2 and B006",
+        "changes": "Eight modular systems, 7/20 team/player, 5 workload, 5 H2H, integrated all-quarter game-state, scenario and interaction feedback. Partial implementation, not validated."
+      },
+      {
+        "version": "B1.4.4",
+        "applies": "design after P6",
+        "changes": "B00 hard data-quality gate, 5-stage audit, distinct status and timestamps, regression cases. Not implemented as automated software; untested."
+      },
+      {
+        "version": "B1.4.4",
+        "applies": "P7 same-version patch",
+        "changes": "Data FINAL/LIVE/PREGAME validation, source consistency checks; no model trained or verified code integrated. B09-B12 proposed separately."
+      }
+    ],
+    "control_ledger": "B007 1W2L 0/1; B008 separately: R3 ticket 1W2L, R4 ticket 1W2L; overlapping revisions not independent",
+    "legacy_archive_manifest": [
+      {
+        "filename": "B1.4_B001_20261213_phan_tich.md",
+        "status": "original_not_copied; extracted portions or historical reference only"
+      },
+      {
+        "filename": "B1.4_quy_trinh_doc_lap.md",
+        "status": "original_not_copied; extracted portions or historical reference only"
+      },
+      {
+        "filename": "B1.4_B001_20261213_ho_so.json",
+        "status": "original_not_copied; extracted portions or historical reference only"
+      },
+      {
+        "filename": "B1.4_B001_20261213_odds_O1.csv",
+        "status": "original_not_copied; extracted portions or historical reference only"
+      },
+      {
+        "filename": "B1.4_B001_20261213_80_quan_sat.csv",
+        "status": "original_not_copied; extracted portions or historical reference only"
+      },
+      {
+        "filename": "B1.4_B001_20261213_80_quan_sat_chi_tiet_R2.csv",
+        "status": "original_not_copied; extracted portions or historical reference only"
+      },
+      {
+        "filename": "B1.4_B001_20261213_hau_kiem_P1.md",
+        "status": "original_not_copied; extracted portions or historical reference only"
+      },
+      {
+        "filename": "B1.4_B001_20261213_ket_qua_P1.json",
+        "status": "original_not_copied; extracted portions or historical reference only"
+      },
+      {
+        "filename": "B1.4_B001_20261213_cham_64_cua_P1.csv",
+        "status": "original_not_copied; extracted portions or historical reference only"
+      },
+      {
+        "filename": "B1.4_B001_20261213_nguon_NBA_P1.zip",
+        "status": "original_not_copied; extracted portions or historical reference only"
+      }
+    ],
+    "notes": "Historical 12W20L and 0/10 tickets, distinct from later research. Do not merge old revisions or paper groups into official ledger."
+  },
+  "C1": {
+    "approval": {
+      "status": "approved_for_experiment",
+      "approved_changes": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "first_batch": "B009",
+      "first_postmortem": "P9",
+      "champion_replaced": false,
+      "historical_weights_changed": false,
+      "automatic_promotion": false
+    },
+    "implementation": {
+      "status": "approved_specification_not_executable_engine",
+      "executed_this_turn": false,
+      "fitted": false,
+      "calibrated": false,
+      "out_of_sample_validated": false,
+      "automatic_background_updates": false,
+      "persistent_immutable_storage_verified": false,
+      "notes": "No libraries installed or executed for NBA analysis in this specification update. Catalog records intended roles, not verified installation. No changes to GPT model or learned weights."
+    },
+    "changes": [
+      {
+        "id": "C01",
+        "modules": [
+          "B00"
+        ],
+        "title": "Component-level data quality",
+        "rule": "Record source, event identity, observed_at, retrieved_at, availability, completeness, conflicts and verification for each input. Continue unaffected analysis; quarantine contradictory or wrong-event records, never fabricate values. Produce a preliminary control forecast only from valid evidence when feasible.",
+        "acceptance_evidence": "Every feature has as-of provenance; conflicts and missing inputs are explicit; future and misidentified data excluded.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C02",
+        "modules": [
+          "B01"
+        ],
+        "title": "Separate offensive and defensive strength",
+        "rule": "Keep 7/20-game and season context; separate offensive efficiency, defensive efficiency, pace, consistency, opponent quality and current-roster representativeness. Preserve raw scores and possession denominators.",
+        "acceptance_evidence": "Separate home/away scoring errors and opponent-adjusted features reported; estimates with absent possessions labeled proxies.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C03",
+        "modules": [
+          "B02"
+        ],
+        "title": "Replacement-player analysis",
+        "rule": "Use pregame roster status, prior games without the absent player, expected rotation, usage redistribution, creation, defense and pace. Retain sample sizes and scenario assumptions. Never subtract individual points mechanically.",
+        "acceptance_evidence": "With/without and replacement samples explicitly documented; no duplicate injury adjustment already embedded in team sample.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C04",
+        "modules": [
+          "B03"
+        ],
+        "title": "Quantify coaching and rotation",
+        "rule": "Use verified coach identity, possession-level lineup/rotation evidence, shot zones, transition and tactical matchup when data exists. Separate observations from causal hypotheses.",
+        "acceptance_evidence": "No unsupported claims about coach adjustments; unavailable play-type and lineup data explicitly marked.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C05",
+        "modules": [
+          "B04"
+        ],
+        "title": "Game State Engine",
+        "rule": "Treat Q1-Q4, HT and OT as one coherent trajectory; study leading, trailing, tied, clutch, blowout and overtime states from pregame historical data. Model HT separately rather than simply dividing FT by two.",
+        "acceptance_evidence": "Quarter/half/regulation/OT reconciliations; no invented state-transition probabilities; clearly record settlement scope and missing PBP.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C06",
+        "modules": [
+          "B05"
+        ],
+        "title": "Historical H2H versus current matchup",
+        "rule": "Maintain up to five prior meetings as context; document roster, coach and role changes and compare current strengths/weaknesses. Do not assume old head-to-head patterns survive roster changes.",
+        "acceptance_evidence": "H2H sample dates and representativeness documented; current matchup separate; no postgame leakage.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C07",
+        "modules": [
+          "B06"
+        ],
+        "title": "Two-sided workload effects",
+        "rule": "Analyze rest, back-to-back, minutes, rotation depth, prior OT, estimated arena distance and timezone for both offense and defense. Geographic distance is not actual travel or observed fatigue.",
+        "acceptance_evidence": "Home/away scoring and defensive effects recorded separately; no assumed fixed direction of total-score effect; missing trip evidence identified.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C08",
+        "modules": [
+          "B07"
+        ],
+        "title": "Independent multi-source market observation",
+        "rule": "Preserve user-supplied KU quotes; compare only verified time-aligned, like-for-like market observations. Keep raw prices, line, period, settlement rules and provenance. Other sources diagnostic only; no invented HAR/PLAY. Keep sports forecast independent of market observation.",
+        "acceptance_evidence": "Source coverage and timestamps visible; no weighted consensus when required sources missing; shared feeds identified where known.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C09",
+        "modules": [
+          "B08"
+        ],
+        "title": "Cross-module challenge",
+        "rule": "Maintain evidence ledger with independent observations, contradictions, uncertainty, shared source groups and feature ownership. Resolve or flag disagreements without majority voting.",
+        "acceptance_evidence": "Each important inference traceable; counterevidence and unresolved conflicts documented before final forecast.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C10",
+        "modules": [
+          "B08"
+        ],
+        "title": "Scenario analysis and avoid double counting",
+        "rule": "Construct feasible adverse/base/favorable scenarios tied to uncertain inputs, not arbitrary probability weights. Record which module owns each adjustment and whether it is already in baseline. Check score/total/margin consistency and sensitivity.",
+        "acceptance_evidence": "Scenario assumptions and numerical calculations reproducible; duplicate effects removed; no unsupported calibrated probabilities.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C11",
+        "modules": [
+          "B09",
+          "B10",
+          "B11"
+        ],
+        "title": "Baseline-Champion-Challenger",
+        "rule": "Freeze baseline and Champion definitions before new fixtures. Run all three on same as-of raw snapshot and matched fixtures; keep outputs separate. Use walk-forward validation, chronological training/calibration/test separation and paired errors.",
+        "acceptance_evidence": "Comparable paired out-of-sample evaluations; no retroactive revision of the frozen predictions; no automatic promotion.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C12",
+        "modules": [
+          "B09",
+          "B10",
+          "B11",
+          "B12"
+        ],
+        "title": "Audit correct and incorrect forecasts",
+        "rule": "Audit all targeted games, including unselected directions as diagnostic records. Examine source validity, per-module assumptions, aggregation, realized events, alternative explanations and remaining uncertainty.",
+        "acceptance_evidence": "Correct result does not certify method; causal claims need supporting evidence; missing evidence remains unresolved.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C13",
+        "modules": [
+          "B12"
+        ],
+        "title": "Measure open-source tool contribution",
+        "rule": "Track catalog, available/imported, actually executed, tests passed, integrated and end-to-end validated separately. Record runtime version, exact operation, input/output, failure and reproducibility evidence.",
+        "acceptance_evidence": "No claim of use based solely on a README or install/import; compare specific tool contribution when matched evidence permits.",
+        "status": "approved_pending_implementation_and_validation"
+      },
+      {
+        "id": "C14",
+        "modules": [
+          "B12"
+        ],
+        "title": "Lock predictions and preserve revisions",
+        "rule": "Use append-only records keyed by batch, game ID, engine and revision; store as-of timestamp, snapshot ID/hash, code/spec version and prediction hash before tip-off. Later corrections append and reference prior IDs.",
+        "acceptance_evidence": "No overwrite or retroactive grading as pregame; distinguish simulated append-only policy from actual immutable storage; verify hash and deduplicate revisions.",
+        "status": "approved_pending_implementation_and_validation"
+      }
+    ],
+    "engine_protocol": {
+      "A": {
+        "id": "Baseline-A1-proposed",
+        "role": "simple diagnostic comparator",
+        "definition": "Freeze before B009: for each available 7-game and 20-game window estimate each team score as the mean of own points scored and opponent points conceded, then average the two window estimates equally. HT uses separate observed HT windows, not FT/2. Log missing windows and do not invent substitutes. Equal window weights are a proposed fixed experimental baseline, not fitted weights."
+      },
+      "B": {
+        "id": "B1.4.4",
+        "role": "Champion",
+        "definition": "Preserve documented B1.4.4 pre-C1 analytical method. Use shared operating controls, retain exact assumptions and flag any unreproducible components. Do not claim a fully implemented Champion if only qualitative analysis is available."
+      },
+      "C": {
+        "id": "B1.4.4-C1",
+        "role": "Challenger",
+        "definition": "Apply approved C01-C14. Record unimplemented or unavailable features explicitly; do not simulate successful execution."
+      },
+      "shared_inputs": "Same fixture set, timestamp cutoff, versioned raw snapshot and source access. Derived features may differ; extra source information requires a new shared revision.",
+      "output": "At most one primary research forecast per fixture in the user-facing summary. Preserve separate engine score forecasts, diagnostics, missingness and uncertainty internally; no fabricated probabilities and no real-money recommendations or claims of advantage. If an input is invalid, keep an explicit no-grade record and any valid independent control forecast; never force an outcome.",
+      "comparison": "Pair only matching fixtures, periods, cutoff and known outcomes. Report missing coverage, report scoring and margin MAE separately for FT and HT, and compare matched uncertainty coverage if available. Include simple baseline and keep simulated selection results separate from historical main ledger."
+    },
+    "market_protocol": {
+      "raw_weights": {
+        "KU": 7,
+        "HAR": 3.5,
+        "PLAY": 3.5
+      },
+      "normalized_weights": {
+        "KU": 0.5,
+        "HAR": 0.25,
+        "PLAY": 0.25
+      },
+      "scope": "market-source comparison only; not model weights; no evidence of optimal weights",
+      "other_sources": "unweighted contextual observations",
+      "missing_source": "mark incomplete; no invented quote, substitution or automatic reweighting; no consensus number for incomplete required sources",
+      "data_fields": [
+        "fixture_id",
+        "source",
+        "underlying_feed_if_known",
+        "observed_at",
+        "retrieved_at",
+        "pregame_or_live",
+        "period",
+        "market",
+        "line",
+        "raw_price",
+        "price_format",
+        "settlement_scope",
+        "verification_status"
+      ]
+    },
+    "evaluation": {
+      "metrics": [
+        "FT total MAE",
+        "HT total MAE",
+        "FT margin MAE",
+        "HT margin MAE",
+        "home and away score MAE",
+        "matched sample count",
+        "missing data coverage",
+        "forecast reproducibility",
+        "regression failures",
+        "uncertainty coverage when calibrated"
+      ],
+      "checkpoints_new_unique_fixtures": [
+        10,
+        30,
+        50,
+        100,
+        200
+      ],
+      "checkpoint_note": "Previously proposed review milestones only; not sufficient evidence for promotion or independent sample size. Account for correlated games and repeated revisions.",
+      "promotion": "Only after matched chronological outside-sample evaluation shows stable and material improvement relative to Champion and baseline with uncertainty, verified data, reproducibility and no material regression; document criteria before evaluation. No automatic promotion; user review needed. Roll back if evidence fails.",
+      "holdout_policy": "Do not tune against the final evaluation set; keep P8 findings as development hypotheses, not independent validation."
+    },
+    "run_record": {
+      "required_fields": [
+        "batch_id",
+        "fixture_id",
+        "engine_id",
+        "engine_spec_revision",
+        "revision_id",
+        "supersedes_revision_id",
+        "as_of_timestamp",
+        "scheduled_tipoff",
+        "game_status_as_of",
+        "raw_snapshot_id",
+        "raw_snapshot_sha256",
+        "source_evidence",
+        "B00_quality_by_component",
+        "B01_to_B07_observations",
+        "B08_counterevidence",
+        "scenarios",
+        "FT_home_away",
+        "HT_home_away",
+        "total_margin_consistency",
+        "uncertainty_and_missingness",
+        "diagnostic_forecast",
+        "primary_forecast_if_any",
+        "tool_execution_log",
+        "prediction_sha256",
+        "lock_timestamp",
+        "implementation_coverage"
+      ],
+      "null_policy": "Missing values remain null with a reason. A forecast created after tip-off is not a pregame forecast."
+    },
+    "tool_catalog": {
+      "count": 22,
+      "status": "roles approved; runtime installation and integration not reverified in this turn",
+      "items": [
+        {
+          "name": "nba_api",
+          "candidate_modules": [
+            "B00",
+            "B01",
+            "B02",
+            "B04",
+            "B05",
+            "B06"
+          ]
+        },
+        {
+          "name": "SportsDataverse-py",
+          "candidate_modules": [
+            "B00",
+            "B01",
+            "B02",
+            "B04",
+            "B05",
+            "B06"
+          ]
+        },
+        {
+          "name": "pbpstats",
+          "candidate_modules": [
+            "B02",
+            "B03",
+            "B04",
+            "B05"
+          ]
+        },
+        {
+          "name": "NBA Data - Shufinskiy",
+          "candidate_modules": [
+            "B09",
+            "B11"
+          ]
+        },
+        {
+          "name": "hoopR",
+          "candidate_modules": [
+            "B00",
+            "B01",
+            "B02",
+            "B04"
+          ]
+        },
+        {
+          "name": "DuckDB",
+          "candidate_modules": [
+            "B00",
+            "B09",
+            "B12"
+          ]
+        },
+        {
+          "name": "Pandera",
+          "candidate_modules": [
+            "B00"
+          ]
+        },
+        {
+          "name": "pytest",
+          "candidate_modules": [
+            "B00",
+            "B12"
+          ]
+        },
+        {
+          "name": "NumPy",
+          "candidate_modules": [
+            "B01",
+            "B08",
+            "B11"
+          ]
+        },
+        {
+          "name": "Pandas",
+          "candidate_modules": [
+            "B00",
+            "B01",
+            "B06",
+            "B12"
+          ]
+        },
+        {
+          "name": "SciPy",
+          "candidate_modules": [
+            "B04",
+            "B05",
+            "B08",
+            "B11"
+          ]
+        },
+        {
+          "name": "scikit-learn",
+          "candidate_modules": [
+            "B08",
+            "B09",
+            "B10",
+            "B11"
+          ]
+        },
+        {
+          "name": "OddsHarvester",
+          "candidate_modules": [
+            "B07"
+          ]
+        },
+        {
+          "name": "The Odds API - Python Samples",
+          "candidate_modules": [
+            "B07"
+          ]
+        },
+        {
+          "name": "pdfplumber",
+          "candidate_modules": [
+            "B00"
+          ]
+        },
+        {
+          "name": "Hypothesis",
+          "candidate_modules": [
+            "B00",
+            "B12"
+          ]
+        },
+        {
+          "name": "Statsmodels",
+          "candidate_modules": [
+            "B01",
+            "B02",
+            "B05",
+            "B06",
+            "B11"
+          ]
+        },
+        {
+          "name": "Ruptures",
+          "candidate_modules": [
+            "B03",
+            "B04"
+          ]
+        },
+        {
+          "name": "GeoPy",
+          "candidate_modules": [
+            "B06"
+          ]
+        },
+        {
+          "name": "MAPIE",
+          "candidate_modules": [
+            "B08"
+          ]
+        },
+        {
+          "name": "River",
+          "candidate_modules": [
+            "B10"
+          ]
+        },
+        {
+          "name": "MLflow",
+          "candidate_modules": [
+            "B11",
+            "B12"
+          ]
+        }
+      ],
+      "log_fields": [
+        "name",
+        "version",
+        "availability",
+        "import_test",
+        "execution_status",
+        "operation",
+        "input_artifact",
+        "output_artifact",
+        "test_status",
+        "integration_status",
+        "failure_reason"
+      ],
+      "shared_F1_5": "Reuse generic libraries only, not football data, model weights, predictions or ledgers. No duplicate installs."
+    },
+    "pending_proposals": [
+      {
+        "id": "C15",
+        "state": "proposed not approved",
+        "description": "Compliance/audit checks for frozen limits, uniqueness, times and source comparisons; P9 T03 invalid."
+      },
+      {
+        "id": "C16",
+        "state": "proposed not approved",
+        "description": "Residual-based normalization and uncertainty separately by league/period/target. P12 observed-score volatility diagnostic not residual calibration."
+      },
+      {
+        "id": "C17",
+        "state": "proposed not approved",
+        "description": "Ablation and independent chronological evaluation of components."
+      },
+      {
+        "id": "C18",
+        "state": "proposed not approved",
+        "description": "Standardize data and provenance."
+      },
+      {
+        "id": "C19",
+        "state": "proposed not approved",
+        "description": "Probability calibration and S–D- plus U grade design."
+      }
+    ]
+  },
+  "modules": {
+    "definitions": {
+      "B00": {
+        "name": "Data Quality Control / Kiem soat chat luong du lieu",
+        "subsystems": {
+          "01": "Xac minh danh sach cau thu hien tai va active roster theo ngay",
+          "02": "Chuyen nhuong, ky hop dong, waivers, trade pending, debut",
+          "03": "Bao cao chan thuong va trang thai tung cau thu",
+          "04": "Phat bieu HLV, beat reporters, gioi han phut",
+          "05": "Lich thi dau, OT, Cup, di chuyen, tai van dong",
+          "06": "Do day du nguon, ID, don vi, thoi diem va xung dot",
+          "07": "Tinh dai dien cua mau sau thay doi nhan su/HLV",
+          "08": "Chong ro ri du lieu hau tran, kiem soat as-of",
+          "09": "Final/live/pregame status; game ID, date, score/minutes/player identity consistency; quarantine conflicts before ingestion (P7 design patch)."
+        },
+        "hard_gate": true
+      },
+      "B01": {
+        "name": "Team / Doi bong",
+        "subsystems": {
+          "10": "Chat luong doi thu va tinh dai dien cua mau",
+          "01": "Phong do 7 tran",
+          "02": "Nen 20 tran trong 60 ngay",
+          "03": "Tan cong ORtg",
+          "04": "Phong ngu DRtg",
+          "05": "Pace/possessions",
+          "06": "Shot profile 2P/3P/FT, eFG, TS",
+          "07": "Turnover",
+          "08": "ORB/DRB",
+          "09": "Phan phoi, do on dinh, san nha/khach, HT/FT"
+        }
+      },
+      "B02": {
+        "name": "Player / Ca nhan",
+        "subsystems": {
+          "10": "Hieu suat theo game state va Q",
+          "01": "Nang luc 20 tran trong 60 ngay",
+          "02": "Phong do 7 tran",
+          "03": "Workload 5 tran cua doi va 5 lan ra san cua tung cau thu",
+          "04": "Hoi phuc, rest, tai tich luy",
+          "05": "Chan thuong, minute limit, fouls",
+          "06": "Hieu suat per minute/per36/per100, TS, eFG, AST/TOV",
+          "07": "Vai tro, usage, shot profile",
+          "08": "Lineup, on/off (khong suy nhan qua), tuong tac",
+          "09": "Chat luong thay the"
+        }
+      },
+      "B03": {
+        "name": "Coach and tactics / HLV va loi choi",
+        "subsystems": {
+          "01": "Triet ly tan cong",
+          "02": "Triet ly phong ngu",
+          "03": "Rotation va bench",
+          "04": "Dieu chinh sau timeout/HT",
+          "05": "Quan ly tai van dong",
+          "06": "Phu thuoc tru cot",
+          "07": "Thich ung/khac che doi thu",
+          "08": "Phuong an thieu nguoi; tach che do HLV"
+        }
+      },
+      "B04": {
+        "name": "Game state and behavioral analysis / Dien bien",
+        "subsystems": {
+          "10": "Tan suat lap lai, tinh dai dien va phan bo theo trang thai",
+          "01": "MOT danh gia tong hop Q1-Q4, HT, OT cho moi tran, khong tach thanh cac buoc lon doc lap",
+          "02": "Nhap cuoc",
+          "03": "Phan ung khi dan",
+          "04": "Phan ung khi bi dan",
+          "05": "Duy tri cach biet",
+          "06": "Loi nguoc dong",
+          "07": "Ket thuc tran",
+          "08": "Clutch va garbage time",
+          "09": "Nguyen nhan thong so bat thuong"
+        }
+      },
+      "B05": {
+        "name": "Matchup and H2H / Tuong quan",
+        "subsystems": {
+          "01": "5 H2H chinh thuc gan nhat, ngay va ID tran",
+          "02": "Khac che vi tri, loi choi, doi hinh",
+          "03": "Tuong dong HLV, nhan su, san, regular/playoff",
+          "04": "Phan phoi margin/total HT/FT va OT; kiem tra do nhay",
+          "05": "Chat luong doi thu, doi hinh dang gap; khong cong trung bang chung"
+        }
+      },
+      "B06": {
+        "name": "Context / Ngoai canh",
+        "subsystems": {
+          "01": "San nha/khach",
+          "02": "Ngay nghi tron va khoang hoi phuc",
+          "03": "Back-to-back, 3-in-4, 4-in-6, travel/time zones",
+          "04": "Cup/playoff/OT; lich sap toi",
+          "05": "Trong tai va boi canh co chung cu; khong gan diem tam ly vo can cu"
+        }
+      },
+      "B07": {
+        "name": "Market / Thi truong",
+        "subsystems": {
+          "01": "O1 bat bien, O2+ snapshot co timestamp",
+          "02": "FT total",
+          "03": "FT handicap",
+          "04": "HT total",
+          "05": "HT handicap",
+          "06": "Gia mo/dong cung book, luat OT/push, chenh lech nguon",
+          "07": "Xac suat thi truong va EV chi khi dung gia/phan phoi; khong tu goi bay/dong tien"
+        }
+      },
+      "B08": {
+        "name": "Uncertainty and scenarios / Bien dong va kich ban",
+        "subsystems": {
+          "01": "Phan phoi, trung vi, do lech chuan, outliers",
+          "02": "Kich ban theo trang thai va doi hinh",
+          "03": "Phan chung va do nhay",
+          "04": "Muc do day du/tin cay nguon",
+          "05": "Khong du du lieu thi PASS/NOT_READY",
+          "06": "Phan biet du bao va giai thich hau tran; khong gan xac suat tuy y"
+        }
+      }
+    },
+    "extensions": {
+      "B09": "Historical backtest and chronological matched evaluation",
+      "B10": "Controlled adaptation; no daily retuning",
+      "B11": "Compare baseline/Champion/Challenger",
+      "B12": "Reproducible versions, tests, source hashes, audit and archival"
+    },
+    "status": {
+      "B00": "Schedule and FT collection works; source freshness, full roster and official HT audits incomplete",
+      "B01": "NBA date-level 7/20 arithmetic; CBA/KBL alternate windows only; adjusted offense/defense not executed",
+      "B02": "Availability and postgame observations only; no quantified replacement model",
+      "B03": "Qualitative context only; no quantified coaching/rotation model",
+      "B04": "Actual HT for B012, NBA HT incomplete in B011; no full state/possession model",
+      "B05": "Partial H2H context, no quantified matchup",
+      "B06": "Calendar rest, no verified fatigue/travel adjustment",
+      "B07": "Original user quotes retained; bookmaker/time/settlement often unconfirmed; HAR/PLAY not verified",
+      "B08": "Exploratory variants and diagnostics, not calibrated probabilities",
+      "B09": "P9–P12 retrospective grading; no complete timestamp-safe walk-forward training",
+      "B10": "No learned updates",
+      "B11": "Proxy comparisons only; full paired A/B/C unavailable",
+      "B12": "Versioned repo, frozen records, arithmetic checks, no immutable WORM guarantee"
+    }
+  },
+  "batches": {
+    "B009": {
+      "source": {
+        "path": "B1.4.4_B009_P9.json",
+        "git_blob_sha": "00b9d8a73af7f8daecdea5db25eacb3bddbe8e3e",
+        "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+      },
+      "status": "all 40 diagnostic directions graded; primary source audit pending",
+      "counts": {
+        "selected": {
+          "W": 6,
+          "L": 3,
+          "P": 1,
+          "decisive_win_rate": 0.6666666666666666
+        },
+        "all": {
+          "W": 23,
+          "L": 16,
+          "P": 1,
+          "decisive_win_rate": 0.5897435897435898
+        },
+        "unselected": {
+          "W": 17,
+          "L": 13,
+          "P": 0,
+          "decisive_win_rate": 0.5666666666666667
+        },
+        "by_market": {
+          "FT_home_handicap": {
+            "W": 5,
+            "L": 5,
+            "P": 0,
+            "decisive_win_rate": 0.5
+          },
+          "FT_total": {
+            "W": 5,
+            "L": 4,
+            "P": 1,
+            "decisive_win_rate": 0.5555555555555556
+          },
+          "HT_home_handicap": {
+            "W": 7,
+            "L": 3,
+            "P": 0,
+            "decisive_win_rate": 0.7
+          },
+          "HT_total": {
+            "W": 6,
+            "L": 4,
+            "P": 0,
+            "decisive_win_rate": 0.6
+          }
+        },
+        "selected_by_period": {
+          "FT": {
+            "W": 3,
+            "L": 0,
+            "P": 1,
+            "decisive_win_rate": 1
+          },
+          "HT": {
+            "W": 3,
+            "L": 3,
+            "P": 0,
+            "decisive_win_rate": 0.5
+          }
+        },
+        "selected_stress_positive": {
+          "W": 4,
+          "L": 3,
+          "P": 1,
+          "decisive_win_rate": 0.5714285714285714
+        },
+        "selected_stress_nonpositive": {
+          "W": 2,
+          "L": 0,
+          "P": 0,
+          "decisive_win_rate": 1
+        }
+      },
+      "tickets": [
+        {
+          "id": "B009/T01",
+          "fixture_ids": [
+            "CLE-UTA",
+            "MIA-SAC",
+            "NOP-SAS"
+          ],
+          "status": "eligible",
+          "grades": [
+            "W",
+            "L",
+            "L"
+          ],
+          "grade": "LOSS",
+          "all_three_won": false,
+          "decimal_if_all_win": 7.879199999999999,
+          "paper_return_per_unit_if_push_void": 0,
+          "source": "original R1 snapshot"
+        },
+        {
+          "id": "B009/T02",
+          "fixture_ids": [
+            "ATL-OKC",
+            "LAC-IND",
+            "TOR-HOU"
+          ],
+          "status": "eligible",
+          "grades": [
+            "P",
+            "W",
+            "W"
+          ],
+          "grade": "WIN_WITH_PUSH",
+          "all_three_won": false,
+          "decimal_if_all_win": 7.682594,
+          "paper_return_per_unit_if_push_void": 3.9601,
+          "source": "chat declaration 02:06 VN; not originally in R1 snapshot"
+        },
+        {
+          "id": "B009/T03",
+          "fixture_ids": [
+            "BKN-WAS",
+            "BOS-DET",
+            "MIL-GSW"
+          ],
+          "status": "excluded_rule_5_10_15_violation",
+          "grades": [
+            "W",
+            "L",
+            "W"
+          ],
+          "grade": "LOSS",
+          "all_three_won": false,
+          "decimal_if_all_win": 7.528158,
+          "paper_return_per_unit_if_push_void": 0,
+          "source": "chat declaration 02:06 VN; not originally in R1 snapshot"
+        }
+      ],
+      "proxy_comparison": {
+        "FT": {
+          "A_season_FT": {
+            "total_MAE": 14.995,
+            "margin_MAE": 5.915000000000001,
+            "per_team_MAE": 7.8025
+          },
+          "B_proxy_FT": {
+            "total_MAE": 14.430000000000012,
+            "margin_MAE": 5.993333333333335,
+            "per_team_MAE": 7.493333333333338
+          },
+          "C_proxy_FT": {
+            "total_MAE": 14.332116666666673,
+            "margin_MAE": 5.985163333333338,
+            "per_team_MAE": 7.43355
+          },
+          "venue_FT": {
+            "total_MAE": 14.275000000000002,
+            "margin_MAE": 6.225000000000004,
+            "per_team_MAE": 7.657500000000001
+          },
+          "recent10_FT": {
+            "total_MAE": 14.179999999999998,
+            "margin_MAE": 6.1999999999999975,
+            "per_team_MAE": 7.6450000000000005
+          },
+          "pace_FT": {
+            "total_MAE": 14.70135,
+            "margin_MAE": 5.902530000000003,
+            "per_team_MAE": 7.633149999999997
+          }
+        },
+        "HT": {
+          "HT_season": {
+            "total_MAE": 12.488000000000003,
+            "margin_MAE": 2.531999999999999,
+            "per_team_MAE": 6.4190000000000005
+          },
+          "HT_recent": {
+            "total_MAE": 12.785,
+            "margin_MAE": 2.8850000000000016,
+            "per_team_MAE": 6.467499999999999
+          },
+          "HT_proxy": {
+            "total_MAE": 12.636500000000002,
+            "margin_MAE": 2.6715000000000004,
+            "per_team_MAE": 6.443250000000001
+          }
+        }
+      },
+      "sensitivity": {
+        "FT": {
+          "actual_total_in_illustrative_range": 2,
+          "actual_margin_in_illustrative_range": 5,
+          "both_team_scores_in_illustrative_range": 0,
+          "N": 10,
+          "total_error_actual_minus_forecast": {
+            "BKN-WAS": -16.548400000000015,
+            "TOR-HOU": -11.771533333333366,
+            "MEM-PHX": -23.584108333333347,
+            "CLE-UTA": 3.0697999999999865,
+            "MIA-SAC": -2.7919833333333486,
+            "NOP-SAS": -21.13781666666665,
+            "ATL-OKC": 6.031466666666688,
+            "BOS-DET": 14.66358333333335,
+            "MIL-GSW": -13.528849999999977,
+            "LAC-IND": 30.193624999999997
+          },
+          "range_total_plus_minus": 5,
+          "not_calibrated_interval": true
+        },
+        "HT": {
+          "actual_total_in_illustrative_range": 1,
+          "actual_margin_in_illustrative_range": 7,
+          "both_team_scores_in_illustrative_range": 0,
+          "N": 10,
+          "total_error_actual_minus_forecast": {
+            "BKN-WAS": -13.939999999999998,
+            "TOR-HOU": -1.3799999999999955,
+            "MEM-PHX": -14.867500000000007,
+            "CLE-UTA": 13.460000000000008,
+            "MIA-SAC": 8.569999999999993,
+            "NOP-SAS": -11.482500000000002,
+            "ATL-OKC": -7.515000000000001,
+            "BOS-DET": 21.685000000000002,
+            "MIL-GSW": -10.474999999999994,
+            "LAC-IND": 22.99000000000001
+          },
+          "range_total_plus_minus": 3,
+          "not_calibrated_interval": true
+        }
+      },
+      "full_engine": {
+        "status": "not possible",
+        "reason": "All A1_exact, B_champion_exact, C1_full fields null in locked snapshot; diagnostic proxies not equivalent to approved engines."
+      },
+      "adjustments": [
+        {
+          "id": "C15",
+          "scope": "B12",
+          "status": "proposed, not approved",
+          "description": "validate frozen 5-10-15 cap, nonduplicate fixtures, lock timestamps, source weights, one selected forecast per fixture; T03 excluded."
+        },
+        {
+          "id": "P9-H01",
+          "scope": "B04,B08",
+          "status": "test proposal only",
+          "description": "derive uncertainty from time-ordered out-of-sample residuals separately by period and target; current illustrative stress ranges cover only 2/10 FT totals and 1/10 HT totals."
+        },
+        {
+          "id": "P9-H02",
+          "scope": "B02,B03,B06",
+          "status": "test proposal only",
+          "description": "test roster-conditioned offense/defense and rotation scenarios, preserve counterevidence; no causal attribution from scores alone."
+        },
+        {
+          "id": "P9-H03",
+          "scope": "B09,B11",
+          "status": "test proposal only",
+          "description": "freeze executable baseline and champion; compare proxies and market references separately, use matched fixtures and held-out future data."
+        }
+      ],
+      "unresolved": [
+        "Final primary boxscores not verified, full play-by-play and rotation data absent",
+        "Full A/B/C implementation, independent calibration and trained weights missing",
+        "Some previous source archives expired; no actual stake data"
+      ]
+    },
+    "B010": {
+      "source": {
+        "path": "archive/research/B010/P10-complete-scoring-2.json",
+        "git_blob_sha": "010d647d78684d5b14f1e61a0f97b1d603abfcc1",
+        "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+      },
+      "status": "all_10_scored_provisional_primary_audit_pending",
+      "coverage": {
+        "FT": 10,
+        "HT": 10,
+        "primary_FT": 5,
+        "user_supplied_FT": 1,
+        "secondary_FT": 4,
+        "notes": "All scores available for provisional scoring. LAC–DEN FT supplied by user. Independent primary verification incomplete; no source upgrades assumed."
+      },
+      "counts": {
+        "R1_FT": {
+          "W": 10,
+          "L": 10,
+          "PUSH": 0,
+          "PENDING": 0,
+          "NO_DIRECTION": 0,
+          "decisive_rate": 0.5
+        },
+        "R1_HT": {
+          "W": 12,
+          "L": 8,
+          "PUSH": 0,
+          "PENDING": 0,
+          "NO_DIRECTION": 0,
+          "decisive_rate": 0.6
+        },
+        "R1_all": {
+          "W": 22,
+          "L": 18,
+          "PUSH": 0,
+          "PENDING": 0,
+          "NO_DIRECTION": 0,
+          "decisive_rate": 0.55
+        },
+        "R2_FT": {
+          "W": 10,
+          "L": 10,
+          "PUSH": 0,
+          "PENDING": 0,
+          "NO_DIRECTION": 0,
+          "decisive_rate": 0.5
+        }
+      },
+      "selected": {
+        "R1": {
+          "W": 5,
+          "L": 5,
+          "PUSH": 0,
+          "PENDING": 0,
+          "NO_DIRECTION": 0,
+          "decisive_rate": 0.5
+        },
+        "R2_FT_only": {
+          "W": 6,
+          "L": 4,
+          "PUSH": 0,
+          "PENDING": 0,
+          "NO_DIRECTION": 0,
+          "decisive_rate": 0.6
+        },
+        "comparison_note": "Different periods, descriptive only; use matched FT scoring for model comparison."
+      },
+      "metrics": {
+        "R1_FT": {
+          "n": 10,
+          "home": {
+            "MAE": 9.379999999999999,
+            "RMSE": 13.124199975617561,
+            "bias_pred_minus_actual": 2.1449999999999987
+          },
+          "away": {
+            "MAE": 9.587500000000002,
+            "RMSE": 10.39274686981262,
+            "bias_pred_minus_actual": 4.0424999999999995
+          },
+          "total": {
+            "MAE": 15.327499999999997,
+            "RMSE": 17.10616665124013,
+            "bias_pred_minus_actual": 6.1875
+          },
+          "margin": {
+            "MAE": 12.5625,
+            "RMSE": 16.367244346559993,
+            "bias_pred_minus_actual": -1.8974999999999995
+          },
+          "team_score_MAE": 9.48375
+        },
+        "R2_FT": {
+          "n": 10,
+          "home": {
+            "MAE": 9.589285715,
+            "RMSE": 13.433690799482395,
+            "bias_pred_minus_actual": 2.2589285709999998
+          },
+          "away": {
+            "MAE": 9.341428572999998,
+            "RMSE": 10.149802389673425,
+            "bias_pred_minus_actual": 4.417857144999999
+          },
+          "total": {
+            "MAE": 15.888571429,
+            "RMSE": 17.731526209234783,
+            "bias_pred_minus_actual": 6.676785714999999
+          },
+          "margin": {
+            "MAE": 12.015714286,
+            "RMSE": 15.892075141214685,
+            "bias_pred_minus_actual": -2.1589285719999993
+          },
+          "team_score_MAE": 9.465357143999999
+        },
+        "R1_HT": {
+          "n": 10,
+          "home": {
+            "MAE": 7.152499999999999,
+            "RMSE": 7.957013415848937,
+            "bias_pred_minus_actual": 0.45250000000000057
+          },
+          "away": {
+            "MAE": 4.614999999999999,
+            "RMSE": 5.268052296627283,
+            "bias_pred_minus_actual": 2.1099999999999994
+          },
+          "total": {
+            "MAE": 7.887500000000001,
+            "RMSE": 8.988065003102726,
+            "bias_pred_minus_actual": 2.5624999999999987
+          },
+          "margin": {
+            "MAE": 8.647499999999999,
+            "RMSE": 10.067152651072695,
+            "bias_pred_minus_actual": -1.6574999999999995
+          },
+          "team_score_MAE": 5.883749999999999
+        },
+        "FT_7": {
+          "n": 10,
+          "home": {
+            "MAE": 9.978571428999999,
+            "RMSE": 13.792947770479056,
+            "bias_pred_minus_actual": 2.4928571430000006
+          },
+          "away": {
+            "MAE": 8.642857140999999,
+            "RMSE": 9.420505206065659,
+            "bias_pred_minus_actual": 3.9857142849999976
+          },
+          "total": {
+            "MAE": 15.507142857,
+            "RMSE": 17.778268665223777,
+            "bias_pred_minus_actual": 6.478571429000001
+          },
+          "margin": {
+            "MAE": 11.521428569999998,
+            "RMSE": 15.55364318480807,
+            "bias_pred_minus_actual": -1.4928571419999996
+          },
+          "team_score_MAE": 9.310714285
+        },
+        "FT_20": {
+          "n": 10,
+          "home": {
+            "MAE": 9.3,
+            "RMSE": 13.100343506946677,
+            "bias_pred_minus_actual": 2.025
+          },
+          "away": {
+            "MAE": 10.04,
+            "RMSE": 11.178494979200016,
+            "bias_pred_minus_actual": 4.849999999999999
+          },
+          "total": {
+            "MAE": 16.27,
+            "RMSE": 17.98773887958128,
+            "bias_pred_minus_actual": 6.875
+          },
+          "margin": {
+            "MAE": 12.66,
+            "RMSE": 16.41940163343354,
+            "bias_pred_minus_actual": -2.8249999999999984
+          },
+          "team_score_MAE": 9.67
+        },
+        "KU_FT": {
+          "n": 10,
+          "home": {
+            "MAE": 9.625,
+            "RMSE": 12.987253366281879,
+            "bias_pred_minus_actual": 2.475
+          },
+          "away": {
+            "MAE": 8.625,
+            "RMSE": 10.51873328875678,
+            "bias_pred_minus_actual": 3.525
+          },
+          "total": {
+            "MAE": 15.6,
+            "RMSE": 17.643695757975426,
+            "bias_pred_minus_actual": 6
+          },
+          "margin": {
+            "MAE": 13.05,
+            "RMSE": 15.726569873942633,
+            "bias_pred_minus_actual": -1.05
+          },
+          "team_score_MAE": 9.125
+        },
+        "KU_HT": {
+          "n": 10,
+          "home": {
+            "MAE": 7.075,
+            "RMSE": 7.900553778058852,
+            "bias_pred_minus_actual": 0.875
+          },
+          "away": {
+            "MAE": 5.175,
+            "RMSE": 6.347735816809014,
+            "bias_pred_minus_actual": 2.175
+          },
+          "total": {
+            "MAE": 8.35,
+            "RMSE": 10.211513110210456,
+            "bias_pred_minus_actual": 3.05
+          },
+          "margin": {
+            "MAE": 9.1,
+            "RMSE": 10.057335631269348,
+            "bias_pred_minus_actual": -1.3
+          },
+          "team_score_MAE": 6.125
+        }
+      },
+      "paired_FT": {
+        "total": {
+          "R2_better": 4,
+          "R1_better": 6,
+          "tie": 0
+        },
+        "margin": {
+          "R2_better": 6,
+          "R1_better": 4,
+          "tie": 0
+        }
+      },
+      "groups": [
+        {
+          "id": "D1",
+          "legs": [
+            {
+              "id": 401910167,
+              "code": "Over 111.5 HT",
+              "period": "HT",
+              "market": "total",
+              "direction": 1,
+              "odds_hk": 0.91,
+              "grade": "L",
+              "settlement_margin": -1.5
+            },
+            {
+              "id": 401910168,
+              "code": "LAC +11 FT",
+              "period": "FT",
+              "market": "spread",
+              "direction": 1,
+              "odds_hk": 1.01,
+              "grade": "L",
+              "settlement_margin": -27
+            },
+            {
+              "id": 401910165,
+              "code": "Under 117 HT",
+              "period": "HT",
+              "market": "total",
+              "direction": -1,
+              "odds_hk": 0.96,
+              "grade": "W",
+              "settlement_margin": 22
+            }
+          ],
+          "result": "L"
+        },
+        {
+          "id": "D2",
+          "legs": [
+            {
+              "id": 401910164,
+              "code": "PHX +5.5 HT",
+              "period": "HT",
+              "market": "spread",
+              "direction": -1,
+              "odds_hk": 0.93,
+              "grade": "W",
+              "settlement_margin": 12.5
+            },
+            {
+              "id": 401910162,
+              "code": "BKN +4.5 HT",
+              "period": "HT",
+              "market": "spread",
+              "direction": 1,
+              "odds_hk": 0.99,
+              "grade": "W",
+              "settlement_margin": 18.5
+            },
+            {
+              "id": 401910161,
+              "code": "SAC +7 HT",
+              "period": "HT",
+              "market": "spread",
+              "direction": -1,
+              "odds_hk": 0.92,
+              "grade": "L",
+              "settlement_margin": -14
+            }
+          ],
+          "result": "L"
+        }
+      ],
+      "audit": {
+        "B00": "All scores now available; independent provenance still incomplete. LAC FT sourced from user; earlier live score excluded.",
+        "B01": "Compare frozen R1 and R2 to market-line baseline; do not tune after one batch.",
+        "B02_B06": "No quantified modules; roster mismatch and home advantage hypotheses only.",
+        "B07": "KU frozen lines; HAR/PLAY unavailable; market benchmark not independent model.",
+        "B08": "Variant agreement does not guarantee accuracy; 3 point stress illustrative and uncalibrated.",
+        "B09_B12": "Store raw matched residuals, no automatic promotion. R2 HT unavailable; no duplicate independent samples."
+      },
+      "official": {
+        "champion": "B1.4.4",
+        "challenger": "B1.4.4-C1",
+        "official_selections_graded": 0,
+        "official_tickets_graded": 0,
+        "C1_full_executed": false,
+        "weights_changed": false,
+        "do_not_increment_validated_C1_count": true
+      },
+      "history": {
+        "raw_game_count": 336,
+        "formula": "For each n=7,20 and team, average own PF and opponent PA. Equal mean of 7 and 20 predictions. No learned or altered coefficients.",
+        "limitations": [
+          "Date-level A1-formula calculation only; exact strict A1 not established",
+          "HT 7/20 unavailable",
+          "No quantified B02-B06 completion, no verified HAR/PLAY updates, no trained/calibrated probability or grade",
+          "Do not count revisions as independent or promote algorithm without P10 and out-of-sample validation"
+        ],
+        "source_notes": [
+          "Scores transcribed, mostly from same provider; independent audit incomplete; synthetic date/team keys not provider game IDs; exact final publication and tipoff timestamps not established.",
+          "NBA Cup championship December 11 excluded; FT includes OT."
+        ]
+      }
+    },
+    "B011": {
+      "source": {
+        "path": "archive/research/B011/P11-complete-scoring-2.json",
+        "git_blob_sha": "9bf42d2d3a5844f9e24cc7a2475fe832ef9bf0bc",
+        "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+      },
+      "status": "all_15_scored_primary_audit_partially_complete",
+      "coverage": {
+        "fixtures": 15,
+        "finals": 15,
+        "HT_observed": 15,
+        "HT_predictions": 0,
+        "ESPN_final_archive_confirmations": 14,
+        "primary_NBA_linescore_confirmations": 1,
+        "notes": "Previous 11 FT exact match to ESPN archive. New 4 FT verified, LAC official NBA linescore. HT 14 secondary, 1 NBA official. BOS OT included, grading unchanged regulation-only. No official cash selections."
+      },
+      "counts": {
+        "all_FT": {
+          "W": 16,
+          "L": 14,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 30,
+          "win_rate": 0.5333333333333333
+        },
+        "total": {
+          "W": 6,
+          "L": 9,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 15,
+          "win_rate": 0.4
+        },
+        "spread": {
+          "W": 10,
+          "L": 5,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 15,
+          "win_rate": 0.6666666666666666
+        },
+        "concordant": {
+          "W": 12,
+          "L": 7,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 19,
+          "win_rate": 0.631578947368421
+        },
+        "discordant": {
+          "W": 4,
+          "L": 7,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 11,
+          "win_rate": 0.36363636363636365
+        },
+        "selected_13": {
+          "W": 7,
+          "L": 6,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 13,
+          "win_rate": 0.5384615384615384
+        },
+        "unselected_17": {
+          "W": 9,
+          "L": 8,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 17,
+          "win_rate": 0.5294117647058824
+        },
+        "group_legs_9": {
+          "W": 5,
+          "L": 4,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 9,
+          "win_rate": 0.5555555555555556
+        },
+        "selected_not_group_4": {
+          "W": 2,
+          "L": 2,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 4,
+          "win_rate": 0.5
+        },
+        "total_groups": 3,
+        "group_wins": 1,
+        "group_losses": 2,
+        "group_pending": 0,
+        "groups_all_legs_complete": 3
+      },
+      "groups": [
+        {
+          "id": "B011-R1-D1",
+          "legs": [
+            {
+              "code": "B011-R1-G02-FT-AH-WAS-8.5",
+              "side": "WAS",
+              "line": 8.5,
+              "odds_hk": 0.96,
+              "gap": 8.332142857142857,
+              "window_agreement": true,
+              "score": 7.45,
+              "grade": "L",
+              "settlement_margin": -4.5,
+              "chosen": true,
+              "group": "B011-R1-D1",
+              "classification": "U",
+              "probability": null,
+              "fixture": "WAS-CLE",
+              "actual_FT": {
+                "home": 112,
+                "away": 125,
+                "total": 237,
+                "margin": -13
+              },
+              "rank": 1
+            },
+            {
+              "code": "B011-R1-G01-FT-OU-OVER-207",
+              "side": "OVER",
+              "line": 207,
+              "odds_hk": 0.96,
+              "gap": 7.939285714285717,
+              "window_agreement": true,
+              "score": 6.928571428571416,
+              "grade": "W",
+              "settlement_margin": 36,
+              "chosen": true,
+              "group": "B011-R1-D1",
+              "classification": "U",
+              "probability": null,
+              "fixture": "ORL-CHA",
+              "actual_FT": {
+                "home": 114,
+                "away": 129,
+                "total": 243,
+                "margin": -15
+              },
+              "rank": 2
+            },
+            {
+              "code": "B011-R1-G07-FT-OU-UNDER-237.5",
+              "side": "UNDER",
+              "line": 237.5,
+              "odds_hk": 0.99,
+              "gap": 7.458928571428572,
+              "window_agreement": true,
+              "score": 5.775000000000006,
+              "grade": "L",
+              "settlement_margin": -15.5,
+              "chosen": true,
+              "group": "B011-R1-D1",
+              "classification": "U",
+              "probability": null,
+              "fixture": "MIA-CHI",
+              "actual_FT": {
+                "home": 110,
+                "away": 143,
+                "total": 253,
+                "margin": -33
+              },
+              "rank": 3
+            }
+          ],
+          "counts": {
+            "W": 1,
+            "L": 2,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 3,
+            "win_rate": 0.3333333333333333
+          },
+          "grade": "L",
+          "all_three_wins": false,
+          "full_leg_completion": true
+        },
+        {
+          "id": "B011-R1-D2",
+          "legs": [
+            {
+              "code": "B011-R1-G05-FT-AH-BKN-11",
+              "side": "BKN",
+              "line": 11,
+              "odds_hk": 1,
+              "gap": 5.751785714285714,
+              "window_agreement": true,
+              "score": 4.575,
+              "grade": "W",
+              "settlement_margin": 7,
+              "chosen": true,
+              "group": "B011-R1-D2",
+              "classification": "U",
+              "probability": null,
+              "fixture": "BKN-SAS",
+              "actual_FT": {
+                "home": 90,
+                "away": 94,
+                "total": 184,
+                "margin": -4
+              },
+              "rank": 4
+            },
+            {
+              "code": "B011-R1-G10-FT-AH-MIL-10.5",
+              "side": "MIL",
+              "line": 10.5,
+              "odds_hk": 0.95,
+              "gap": 3.633928571428571,
+              "window_agreement": true,
+              "score": 3.625,
+              "grade": "W",
+              "settlement_margin": 2.5,
+              "chosen": true,
+              "group": "B011-R1-D2",
+              "classification": "U",
+              "probability": null,
+              "fixture": "MIL-MIN",
+              "actual_FT": {
+                "home": 96,
+                "away": 104,
+                "total": 200,
+                "margin": -8
+              },
+              "rank": 5
+            },
+            {
+              "code": "B011-R1-G03-FT-OU-OVER-219",
+              "side": "OVER",
+              "line": 219,
+              "odds_hk": 0.95,
+              "gap": 3.426785714285728,
+              "window_agreement": true,
+              "score": 3.4250000000000114,
+              "grade": "W",
+              "settlement_margin": 12,
+              "chosen": true,
+              "group": "B011-R1-D2",
+              "classification": "U",
+              "probability": null,
+              "fixture": "ATL-DET",
+              "actual_FT": {
+                "home": 129,
+                "away": 102,
+                "total": 231,
+                "margin": 27
+              },
+              "rank": 6
+            }
+          ],
+          "counts": {
+            "W": 3,
+            "L": 0,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 3,
+            "win_rate": 1
+          },
+          "grade": "W",
+          "all_three_wins": true,
+          "full_leg_completion": true
+        },
+        {
+          "id": "B011-R1-D3",
+          "legs": [
+            {
+              "code": "B011-R1-G09-FT-AH-TOR-7",
+              "side": "TOR",
+              "line": 7,
+              "odds_hk": 0.95,
+              "gap": 4.132142857142857,
+              "window_agreement": true,
+              "score": 3.05,
+              "grade": "L",
+              "settlement_margin": -30,
+              "chosen": true,
+              "group": "B011-R1-D3",
+              "classification": "U",
+              "probability": null,
+              "fixture": "MEM-TOR",
+              "actual_FT": {
+                "home": 141,
+                "away": 104,
+                "total": 245,
+                "margin": 37
+              },
+              "rank": 7
+            },
+            {
+              "code": "B011-R1-G08-FT-AH-UTA-6",
+              "side": "UTA",
+              "line": 6,
+              "odds_hk": 0.98,
+              "gap": 3.2017857142857142,
+              "window_agreement": true,
+              "score": 2.9285714285714284,
+              "grade": "W",
+              "settlement_margin": 19,
+              "chosen": true,
+              "group": "B011-R1-D3",
+              "classification": "U",
+              "probability": null,
+              "fixture": "NYK-UTA",
+              "actual_FT": {
+                "home": 114,
+                "away": 127,
+                "total": 241,
+                "margin": -13
+              },
+              "rank": 8
+            },
+            {
+              "code": "B011-R1-G13-FT-OU-UNDER-234",
+              "side": "UNDER",
+              "line": 234,
+              "odds_hk": 0.98,
+              "gap": 3.930357142857133,
+              "window_agreement": true,
+              "score": 2.2857142857142776,
+              "grade": "L",
+              "settlement_margin": -8,
+              "chosen": true,
+              "group": "B011-R1-D3",
+              "classification": "U",
+              "probability": null,
+              "fixture": "LAL-DEN",
+              "actual_FT": {
+                "home": 110,
+                "away": 132,
+                "total": 242,
+                "margin": -22
+              },
+              "rank": 9
+            }
+          ],
+          "counts": {
+            "W": 1,
+            "L": 2,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 3,
+            "win_rate": 0.3333333333333333
+          },
+          "grade": "L",
+          "all_three_wins": false,
+          "full_leg_completion": true
+        }
+      ],
+      "metrics": {
+        "baseline": {
+          "n": 15,
+          "home": {
+            "MAE": 11.14095238095238,
+            "RMSE": 14.587072747008929,
+            "bias": 3.4530952380952376
+          },
+          "away": {
+            "MAE": 11.65202380952381,
+            "RMSE": 14.007499653975454,
+            "bias": -2.474404761904763
+          },
+          "total": {
+            "MAE": 17.460833333333333,
+            "RMSE": 20.665222133449955,
+            "bias": 0.9786904761904756
+          },
+          "margin": {
+            "MAE": 16.071309523809525,
+            "RMSE": 19.772052749789946,
+            "bias": 5.927499999999998
+          },
+          "team_MAE": 11.396488095238094
+        },
+        "w7": {
+          "n": 15,
+          "home": {
+            "MAE": 11.376190476190475,
+            "RMSE": 14.595300240681802,
+            "bias": 3.3761904761904757
+          },
+          "away": {
+            "MAE": 12.052380952380952,
+            "RMSE": 14.174027699439907,
+            "bias": -2.29047619047619
+          },
+          "total": {
+            "MAE": 17.657142857142855,
+            "RMSE": 20.774853978382836,
+            "bias": 1.0857142857142852
+          },
+          "margin": {
+            "MAE": 16.380952380952383,
+            "RMSE": 19.90620865099989,
+            "bias": 5.666666666666667
+          },
+          "team_MAE": 11.714285714285714
+        },
+        "w20": {
+          "n": 15,
+          "home": {
+            "MAE": 11.23,
+            "RMSE": 14.70172892327067,
+            "bias": 3.530000000000001
+          },
+          "away": {
+            "MAE": 11.378333333333334,
+            "RMSE": 14.00412290482104,
+            "bias": -2.6583333333333323
+          },
+          "total": {
+            "MAE": 17.52166666666667,
+            "RMSE": 20.84877794180433,
+            "bias": 0.8716666666666678
+          },
+          "margin": {
+            "MAE": 15.761666666666667,
+            "RMSE": 19.74439266391009,
+            "bias": 6.1883333333333335
+          },
+          "team_MAE": 11.304166666666667
+        },
+        "market_line": {
+          "n": 15,
+          "home": {
+            "MAE": 11.65,
+            "RMSE": 14.686019428921735,
+            "bias": 3.3833333333333333
+          },
+          "away": {
+            "MAE": 11.05,
+            "RMSE": 14.333963164456646,
+            "bias": -3.3833333333333333
+          },
+          "total": {
+            "MAE": 17.066666666666666,
+            "RMSE": 20.494714765844716,
+            "bias": 0
+          },
+          "margin": {
+            "MAE": 16.833333333333332,
+            "RMSE": 20.54872258803452,
+            "bias": 6.766666666666667
+          },
+          "team_MAE": 11.350000000000001
+        }
+      },
+      "official": {
+        "champion": "B1.4.4",
+        "challenger": "B1.4.4-C1",
+        "official_selections": 0,
+        "official_tickets": 0,
+        "C1_full_executed": false,
+        "weights_changed": false,
+        "classification": "U",
+        "do_not_increment_full_C1_count": true
+      },
+      "diagnostic_notes": {
+        "B00": "15 FT and HT available. 14 ESPN archive finals, 1 primary NBA linescore. Remaining NBA official audit not performed; no duplicate sample increment.",
+        "B01": "Compare 7,20,blend vs original quote-line benchmark on matched settled fixtures.",
+        "B02_B06": "No quantified injury/rotation/pace/venue/fatigue adjustments in R1; no causal attribution from residuals alone.",
+        "B08": "Raw minimum gap ranking is unnormalized; assess concordant vs discordant and selected vs unselected as descriptive only; D2 fully wins D1 loses. Do not adjust ranking post hoc.",
+        "C19": "All U; no calibrated individual or joint probabilities. Track empirical groups separately.",
+        "next": "Use completed scoring for descriptive research; complete primary-source audit separately; historical walk-forward before any promotion."
+      },
+      "formula": "H_n=(H_PF_n+A_PA_n)/2; A_n=(A_PF_n+H_PA_n)/2; score=(score_7+score_20)/2; total=H+A; margin=H-A",
+      "history_validation": {
+        "old": {
+          "rows": 336,
+          "duplicate_fixture_keys": [],
+          "multiple_games_per_team_provider_day": [],
+          "ties": 0
+        },
+        "updated": {
+          "rows": 349,
+          "duplicate_fixture_keys": [],
+          "multiple_games_per_team_provider_day": [],
+          "ties": 0
+        },
+        "all_30_teams_have_20_rows_within_60_days": true,
+        "does_not_establish_provider_completeness": true
+      },
+      "source_provenance": [
+        {
+          "path": "archive/research/B010/R2-FT-window-audit.json",
+          "url": "https://github.com/titnguyendinh3105-pixel/B1.4.4-Basketball-Engine/blob/main/archive/research/B010/R2-FT-window-audit.json",
+          "blob_sha": "b60fef823c5059b400bdc6db17c55947373ed6df",
+          "rows": 336,
+          "original_sources": [
+            "https://www.landofbasketball.com/results/2026_2027_nov_scores.htm",
+            "https://www.landofbasketball.com/results/2026_2027_dec_scores.htm",
+            "https://fathomytics.com/nba/schedule?week=2026-11-25"
+          ],
+          "original_observation_time_vn": "2026-12-22T04:01:46+07:00",
+          "source_notes": [
+            "Scores transcribed, mostly from same provider; independent audit incomplete; synthetic date/team keys not provider game IDs; exact final publication and tipoff timestamps not established.",
+            "NBA Cup championship December 11 excluded; FT includes OT."
+          ]
+        },
+        {
+          "path": "archive/daily/run-51115897505-1/2026-12-21/NBA.json",
+          "url": "https://github.com/titnguyendinh3105-pixel/B1.4.4-Basketball-Engine/blob/main/archive/daily/run-51115897505-1/2026-12-21/NBA.json",
+          "blob_sha": "ffdcf0393866113b76a5055f61d7db95a6acb1fa",
+          "rows": 10,
+          "status": "all_final_at_archive_snapshot"
+        },
+        {
+          "path": "archive/daily/run-51387415118-1/2026-12-22/NBA.json",
+          "url": "https://github.com/titnguyendinh3105-pixel/B1.4.4-Basketball-Engine/blob/main/archive/daily/run-51387415118-1/2026-12-22/NBA.json",
+          "blob_sha": "11a6959e01c9977c626b45d73307744a2a83eed7",
+          "rows": 3,
+          "status": "all_final_at_archive_snapshot"
+        },
+        {
+          "path": "archive/daily/run-51387415118-1/2026-12-23/NBA.json",
+          "url": "https://github.com/titnguyendinh3105-pixel/B1.4.4-Basketball-Engine/blob/main/archive/daily/run-51387415118-1/2026-12-23/NBA.json",
+          "blob_sha": "897186d94e233ab9532d333353522924c3f9c857",
+          "rows": 15,
+          "role": "target_schedule_only"
+        }
+      ],
+      "reproduction_check": {
+        "old_fixture_count": 10,
+        "comparisons": 120,
+        "max_abs_residual_all_values": 4.285737986720051e-9,
+        "max_abs_residual_FT_R2_totals": 4.285737986720051e-9,
+        "max_abs_residual_FT_R2_margins": 4.285714449991929e-9,
+        "passed_rounding_tolerance_1e_minus_7": true,
+        "detail": [
+          {
+            "fixture_id": 401910161,
+            "home": "ORL",
+            "away": "SAC",
+            "residual_recalculated_minus_archived": {
+              "FT_7": {
+                "home": 2.8571349730555085e-9,
+                "away": 1.4285745919551118e-9,
+                "total": 4.28570956501062e-9,
+                "margin": 1.428571039241433e-9
+              },
+              "FT_20": {
+                "home": 0,
+                "away": 0,
+                "total": 0,
+                "margin": 0
+              },
+              "FT_R2": {
+                "home": 1.4285745919551118e-9,
+                "away": -4.28570956501062e-9,
+                "total": -2.8571491839102237e-9,
+                "margin": -4.285714005902719e-9
+              }
+            }
+          },
+          {
+            "fixture_id": 401910160,
+            "home": "CLE",
+            "away": "NYK",
+            "residual_recalculated_minus_archived": {
+              "FT_7": {
+                "home": 2.8571349730555085e-9,
+                "away": -2.8571349730555085e-9,
+                "total": 0,
+                "margin": -4.285714005902719e-9
+              },
+              "FT_20": {
+                "home": 0,
+                "away": 0,
+                "total": 0,
+                "margin": 0
+              },
+              "FT_R2": {
+                "home": 1.4285745919551118e-9,
+                "away": -1.4285745919551118e-9,
+                "total": 0,
+                "margin": 2.8571429666612858e-9
+              }
+            }
+          },
+          {
+            "fixture_id": 401910159,
+            "home": "CHA",
+            "away": "PHI",
+            "residual_recalculated_minus_archived": {
+              "FT_7": {
+                "home": 1.4285745919551118e-9,
+                "away": 4.28570956501062e-9,
+                "total": -4.28570956501062e-9,
+                "margin": -2.8571429666612858e-9
+              },
+              "FT_20": {
+                "home": 0,
+                "away": 0,
+                "total": 0,
+                "margin": 0
+              },
+              "FT_R2": {
+                "home": -4.28570956501062e-9,
+                "away": -2.8571349730555085e-9,
+                "total": 2.8571207622007933e-9,
+                "margin": -1.4285714833306429e-9
+              }
+            }
+          },
+          {
+            "fixture_id": 401910162,
+            "home": "BKN",
+            "away": "POR",
+            "residual_recalculated_minus_archived": {
+              "FT_7": {
+                "home": 0,
+                "away": 4.28570956501062e-9,
+                "total": 4.28570956501062e-9,
+                "margin": -4.285714449991929e-9
+              },
+              "FT_20": {
+                "home": 0,
+                "away": 0,
+                "total": 0,
+                "margin": 0
+              },
+              "FT_R2": {
+                "home": 0,
+                "away": -2.8571349730555085e-9,
+                "total": -2.8571207622007933e-9,
+                "margin": 2.8571428556389833e-9
+              }
+            }
+          },
+          {
+            "fixture_id": 401910163,
+            "home": "MIA",
+            "away": "CHI",
+            "residual_recalculated_minus_archived": {
+              "FT_7": {
+                "home": -1.4285745919551118e-9,
+                "away": -2.8571349730555085e-9,
+                "total": -4.28570956501062e-9,
+                "margin": 1.4285714833306429e-9
+              },
+              "FT_20": {
+                "home": 0,
+                "away": 0,
+                "total": 0,
+                "margin": 0
+              },
+              "FT_R2": {
+                "home": 4.2857237758653355e-9,
+                "away": -1.4285745919551118e-9,
+                "total": 2.8571491839102237e-9,
+                "margin": -4.285714449991929e-9
+              }
+            }
+          },
+          {
+            "fixture_id": 401910164,
+            "home": "MIN",
+            "away": "PHX",
+            "residual_recalculated_minus_archived": {
+              "FT_7": {
+                "home": 0,
+                "away": -2.8571349730555085e-9,
+                "total": -2.8571491839102237e-9,
+                "margin": 2.8571428556389833e-9
+              },
+              "FT_20": {
+                "home": 0,
+                "away": 0,
+                "total": 0,
+                "margin": 0
+              },
+              "FT_R2": {
+                "home": 0,
+                "away": -1.4285745919551118e-9,
+                "total": -1.4285603811003966e-9,
+                "margin": 1.4285714833306429e-9
+              }
+            }
+          },
+          {
+            "fixture_id": 401910166,
+            "home": "SAS",
+            "away": "MIL",
+            "residual_recalculated_minus_archived": {
+              "FT_7": {
+                "home": 0,
+                "away": 1.4285745919551118e-9,
+                "total": 1.428588802809827e-9,
+                "margin": -1.428571039241433e-9
+              },
+              "FT_20": {
+                "home": 0,
+                "away": 0,
+                "total": 0,
+                "margin": 0
+              },
+              "FT_R2": {
+                "home": 0,
+                "away": -4.28570956501062e-9,
+                "total": -4.285737986720051e-9,
+                "margin": 4.285713117724299e-9
+              }
+            }
+          },
+          {
+            "fixture_id": 401910165,
+            "home": "NOP",
+            "away": "MEM",
+            "residual_recalculated_minus_archived": {
+              "FT_7": {
+                "home": -2.8571349730555085e-9,
+                "away": 4.28570956501062e-9,
+                "total": 1.428588802809827e-9,
+                "margin": 2.8571429666612858e-9
+              },
+              "FT_20": {
+                "home": 0,
+                "away": 0,
+                "total": 0,
+                "margin": 0
+              },
+              "FT_R2": {
+                "home": -1.4285745919551118e-9,
+                "away": -2.8571491839102237e-9,
+                "total": -4.28570956501062e-9,
+                "margin": 1.4285719274198527e-9
+              }
+            }
+          },
+          {
+            "fixture_id": 401910167,
+            "home": "LAL",
+            "away": "IND",
+            "residual_recalculated_minus_archived": {
+              "FT_7": {
+                "home": -1.4285745919551118e-9,
+                "away": 0,
+                "total": -1.428588802809827e-9,
+                "margin": -1.4285714833306429e-9
+              },
+              "FT_20": {
+                "home": 0,
+                "away": 0,
+                "total": 0,
+                "margin": 0
+              },
+              "FT_R2": {
+                "home": 4.28570956501062e-9,
+                "away": 0,
+                "total": 4.28570956501062e-9,
+                "margin": 4.285714283458475e-9
+              }
+            }
+          },
+          {
+            "fixture_id": 401910168,
+            "home": "LAC",
+            "away": "DEN",
+            "residual_recalculated_minus_archived": {
+              "FT_7": {
+                "home": -2.8571349730555085e-9,
+                "away": 0,
+                "total": -2.8571491839102237e-9,
+                "margin": -2.8571429666612858e-9
+              },
+              "FT_20": {
+                "home": 0,
+                "away": 0,
+                "total": 0,
+                "margin": 0
+              },
+              "FT_R2": {
+                "home": -1.4285745919551118e-9,
+                "away": 0,
+                "total": -1.4285603811003966e-9,
+                "margin": -1.4285714833306429e-9
+              }
+            }
+          }
+        ]
+      },
+      "history_sha256": "af38cd115106c234af1f27b4f7ee326dc12167e7d929d915d653cd2eed1bd7e4",
+      "limitations": [
+        "Older 336 rows manually transcribed in archived R2; independent source audit and schedule completeness unverified.",
+        "Date-level history includes no exact original final-publication timestamps and synthetic event keys for older rows.",
+        "Original A1 file not available in current workspace; this executes a transparent arithmetic reimplementation only.",
+        "No actual HT histories, quantified injuries/lineups/replacement, rotation, home advantage, opponent-adjusted efficiency or pace.",
+        "7-game history is contained within 20-game history; agreement is correlated and is not independent evidence.",
+        "No model probabilities, betting advantage, confidence grading or uncertainty intervals are established.",
+        "Rest values are provider-calendar gaps, not actual travel or fatigue; no numerical adjustment is applied."
+      ],
+      "selection_rule": {
+        "scope": "FT arithmetic shadow directions only; HT unavailable",
+        "eligibility": "Strict sign agreement of FT_7 and FT_20 and positive minimum absolute gap",
+        "score": "min(abs(gap_7),abs(gap_20)) in points; raw gap not probability; 7 and 20 overlap; total and spread residuals not yet normalized",
+        "per_fixture": "take one eligible market with highest score; tie break larger mean gap then lexicographic code",
+        "rank": "descending score then mean gap then ascending fixture id",
+        "groups": "sequential ranks 1-3,4-6,7-9; rule 5–10–15 ceiling, exact three distinct fixtures, no reuse",
+        "minimum_gap_floor": "none besides >0 for this exploratory supplement; no learned threshold",
+        "qualification": "all U, no probabilities or EV, no lineup adjustments, quote age/bookmaker and OT settlement unconfirmed; no cash selections",
+        "precommit_note": "Rule chosen before grading B011 outcomes, not independently validated; no target results consulted"
+      },
+      "selection_coverage": {
+        "fixtures": 15,
+        "FT_directions": 30,
+        "concordant_markets": 19,
+        "eligible_fixtures": 13,
+        "paper_groups": 3,
+        "selected_group_legs": 9
+      }
+    },
+    "B012": {
+      "source": {
+        "path": "archive/research/B012/P12-complete-scoring-2.json",
+        "git_blob_sha": "e6c1bfacba1f86c658887feb8f44181bad175985",
+        "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+      },
+      "status": "all_3_scored_league_FT_reconciled_secondary_HT",
+      "coverage": {
+        "fixtures": 3,
+        "FT_reported": 3,
+        "HT_reported": 3,
+        "primary_confirmed": 3,
+        "primary_confirmed_definition": "league schedule/score archives confirming FT only; official HT quarter tables not retrieved",
+        "markets_scored": 12,
+        "markets_pending": 0,
+        "group_results_known": 1,
+        "group_legs_pending": 0
+      },
+      "counts": {
+        "all": {
+          "W": 8,
+          "L": 4,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 12,
+          "win_rate": 0.6666666666666666
+        },
+        "selected": {
+          "W": 2,
+          "L": 1,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 3,
+          "win_rate": 0.6666666666666666
+        },
+        "unselected": {
+          "W": 6,
+          "L": 3,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 9,
+          "win_rate": 0.6666666666666666
+        },
+        "HT": {
+          "W": 4,
+          "L": 2,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 6,
+          "win_rate": 0.6666666666666666
+        },
+        "FT": {
+          "W": 4,
+          "L": 2,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 6,
+          "win_rate": 0.6666666666666666
+        },
+        "total": {
+          "W": 3,
+          "L": 3,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 6,
+          "win_rate": 0.5
+        },
+        "spread": {
+          "W": 5,
+          "L": 1,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 6,
+          "win_rate": 0.8333333333333334
+        },
+        "agreement": {
+          "W": 8,
+          "L": 3,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 11,
+          "win_rate": 0.7272727272727273
+        },
+        "disagreement": {
+          "W": 0,
+          "L": 1,
+          "PUSH": 0,
+          "PENDING": 0,
+          "n": 1,
+          "win_rate": 0
+        }
+      },
+      "groups": [
+        {
+          "id": "B012-R1-D1",
+          "legs": [
+            {
+              "code": "B012-R1-G01-HT-OU-OVER-89.5",
+              "period": "HT",
+              "market": "total",
+              "side": "OVER",
+              "line": 89.5,
+              "odds_hk": 0.93,
+              "signed_gaps": [
+                6.214285714285708,
+                6.599999999999994
+              ],
+              "mean_signed_gap": 6.407142857142851,
+              "agreement": true,
+              "min_gap": 6.214285714285708,
+              "pooled_observed_sd": 12.956888221365206,
+              "normalized_diagnostic": 0.47961251251968723,
+              "grade": "W",
+              "probability": null,
+              "EV": null,
+              "classification": "U",
+              "settlement_margin": 25.5,
+              "chosen": true,
+              "fixture_id": "100110875",
+              "fixture": "BRF-QDE",
+              "actual_period": {
+                "home": 60,
+                "away": 55,
+                "total": 115,
+                "margin": 5
+              }
+            },
+            {
+              "code": "B012-R1-G03-HT-AH-ANY-1.5",
+              "period": "HT",
+              "market": "spread",
+              "side": "ANY",
+              "line": 1.5,
+              "odds_hk": 0.98,
+              "signed_gaps": [
+                -4,
+                -4.499999999999993
+              ],
+              "mean_signed_gap": -4.2499999999999964,
+              "agreement": true,
+              "min_gap": 4,
+              "pooled_observed_sd": 9.306935457982268,
+              "normalized_diagnostic": 0.4297870140024797,
+              "grade": "W",
+              "probability": null,
+              "EV": null,
+              "classification": "U",
+              "settlement_margin": 4.5,
+              "chosen": true,
+              "fixture_id": "S49G01N114",
+              "fixture": "KT-ANY",
+              "actual_period": {
+                "home": 41,
+                "away": 44,
+                "total": 85,
+                "margin": -3
+              }
+            },
+            {
+              "code": "B012-R1-G02-HT-OU-UNDER-88.5",
+              "period": "HT",
+              "market": "total",
+              "side": "UNDER",
+              "line": 88.5,
+              "odds_hk": 0.93,
+              "signed_gaps": [
+                -2.5714285714285836,
+                -3.5
+              ],
+              "mean_signed_gap": -3.035714285714292,
+              "agreement": true,
+              "min_gap": 2.5714285714285836,
+              "pooled_observed_sd": 9.193683131575154,
+              "normalized_diagnostic": 0.2796951487915834,
+              "grade": "L",
+              "probability": null,
+              "EV": null,
+              "classification": "U",
+              "settlement_margin": -4.5,
+              "chosen": true,
+              "fixture_id": "S49G01N113",
+              "fixture": "KCC-DB",
+              "actual_period": {
+                "home": 44,
+                "away": 49,
+                "total": 93,
+                "margin": -5
+              }
+            }
+          ],
+          "counts": {
+            "W": 2,
+            "L": 1,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 3,
+            "win_rate": 0.6666666666666666
+          },
+          "grade": "L",
+          "all_legs_settled": true,
+          "probability": null,
+          "paper_only": true
+        }
+      ],
+      "by_league": {
+        "CBA": {
+          "counts": {
+            "W": 3,
+            "L": 1,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 4,
+            "win_rate": 0.75
+          },
+          "selected": {
+            "W": 1,
+            "L": 0,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 1,
+            "win_rate": 1
+          },
+          "HT": {
+            "W": 1,
+            "L": 1,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 2,
+            "win_rate": 0.5
+          },
+          "FT": {
+            "W": 2,
+            "L": 0,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 2,
+            "win_rate": 1
+          },
+          "total": {
+            "W": 2,
+            "L": 0,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 2,
+            "win_rate": 1
+          },
+          "spread": {
+            "W": 1,
+            "L": 1,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 2,
+            "win_rate": 0.5
+          },
+          "metrics": {
+            "HT": {
+              "recent7": {
+                "n": 1,
+                "home": {
+                  "MAE": 12.92857142857143,
+                  "RMSE": 12.92857142857143,
+                  "bias": -12.92857142857143
+                },
+                "away": {
+                  "MAE": 6.357142857142861,
+                  "RMSE": 6.357142857142861,
+                  "bias": -6.357142857142861
+                },
+                "total": {
+                  "MAE": 19.285714285714292,
+                  "RMSE": 19.285714285714292,
+                  "bias": -19.285714285714292
+                },
+                "margin": {
+                  "MAE": 6.571428571428569,
+                  "RMSE": 6.571428571428569,
+                  "bias": -6.571428571428569
+                }
+              },
+              "recent5": {
+                "n": 1,
+                "home": {
+                  "MAE": 14.200000000000003,
+                  "RMSE": 14.200000000000003,
+                  "bias": -14.200000000000003
+                },
+                "away": {
+                  "MAE": 4.700000000000003,
+                  "RMSE": 4.700000000000003,
+                  "bias": -4.700000000000003
+                },
+                "total": {
+                  "MAE": 18.900000000000006,
+                  "RMSE": 18.900000000000006,
+                  "bias": -18.900000000000006
+                },
+                "margin": {
+                  "MAE": 9.5,
+                  "RMSE": 9.5,
+                  "bias": -9.5
+                }
+              },
+              "blend": {
+                "n": 1,
+                "home": {
+                  "MAE": 13.564285714285717,
+                  "RMSE": 13.564285714285717,
+                  "bias": -13.564285714285717
+                },
+                "away": {
+                  "MAE": 5.528571428571432,
+                  "RMSE": 5.528571428571432,
+                  "bias": -5.528571428571432
+                },
+                "total": {
+                  "MAE": 19.092857142857156,
+                  "RMSE": 19.092857142857156,
+                  "bias": -19.092857142857156
+                },
+                "margin": {
+                  "MAE": 8.035714285714285,
+                  "RMSE": 8.035714285714285,
+                  "bias": -8.035714285714285
+                }
+              },
+              "market_line": {
+                "n": 1,
+                "home": {
+                  "MAE": 13.75,
+                  "RMSE": 13.75,
+                  "bias": -13.75
+                },
+                "away": {
+                  "MAE": 11.75,
+                  "RMSE": 11.75,
+                  "bias": -11.75
+                },
+                "total": {
+                  "MAE": 25.5,
+                  "RMSE": 25.5,
+                  "bias": -25.5
+                },
+                "margin": {
+                  "MAE": 2,
+                  "RMSE": 2,
+                  "bias": -2
+                }
+              }
+            },
+            "FT": {
+              "recent7": {
+                "n": 1,
+                "home": {
+                  "MAE": 6.785714285714278,
+                  "RMSE": 6.785714285714278,
+                  "bias": -6.785714285714278
+                },
+                "away": {
+                  "MAE": 20.42857142857143,
+                  "RMSE": 20.42857142857143,
+                  "bias": -20.42857142857143
+                },
+                "total": {
+                  "MAE": 27.214285714285722,
+                  "RMSE": 27.214285714285722,
+                  "bias": -27.214285714285722
+                },
+                "margin": {
+                  "MAE": 13.642857142857153,
+                  "RMSE": 13.642857142857153,
+                  "bias": 13.642857142857153
+                }
+              },
+              "season": {
+                "n": 1,
+                "home": {
+                  "MAE": 3.84375,
+                  "RMSE": 3.84375,
+                  "bias": -3.84375
+                },
+                "away": {
+                  "MAE": 20.84375,
+                  "RMSE": 20.84375,
+                  "bias": -20.84375
+                },
+                "total": {
+                  "MAE": 24.6875,
+                  "RMSE": 24.6875,
+                  "bias": -24.6875
+                },
+                "margin": {
+                  "MAE": 17,
+                  "RMSE": 17,
+                  "bias": 17
+                }
+              },
+              "blend": {
+                "n": 1,
+                "home": {
+                  "MAE": 5.314732142857139,
+                  "RMSE": 5.314732142857139,
+                  "bias": -5.314732142857139
+                },
+                "away": {
+                  "MAE": 20.636160714285722,
+                  "RMSE": 20.636160714285722,
+                  "bias": -20.636160714285722
+                },
+                "total": {
+                  "MAE": 25.95089285714286,
+                  "RMSE": 25.95089285714286,
+                  "bias": -25.95089285714286
+                },
+                "margin": {
+                  "MAE": 15.321428571428577,
+                  "RMSE": 15.321428571428577,
+                  "bias": 15.321428571428577
+                }
+              },
+              "market_line": {
+                "n": 1,
+                "home": {
+                  "MAE": 5.75,
+                  "RMSE": 5.75,
+                  "bias": -5.75
+                },
+                "away": {
+                  "MAE": 24.25,
+                  "RMSE": 24.25,
+                  "bias": -24.25
+                },
+                "total": {
+                  "MAE": 30,
+                  "RMSE": 30,
+                  "bias": -30
+                },
+                "margin": {
+                  "MAE": 18.5,
+                  "RMSE": 18.5,
+                  "bias": 18.5
+                }
+              }
+            }
+          }
+        },
+        "KBL": {
+          "counts": {
+            "W": 5,
+            "L": 3,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 8,
+            "win_rate": 0.625
+          },
+          "selected": {
+            "W": 1,
+            "L": 1,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 2,
+            "win_rate": 0.5
+          },
+          "HT": {
+            "W": 3,
+            "L": 1,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 4,
+            "win_rate": 0.75
+          },
+          "FT": {
+            "W": 2,
+            "L": 2,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 4,
+            "win_rate": 0.5
+          },
+          "total": {
+            "W": 1,
+            "L": 3,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 4,
+            "win_rate": 0.25
+          },
+          "spread": {
+            "W": 4,
+            "L": 0,
+            "PUSH": 0,
+            "PENDING": 0,
+            "n": 4,
+            "win_rate": 1
+          },
+          "metrics": {
+            "HT": {
+              "recent7": {
+                "n": 2,
+                "home": {
+                  "MAE": 1.6428571428571423,
+                  "RMSE": 1.6490566258021702,
+                  "bias": -0.14285714285714235
+                },
+                "away": {
+                  "MAE": 3.142857142857146,
+                  "RMSE": 3.8038648444841034,
+                  "bias": -2.142857142857146
+                },
+                "total": {
+                  "MAE": 4.785714285714292,
+                  "RMSE": 5.303541365956171,
+                  "bias": -2.285714285714292
+                },
+                "margin": {
+                  "MAE": 2.0000000000000036,
+                  "RMSE": 2.500000000000005,
+                  "bias": 2.0000000000000036
+                }
+              },
+              "recent5": {
+                "n": 2,
+                "home": {
+                  "MAE": 2.650000000000002,
+                  "RMSE": 2.6504716561397164,
+                  "bias": -0.05000000000000071
+                },
+                "away": {
+                  "MAE": 3.9499999999999957,
+                  "RMSE": 4.174326292948357,
+                  "bias": -1.3500000000000014
+                },
+                "total": {
+                  "MAE": 6.599999999999994,
+                  "RMSE": 6.746851117373196,
+                  "bias": -1.4000000000000057
+                },
+                "margin": {
+                  "MAE": 1.3000000000000007,
+                  "RMSE": 1.8384776310850195,
+                  "bias": 1.3000000000000007
+                }
+              },
+              "blend": {
+                "n": 2,
+                "home": {
+                  "MAE": 2.1464285714285722,
+                  "RMSE": 2.1485935124245015,
+                  "bias": -0.09642857142857508
+                },
+                "away": {
+                  "MAE": 3.546428571428571,
+                  "RMSE": 3.9531213448801372,
+                  "bias": -1.7464285714285737
+                },
+                "total": {
+                  "MAE": 5.692857142857143,
+                  "RMSE": 5.983706618640256,
+                  "bias": -1.8428571428571487
+                },
+                "margin": {
+                  "MAE": 1.6500000000000021,
+                  "RMSE": 2.163908500838241,
+                  "bias": 1.6500000000000021
+                }
+              },
+              "market_line": {
+                "n": 2,
+                "home": {
+                  "MAE": 1,
+                  "RMSE": 1.25,
+                  "bias": 0.75
+                },
+                "away": {
+                  "MAE": 3.5,
+                  "RMSE": 3.5794552658190883,
+                  "bias": -3.5
+                },
+                "total": {
+                  "MAE": 2.75,
+                  "RMSE": 3.2596012026013246,
+                  "bias": -2.75
+                },
+                "margin": {
+                  "MAE": 4.25,
+                  "RMSE": 4.257346591481601,
+                  "bias": 4.25
+                }
+              }
+            },
+            "FT": {
+              "recent7": {
+                "n": 2,
+                "home": {
+                  "MAE": 16.14285714285714,
+                  "RMSE": 16.335294204105836,
+                  "bias": -2.5
+                },
+                "away": {
+                  "MAE": 0.7142857142857224,
+                  "RMSE": 0.8718968296952712,
+                  "bias": -0.5
+                },
+                "total": {
+                  "MAE": 15.428571428571416,
+                  "RMSE": 15.717532132193345,
+                  "bias": -3
+                },
+                "margin": {
+                  "MAE": 16.85714285714286,
+                  "RMSE": 16.97537231715766,
+                  "bias": -2
+                }
+              },
+              "season": {
+                "n": 2,
+                "home": {
+                  "MAE": 13.723443675889328,
+                  "RMSE": 13.786429142342215,
+                  "bias": -1.3163290513833914
+                },
+                "away": {
+                  "MAE": 1.88833992094861,
+                  "RMSE": 2.527389257069091,
+                  "bias": 1.679841897233203
+                },
+                "total": {
+                  "MAE": 11.835103754940718,
+                  "RMSE": 11.840685051098594,
+                  "bias": 0.3635128458498116
+                },
+                "margin": {
+                  "MAE": 15.611783596837938,
+                  "RMSE": 15.896692342365823,
+                  "bias": -2.9961709486165944
+                }
+              },
+              "blend": {
+                "n": 2,
+                "home": {
+                  "MAE": 14.933150409373233,
+                  "RMSE": 15.0545698379619,
+                  "bias": -1.9081645256916957
+                },
+                "away": {
+                  "MAE": 1.3013128176171662,
+                  "RMSE": 1.428783319790457,
+                  "bias": 0.5899209486166015
+                },
+                "total": {
+                  "MAE": 13.631837591756067,
+                  "RMSE": 13.695428516717305,
+                  "bias": -1.3182435770750942
+                },
+                "margin": {
+                  "MAE": 16.2344632269904,
+                  "RMSE": 16.425535830086446,
+                  "bias": -2.498085474308297
+                }
+              },
+              "market_line": {
+                "n": 2,
+                "home": {
+                  "MAE": 14.875,
+                  "RMSE": 14.87972613995298,
+                  "bias": -0.375
+                },
+                "away": {
+                  "MAE": 3.875,
+                  "RMSE": 3.877015604817706,
+                  "bias": -0.125
+                },
+                "total": {
+                  "MAE": 11,
+                  "RMSE": 11.01135777277262,
+                  "bias": -0.5
+                },
+                "margin": {
+                  "MAE": 18.75,
+                  "RMSE": 18.751666592599175,
+                  "bias": -0.25
+                }
+              }
+            }
+          }
+        }
+      },
+      "notes": {
+        "B00": "All three FT reconciled to league collector archives. HT from matching public quarter tables for CBA, StatGG for KBL. All quarters sum to FT. Official league quarter tables not obtained.",
+        "B02": "Ellenson played; Heo Hoon 27 points and 6/10 threes; KT Bass 29/70 team points, Ha Yun Gi and Kim Sunhyung limited minutes. Postgame observations, not pregame causal adjustment. CBA postgame Qingdao Weatherspoon 25, Duan 24, Mickey 23; actual starters stored retrospectively, no lookahead.",
+        "B04": "KCC second half 57–35 vs first half 44–49; KT second half 29–41. Need actual period-specific pace and lineup information; not verified causal estimates. CBA 60–55 HT and 36–54 second half, Q3 16–33. Period changes visible but causes not identified from score alone.",
+        "C16": "Selected 2W1L, unselected 6W3L, equal rates; KBL 1W1L vs other 4W2L; CBA only one fixture. No demonstrated selection lift or calibration.",
+        "C19": "All U. No probability estimates, no official cash bets or calibrated group chance.",
+        "next": "P12 scoring complete. Official league quarter table audit remains outstanding; keep league-specific evidence, test residual-based normalization on independent historical data before promotion."
+      },
+      "formula": {
+        "FT": "average of recent7 and season matchup PF/PA arithmetic",
+        "HT": "average of recent7 and recent5 matchup PF/PA arithmetic based on actual halftime points",
+        "same_matchup_formula": "H=(PF_H+PA_A)/2; A=(PF_A+PA_H)/2",
+        "normalization": "Exploratory score = minimum abs signed market gap if variant signs agree / sqrt((sample_var_H+sample_var_A)/2), where each variance is from last7 observed actual game totals or team margins in the same period and market. Observed game volatility is not forecast residual variance; not probability, calibration, or permanent C16 adoption. Overlapping windows not independent.",
+        "selection_rule": "One concordant market with max exploratory normalized score per fixture, ties by raw min gap then code. Same 3 choices as raw min gap max. One paper group of three unique fixtures by 5-10-15. No minimum floor beyond positive agreement. Predeclared before outcomes, not validated."
+      },
+      "history_note": "Recent team rows manually transcribed from observed pre-target regular season FT and actual Q1+Q2. Some older game lists are stale; KCC latest Dec21 separately checked. 42 team observations, 40 unique games; not fully independently audited. Season aggregate not exact last20 within 60 days. OT included in FT.",
+      "history_coverage": {
+        "fixtures": 3,
+        "history_team_rows": 42,
+        "unique_historical_games": 40,
+        "quoted_markets": 12,
+        "quoted_prices": 24,
+        "diagnostic_markets": 12,
+        "confirmed_lineups": 0,
+        "official_selections": 0,
+        "paper_groups": 1
+      }
+    }
+  },
+  "descriptive_comparison": {
+    "NBA_P10_R2_plus_P11": {
+      "n": 25,
+      "note": "Distinct fixtures, same fixed arithmetic baseline; descriptive only, prior P10 source audit incomplete.",
+      "total_MAE": 16.831928571600002,
+      "margin_MAE": 14.449071428685716,
+      "FT_W": 26,
+      "FT_L": 24,
+      "FT_PUSH": 0
+    },
+    "paper_groups_P11_P12": {
+      "groups": 4,
+      "wins": 1,
+      "losses": 3,
+      "legs": 12,
+      "winning_legs": 7,
+      "note": "Observational research only; different leagues/methods, not calibrated probability or common league model."
+    },
+    "selection_lift": {
+      "P11": 0.009049773755656076,
+      "P12": 0,
+      "note": "Small correlated samples; no demonstrated selection lift."
+    }
+  },
+  "collector": {
+    "latest_at_source_commit": {
+      "path": "archive/daily/run-51628857172-1",
+      "collected_at": "2026-12-24T16:53:41.073507+00:00",
+      "date_basis": "provider_calendar",
+      "results": {
+        "2026-12-23": {
+          "NBA": {
+            "status": "OK",
+            "rows": 15,
+            "sha256": "43feac04eccd64740d922aaf66610d8a417326be9e8fa8d742f06e9b84a75982"
+          },
+          "CBA": {
+            "status": "OK",
+            "rows": 7,
+            "sha256": "3f452980496d63ddec9ad18a7d28b67b60b7d21564aef5de0456ebf5d12c2f09"
+          },
+          "KBL": {
+            "status": "OK",
+            "rows": 1,
+            "sha256": "65ec38ac943103b9ddf825b95a10d7ef07f6ee8c265622273eef1041941f6cb6"
+          },
+          "NBL": {
+            "status": "OK",
+            "rows": 1,
+            "sha256": "bac99601cbc9089b369af776c61e301bf65287a67aa47d947243249fa10d42c6"
+          }
+        },
+        "2026-12-24": {
+          "NBA": {
+            "status": "EMPTY_UNVERIFIED",
+            "rows": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+          },
+          "CBA": {
+            "status": "OK",
+            "rows": 1,
+            "sha256": "2ee0d3d2308fda6d2efdbc973cd32eda9f52923baf1a16b2d80527f1a1e707db"
+          },
+          "KBL": {
+            "status": "OK",
+            "rows": 2,
+            "sha256": "f197b957c69b484b509ff6c3e4ced0861031ac9834d11afca06cb778a398a228"
+          },
+          "NBL": {
+            "status": "OK",
+            "rows": 1,
+            "sha256": "8851407251a147362557bac34f15bd8f57f12135f67d642c82d2f0118613ec01"
+          }
+        }
+      }
+    },
+    "workflow": {
+      "path": ".github/workflows/daily-collector.yml",
+      "git_blob_sha": "712d5a91efb4fdd569821ab0c2ddb1f3942fa126",
+      "ref": "a8ecc36ebe942008d37b82b146d779921f7c19f3"
+    },
+    "cron_utc": "15 5,16 * * *",
+    "nominal_vn": "12:15 and 23:15, may be delayed",
+    "runtime": "GitHub Actions private main, Python 3.12, sportsdataverse==0.2.0",
+    "date_basis": "Provider calendar, requested yesterday/today Vietnam; timezone mapping needs review; never treat EMPTY_UNVERIFIED as no games.",
+    "sources": [
+      "espn_nba_scoreboard",
+      "cba_schedule_day",
+      "kbl_schedule",
+      "espn_nbl_scoreboard"
+    ],
+    "actual_capability": "Raw schedule/final collector verified at latest run. No background ChatGPT analysis, no verified auto odds/lineups or on-demand workflow dispatch.",
+    "sample": "archive/samples/run-50879437319/; 1025 rows from earlier sample with league-specific schemas; no proof of full historical coverage."
+  },
+  "blockers": [
+    {
+      "id": "expired",
+      "detail": "Exact expired attachment list not exposed. MASTER source_archive_manifest lists 10 B001 originals not copied in full. Original baseline_a1(1).py Library content_missing_nonretryable; no runnable A1 source in Git tree. Reimplementations explicitly distinguished. Need original files only if exact original source audit required."
+    },
+    {
+      "id": "historical",
+      "detail": "P8/P9 primary audits incomplete; P10 10 scored, 5 primary FT, 4 secondary, 1 user-supplied LAC–DEN; P11 14 ESPN FT and 1 NBA official linescore, 14 primary NBA reconciliations outstanding; P12 3 league FT confirmed but official HT quarter tables not retrieved."
+    },
+    {
+      "id": "NBA_history",
+      "detail": "336 transcribed date-level FT +13 archive finals =349 observed records before B011. Not proof of full schedule or strict original availability timestamps; synthetic older event keys."
+    },
+    {
+      "id": "Asia_history",
+      "detail": "42 team observations, 40 unique games in B012; FT recent7+season and HT recent7+5; not exact 7/20 standard, season totals and older lists not independently fully audited."
+    },
+    {
+      "id": "runtime",
+      "detail": "No fully executable Champion/C1, trained weights, calibrated probabilities, end-to-end odds retrieval, full rotation/injury/PBP/possession coverage, or verified on-demand Actions dispatch. C1 catalog/import tests are not integration."
+    },
+    {
+      "id": "selection",
+      "detail": "P11 selected 7/13 vs 9/17 unselected; P12 2/3 vs 6/9. No demonstrated selection skill or validated real-money advantage."
+    }
+  ],
+  "next_work": [
+    "For a new update without new frozen forecasts, P12 complete: verify outstanding sources if requested; do not count P12 twice.",
+    "Read latest collector snapshot at time of new task and check fixture/time/status by league. No automatic action between messages.",
+    "Reconcile league-specific IDs/timezones, final flags, HT and raw source availability.",
+    "Preserve fixed retrospective forecasts, normalized historical data, and chronological matched evaluations. Establish source completeness and independent validation before any new model claims.",
+    "Keep C15–C19 proposal state separate. No unapproved weight/grade changes; no cash recommendation based on current research."
+  ],
+  "security": "Private repo; archive access requires authorized GitHub access. No tokens, passwords, external publishing, or credential material added."
+}
