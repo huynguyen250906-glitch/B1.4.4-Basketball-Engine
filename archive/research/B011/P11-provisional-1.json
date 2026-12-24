@@ -1,0 +1,2462 @@
+{
+  "batch": "B011",
+  "postmortem": "P11",
+  "revision": "provisional-1",
+  "request_time_vn": "2026-12-24T11:03:00+07:00",
+  "status": "partial_scoring_11_final_4_pending_primary_audit",
+  "frozen": {
+    "R1": {
+      "path": "archive/research/B011/R1-prelineup-diagnostic.json",
+      "sha": "e9678a999f8c06a3b6ba7ed1961a18e95f87c7fc"
+    },
+    "groups": {
+      "path": "archive/research/B011/R1-paper-group-supplement.json",
+      "sha": "1521de64946d93906484f7390b7042a6f1a37a55"
+    }
+  },
+  "coverage": {
+    "fixtures": 15,
+    "finals": 11,
+    "HT_observed": 12,
+    "HT_predictions": 0,
+    "primary_final_confirmations": 0,
+    "notes": "Final scores reported by secondary postgame sources; some share same upstream feed. NBA and ESPN retrieved pages were stale/inaccessible; finality pending 4. No user bets confirmed. OT rule not confirmed; BOS regulation vs OT does not change grade."
+  },
+  "rows": [
+    {
+      "id": 401910173,
+      "audit_id": "B011-R1-G01",
+      "home": "ORL",
+      "away": "CHA",
+      "actual": {
+        "FT": {
+          "home": 114,
+          "away": 129,
+          "total": 243,
+          "margin": -15
+        },
+        "HT": {
+          "home": 55,
+          "away": 60,
+          "total": 115,
+          "margin": -5
+        },
+        "quarters": [
+          [
+            30,
+            25,
+            30,
+            29
+          ],
+          [
+            31,
+            29,
+            39,
+            30
+          ]
+        ],
+        "source_urls": [
+          "https://www.reddit.com/r/nba/comments/1ysase1/post_game_thread_the_charlotte_hornets_1118/",
+          "https://www.reddit.com/r/sixers/comments/1yrpr6d/76ers_daily_discussion_wednesday_december_23_game/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "FINAL_REPORTED",
+        "live": null
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 108.6,
+          "away": 106.33928571428571,
+          "total": 214.93928571428572,
+          "margin": 2.2607142857142857
+        },
+        "w7": {
+          "home": 107.5,
+          "away": 106.42857142857143,
+          "total": 213.92857142857142,
+          "margin": 1.0714285714285714
+        },
+        "w20": {
+          "home": 109.7,
+          "away": 106.25,
+          "total": 215.95,
+          "margin": 3.45
+        },
+        "market_line": {
+          "home": 105.25,
+          "away": 101.75,
+          "total": 207,
+          "margin": 3.5
+        }
+      },
+      "errors": {
+        "baseline": {
+          "home": -5.400000000000006,
+          "away": -22.660714285714292,
+          "total": -28.060714285714283,
+          "margin": 17.260714285714286
+        },
+        "w7": {
+          "home": -6.5,
+          "away": -22.57142857142857,
+          "total": -29.071428571428584,
+          "margin": 16.071428571428573
+        },
+        "w20": {
+          "home": -4.299999999999997,
+          "away": -22.75,
+          "total": -27.05000000000001,
+          "margin": 18.45
+        },
+        "market_line": {
+          "home": -8.75,
+          "away": -27.25,
+          "total": -36,
+          "margin": 18.5
+        }
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G01-FT-OU-OVER-207",
+          "side": "OVER",
+          "line": 207,
+          "odds_hk": 0.96,
+          "gap": 7.939285714285717,
+          "window_agreement": true,
+          "score": 6.928571428571416,
+          "grade": "W",
+          "settlement_margin": 36,
+          "chosen": true,
+          "group": "B011-R1-D1",
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G01-FT-AH-CHA-3.5",
+          "side": "CHA",
+          "line": 3.5,
+          "odds_hk": 1.01,
+          "gap": 1.2392857142857143,
+          "window_agreement": true,
+          "score": 0.04999999999999982,
+          "grade": "W",
+          "settlement_margin": 18.5,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G01-FT-OU-OVER-207",
+        "side": "OVER",
+        "line": 207,
+        "odds_hk": 0.96,
+        "gap": 7.939285714285717,
+        "window_agreement": true,
+        "score": 6.928571428571416,
+        "grade": "W",
+        "settlement_margin": 36,
+        "chosen": true,
+        "group": "B011-R1-D1",
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 2,
+      "group": "B011-R1-D1",
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910174,
+      "audit_id": "B011-R1-G02",
+      "home": "WAS",
+      "away": "CLE",
+      "actual": {
+        "FT": {
+          "home": 112,
+          "away": 125,
+          "total": 237,
+          "margin": -13
+        },
+        "HT": {
+          "home": 61,
+          "away": 69,
+          "total": 130,
+          "margin": -8
+        },
+        "quarters": [
+          [
+            25,
+            36,
+            28,
+            23
+          ],
+          [
+            40,
+            29,
+            27,
+            29
+          ]
+        ],
+        "source_urls": [
+          "https://www.reddit.com/r/clevelandcavs/comments/1ys5bf1/game_thread_cleveland_cavaliers_washington/",
+          "https://www.bulletsforever.com/washington-wizards-recaps/75005/wizards-vs-cavaliers-final-score-washington-runs-out-of-gas-vs-cleveland-125-112"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "FINAL_REPORTED",
+        "live": null
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 112.25892857142857,
+          "away": 112.42678571428571,
+          "total": 224.68571428571428,
+          "margin": -0.16785714285714284
+        },
+        "w7": {
+          "home": 110.64285714285714,
+          "away": 109.92857142857143,
+          "total": 220.57142857142858,
+          "margin": 0.7142857142857143
+        },
+        "w20": {
+          "home": 113.875,
+          "away": 114.925,
+          "total": 228.8,
+          "margin": -1.05
+        },
+        "market_line": {
+          "home": 108.75,
+          "away": 117.25,
+          "total": 226,
+          "margin": -8.5
+        }
+      },
+      "errors": {
+        "baseline": {
+          "home": 0.2589285714285694,
+          "away": -12.573214285714286,
+          "total": -12.314285714285717,
+          "margin": 12.832142857142857
+        },
+        "w7": {
+          "home": -1.3571428571428612,
+          "away": -15.07142857142857,
+          "total": -16.428571428571416,
+          "margin": 13.714285714285714
+        },
+        "w20": {
+          "home": 1.875,
+          "away": -10.075000000000003,
+          "total": -8.199999999999989,
+          "margin": 11.95
+        },
+        "market_line": {
+          "home": -3.25,
+          "away": -7.75,
+          "total": -11,
+          "margin": 4.5
+        }
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G02-FT-OU-UNDER-226",
+          "side": "UNDER",
+          "line": 226,
+          "odds_hk": 0.97,
+          "gap": 1.3142857142857167,
+          "window_agreement": false,
+          "score": 0,
+          "grade": "L",
+          "settlement_margin": -11,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G02-FT-AH-WAS-8.5",
+          "side": "WAS",
+          "line": 8.5,
+          "odds_hk": 0.96,
+          "gap": 8.332142857142857,
+          "window_agreement": true,
+          "score": 7.45,
+          "grade": "L",
+          "settlement_margin": -4.5,
+          "chosen": true,
+          "group": "B011-R1-D1",
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G02-FT-AH-WAS-8.5",
+        "side": "WAS",
+        "line": 8.5,
+        "odds_hk": 0.96,
+        "gap": 8.332142857142857,
+        "window_agreement": true,
+        "score": 7.45,
+        "grade": "L",
+        "settlement_margin": -4.5,
+        "chosen": true,
+        "group": "B011-R1-D1",
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 1,
+      "group": "B011-R1-D1",
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910172,
+      "audit_id": "B011-R1-G03",
+      "home": "ATL",
+      "away": "DET",
+      "actual": {
+        "FT": {
+          "home": 129,
+          "away": 102,
+          "total": 231,
+          "margin": 27
+        },
+        "HT": {
+          "home": 80,
+          "away": 65,
+          "total": 145,
+          "margin": 15
+        },
+        "quarters": [
+          [
+            39,
+            41,
+            28,
+            21
+          ],
+          [
+            36,
+            29,
+            19,
+            18
+          ]
+        ],
+        "source_urls": [
+          "https://www.reddit.com/r/AtlantaHawks/comments/1yrzr6p/game_thread_detroit_pistons_1712_vs_atlanta_hawks/",
+          "https://www.reddit.com/r/sixers/comments/1yrpr6d/76ers_daily_discussion_wednesday_december_23_game/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "FINAL_REPORTED",
+        "live": null
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 110.92142857142858,
+          "away": 111.50535714285714,
+          "total": 222.42678571428573,
+          "margin": -0.5839285714285715
+        },
+        "w7": {
+          "home": 110.64285714285714,
+          "away": 111.78571428571429,
+          "total": 222.42857142857142,
+          "margin": -1.1428571428571428
+        },
+        "w20": {
+          "home": 111.2,
+          "away": 111.225,
+          "total": 222.425,
+          "margin": -0.025
+        },
+        "market_line": {
+          "home": 110.75,
+          "away": 108.25,
+          "total": 219,
+          "margin": 2.5
+        }
+      },
+      "errors": {
+        "baseline": {
+          "home": -18.078571428571422,
+          "away": 9.505357142857136,
+          "total": -8.573214285714272,
+          "margin": -27.583928571428572
+        },
+        "w7": {
+          "home": -18.35714285714286,
+          "away": 9.785714285714292,
+          "total": -8.571428571428584,
+          "margin": -28.142857142857142
+        },
+        "w20": {
+          "home": -17.799999999999997,
+          "away": 9.224999999999994,
+          "total": -8.574999999999989,
+          "margin": -27.025
+        },
+        "market_line": {
+          "home": -18.25,
+          "away": 6.25,
+          "total": -12,
+          "margin": -24.5
+        }
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G03-FT-OU-OVER-219",
+          "side": "OVER",
+          "line": 219,
+          "odds_hk": 0.95,
+          "gap": 3.426785714285728,
+          "window_agreement": true,
+          "score": 3.4250000000000114,
+          "grade": "W",
+          "settlement_margin": 12,
+          "chosen": true,
+          "group": "B011-R1-D2",
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G03-FT-AH-DET-2.5",
+          "side": "DET",
+          "line": 2.5,
+          "odds_hk": 0.97,
+          "gap": 3.0839285714285714,
+          "window_agreement": true,
+          "score": 2.525,
+          "grade": "L",
+          "settlement_margin": -24.5,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G03-FT-OU-OVER-219",
+        "side": "OVER",
+        "line": 219,
+        "odds_hk": 0.95,
+        "gap": 3.426785714285728,
+        "window_agreement": true,
+        "score": 3.4250000000000114,
+        "grade": "W",
+        "settlement_margin": 12,
+        "chosen": true,
+        "group": "B011-R1-D2",
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 6,
+      "group": "B011-R1-D2",
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910175,
+      "audit_id": "B011-R1-G04",
+      "home": "BOS",
+      "away": "POR",
+      "actual": {
+        "FT": {
+          "home": 107,
+          "away": 104,
+          "total": 211,
+          "margin": 3
+        },
+        "HT": {
+          "home": 40,
+          "away": 51,
+          "total": 91,
+          "margin": -11
+        },
+        "quarters": [
+          [
+            29,
+            11,
+            28,
+            22,
+            17
+          ],
+          [
+            31,
+            20,
+            15,
+            24,
+            14
+          ]
+        ],
+        "source_urls": [
+          "https://www.reddit.com/r/nba/comments/1ysbkvo/post_game_thread_the_boston_celtics_218_defeat/",
+          "https://www.celticsblog.com/celtics-scores-results/153143/jayson-tatums-clutch-heroics-extend-bostons-win-streak-in-107-104-ot-win-over-trail-blazers"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "FINAL_REPORTED",
+        "live": null
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 114.52857142857142,
+          "away": 107.09107142857142,
+          "total": 221.61964285714285,
+          "margin": 7.4375
+        },
+        "w7": {
+          "home": 117.85714285714286,
+          "away": 106.85714285714286,
+          "total": 224.71428571428572,
+          "margin": 11
+        },
+        "w20": {
+          "home": 111.2,
+          "away": 107.325,
+          "total": 218.525,
+          "margin": 3.875
+        },
+        "market_line": {
+          "home": 113.5,
+          "away": 103.5,
+          "total": 217,
+          "margin": 10
+        }
+      },
+      "errors": {
+        "baseline": {
+          "home": 7.528571428571425,
+          "away": 3.091071428571425,
+          "total": 10.61964285714285,
+          "margin": 4.4375
+        },
+        "w7": {
+          "home": 10.857142857142861,
+          "away": 2.857142857142861,
+          "total": 13.714285714285722,
+          "margin": 8
+        },
+        "w20": {
+          "home": 4.200000000000003,
+          "away": 3.325000000000003,
+          "total": 7.525000000000006,
+          "margin": 0.875
+        },
+        "market_line": {
+          "home": 6.5,
+          "away": -0.5,
+          "total": 6,
+          "margin": 7
+        }
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G04-FT-OU-OVER-217",
+          "side": "OVER",
+          "line": 217,
+          "odds_hk": 0.97,
+          "gap": 4.61964285714285,
+          "window_agreement": true,
+          "score": 1.5250000000000057,
+          "grade": "L",
+          "settlement_margin": -6,
+          "chosen": true,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G04-FT-AH-POR-10",
+          "side": "POR",
+          "line": 10,
+          "odds_hk": 0.93,
+          "gap": 2.5625,
+          "window_agreement": false,
+          "score": 0,
+          "grade": "W",
+          "settlement_margin": 7,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G04-FT-OU-OVER-217",
+        "side": "OVER",
+        "line": 217,
+        "odds_hk": 0.97,
+        "gap": 4.61964285714285,
+        "window_agreement": true,
+        "score": 1.5250000000000057,
+        "grade": "L",
+        "settlement_margin": -6,
+        "chosen": true,
+        "group": null,
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 12,
+      "group": null,
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": "OT included; regulation 90-90; directions unchanged if regulation-only settlement"
+    },
+    {
+      "id": 401910176,
+      "audit_id": "B011-R1-G05",
+      "home": "BKN",
+      "away": "SAS",
+      "actual": {
+        "FT": {
+          "home": 90,
+          "away": 94,
+          "total": 184,
+          "margin": -4
+        },
+        "HT": {
+          "home": 36,
+          "away": 44,
+          "total": 80,
+          "margin": -8
+        },
+        "quarters": [
+          [
+            21,
+            15,
+            26,
+            28
+          ],
+          [
+            9,
+            35,
+            24,
+            26
+          ]
+        ],
+        "source_urls": [
+          "https://www.reddit.com/r/nba/comments/1ysbeo8/post_game_thread_the_san_antonio_spurs_266_defeat/",
+          "https://nypost.com/2026/12/23/sports/nets-put-up-big-fight-but-fall-to-nba-best-spurs/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "FINAL_REPORTED",
+        "live": null
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 107.13392857142857,
+          "away": 112.38214285714285,
+          "total": 219.51607142857142,
+          "margin": -5.248214285714286
+        },
+        "w7": {
+          "home": 105.64285714285714,
+          "away": 109.71428571428571,
+          "total": 215.35714285714286,
+          "margin": -4.071428571428571
+        },
+        "w20": {
+          "home": 108.625,
+          "away": 115.05,
+          "total": 223.675,
+          "margin": -6.425
+        },
+        "market_line": {
+          "home": 102.25,
+          "away": 113.25,
+          "total": 215.5,
+          "margin": -11
+        }
+      },
+      "errors": {
+        "baseline": {
+          "home": 17.13392857142857,
+          "away": 18.382142857142853,
+          "total": 35.51607142857142,
+          "margin": -1.248214285714286
+        },
+        "w7": {
+          "home": 15.642857142857139,
+          "away": 15.714285714285708,
+          "total": 31.35714285714286,
+          "margin": -0.07142857142857117
+        },
+        "w20": {
+          "home": 18.625,
+          "away": 21.049999999999997,
+          "total": 39.67500000000001,
+          "margin": -2.425
+        },
+        "market_line": {
+          "home": 12.25,
+          "away": 19.25,
+          "total": 31.5,
+          "margin": -7
+        }
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G05-FT-OU-OVER-215.5",
+          "side": "OVER",
+          "line": 215.5,
+          "odds_hk": 0.97,
+          "gap": 4.016071428571422,
+          "window_agreement": false,
+          "score": 0,
+          "grade": "L",
+          "settlement_margin": -31.5,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G05-FT-AH-BKN-11",
+          "side": "BKN",
+          "line": 11,
+          "odds_hk": 1,
+          "gap": 5.751785714285714,
+          "window_agreement": true,
+          "score": 4.575,
+          "grade": "W",
+          "settlement_margin": 7,
+          "chosen": true,
+          "group": "B011-R1-D2",
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G05-FT-AH-BKN-11",
+        "side": "BKN",
+        "line": 11,
+        "odds_hk": 1,
+        "gap": 5.751785714285714,
+        "window_agreement": true,
+        "score": 4.575,
+        "grade": "W",
+        "settlement_margin": 7,
+        "chosen": true,
+        "group": "B011-R1-D2",
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 4,
+      "group": "B011-R1-D2",
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910179,
+      "audit_id": "B011-R1-G06",
+      "home": "PHI",
+      "away": "HOU",
+      "actual": {
+        "FT": {
+          "home": 97,
+          "away": 124,
+          "total": 221,
+          "margin": -27
+        },
+        "HT": {
+          "home": 47,
+          "away": 65,
+          "total": 112,
+          "margin": -18
+        },
+        "quarters": [
+          [
+            20,
+            27,
+            20,
+            30
+          ],
+          [
+            27,
+            38,
+            32,
+            27
+          ]
+        ],
+        "source_urls": [
+          "https://www.reddit.com/r/nba/comments/1ysbhae/post_game_thread_the_houston_rockets_228_defeat/",
+          "https://www.reddit.com/r/sixers/comments/1ysbg3f/postgame_thread_houston_rockets_228_defeat/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "FINAL_REPORTED",
+        "live": null
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 108.51071428571429,
+          "away": 115.66785714285714,
+          "total": 224.17857142857142,
+          "margin": -7.1571428571428575
+        },
+        "w7": {
+          "home": 106.57142857142857,
+          "away": 114.78571428571429,
+          "total": 221.35714285714286,
+          "margin": -8.214285714285714
+        },
+        "w20": {
+          "home": 110.45,
+          "away": 116.55,
+          "total": 227,
+          "margin": -6.1
+        },
+        "market_line": {
+          "home": 108.75,
+          "away": 114.75,
+          "total": 223.5,
+          "margin": -6
+        }
+      },
+      "errors": {
+        "baseline": {
+          "home": 11.510714285714286,
+          "away": -8.332142857142856,
+          "total": 3.1785714285714164,
+          "margin": 19.84285714285714
+        },
+        "w7": {
+          "home": 9.57142857142857,
+          "away": -9.214285714285708,
+          "total": 0.3571428571428612,
+          "margin": 18.785714285714285
+        },
+        "w20": {
+          "home": 13.450000000000003,
+          "away": -7.450000000000003,
+          "total": 6,
+          "margin": 20.9
+        },
+        "market_line": {
+          "home": 11.75,
+          "away": -9.25,
+          "total": 2.5,
+          "margin": 21
+        }
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G06-FT-OU-OVER-223.5",
+          "side": "OVER",
+          "line": 223.5,
+          "odds_hk": 0.99,
+          "gap": 0.6785714285714164,
+          "window_agreement": false,
+          "score": 0,
+          "grade": "L",
+          "settlement_margin": -2.5,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G06-FT-AH-HOU--6",
+          "side": "HOU",
+          "line": -6,
+          "odds_hk": 0.99,
+          "gap": 1.1571428571428575,
+          "window_agreement": true,
+          "score": 0.09999999999999964,
+          "grade": "W",
+          "settlement_margin": 21,
+          "chosen": true,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G06-FT-AH-HOU--6",
+        "side": "HOU",
+        "line": -6,
+        "odds_hk": 0.99,
+        "gap": 1.1571428571428575,
+        "window_agreement": true,
+        "score": 0.09999999999999964,
+        "grade": "W",
+        "settlement_margin": 21,
+        "chosen": true,
+        "group": null,
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 13,
+      "group": null,
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910177,
+      "audit_id": "B011-R1-G07",
+      "home": "MIA",
+      "away": "CHI",
+      "actual": {
+        "FT": {
+          "home": 110,
+          "away": 143,
+          "total": 253,
+          "margin": -33
+        },
+        "HT": {
+          "home": 55,
+          "away": 64,
+          "total": 119,
+          "margin": -9
+        },
+        "quarters": [
+          [
+            24,
+            31,
+            28,
+            27
+          ],
+          [
+            26,
+            38,
+            35,
+            44
+          ]
+        ],
+        "source_urls": [
+          "https://www.reddit.com/r/chicagobulls/comments/1ysb64v/postgame_thread_chicago_bulls_1317_defeat_miami/",
+          "https://www.reddit.com/r/nba/comments/1ysb6yi/post_game_thread_the_chicago_bulls_1317_defeat/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "FINAL_REPORTED",
+        "live": null
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 116.87678571428572,
+          "away": 113.16428571428571,
+          "total": 230.04107142857143,
+          "margin": 3.7125
+        },
+        "w7": {
+          "home": 116.42857142857143,
+          "away": 111.92857142857143,
+          "total": 228.35714285714286,
+          "margin": 4.5
+        },
+        "w20": {
+          "home": 117.325,
+          "away": 114.4,
+          "total": 231.725,
+          "margin": 2.925
+        },
+        "market_line": {
+          "home": 123.25,
+          "away": 114.25,
+          "total": 237.5,
+          "margin": 9
+        }
+      },
+      "errors": {
+        "baseline": {
+          "home": 6.876785714285717,
+          "away": -29.83571428571429,
+          "total": -22.958928571428572,
+          "margin": 36.7125
+        },
+        "w7": {
+          "home": 6.428571428571431,
+          "away": -31.07142857142857,
+          "total": -24.64285714285714,
+          "margin": 37.5
+        },
+        "w20": {
+          "home": 7.325000000000003,
+          "away": -28.599999999999994,
+          "total": -21.275000000000006,
+          "margin": 35.925
+        },
+        "market_line": {
+          "home": 13.25,
+          "away": -28.75,
+          "total": -15.5,
+          "margin": 42
+        }
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G07-FT-OU-UNDER-237.5",
+          "side": "UNDER",
+          "line": 237.5,
+          "odds_hk": 0.99,
+          "gap": 7.458928571428572,
+          "window_agreement": true,
+          "score": 5.775000000000006,
+          "grade": "L",
+          "settlement_margin": -15.5,
+          "chosen": true,
+          "group": "B011-R1-D1",
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G07-FT-AH-CHI-9",
+          "side": "CHI",
+          "line": 9,
+          "odds_hk": 0.99,
+          "gap": 5.2875,
+          "window_agreement": true,
+          "score": 4.5,
+          "grade": "W",
+          "settlement_margin": 42,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G07-FT-OU-UNDER-237.5",
+        "side": "UNDER",
+        "line": 237.5,
+        "odds_hk": 0.99,
+        "gap": 7.458928571428572,
+        "window_agreement": true,
+        "score": 5.775000000000006,
+        "grade": "L",
+        "settlement_margin": -15.5,
+        "chosen": true,
+        "group": "B011-R1-D1",
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 3,
+      "group": "B011-R1-D1",
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910178,
+      "audit_id": "B011-R1-G08",
+      "home": "NYK",
+      "away": "UTA",
+      "actual": {
+        "FT": {
+          "home": 114,
+          "away": 127,
+          "total": 241,
+          "margin": -13
+        },
+        "HT": {
+          "home": 59,
+          "away": 65,
+          "total": 124,
+          "margin": -6
+        },
+        "quarters": [
+          [
+            23,
+            36,
+            31,
+            24
+          ],
+          [
+            30,
+            35,
+            38,
+            24
+          ]
+        ],
+        "source_urls": [
+          "https://www.reddit.com/r/NYKnicks/comments/1ysbav7/postgame_thread_utah_jazz_823_defeat_new_york/",
+          "https://www.reddit.com/r/sixers/comments/1yrpr6d/76ers_daily_discussion_wednesday_december_23_game/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "FINAL_REPORTED",
+        "live": null
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 114.81964285714285,
+          "away": 112.02142857142857,
+          "total": 226.84107142857144,
+          "margin": 2.7982142857142858
+        },
+        "w7": {
+          "home": 116.71428571428571,
+          "away": 113.64285714285714,
+          "total": 230.35714285714286,
+          "margin": 3.0714285714285716
+        },
+        "w20": {
+          "home": 112.925,
+          "away": 110.4,
+          "total": 223.325,
+          "margin": 2.525
+        },
+        "market_line": {
+          "home": 115,
+          "away": 109,
+          "total": 224,
+          "margin": 6
+        }
+      },
+      "errors": {
+        "baseline": {
+          "home": 0.8196428571428527,
+          "away": -14.978571428571428,
+          "total": -14.15892857142856,
+          "margin": 15.798214285714286
+        },
+        "w7": {
+          "home": 2.714285714285708,
+          "away": -13.357142857142861,
+          "total": -10.642857142857139,
+          "margin": 16.071428571428573
+        },
+        "w20": {
+          "home": -1.0750000000000028,
+          "away": -16.599999999999994,
+          "total": -17.67500000000001,
+          "margin": 15.525
+        },
+        "market_line": {
+          "home": 1,
+          "away": -18,
+          "total": -17,
+          "margin": 19
+        }
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G08-FT-OU-OVER-224",
+          "side": "OVER",
+          "line": 224,
+          "odds_hk": 0.97,
+          "gap": 2.841071428571439,
+          "window_agreement": false,
+          "score": 0,
+          "grade": "W",
+          "settlement_margin": 17,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G08-FT-AH-UTA-6",
+          "side": "UTA",
+          "line": 6,
+          "odds_hk": 0.98,
+          "gap": 3.2017857142857142,
+          "window_agreement": true,
+          "score": 2.9285714285714284,
+          "grade": "W",
+          "settlement_margin": 19,
+          "chosen": true,
+          "group": "B011-R1-D3",
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G08-FT-AH-UTA-6",
+        "side": "UTA",
+        "line": 6,
+        "odds_hk": 0.98,
+        "gap": 3.2017857142857142,
+        "window_agreement": true,
+        "score": 2.9285714285714284,
+        "grade": "W",
+        "settlement_margin": 19,
+        "chosen": true,
+        "group": "B011-R1-D3",
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 8,
+      "group": "B011-R1-D3",
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910180,
+      "audit_id": "B011-R1-G09",
+      "home": "MEM",
+      "away": "TOR",
+      "actual": {
+        "FT": {
+          "home": 141,
+          "away": 104,
+          "total": 245,
+          "margin": 37
+        },
+        "HT": {
+          "home": 75,
+          "away": 52,
+          "total": 127,
+          "margin": 23
+        },
+        "quarters": [
+          [
+            41,
+            34,
+            33,
+            33
+          ],
+          [
+            28,
+            24,
+            24,
+            28
+          ]
+        ],
+        "source_urls": [
+          "https://www.reddit.com/r/torontoraptors/comments/1ysburi/postgame_thread_memphis_grizzlies_2111_defeat/",
+          "https://www.reddit.com/r/memphisgrizzlies/comments/1ys7w09/game_thread_toronto_raptors_1217_at_memphis/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "FINAL_REPORTED",
+        "live": null
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 111.46071428571429,
+          "away": 108.59285714285714,
+          "total": 220.05357142857142,
+          "margin": 2.867857142857143
+        },
+        "w7": {
+          "home": 111.07142857142857,
+          "away": 109.28571428571429,
+          "total": 220.35714285714286,
+          "margin": 1.7857142857142858
+        },
+        "w20": {
+          "home": 111.85,
+          "away": 107.9,
+          "total": 219.75,
+          "margin": 3.95
+        },
+        "market_line": {
+          "home": 112,
+          "away": 105,
+          "total": 217,
+          "margin": 7
+        }
+      },
+      "errors": {
+        "baseline": {
+          "home": -29.53928571428571,
+          "away": 4.592857142857142,
+          "total": -24.946428571428584,
+          "margin": -34.13214285714286
+        },
+        "w7": {
+          "home": -29.92857142857143,
+          "away": 5.285714285714292,
+          "total": -24.64285714285714,
+          "margin": -35.214285714285715
+        },
+        "w20": {
+          "home": -29.150000000000006,
+          "away": 3.9000000000000057,
+          "total": -25.25,
+          "margin": -33.05
+        },
+        "market_line": {
+          "home": -29,
+          "away": 1,
+          "total": -28,
+          "margin": -30
+        }
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G09-FT-OU-OVER-217",
+          "side": "OVER",
+          "line": 217,
+          "odds_hk": 0.98,
+          "gap": 3.0535714285714164,
+          "window_agreement": true,
+          "score": 2.75,
+          "grade": "W",
+          "settlement_margin": 28,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G09-FT-AH-TOR-7",
+          "side": "TOR",
+          "line": 7,
+          "odds_hk": 0.95,
+          "gap": 4.132142857142857,
+          "window_agreement": true,
+          "score": 3.05,
+          "grade": "L",
+          "settlement_margin": -30,
+          "chosen": true,
+          "group": "B011-R1-D3",
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G09-FT-AH-TOR-7",
+        "side": "TOR",
+        "line": 7,
+        "odds_hk": 0.95,
+        "gap": 4.132142857142857,
+        "window_agreement": true,
+        "score": 3.05,
+        "grade": "L",
+        "settlement_margin": -30,
+        "chosen": true,
+        "group": "B011-R1-D3",
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 7,
+      "group": "B011-R1-D3",
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910181,
+      "audit_id": "B011-R1-G10",
+      "home": "MIL",
+      "away": "MIN",
+      "actual": {
+        "FT": {
+          "home": 96,
+          "away": 104,
+          "total": 200,
+          "margin": -8
+        },
+        "HT": {
+          "home": 47,
+          "away": 51,
+          "total": 98,
+          "margin": -4
+        },
+        "quarters": [
+          [
+            31,
+            16,
+            24,
+            25
+          ],
+          [
+            28,
+            23,
+            35,
+            18
+          ]
+        ],
+        "source_urls": [
+          "https://www.reddit.com/r/MkeBucks/comments/1ys6l5p/game_thread_minnesota_timberwolves_2010_vs/",
+          "https://www.reddit.com/r/sixers/comments/1yrpr6d/76ers_daily_discussion_wednesday_december_23_game/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "FINAL_REPORTED",
+        "live": null
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 111.36785714285715,
+          "away": 118.23392857142858,
+          "total": 229.6017857142857,
+          "margin": -6.866071428571429
+        },
+        "w7": {
+          "home": 112.28571428571429,
+          "away": 119.14285714285714,
+          "total": 231.42857142857142,
+          "margin": -6.857142857142857
+        },
+        "w20": {
+          "home": 110.45,
+          "away": 117.325,
+          "total": 227.775,
+          "margin": -6.875
+        },
+        "market_line": {
+          "home": 109.25,
+          "away": 119.75,
+          "total": 229,
+          "margin": -10.5
+        }
+      },
+      "errors": {
+        "baseline": {
+          "home": 15.367857142857147,
+          "away": 14.233928571428578,
+          "total": 29.60178571428571,
+          "margin": 1.1339285714285712
+        },
+        "w7": {
+          "home": 16.285714285714292,
+          "away": 15.142857142857139,
+          "total": 31.428571428571416,
+          "margin": 1.1428571428571432
+        },
+        "w20": {
+          "home": 14.450000000000003,
+          "away": 13.325000000000003,
+          "total": 27.775000000000006,
+          "margin": 1.125
+        },
+        "market_line": {
+          "home": 13.25,
+          "away": 15.75,
+          "total": 29,
+          "margin": -2.5
+        }
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G10-FT-OU-OVER-229",
+          "side": "OVER",
+          "line": 229,
+          "odds_hk": 0.97,
+          "gap": 0.601785714285711,
+          "window_agreement": false,
+          "score": 0,
+          "grade": "L",
+          "settlement_margin": -29,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G10-FT-AH-MIL-10.5",
+          "side": "MIL",
+          "line": 10.5,
+          "odds_hk": 0.95,
+          "gap": 3.633928571428571,
+          "window_agreement": true,
+          "score": 3.625,
+          "grade": "W",
+          "settlement_margin": 2.5,
+          "chosen": true,
+          "group": "B011-R1-D2",
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G10-FT-AH-MIL-10.5",
+        "side": "MIL",
+        "line": 10.5,
+        "odds_hk": 0.95,
+        "gap": 3.633928571428571,
+        "window_agreement": true,
+        "score": 3.625,
+        "grade": "W",
+        "settlement_margin": 2.5,
+        "chosen": true,
+        "group": "B011-R1-D2",
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 5,
+      "group": "B011-R1-D2",
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910182,
+      "audit_id": "B011-R1-G11",
+      "home": "NOP",
+      "away": "OKC",
+      "actual": {
+        "FT": {
+          "home": 98,
+          "away": 108,
+          "total": 206,
+          "margin": -10
+        },
+        "HT": {
+          "home": 53,
+          "away": 60,
+          "total": 113,
+          "margin": -7
+        },
+        "quarters": [
+          [
+            28,
+            25,
+            27,
+            18
+          ],
+          [
+            30,
+            30,
+            23,
+            25
+          ]
+        ],
+        "source_urls": [
+          "https://www.reddit.com/r/nba/comments/1ys7t09/game_thread_oklahoma_city_thunder_1514_vs_new/",
+          "https://www.reddit.com/r/Thunder/comments/1ys17bl/game_thread_oklahoma_city_thunder_1514_vs_new/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "FINAL_REPORTED",
+        "live": null
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 110.91964285714286,
+          "away": 114.96607142857142,
+          "total": 225.88571428571427,
+          "margin": -4.046428571428572
+        },
+        "w7": {
+          "home": 110.21428571428571,
+          "away": 114.35714285714286,
+          "total": 224.57142857142858,
+          "margin": -4.142857142857143
+        },
+        "w20": {
+          "home": 111.625,
+          "away": 115.575,
+          "total": 227.2,
+          "margin": -3.95
+        },
+        "market_line": {
+          "home": 112.25,
+          "away": 114.25,
+          "total": 226.5,
+          "margin": -2
+        }
+      },
+      "errors": {
+        "baseline": {
+          "home": 12.919642857142861,
+          "away": 6.966071428571425,
+          "total": 19.885714285714272,
+          "margin": 5.953571428571428
+        },
+        "w7": {
+          "home": 12.214285714285708,
+          "away": 6.357142857142861,
+          "total": 18.571428571428584,
+          "margin": 5.857142857142857
+        },
+        "w20": {
+          "home": 13.625,
+          "away": 7.575000000000003,
+          "total": 21.19999999999999,
+          "margin": 6.05
+        },
+        "market_line": {
+          "home": 14.25,
+          "away": 6.25,
+          "total": 20.5,
+          "margin": 8
+        }
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G11-FT-OU-UNDER-226.5",
+          "side": "UNDER",
+          "line": 226.5,
+          "odds_hk": 0.97,
+          "gap": 0.6142857142857281,
+          "window_agreement": false,
+          "score": 0,
+          "grade": "W",
+          "settlement_margin": 20.5,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G11-FT-AH-OKC--2",
+          "side": "OKC",
+          "line": -2,
+          "odds_hk": 0.99,
+          "gap": 2.0464285714285717,
+          "window_agreement": true,
+          "score": 1.9500000000000002,
+          "grade": "W",
+          "settlement_margin": 8,
+          "chosen": true,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G11-FT-AH-OKC--2",
+        "side": "OKC",
+        "line": -2,
+        "odds_hk": 0.99,
+        "gap": 2.0464285714285717,
+        "window_agreement": true,
+        "score": 1.9500000000000002,
+        "grade": "W",
+        "settlement_margin": 8,
+        "chosen": true,
+        "group": null,
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 11,
+      "group": null,
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910183,
+      "audit_id": "B011-R1-G12",
+      "home": "PHX",
+      "away": "IND",
+      "actual": {
+        "FT": null,
+        "HT": {
+          "home": 49,
+          "away": 52,
+          "total": 101,
+          "margin": -3
+        },
+        "quarters": [
+          [
+            35,
+            14,
+            18
+          ],
+          [
+            20,
+            32,
+            38
+          ]
+        ],
+        "source_urls": [
+          "https://www.reddit.com/r/NBAScoreboard/comments/1ys2m9w/game_thread_indiana_pacers_1217_vs_phoenix_suns/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "PENDING_FINAL_VERIFICATION",
+        "live": "Q3 completed in retrieved thread; no final score confirmed"
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 113.40178571428571,
+          "away": 114.5875,
+          "total": 227.98928571428573,
+          "margin": -1.1857142857142857
+        },
+        "w7": {
+          "home": 112.92857142857143,
+          "away": 116,
+          "total": 228.92857142857142,
+          "margin": -3.0714285714285716
+        },
+        "w20": {
+          "home": 113.875,
+          "away": 113.175,
+          "total": 227.05,
+          "margin": 0.7
+        },
+        "market_line": {
+          "home": 113.75,
+          "away": 111.25,
+          "total": 225,
+          "margin": 2.5
+        }
+      },
+      "errors": {
+        "baseline": null,
+        "w7": null,
+        "w20": null,
+        "market_line": null
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G12-FT-OU-OVER-225",
+          "side": "OVER",
+          "line": 225,
+          "odds_hk": 0.98,
+          "gap": 2.989285714285728,
+          "window_agreement": true,
+          "score": 2.0500000000000114,
+          "grade": "PENDING",
+          "settlement_margin": null,
+          "chosen": true,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G12-FT-AH-IND-2.5",
+          "side": "IND",
+          "line": 2.5,
+          "odds_hk": 0.95,
+          "gap": 3.685714285714286,
+          "window_agreement": true,
+          "score": 1.8,
+          "grade": "PENDING",
+          "settlement_margin": null,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G12-FT-OU-OVER-225",
+        "side": "OVER",
+        "line": 225,
+        "odds_hk": 0.98,
+        "gap": 2.989285714285728,
+        "window_agreement": true,
+        "score": 2.0500000000000114,
+        "grade": "PENDING",
+        "settlement_margin": null,
+        "chosen": true,
+        "group": null,
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 10,
+      "group": null,
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910184,
+      "audit_id": "B011-R1-G13",
+      "home": "LAL",
+      "away": "DEN",
+      "actual": {
+        "FT": null,
+        "HT": null,
+        "quarters": null,
+        "source_urls": [
+          "https://www.reddit.com/r/NBAScoreboard/comments/1ys406y/game_thread_denver_nuggets_1512_vs_los_angeles/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "PENDING_FINAL_VERIFICATION",
+        "live": "Q2 in retrieved thread"
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 115.6375,
+          "away": 114.43214285714286,
+          "total": 230.06964285714287,
+          "margin": 1.2053571428571428
+        },
+        "w7": {
+          "home": 116,
+          "away": 115.71428571428571,
+          "total": 231.71428571428572,
+          "margin": 0.2857142857142857
+        },
+        "w20": {
+          "home": 115.275,
+          "away": 113.15,
+          "total": 228.425,
+          "margin": 2.125
+        },
+        "market_line": {
+          "home": 118.75,
+          "away": 115.25,
+          "total": 234,
+          "margin": 3.5
+        }
+      },
+      "errors": {
+        "baseline": null,
+        "w7": null,
+        "w20": null,
+        "market_line": null
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G13-FT-OU-UNDER-234",
+          "side": "UNDER",
+          "line": 234,
+          "odds_hk": 0.98,
+          "gap": 3.930357142857133,
+          "window_agreement": true,
+          "score": 2.2857142857142776,
+          "grade": "PENDING",
+          "settlement_margin": null,
+          "chosen": true,
+          "group": "B011-R1-D3",
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G13-FT-AH-DEN-3.5",
+          "side": "DEN",
+          "line": 3.5,
+          "odds_hk": 0.98,
+          "gap": 2.294642857142857,
+          "window_agreement": true,
+          "score": 1.375,
+          "grade": "PENDING",
+          "settlement_margin": null,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": {
+        "code": "B011-R1-G13-FT-OU-UNDER-234",
+        "side": "UNDER",
+        "line": 234,
+        "odds_hk": 0.98,
+        "gap": 3.930357142857133,
+        "window_agreement": true,
+        "score": 2.2857142857142776,
+        "grade": "PENDING",
+        "settlement_margin": null,
+        "chosen": true,
+        "group": "B011-R1-D3",
+        "classification": "U",
+        "probability": null
+      },
+      "rank": 9,
+      "group": "B011-R1-D3",
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910185,
+      "audit_id": "B011-R1-G14",
+      "home": "SAC",
+      "away": "DAL",
+      "actual": {
+        "FT": null,
+        "HT": null,
+        "quarters": null,
+        "source_urls": [
+          "https://www.reddit.com/r/GoMavs/comments/1ys40i2/game_thread_dallas_mavericks_1711_vs_sacramento/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "PENDING_FINAL_VERIFICATION",
+        "live": "Q2 in retrieved thread"
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 109.26607142857142,
+          "away": 118.06071428571428,
+          "total": 227.3267857142857,
+          "margin": -8.794642857142858
+        },
+        "w7": {
+          "home": 109.85714285714286,
+          "away": 120.07142857142857,
+          "total": 229.92857142857142,
+          "margin": -10.214285714285714
+        },
+        "w20": {
+          "home": 108.675,
+          "away": 116.05,
+          "total": 224.725,
+          "margin": -7.375
+        },
+        "market_line": {
+          "home": 109.75,
+          "away": 117.75,
+          "total": 227.5,
+          "margin": -8
+        }
+      },
+      "errors": {
+        "baseline": null,
+        "w7": null,
+        "w20": null,
+        "market_line": null
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G14-FT-OU-UNDER-227.5",
+          "side": "UNDER",
+          "line": 227.5,
+          "odds_hk": 0.99,
+          "gap": 0.17321428571429465,
+          "window_agreement": false,
+          "score": 0,
+          "grade": "PENDING",
+          "settlement_margin": null,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G14-FT-AH-DAL--8",
+          "side": "DAL",
+          "line": -8,
+          "odds_hk": 1,
+          "gap": 0.7946428571428577,
+          "window_agreement": false,
+          "score": 0,
+          "grade": "PENDING",
+          "settlement_margin": null,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": null,
+      "rank": null,
+      "group": null,
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    },
+    {
+      "id": 401910186,
+      "audit_id": "B011-R1-G15",
+      "home": "LAC",
+      "away": "GSW",
+      "actual": {
+        "FT": null,
+        "HT": null,
+        "quarters": null,
+        "source_urls": [
+          "https://www.reddit.com/r/sixers/comments/1yrpr6d/76ers_daily_discussion_wednesday_december_23_game/"
+        ],
+        "source_quality": "secondary; primary gamebook not confirmed",
+        "status": "PENDING_FINAL_VERIFICATION",
+        "live": "Q1 in retrieved scoreboard"
+      },
+      "forecasts": {
+        "baseline": {
+          "home": 111.09285714285714,
+          "away": 116.4125,
+          "total": 227.50535714285715,
+          "margin": -5.319642857142857
+        },
+        "w7": {
+          "home": 111.28571428571429,
+          "away": 119,
+          "total": 230.28571428571428,
+          "margin": -7.714285714285714
+        },
+        "w20": {
+          "home": 110.9,
+          "away": 113.825,
+          "total": 224.725,
+          "margin": -2.925
+        },
+        "market_line": {
+          "home": 112.5,
+          "away": 117,
+          "total": 229.5,
+          "margin": -4.5
+        }
+      },
+      "errors": {
+        "baseline": null,
+        "w7": null,
+        "w20": null,
+        "market_line": null
+      },
+      "markets": {
+        "total": {
+          "code": "B011-R1-G15-FT-OU-UNDER-229.5",
+          "side": "UNDER",
+          "line": 229.5,
+          "odds_hk": 0.97,
+          "gap": 1.9946428571428498,
+          "window_agreement": false,
+          "score": 0,
+          "grade": "PENDING",
+          "settlement_margin": null,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        },
+        "spread": {
+          "code": "B011-R1-G15-FT-AH-GSW--4.5",
+          "side": "GSW",
+          "line": -4.5,
+          "odds_hk": 1.01,
+          "gap": 0.8196428571428571,
+          "window_agreement": false,
+          "score": 0,
+          "grade": "PENDING",
+          "settlement_margin": null,
+          "chosen": false,
+          "group": null,
+          "classification": "U",
+          "probability": null
+        }
+      },
+      "selected": null,
+      "rank": null,
+      "group": null,
+      "HT_forecast_status": "NOT_READY",
+      "OT_note": null
+    }
+  ],
+  "counts": {
+    "all_FT": {
+      "W": 13,
+      "L": 9,
+      "PUSH": 0,
+      "PENDING": 8,
+      "n": 30,
+      "win_rate": 0.5909090909090909
+    },
+    "total": {
+      "W": 5,
+      "L": 6,
+      "PUSH": 0,
+      "PENDING": 4,
+      "n": 15,
+      "win_rate": 0.45454545454545453
+    },
+    "spread": {
+      "W": 8,
+      "L": 3,
+      "PUSH": 0,
+      "PENDING": 4,
+      "n": 15,
+      "win_rate": 0.7272727272727273
+    },
+    "concordant": {
+      "W": 10,
+      "L": 5,
+      "PUSH": 0,
+      "PENDING": 4,
+      "n": 19,
+      "win_rate": 0.6666666666666666
+    },
+    "discordant": {
+      "W": 3,
+      "L": 4,
+      "PUSH": 0,
+      "PENDING": 4,
+      "n": 11,
+      "win_rate": 0.42857142857142855
+    },
+    "selected_13": {
+      "W": 7,
+      "L": 4,
+      "PUSH": 0,
+      "PENDING": 2,
+      "n": 13,
+      "win_rate": 0.6363636363636364
+    },
+    "unselected_17": {
+      "W": 6,
+      "L": 5,
+      "PUSH": 0,
+      "PENDING": 6,
+      "n": 17,
+      "win_rate": 0.5454545454545454
+    },
+    "group_legs_9": {
+      "W": 5,
+      "L": 3,
+      "PUSH": 0,
+      "PENDING": 1,
+      "n": 9,
+      "win_rate": 0.625
+    },
+    "selected_not_group_4": {
+      "W": 2,
+      "L": 1,
+      "PUSH": 0,
+      "PENDING": 1,
+      "n": 4,
+      "win_rate": 0.6666666666666666
+    },
+    "total_groups": 3,
+    "group_wins": 1,
+    "group_losses": 2,
+    "group_pending": 0,
+    "groups_all_legs_complete": 2
+  },
+  "groups": [
+    {
+      "id": "B011-R1-D1",
+      "legs": [
+        {
+          "code": "B011-R1-G02-FT-AH-WAS-8.5",
+          "side": "WAS",
+          "line": 8.5,
+          "odds_hk": 0.96,
+          "gap": 8.332142857142857,
+          "window_agreement": true,
+          "score": 7.45,
+          "grade": "L",
+          "settlement_margin": -4.5,
+          "chosen": true,
+          "group": "B011-R1-D1",
+          "classification": "U",
+          "probability": null,
+          "fixture": "WAS-CLE",
+          "actual_FT": {
+            "home": 112,
+            "away": 125,
+            "total": 237,
+            "margin": -13
+          },
+          "rank": 1
+        },
+        {
+          "code": "B011-R1-G01-FT-OU-OVER-207",
+          "side": "OVER",
+          "line": 207,
+          "odds_hk": 0.96,
+          "gap": 7.939285714285717,
+          "window_agreement": true,
+          "score": 6.928571428571416,
+          "grade": "W",
+          "settlement_margin": 36,
+          "chosen": true,
+          "group": "B011-R1-D1",
+          "classification": "U",
+          "probability": null,
+          "fixture": "ORL-CHA",
+          "actual_FT": {
+            "home": 114,
+            "away": 129,
+            "total": 243,
+            "margin": -15
+          },
+          "rank": 2
+        },
+        {
+          "code": "B011-R1-G07-FT-OU-UNDER-237.5",
+          "side": "UNDER",
+          "line": 237.5,
+          "odds_hk": 0.99,
+          "gap": 7.458928571428572,
+          "window_agreement": true,
+          "score": 5.775000000000006,
+          "grade": "L",
+          "settlement_margin": -15.5,
+          "chosen": true,
+          "group": "B011-R1-D1",
+          "classification": "U",
+          "probability": null,
+          "fixture": "MIA-CHI",
+          "actual_FT": {
+            "home": 110,
+            "away": 143,
+            "total": 253,
+            "margin": -33
+          },
+          "rank": 3
+        }
+      ],
+      "counts": {
+        "W": 1,
+        "L": 2,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 3,
+        "win_rate": 0.3333333333333333
+      },
+      "grade": "L",
+      "all_three_wins": false,
+      "full_leg_completion": true
+    },
+    {
+      "id": "B011-R1-D2",
+      "legs": [
+        {
+          "code": "B011-R1-G05-FT-AH-BKN-11",
+          "side": "BKN",
+          "line": 11,
+          "odds_hk": 1,
+          "gap": 5.751785714285714,
+          "window_agreement": true,
+          "score": 4.575,
+          "grade": "W",
+          "settlement_margin": 7,
+          "chosen": true,
+          "group": "B011-R1-D2",
+          "classification": "U",
+          "probability": null,
+          "fixture": "BKN-SAS",
+          "actual_FT": {
+            "home": 90,
+            "away": 94,
+            "total": 184,
+            "margin": -4
+          },
+          "rank": 4
+        },
+        {
+          "code": "B011-R1-G10-FT-AH-MIL-10.5",
+          "side": "MIL",
+          "line": 10.5,
+          "odds_hk": 0.95,
+          "gap": 3.633928571428571,
+          "window_agreement": true,
+          "score": 3.625,
+          "grade": "W",
+          "settlement_margin": 2.5,
+          "chosen": true,
+          "group": "B011-R1-D2",
+          "classification": "U",
+          "probability": null,
+          "fixture": "MIL-MIN",
+          "actual_FT": {
+            "home": 96,
+            "away": 104,
+            "total": 200,
+            "margin": -8
+          },
+          "rank": 5
+        },
+        {
+          "code": "B011-R1-G03-FT-OU-OVER-219",
+          "side": "OVER",
+          "line": 219,
+          "odds_hk": 0.95,
+          "gap": 3.426785714285728,
+          "window_agreement": true,
+          "score": 3.4250000000000114,
+          "grade": "W",
+          "settlement_margin": 12,
+          "chosen": true,
+          "group": "B011-R1-D2",
+          "classification": "U",
+          "probability": null,
+          "fixture": "ATL-DET",
+          "actual_FT": {
+            "home": 129,
+            "away": 102,
+            "total": 231,
+            "margin": 27
+          },
+          "rank": 6
+        }
+      ],
+      "counts": {
+        "W": 3,
+        "L": 0,
+        "PUSH": 0,
+        "PENDING": 0,
+        "n": 3,
+        "win_rate": 1
+      },
+      "grade": "W",
+      "all_three_wins": true,
+      "full_leg_completion": true
+    },
+    {
+      "id": "B011-R1-D3",
+      "legs": [
+        {
+          "code": "B011-R1-G09-FT-AH-TOR-7",
+          "side": "TOR",
+          "line": 7,
+          "odds_hk": 0.95,
+          "gap": 4.132142857142857,
+          "window_agreement": true,
+          "score": 3.05,
+          "grade": "L",
+          "settlement_margin": -30,
+          "chosen": true,
+          "group": "B011-R1-D3",
+          "classification": "U",
+          "probability": null,
+          "fixture": "MEM-TOR",
+          "actual_FT": {
+            "home": 141,
+            "away": 104,
+            "total": 245,
+            "margin": 37
+          },
+          "rank": 7
+        },
+        {
+          "code": "B011-R1-G08-FT-AH-UTA-6",
+          "side": "UTA",
+          "line": 6,
+          "odds_hk": 0.98,
+          "gap": 3.2017857142857142,
+          "window_agreement": true,
+          "score": 2.9285714285714284,
+          "grade": "W",
+          "settlement_margin": 19,
+          "chosen": true,
+          "group": "B011-R1-D3",
+          "classification": "U",
+          "probability": null,
+          "fixture": "NYK-UTA",
+          "actual_FT": {
+            "home": 114,
+            "away": 127,
+            "total": 241,
+            "margin": -13
+          },
+          "rank": 8
+        },
+        {
+          "code": "B011-R1-G13-FT-OU-UNDER-234",
+          "side": "UNDER",
+          "line": 234,
+          "odds_hk": 0.98,
+          "gap": 3.930357142857133,
+          "window_agreement": true,
+          "score": 2.2857142857142776,
+          "grade": "PENDING",
+          "settlement_margin": null,
+          "chosen": true,
+          "group": "B011-R1-D3",
+          "classification": "U",
+          "probability": null,
+          "fixture": "LAL-DEN",
+          "actual_FT": null,
+          "rank": 9
+        }
+      ],
+      "counts": {
+        "W": 1,
+        "L": 1,
+        "PUSH": 0,
+        "PENDING": 1,
+        "n": 3,
+        "win_rate": 0.5
+      },
+      "grade": "L",
+      "all_three_wins": false,
+      "full_leg_completion": false
+    }
+  ],
+  "metrics": {
+    "baseline": {
+      "n": 11,
+      "home": {
+        "MAE": 11.403084415584415,
+        "RMSE": 14.020857287106194,
+        "bias": 1.7634740259740262
+      },
+      "away": {
+        "MAE": 13.195616883116884,
+        "RMSE": 15.272020365402877,
+        "bias": -2.873538961038963
+      },
+      "total": {
+        "MAE": 19.074025974025968,
+        "RMSE": 21.35934134701473,
+        "bias": -1.1100649350649379
+      },
+      "margin": {
+        "MAE": 16.08506493506494,
+        "RMSE": 20.085234064731857,
+        "bias": 4.6370129870129855
+      },
+      "team_MAE": 12.29935064935065
+    },
+    "w7": {
+      "n": 11,
+      "home": {
+        "MAE": 11.805194805194805,
+        "RMSE": 14.123133301382117,
+        "bias": 1.5974025974025958
+      },
+      "away": {
+        "MAE": 13.311688311688311,
+        "RMSE": 15.415127620449042,
+        "bias": -3.2857142857142843
+      },
+      "total": {
+        "MAE": 19.03896103896104,
+        "RMSE": 21.363646232184987,
+        "bias": -1.6883116883116869
+      },
+      "margin": {
+        "MAE": 16.415584415584416,
+        "RMSE": 20.4394894083176,
+        "bias": 4.883116883116883
+      },
+      "team_MAE": 12.558441558441558
+    },
+    "w20": {
+      "n": 11,
+      "home": {
+        "MAE": 11.44318181818182,
+        "RMSE": 14.088214368432542,
+        "bias": 1.9295454545454553
+      },
+      "away": {
+        "MAE": 13.079545454545455,
+        "RMSE": 15.247937639980275,
+        "bias": -2.4613636363636355
+      },
+      "total": {
+        "MAE": 19.10909090909091,
+        "RMSE": 21.664148746468,
+        "bias": -0.5318181818181813
+      },
+      "margin": {
+        "MAE": 15.754545454545456,
+        "RMSE": 19.814626714076187,
+        "bias": 4.390909090909091
+      },
+      "team_MAE": 12.261363636363637
+    },
+    "market_line": {
+      "n": 11,
+      "home": {
+        "MAE": 11.954545454545455,
+        "RMSE": 13.969935250712185,
+        "bias": 1.1818181818181819
+      },
+      "away": {
+        "MAE": 12.727272727272727,
+        "RMSE": 15.77325123572989,
+        "bias": -3.909090909090909
+      },
+      "total": {
+        "MAE": 19,
+        "RMSE": 21.6794833886788,
+        "bias": -2.727272727272727
+      },
+      "margin": {
+        "MAE": 16.727272727272727,
+        "RMSE": 20.44282492487501,
+        "bias": 5.090909090909091
+      },
+      "team_MAE": 12.34090909090909
+    }
+  },
+  "provisional_pooled_with_P10": {
+    "n": 21,
+    "note": "Descriptive same fixed 7/20 arithmetic, P10 and P11 distinct fixtures, both provisional; not independent markets or validated C1",
+    "total_MAE": 17.55714285734694,
+    "margin_MAE": 14.147278911700683,
+    "FT_W": 23,
+    "FT_L": 19,
+    "FT_PUSH": 0
+  },
+  "official": {
+    "champion": "B1.4.4",
+    "challenger": "B1.4.4-C1",
+    "official_selections": 0,
+    "official_tickets": 0,
+    "C1_full_executed": false,
+    "weights_changed": false,
+    "classification": "U",
+    "do_not_increment_full_C1_count": true
+  },
+  "diagnostic_notes": {
+    "B00": "Independent primary source reconciliation and missing four finals still pending. Confirmed starters not observed at R1. No target outcomes used in frozen snapshot.",
+    "B01": "Compare 7,20,blend vs original quote-line benchmark on matched settled fixtures.",
+    "B02_B06": "No quantified injury/rotation/pace/venue/fatigue adjustments in R1; no causal attribution from residuals alone.",
+    "B08": "Raw minimum gap ranking is unnormalized; assess concordant vs discordant and selected vs unselected as descriptive only; D2 fully wins D1 loses. Do not adjust ranking post hoc.",
+    "C19": "All U; no calibrated individual or joint probabilities. Track empirical groups separately.",
+    "next": "Finish P11 when four finals verified, independent audit; test normalized market-specific residuals on historical walk-forward before changing grades or weights."
+  },
+  "state": {
+    "next_batch": "B012",
+    "next_postmortem": "P11 finalization pending",
+    "master_P9_unchanged": true
+  }
+}
