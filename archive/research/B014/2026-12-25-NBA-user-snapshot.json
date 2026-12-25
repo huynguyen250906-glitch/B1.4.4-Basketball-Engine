@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "type": "original_user_snapshot",
+  "candidate_batch": "B014",
+  "batch_started": false,
+  "engine": "B1.4.4",
+  "challenger": "B1.4.4-C1",
+  "received_vn": "2026-12-25T22:28:00+07:00",
+  "received_time_precision": "minute",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "quote_timestamp": null,
+  "bookmaker": null,
+  "odds_convention": "HK assumed; user numeric quotes preserved",
+  "settlement_OT_rule": null,
+  "fields": [
+    "total",
+    "over_hk",
+    "under_hk",
+    "home_handicap",
+    "home_hk",
+    "away_hk"
+  ],
+  "away_handicap": "negative home_handicap",
+  "schedule_source": {
+    "path": "archive/daily/run-51735625161-1/2026-12-25/NBA.json",
+    "blob": "7238b201d95efbdd3e40d653d1d375bec1133535",
+    "collected_utc": "2026-12-25T05:57:59.147289+00:00",
+    "note": "All 5 identities matched; schedule snapshot only; recheck before any forecast."
+  },
+  "entries": [
+    {
+      "league": "NBA",
+      "id": "401909097",
+      "home": "New York Knicks",
+      "away": "San Antonio Spurs",
+      "tipoff_vn": "2026-12-26T00:00:00+07:00",
+      "FT": [
+        214,
+        0.96,
+        0.96,
+        5,
+        0.93,
+        1.01
+      ],
+      "HT": [
+        108.5,
+        0.94,
+        0.98,
+        2.5,
+        0.99,
+        0.95
+      ]
+    },
+    {
+      "league": "NBA",
+      "id": "401909098",
+      "home": "Boston Celtics",
+      "away": "Miami Heat",
+      "tipoff_vn": "2026-12-26T02:30:00+07:00",
+      "FT": [
+        227,
+        0.95,
+        0.99,
+        -6.5,
+        0.97,
+        0.97
+      ],
+      "HT": [
+        117,
+        0.99,
+        0.92,
+        -3.5,
+        0.99,
+        0.95
+      ]
+    },
+    {
+      "league": "NBA",
+      "id": "401909099",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "tipoff_vn": "2026-12-26T05:00:00+07:00",
+      "FT": [
+        220,
+        0.96,
+        0.98,
+        -1,
+        1.03,
+        0.9
+      ],
+      "HT": [
+        115,
+        0.98,
+        0.94,
+        -0.5,
+        0.98,
+        0.96
+      ]
+    },
+    {
+      "league": "NBA",
+      "id": "401909100",
+      "home": "Minnesota Timberwolves",
+      "away": "Oklahoma City Thunder",
+      "tipoff_vn": "2026-12-26T08:00:00+07:00",
+      "FT": [
+        223.5,
+        0.96,
+        0.98,
+        -4.5,
+        0.95,
+        0.99
+      ],
+      "HT": [
+        113.5,
+        0.94,
+        0.98,
+        -2.5,
+        0.96,
+        0.98
+      ]
+    },
+    {
+      "league": "NBA",
+      "id": "401909101",
+      "home": "Golden State Warriors",
+      "away": "Denver Nuggets",
+      "tipoff_vn": "2026-12-26T10:30:00+07:00",
+      "FT": [
+        235,
+        0.99,
+        0.95,
+        5,
+        1,
+        0.94
+      ],
+      "HT": [
+        114.5,
+        0.99,
+        0.92,
+        2.5,
+        0.98,
+        0.96
+      ]
+    }
+  ],
+  "coverage": {
+    "fixtures": 5,
+    "markets": 20,
+    "prices": 40
+  },
+  "rules": {
+    "window_policy": "archive/research/B013/2026-12-25-window-policy-addendum.json",
+    "base_minutes": 180,
+    "scan_horizon_minutes": 210,
+    "preserve_original_lines_and_prices": true,
+    "reference_line_changes": "Compare separately; preserve original user prices as reference, not verified executable quotes at changed lines."
+  },
+  "source_note": "Trailing citation markers 37,38 supplied by user but no identifiable source attached; not treated as external verification.",
+  "state": {
+    "forecast_created": false,
+    "forecast_frozen": false,
+    "analysis_command_received": false,
+    "postmortem_P13_status_unchanged": true,
+    "engine_changed": false,
+    "weights_changed": false
+  }
+}
