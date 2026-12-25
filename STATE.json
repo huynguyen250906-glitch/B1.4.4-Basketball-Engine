@@ -3,7 +3,7 @@
   "sport": "basketball",
   "champion": "B1.4.4",
   "challenger": "B1.4.4-C1",
-  "deployment_status": "C20_STAGING_NOT_DEPLOYED",
+  "deployment_status": "FOUNDATION_CODE_AVAILABLE_NOT_PIPELINE_INTEGRATED",
   "last_archived_batch": "B014",
   "postmortems": {
     "last_completed": "P12",
@@ -76,9 +76,44 @@
     {
       "path": "archive/research/B014/R3-engine-reanalysis.json",
       "blob_sha": "8a591bdb388969356fb6e4c27ea3aaf4bc78347c"
+    },
+    {
+      "path": "archive/research/B013/R1-NBL-paper-diagnostic.json",
+      "blob_sha": "85f5894db96281c6f1d0377555e20d8991edfc73"
+    },
+    {
+      "path": "archive/research/B013/R2-CBA-paper-diagnostic.json",
+      "blob_sha": "99a6957131847f3bf2b6938d7820fc7f5765f7a0"
+    },
+    {
+      "path": "archive/research/B014/R1-NYK-SAS-paper-diagnostic.json",
+      "blob_sha": "168259718bc4a027f49af7b48d344d7e461d3fab"
+    },
+    {
+      "path": "archive/research/B014/R2-remaining-NBA-paper-diagnostic.json",
+      "blob_sha": "5bdbede34e1fc2f9461ae2ab8a087277e8d285ad"
+    },
+    {
+      "path": "archive/daily/run-51817017790-1/2026-12-25/CBA.json",
+      "blob_sha": "7a2a8342d64d2ae5e3a7067eed42a657e6be4c54"
+    },
+    {
+      "path": "archive/daily/run-51817017790-1/2026-12-25/NBL.json",
+      "blob_sha": "caea0abf6fd8f9f5040bb568f47364049a17d85e"
+    },
+    {
+      "path": "archive/research/B014/2026-12-25-NBA-user-snapshot.json",
+      "blob_sha": "e4b171a1a4889175e6e430a9a29446f115b43554"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
   "common_core_test_count": 38,
-  "status_note": "New staging state is a proposed authoritative entry point after approval and deployment; source policies preserved. Read references in order, no inference of latest history outside archived records."
+  "status_note": "Read STATE and pinned policy references first. Tested foundation, not wired into live data-to-prediction pipeline. Update state only from verified archive, no retroactive edits.",
+  "controls": {
+    "run_contract": "engine/run-contract.mjs",
+    "core": "engine/c20-core.mjs",
+    "legacy_audit": "ledger/legacy-audit.json",
+    "preflight_required_for_future_reports": true,
+    "automatic_pipeline_integration": false
+  }
 }
