@@ -1,30 +1,8 @@
 {
-  "path": "archive/daily/run-51628857172-1",
-  "collected_at": "2026-12-24T16:53:41.073507+00:00",
+  "path": "archive/daily/run-51735625161-1",
+  "collected_at": "2026-12-25T05:57:59.147289+00:00",
   "date_basis": "provider_calendar",
   "results": {
-    "2026-12-23": {
-      "NBA": {
-        "status": "OK",
-        "rows": 15,
-        "sha256": "43feac04eccd64740d922aaf66610d8a417326be9e8fa8d742f06e9b84a75982"
-      },
-      "CBA": {
-        "status": "OK",
-        "rows": 7,
-        "sha256": "3f452980496d63ddec9ad18a7d28b67b60b7d21564aef5de0456ebf5d12c2f09"
-      },
-      "KBL": {
-        "status": "OK",
-        "rows": 1,
-        "sha256": "65ec38ac943103b9ddf825b95a10d7ef07f6ee8c265622273eef1041941f6cb6"
-      },
-      "NBL": {
-        "status": "OK",
-        "rows": 1,
-        "sha256": "bac99601cbc9089b369af776c61e301bf65287a67aa47d947243249fa10d42c6"
-      }
-    },
     "2026-12-24": {
       "NBA": {
         "status": "EMPTY_UNVERIFIED",
@@ -45,6 +23,28 @@
         "status": "OK",
         "rows": 1,
         "sha256": "8851407251a147362557bac34f15bd8f57f12135f67d642c82d2f0118613ec01"
+      }
+    },
+    "2026-12-25": {
+      "NBA": {
+        "status": "OK",
+        "rows": 5,
+        "sha256": "acb32645172265c6a67db3a563e9f34a2b65d0eb90e671c8ebf58b7c006bda61"
+      },
+      "CBA": {
+        "status": "OK",
+        "rows": 7,
+        "sha256": "cc097d9fdcd8c89c9c92aeffa3a95ec226ddd4985dbbe521227d8b12389e81a5"
+      },
+      "KBL": {
+        "status": "OK",
+        "rows": 3,
+        "sha256": "a8bb0ca602aefc45a3b9851e48be68a19be2abd54611cad15415a707c757a47e"
+      },
+      "NBL": {
+        "status": "OK",
+        "rows": 1,
+        "sha256": "33e3823d0bbfcc16873d8538a8ade6ca409589d4f29182e0556a549a5d049c00"
       }
     }
   }
