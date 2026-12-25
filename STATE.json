@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "sport": "basketball",
+  "champion": "B1.4.4",
+  "challenger": "B1.4.4-C1",
+  "deployment_status": "C20_STAGING_NOT_DEPLOYED",
+  "last_archived_batch": "B014",
+  "postmortems": {
+    "last_completed": "P12",
+    "open": [
+      "P13",
+      "P14"
+    ],
+    "notes": "P13 CBA secondary; NBL R1 freeze quarantined; P14 pending; no regrading."
+  },
+  "grade": "U",
+  "model": {
+    "fitted": false,
+    "calibrated": false,
+    "validated": false,
+    "weights_changed": false
+  },
+  "rules": {
+    "automatic_base_minutes": 180,
+    "automatic_extension_minutes": 30,
+    "manual_scope": "all supplied not-started fixtures",
+    "defer_only_explicit": true,
+    "leagues": [
+      "NBA",
+      "CBA",
+      "KBL",
+      "NBL"
+    ],
+    "periods": [
+      "HT",
+      "FT"
+    ],
+    "markets": [
+      "total",
+      "handicap"
+    ],
+    "group_legs": 3,
+    "group_limit": "min(ceil(N/5),floor(N/3),floor(eligible/3)); do not force",
+    "output": [
+      "research markers first",
+      "all markets",
+      "group or explicit no group",
+      "limits",
+      "verified storage"
+    ],
+    "postmortem": "P.1-P.9; selected and unselected; preserve old revisions",
+    "no_paid_odds_api": true,
+    "keep_odds_original": true
+  },
+  "references": [
+    {
+      "path": "archive/handoffs/P12-2026-12-25/checkpoint.json",
+      "blob_sha": "32896418253acdd43e819182bc84d246cc65d266"
+    },
+    {
+      "path": "B1.4.4_C1_SPEC.json",
+      "blob_sha": "13cb19d1739b73a35de6c5c28661460e7cfd4e79"
+    },
+    {
+      "path": "archive/research/B014/manual-upload-scope-addendum.json",
+      "blob_sha": "b231d360f9cb4cc4cd39ea7a2e374586f74181a7"
+    },
+    {
+      "path": "archive/research/B013/P13-freeze-audit-addendum.json",
+      "blob_sha": "38b8c40c4ad95a6b7efa48741c2e8acf6abe06b2"
+    },
+    {
+      "path": "archive/research/B013/P13-CBA-scoring-2.json",
+      "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+    },
+    {
+      "path": "archive/research/B014/R3-engine-reanalysis.json",
+      "blob_sha": "8a591bdb388969356fb6e4c27ea3aaf4bc78347c"
+    }
+  ],
+  "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
+  "common_core_test_count": 38,
+  "status_note": "New staging state is a proposed authoritative entry point after approval and deployment; source policies preserved. Read references in order, no inference of latest history outside archived records."
+}
