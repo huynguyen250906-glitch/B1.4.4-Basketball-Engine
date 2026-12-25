@@ -1,6 +1,6 @@
 {
-  "path": "archive/daily/run-51735625161-1",
-  "collected_at": "2026-12-25T05:57:59.147289+00:00",
+  "path": "archive/daily/run-51817017790-1",
+  "collected_at": "2026-12-25T16:49:00.603161+00:00",
   "date_basis": "provider_calendar",
   "results": {
     "2026-12-24": {
@@ -34,17 +34,17 @@
       "CBA": {
         "status": "OK",
         "rows": 7,
-        "sha256": "cc097d9fdcd8c89c9c92aeffa3a95ec226ddd4985dbbe521227d8b12389e81a5"
+        "sha256": "27cfa968da3d3e05d5a888143888662a4ac8aa2ed1bb13c03112e693bc67b28b"
       },
       "KBL": {
         "status": "OK",
         "rows": 3,
-        "sha256": "a8bb0ca602aefc45a3b9851e48be68a19be2abd54611cad15415a707c757a47e"
+        "sha256": "87273d7eb8ab9c9fbf06442096179647dff3b037ff7b8537da756b569b01635b"
       },
       "NBL": {
         "status": "OK",
         "rows": 1,
-        "sha256": "33e3823d0bbfcc16873d8538a8ade6ca409589d4f29182e0556a549a5d049c00"
+        "sha256": "7a6af1009300c9d52cfc9e2c5cd93573607111b9914fd5efc39f8a4f76b336aa"
       }
     }
   }
