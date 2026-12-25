@@ -1,0 +1,143 @@
+{
+  "batch": "B014",
+  "revision": "R2-paper-group-supplement",
+  "mode": "paper_research_only",
+  "source_snapshots": [
+    {
+      "path": "archive/research/B014/R1-NYK-SAS-paper-diagnostic.json",
+      "sha": "168259718bc4a027f49af7b48d344d7e461d3fab"
+    },
+    {
+      "path": "archive/research/B014/R2-remaining-NBA-paper-diagnostic.json",
+      "sha": "5bdbede34e1fc2f9461ae2ab8a087277e8d285ad"
+    }
+  ],
+  "precedent": "B012 R1 paper group; normalized score, one concordant marker per fixture, 5-10-15 cap; not independently validated. No cash selections.",
+  "ranked_markers": [
+    {
+      "fixture_id": "401909101",
+      "fixture": "GSW-DEN",
+      "tipoff_vn": "2026-12-26T10:30:00+07:00",
+      "code": "B014-R2-G05-HT-HDC",
+      "period": "HT",
+      "market": "spread",
+      "side": "DEN",
+      "line": -2.5,
+      "odds_hk": 0.96,
+      "normalized_diagnostic": 0.7690555593762459,
+      "grade": "U",
+      "agreement": true
+    },
+    {
+      "fixture_id": "401909099",
+      "fixture": "LAL-PHI",
+      "tipoff_vn": "2026-12-26T05:00:00+07:00",
+      "code": "B014-R2-G03-HT-HDC",
+      "period": "HT",
+      "market": "spread",
+      "side": "LAL",
+      "line": -0.5,
+      "odds_hk": 0.98,
+      "normalized_diagnostic": 0.46466950149618735,
+      "grade": "U",
+      "agreement": true
+    },
+    {
+      "fixture_id": "401909097",
+      "fixture": "NYK-SAS",
+      "tipoff_vn": "2026-12-26T00:00:00+07:00",
+      "code": "B014-R1-G01-HT-TX",
+      "period": "HT",
+      "market": "total",
+      "side": "UNDER",
+      "line": 108.5,
+      "odds_hk": 0.98,
+      "normalized_diagnostic": 0.32334224128684724,
+      "grade": "U",
+      "agreement": true
+    },
+    {
+      "fixture_id": "401909100",
+      "fixture": "MIN-OKC",
+      "tipoff_vn": "2026-12-26T08:00:00+07:00",
+      "code": "B014-R2-G04-FT-HDC",
+      "period": "FT",
+      "market": "spread",
+      "side": "OKC",
+      "line": 4.5,
+      "odds_hk": 0.99,
+      "normalized_diagnostic": 0.1778399918642329,
+      "grade": "U",
+      "agreement": true
+    },
+    {
+      "fixture_id": "401909098",
+      "fixture": "BOS-MIA",
+      "tipoff_vn": "2026-12-26T02:30:00+07:00",
+      "code": "B014-R2-G02-HT-HDC",
+      "period": "HT",
+      "market": "spread",
+      "side": "MIA",
+      "line": 3.5,
+      "odds_hk": 0.95,
+      "normalized_diagnostic": 0.11421644394262828,
+      "grade": "U",
+      "agreement": true
+    }
+  ],
+  "cap": 1,
+  "paper_groups": [
+    {
+      "id": "B014-D1",
+      "legs": [
+        {
+          "fixture_id": "401909101",
+          "fixture": "GSW-DEN",
+          "tipoff_vn": "2026-12-26T10:30:00+07:00",
+          "code": "B014-R2-G05-HT-HDC",
+          "period": "HT",
+          "market": "spread",
+          "side": "DEN",
+          "line": -2.5,
+          "odds_hk": 0.96,
+          "normalized_diagnostic": 0.7690555593762459,
+          "grade": "U",
+          "agreement": true
+        },
+        {
+          "fixture_id": "401909099",
+          "fixture": "LAL-PHI",
+          "tipoff_vn": "2026-12-26T05:00:00+07:00",
+          "code": "B014-R2-G03-HT-HDC",
+          "period": "HT",
+          "market": "spread",
+          "side": "LAL",
+          "line": -0.5,
+          "odds_hk": 0.98,
+          "normalized_diagnostic": 0.46466950149618735,
+          "grade": "U",
+          "agreement": true
+        },
+        {
+          "fixture_id": "401909097",
+          "fixture": "NYK-SAS",
+          "tipoff_vn": "2026-12-26T00:00:00+07:00",
+          "code": "B014-R1-G01-HT-TX",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 108.5,
+          "odds_hk": 0.98,
+          "normalized_diagnostic": 0.32334224128684724,
+          "grade": "U",
+          "agreement": true
+        }
+      ],
+      "grade": "U",
+      "probability": null,
+      "paper_only": true,
+      "status": "pending"
+    }
+  ],
+  "qualification": "Projected lineups only, no fitted probabilities. Group frozen before scheduled first tipoff, actual starts require audit. No revised predictions, no retroactive timestamps. Venue reversal retained as diagnostic for NYK total; not removed retrospectively or given calibrated confidence."
+}
