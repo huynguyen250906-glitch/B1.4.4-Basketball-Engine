@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "type": "user_confirmed_manual_scope_clarification",
+  "date_vn": "2026-12-25",
+  "authority": "User explicitly confirms manual full odds uploads must be analyzed in full, regardless of time horizon. Only a standalone [phân tích] without odds invokes the automatic window.",
+  "precedence": {
+    "clarifies": [
+      "archive/research/B014/manual-upload-trigger-addendum.json",
+      "archive/research/B013/2026-12-25-window-policy-addendum.json"
+    ],
+    "scope": "Scheduling and trigger only; no Engine or model changes"
+  },
+  "rules": {
+    "manual_full_odds": "Analyze all supplied fixtures in same turn, no automatic time window exclusion; retain pregame-only freeze and data gates.",
+    "automatic_without_odds": "180 minute base, extend by up to 30 minutes for near-boundary games.",
+    "explicit_defer": "Archive and wait only when explicitly requested.",
+    "postmortem": "[update]",
+    "started_fixture": "Never create retroactive pregame forecasts.",
+    "output": "Show all requested fixtures, market codes and research markers first; separate not-ready components."
+  },
+  "incident": {
+    "batch": "B014",
+    "R1": "Only NYK-SAS analyzed due to incorrect extension of automatic window to manual upload.",
+    "remedy": "Preserve R1; append disjoint four-fixture analysis R2, no retrospective timestamp."
+  },
+  "changes": {
+    "engine": false,
+    "weights": false,
+    "calibration": false,
+    "grade": false
+  }
+}
