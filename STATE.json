@@ -104,6 +104,18 @@
     {
       "path": "archive/research/B014/2026-12-25-NBA-user-snapshot.json",
       "blob_sha": "e4b171a1a4889175e6e430a9a29446f115b43554"
+    },
+    {
+      "path": "archive/research/B014/R3-primary-evidence.json",
+      "blob_sha": "e9940e7c4b0d6f6ec67865ada0ac70f5d21e9c98"
+    },
+    {
+      "path": "archive/research/B014/R3-primary-boxes-01.json",
+      "blob_sha": "d9bf514283dd46e7fa2a4948098a7b7f3864e87d"
+    },
+    {
+      "path": "archive/research/B014/R3-primary-boxes-02.json",
+      "blob_sha": "2b6508926b42dded88f068d8efcd588736c5016b"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
@@ -114,6 +126,8 @@
     "core": "engine/c20-core.mjs",
     "legacy_audit": "ledger/legacy-audit.json",
     "preflight_required_for_future_reports": true,
-    "automatic_pipeline_integration": false
+    "automatic_pipeline_integration": false,
+    "strict_identity": "engine/strict-evidence.mjs",
+    "archive_replay": "tests/archive-replay.test.mjs"
   }
 }
