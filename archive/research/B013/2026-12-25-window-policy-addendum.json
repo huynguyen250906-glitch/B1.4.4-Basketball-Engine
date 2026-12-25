@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "type": "user_approved_operational_rule_addendum",
+  "effective": "2026-12-25T20:33:00+07:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "engine": "B1.4.4",
+  "challenger": "B1.4.4-C1",
+  "batch": "B013",
+  "next_postmortem": "P13",
+  "precedence": {
+    "supersedes": "archive/handoffs/P12-2026-12-25/checkpoint.json#rules.on_demand.window_interpretation",
+    "only": "on-demand scheduling window and boundary reporting",
+    "preserve_all_other_rules": true,
+    "do_not_overwrite_checkpoint": true
+  },
+  "user_instruction": "3 tiếng +- 30ph nếu sắp tới nó có trận",
+  "interpretation": {
+    "base_minutes": 180,
+    "flex_minutes": 30,
+    "scan_horizon_minutes": 210,
+    "include_all_pregame_fixtures_within_base": true,
+    "extend_to_include_near_boundary_fixtures_within_210_minutes": true,
+    "do_not_shorten_to_exclude_already_eligible_fixtures": true,
+    "anchor": "command receipt time; recheck actual pregame status before forecast freeze",
+    "report": "Show all scanned fixtures, extended-window inclusions, exclusions and imminent next fixture time; highlight near-boundary fixtures even if ineligible. No retrospective pregame forecasts.",
+    "on_demand_only": true
+  },
+  "incident": {
+    "command_time": "2026-12-25T16:54:37+07:00",
+    "previous_window_end": "2026-12-25T18:54:37+07:00",
+    "affected_fixtures": [
+      {
+        "id": "100110882",
+        "home": "Liaoning Flying Leopards",
+        "away": "Tianjin Pioneers",
+        "scheduled": "2026-12-25T19:00:00+07:00",
+        "pregame_forecast_frozen": false
+      },
+      {
+        "id": "100110900",
+        "home": "Xinjiang Flying Tigers",
+        "away": "Fujian Sturgeons",
+        "scheduled": "2026-12-25T19:00:00+07:00",
+        "pregame_forecast_frozen": false
+      }
+    ],
+    "original_input": "archive/research/B013/R1-NBL-paper-diagnostic.json",
+    "prior_exclusion": "archive/research/B013/R2-CBA-paper-diagnostic.json",
+    "classification": "coverage/operational boundary miss; original snapshots remain preserved",
+    "P13": "Record two fixtures missed, eight HT/FT market opportunities not forecast. Collect and verify actual historical results if available, label no frozen forecast, exclude from prediction W/L/PUSH, MAE, ROI and C1 validation denominators. Do not backdate or fabricate forecasts."
+  },
+  "reporting": "Show previously frozen research markers prominently before detailed analysis, explicitly distinguish research-only diagnostics from official eligibility.",
+  "changes": {
+    "engine_version": false,
+    "weights": false,
+    "calibration": false,
+    "champion": false,
+    "existing_frozen_records": false
+  }
+}
