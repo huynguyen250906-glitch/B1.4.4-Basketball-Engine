@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "type": "user_confirmed_operational_trigger_clarification",
+  "date_vn": "2026-12-25",
+  "engine": "B1.4.4",
+  "challenger": "B1.4.4-C1",
+  "authority": "Current user correction: directly uploading odds must trigger analysis without requiring a separate [phân tích] message.",
+  "precedence": {
+    "clarifies": "archive/handoffs/P12-2026-12-25/checkpoint.json#rules.on_demand.trigger",
+    "preserves": "archive/research/B013/2026-12-25-window-policy-addendum.json",
+    "scope": "Trigger only; no modification of model, weights, grading, research eligibility, odds or immutable freeze rules."
+  },
+  "triggers": {
+    "direct_user_odds": "Start analysis in same turn unless user explicitly asks to save for later.",
+    "autonomous": "[phân tích] triggers independent data collection and analysis without requiring manually supplied odds.",
+    "explicit_defer": "If the user explicitly says up sớm/lát phân tích/only save, archive and wait. Do not infer deferral from upload alone.",
+    "postmortem": "[update]",
+    "no_background_monitoring": true
+  },
+  "incident": {
+    "snapshot": "archive/research/B014/2026-12-25-NBA-user-snapshot.json",
+    "snapshot_blob": "e4b171a1a4889175e6e430a9a29446f115b43554",
+    "failure": "Assistant saved snapshot and incorrectly required extra analysis command despite no explicit deferral.",
+    "prior_CBA_exception": "The user explicitly deferred analysis of an earlier CBA snapshot; that exception did not authorize a global trigger change.",
+    "remedy": "Do not backdate a forecast; recheck status before any freeze. Preserve original snapshot and report limitations."
+  },
+  "verification": "P12 checkpoint explicitly records [phân tích] for on-demand mode; the earlier independent wording of the manual-upload trigger was not recovered in prior-context search. Current user correction is authoritative for manual uploads.",
+  "changes": {
+    "engine": false,
+    "weights": false,
+    "calibration": false,
+    "existing_forecast_records": false
+  }
+}
