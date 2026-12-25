@@ -1,0 +1,4163 @@
+{
+  "schema_version": 1,
+  "batch": "B013",
+  "revision": "R2-CBA-paper-diagnostic",
+  "relation_to_R1": "Disjoint fixtures, not replacement. R1 remains frozen.",
+  "engine": "B1.4.4",
+  "challenger": "B1.4.4-C1",
+  "mode": "paper_research_only",
+  "command_time_vn": "2026-12-25T16:54:37+07:00",
+  "verified_clock_before_freeze": "2026-12-25T16:55:45+07:00",
+  "window_end_vn": "2026-12-25T18:54:37+07:00",
+  "snapshot_source": {
+    "path": "archive/research/B013/R1-NBL-paper-diagnostic.json",
+    "blob": "85f5894db96281c6f1d0377555e20d8991edfc73"
+  },
+  "schedule": {
+    "official_url": "https://www.cbaleague.com/data/?in=article_content",
+    "collector": "archive/daily/run-51735625161-1/2026-12-25/",
+    "eligible_ids": [
+      "100110886",
+      "100110890",
+      "100110893",
+      "100110896",
+      "100110898"
+    ],
+    "excluded": [
+      {
+        "ids": [
+          "100110882",
+          "100110900"
+        ],
+        "reason": "19:00 outside fixed command window"
+      },
+      {
+        "ids": [
+          "S49G01N115",
+          "S49G01N116",
+          "S49G01N117",
+          "401875333"
+        ],
+        "reason": "scheduled tipoff elapsed"
+      }
+    ],
+    "NBA": "none within window",
+    "source_conflict": "Some secondary schedules differ; official CBA round 18 time 19:35 CST prioritized."
+  },
+  "history": {
+    "sources": [
+      "https://www.betexplorer.com/basketball/china/cba/results/",
+      "https://www.betexplorer.com/basketball/team/nanjing-tongxi/A3YqyBab/",
+      "https://www.betexplorer.com/basketball/team/nanjing-tongxi/A3YqyBab/results/",
+      "https://www.betexplorer.com/basketball/team/zhejiang-chouzhou/6TOwOBMn/results/",
+      "https://www.betexplorer.com/basketball/team/shanghai/bRoFHR5U/",
+      "https://www.betexplorer.com/basketball/team/shandong/Iq4M7AiC/results/",
+      "https://www.betexplorer.com/basketball/team/shenzhen/Ewp3KTLB/results/",
+      "https://www.betexplorer.com/basketball/team/zhejiang-guangsha/4t0I8jx6/",
+      "https://www.betexplorer.com/basketball/team/sichuan/WMluXVnb/results/",
+      "https://www.betexplorer.com/basketball/team/jiangsu-dragons/hUr7JmyI/",
+      "https://www.betexplorer.com/basketball/team/guangzhou-long-lions/EgSoMkia/",
+      "https://basketball.realgm.com/international/boxscore/2026-12-20/Ningbo-Rockets-at-Qingdao/545419",
+      "https://basketball.realgm.com/international/boxscore/2026-12-18/Ningbo-Rockets-at-Xinjiang-Guanghui/545373",
+      "https://basketball.realgm.com/international/boxscore/2026-12-11/Jiangsu-Kendia-at-Ningbo-Rockets/545223",
+      "https://basketball.realgm.com/international/boxscore/2026-12-09/Xinjiang-Guanghui-at-Guangzhou-Loong-Lions/545199",
+      "https://www.sofascore.com/basketball/match/shanxi-loongs-shanghai-sharks/xccbsBccb",
+      "https://basketball.realgm.com/international/boxscore/2026-12-23/Zhejiang-Guangsha-at-Guangzhou-Loong-Lions/545507",
+      "https://basketball.realgm.com/international/boxscore/2026-12-23/Shenzhen-at-Tianjin-Ronggang/545512"
+    ],
+    "data": {
+      "NAN": [
+        {
+          "date": "2026-12-23",
+          "venue": "H",
+          "opp": "SX",
+          "FT": [
+            86,
+            98
+          ],
+          "HT": [
+            55,
+            53
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-21",
+          "venue": "A",
+          "opp": "FJ",
+          "FT": [
+            87,
+            98
+          ],
+          "HT": [
+            44,
+            47
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-18",
+          "venue": "H",
+          "opp": "SH",
+          "FT": [
+            98,
+            104
+          ],
+          "HT": [
+            52,
+            43
+          ],
+          "OT": true
+        },
+        {
+          "date": "2026-12-16",
+          "venue": "H",
+          "opp": "JL",
+          "FT": [
+            104,
+            95
+          ],
+          "HT": [
+            42,
+            45
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-13",
+          "venue": "H",
+          "opp": "SH",
+          "FT": [
+            75,
+            89
+          ],
+          "HT": [
+            43,
+            43
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "H",
+          "opp": "SX",
+          "FT": [
+            91,
+            103
+          ],
+          "HT": [
+            43,
+            44
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-09",
+          "venue": "A",
+          "opp": "QD",
+          "FT": [
+            82,
+            102
+          ],
+          "HT": [
+            46,
+            60
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "A",
+          "opp": "ZGL",
+          "FT": [
+            93,
+            95
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-12-04",
+          "venue": "A",
+          "opp": "NB",
+          "FT": [
+            110,
+            106
+          ],
+          "HT": null,
+          "OT": true
+        },
+        {
+          "date": "2026-11-03",
+          "venue": "H",
+          "opp": "JS",
+          "FT": [
+            93,
+            95
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-01",
+          "venue": "A",
+          "opp": "SH",
+          "FT": [
+            84,
+            100
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-29",
+          "venue": "A",
+          "opp": "XJ",
+          "FT": [
+            83,
+            84
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-27",
+          "venue": "A",
+          "opp": "SC",
+          "FT": [
+            91,
+            81
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-25",
+          "venue": "A",
+          "opp": "QD",
+          "FT": [
+            80,
+            101
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-23",
+          "venue": "H",
+          "opp": "SD",
+          "FT": [
+            97,
+            106
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-20",
+          "venue": "H",
+          "opp": "GZ",
+          "FT": [
+            81,
+            114
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-18",
+          "venue": "H",
+          "opp": "GD",
+          "FT": [
+            96,
+            95
+          ],
+          "HT": null,
+          "OT": false
+        }
+      ],
+      "ZCB": [
+        {
+          "date": "2026-12-23",
+          "venue": "A",
+          "opp": "NB",
+          "FT": [
+            75,
+            66
+          ],
+          "HT": [
+            36,
+            35
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-21",
+          "venue": "H",
+          "opp": "SX",
+          "FT": [
+            103,
+            91
+          ],
+          "HT": [
+            50,
+            45
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-19",
+          "venue": "A",
+          "opp": "FJ",
+          "FT": [
+            89,
+            83
+          ],
+          "HT": [
+            40,
+            36
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-17",
+          "venue": "A",
+          "opp": "GD",
+          "FT": [
+            79,
+            55
+          ],
+          "HT": [
+            37,
+            34
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-14",
+          "venue": "A",
+          "opp": "JS",
+          "FT": [
+            94,
+            83
+          ],
+          "HT": [
+            44,
+            48
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-12",
+          "venue": "H",
+          "opp": "LN",
+          "FT": [
+            105,
+            95
+          ],
+          "HT": [
+            49,
+            41
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-09",
+          "venue": "H",
+          "opp": "NB",
+          "FT": [
+            89,
+            70
+          ],
+          "HT": [
+            62,
+            30
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-07",
+          "venue": "A",
+          "opp": "SZ",
+          "FT": [
+            92,
+            80
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "H",
+          "opp": "TJ",
+          "FT": [
+            85,
+            81
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-03",
+          "venue": "A",
+          "opp": "SZ",
+          "FT": [
+            90,
+            93
+          ],
+          "HT": null,
+          "OT": true
+        },
+        {
+          "date": "2026-11-01",
+          "venue": "H",
+          "opp": "JS",
+          "FT": [
+            70,
+            62
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-30",
+          "venue": "H",
+          "opp": "SH",
+          "FT": [
+            81,
+            88
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-27",
+          "venue": "A",
+          "opp": "XJ",
+          "FT": [
+            81,
+            75
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-25",
+          "venue": "A",
+          "opp": "SC",
+          "FT": [
+            91,
+            49
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-23",
+          "venue": "H",
+          "opp": "QD",
+          "FT": [
+            88,
+            80
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-21",
+          "venue": "H",
+          "opp": "SD",
+          "FT": [
+            89,
+            75
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-18",
+          "venue": "A",
+          "opp": "GZ",
+          "FT": [
+            79,
+            90
+          ],
+          "HT": null,
+          "OT": false
+        }
+      ],
+      "NB": [
+        {
+          "date": "2026-12-23",
+          "venue": "H",
+          "opp": "ZCB",
+          "FT": [
+            66,
+            75
+          ],
+          "HT": [
+            35,
+            36
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-20",
+          "venue": "A",
+          "opp": "QD",
+          "FT": [
+            76,
+            107
+          ],
+          "HT": [
+            30,
+            63
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-18",
+          "venue": "A",
+          "opp": "XJ",
+          "FT": [
+            85,
+            79
+          ],
+          "HT": [
+            42,
+            46
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-16",
+          "venue": "A",
+          "opp": "SH",
+          "FT": [
+            76,
+            82
+          ],
+          "HT": [
+            44,
+            43
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-13",
+          "venue": "H",
+          "opp": "SD",
+          "FT": [
+            63,
+            94
+          ],
+          "HT": [
+            30,
+            47
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "H",
+          "opp": "JS",
+          "FT": [
+            84,
+            88
+          ],
+          "HT": [
+            42,
+            45
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-09",
+          "venue": "A",
+          "opp": "ZCB",
+          "FT": [
+            70,
+            89
+          ],
+          "HT": [
+            30,
+            62
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "A",
+          "opp": "JS",
+          "FT": [
+            80,
+            95
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-12-04",
+          "venue": "H",
+          "opp": "NAN",
+          "FT": [
+            106,
+            110
+          ],
+          "HT": null,
+          "OT": true
+        },
+        {
+          "date": "2026-11-03",
+          "venue": "A",
+          "opp": "BJ",
+          "FT": [
+            88,
+            120
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-01",
+          "venue": "A",
+          "opp": "TJ",
+          "FT": [
+            81,
+            95
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-30",
+          "venue": "H",
+          "opp": "LN",
+          "FT": [
+            91,
+            107
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-26",
+          "venue": "H",
+          "opp": "JL",
+          "FT": [
+            76,
+            85
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-24",
+          "venue": "A",
+          "opp": "GD",
+          "FT": [
+            77,
+            86
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-22",
+          "venue": "A",
+          "opp": "FJ",
+          "FT": [
+            76,
+            95
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-20",
+          "venue": "H",
+          "opp": "SX",
+          "FT": [
+            73,
+            103
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-17",
+          "venue": "H",
+          "opp": "BRF",
+          "FT": [
+            71,
+            95
+          ],
+          "HT": null,
+          "OT": false
+        }
+      ],
+      "JS": [
+        {
+          "date": "2026-12-22",
+          "venue": "A",
+          "opp": "BJ",
+          "FT": [
+            86,
+            98
+          ],
+          "HT": [
+            46,
+            53
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-20",
+          "venue": "A",
+          "opp": "SH",
+          "FT": [
+            72,
+            87
+          ],
+          "HT": [
+            36,
+            38
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-18",
+          "venue": "H",
+          "opp": "LN",
+          "FT": [
+            95,
+            87
+          ],
+          "HT": [
+            51,
+            30
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-16",
+          "venue": "H",
+          "opp": "ZGL",
+          "FT": [
+            77,
+            87
+          ],
+          "HT": [
+            35,
+            42
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-14",
+          "venue": "H",
+          "opp": "ZCB",
+          "FT": [
+            83,
+            94
+          ],
+          "HT": [
+            48,
+            44
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "A",
+          "opp": "NB",
+          "FT": [
+            88,
+            84
+          ],
+          "HT": [
+            45,
+            42
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-09",
+          "venue": "A",
+          "opp": "SZ",
+          "FT": [
+            84,
+            99
+          ],
+          "HT": [
+            41,
+            46
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "H",
+          "opp": "NB",
+          "FT": [
+            95,
+            80
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-12-04",
+          "venue": "H",
+          "opp": "SC",
+          "FT": [
+            87,
+            73
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-03",
+          "venue": "A",
+          "opp": "NAN",
+          "FT": [
+            95,
+            93
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-01",
+          "venue": "A",
+          "opp": "ZCB",
+          "FT": [
+            62,
+            70
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-29",
+          "venue": "A",
+          "opp": "GD",
+          "FT": [
+            80,
+            82
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-27",
+          "venue": "H",
+          "opp": "FJ",
+          "FT": [
+            88,
+            78
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-25",
+          "venue": "A",
+          "opp": "SX",
+          "FT": [
+            79,
+            101
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-23",
+          "venue": "A",
+          "opp": "BRF",
+          "FT": [
+            82,
+            93
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-19",
+          "venue": "H",
+          "opp": "SZ",
+          "FT": [
+            81,
+            89
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-17",
+          "venue": "H",
+          "opp": "FJ",
+          "FT": [
+            85,
+            89
+          ],
+          "HT": null,
+          "OT": false
+        }
+      ],
+      "SH": [
+        {
+          "date": "2026-12-23",
+          "venue": "H",
+          "opp": "SC",
+          "FT": [
+            120,
+            91
+          ],
+          "HT": [
+            57,
+            46
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-20",
+          "venue": "H",
+          "opp": "JS",
+          "FT": [
+            87,
+            72
+          ],
+          "HT": [
+            38,
+            36
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-18",
+          "venue": "A",
+          "opp": "NAN",
+          "FT": [
+            104,
+            98
+          ],
+          "HT": [
+            43,
+            52
+          ],
+          "OT": true
+        },
+        {
+          "date": "2026-12-16",
+          "venue": "H",
+          "opp": "NB",
+          "FT": [
+            82,
+            76
+          ],
+          "HT": [
+            43,
+            44
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-13",
+          "venue": "A",
+          "opp": "NAN",
+          "FT": [
+            89,
+            75
+          ],
+          "HT": [
+            43,
+            43
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "A",
+          "opp": "SD",
+          "FT": [
+            90,
+            85
+          ],
+          "HT": [
+            53,
+            40
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-09",
+          "venue": "H",
+          "opp": "SX",
+          "FT": [
+            105,
+            92
+          ],
+          "HT": [
+            53,
+            46
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-07",
+          "venue": "A",
+          "opp": "TJ",
+          "FT": [
+            89,
+            91
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-12-04",
+          "venue": "A",
+          "opp": "XJ",
+          "FT": [
+            87,
+            99
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-03",
+          "venue": "H",
+          "opp": "JL",
+          "FT": [
+            110,
+            109
+          ],
+          "HT": null,
+          "OT": true
+        },
+        {
+          "date": "2026-11-01",
+          "venue": "H",
+          "opp": "NAN",
+          "FT": [
+            100,
+            84
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-30",
+          "venue": "A",
+          "opp": "ZCB",
+          "FT": [
+            88,
+            81
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-26",
+          "venue": "H",
+          "opp": "GD",
+          "FT": [
+            99,
+            87
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-24",
+          "venue": "H",
+          "opp": "FJ",
+          "FT": [
+            94,
+            89
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-22",
+          "venue": "A",
+          "opp": "SX",
+          "FT": [
+            92,
+            103
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-19",
+          "venue": "A",
+          "opp": "BRF",
+          "FT": [
+            105,
+            92
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-16",
+          "venue": "H",
+          "opp": "SZ",
+          "FT": [
+            102,
+            68
+          ],
+          "HT": null,
+          "OT": false
+        }
+      ],
+      "SD": [
+        {
+          "date": "2026-12-22",
+          "venue": "A",
+          "opp": "JL",
+          "FT": [
+            80,
+            85
+          ],
+          "HT": [
+            43,
+            48
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-20",
+          "venue": "H",
+          "opp": "SZ",
+          "FT": [
+            92,
+            65
+          ],
+          "HT": [
+            47,
+            34
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-18",
+          "venue": "H",
+          "opp": "GZ",
+          "FT": [
+            98,
+            92
+          ],
+          "HT": [
+            51,
+            57
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-15",
+          "venue": "A",
+          "opp": "SZ",
+          "FT": [
+            84,
+            81
+          ],
+          "HT": [
+            41,
+            40
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-13",
+          "venue": "A",
+          "opp": "NB",
+          "FT": [
+            94,
+            63
+          ],
+          "HT": [
+            47,
+            30
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "H",
+          "opp": "SH",
+          "FT": [
+            85,
+            90
+          ],
+          "HT": [
+            40,
+            53
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-08",
+          "venue": "H",
+          "opp": "ZGL",
+          "FT": [
+            101,
+            94
+          ],
+          "HT": [
+            51,
+            54
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "H",
+          "opp": "JL",
+          "FT": [
+            101,
+            99
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-12-04",
+          "venue": "A",
+          "opp": "ZGL",
+          "FT": [
+            78,
+            99
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-02",
+          "venue": "H",
+          "opp": "BRF",
+          "FT": [
+            97,
+            99
+          ],
+          "HT": null,
+          "OT": true
+        },
+        {
+          "date": "2026-10-31",
+          "venue": "H",
+          "opp": "GD",
+          "FT": [
+            85,
+            76
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-29",
+          "venue": "A",
+          "opp": "FJ",
+          "FT": [
+            90,
+            102
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-27",
+          "venue": "H",
+          "opp": "BJ",
+          "FT": [
+            92,
+            103
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-25",
+          "venue": "H",
+          "opp": "TJ",
+          "FT": [
+            105,
+            93
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-23",
+          "venue": "A",
+          "opp": "NAN",
+          "FT": [
+            106,
+            97
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-21",
+          "venue": "A",
+          "opp": "ZCB",
+          "FT": [
+            75,
+            89
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-18",
+          "venue": "H",
+          "opp": "LN",
+          "FT": [
+            84,
+            95
+          ],
+          "HT": null,
+          "OT": false
+        }
+      ],
+      "SZ": [
+        {
+          "date": "2026-12-23",
+          "venue": "A",
+          "opp": "TJ",
+          "FT": [
+            101,
+            94
+          ],
+          "HT": [
+            63,
+            39
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-20",
+          "venue": "A",
+          "opp": "SD",
+          "FT": [
+            65,
+            92
+          ],
+          "HT": [
+            34,
+            47
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-18",
+          "venue": "A",
+          "opp": "QD",
+          "FT": [
+            76,
+            95
+          ],
+          "HT": [
+            37,
+            51
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-15",
+          "venue": "H",
+          "opp": "SD",
+          "FT": [
+            81,
+            84
+          ],
+          "HT": [
+            40,
+            41
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-13",
+          "venue": "H",
+          "opp": "XJ",
+          "FT": [
+            94,
+            82
+          ],
+          "HT": [
+            56,
+            52
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "A",
+          "opp": "SC",
+          "FT": [
+            86,
+            62
+          ],
+          "HT": [
+            46,
+            26
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-09",
+          "venue": "H",
+          "opp": "JS",
+          "FT": [
+            99,
+            84
+          ],
+          "HT": [
+            46,
+            41
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-07",
+          "venue": "H",
+          "opp": "ZCB",
+          "FT": [
+            80,
+            92
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-12-04",
+          "venue": "A",
+          "opp": "GD",
+          "FT": [
+            78,
+            82
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-03",
+          "venue": "H",
+          "opp": "ZCB",
+          "FT": [
+            93,
+            90
+          ],
+          "HT": null,
+          "OT": true
+        },
+        {
+          "date": "2026-11-01",
+          "venue": "A",
+          "opp": "LN",
+          "FT": [
+            71,
+            91
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-30",
+          "venue": "A",
+          "opp": "JL",
+          "FT": [
+            82,
+            81
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-28",
+          "venue": "H",
+          "opp": "SX",
+          "FT": [
+            95,
+            83
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-25",
+          "venue": "H",
+          "opp": "BRF",
+          "FT": [
+            70,
+            103
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-22",
+          "venue": "A",
+          "opp": "BJ",
+          "FT": [
+            62,
+            120
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-19",
+          "venue": "A",
+          "opp": "JS",
+          "FT": [
+            89,
+            81
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-16",
+          "venue": "A",
+          "opp": "SH",
+          "FT": [
+            68,
+            102
+          ],
+          "HT": null,
+          "OT": false
+        }
+      ],
+      "ZGL": [
+        {
+          "date": "2026-12-23",
+          "venue": "A",
+          "opp": "GZ",
+          "FT": [
+            105,
+            101
+          ],
+          "HT": [
+            57,
+            57
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-21",
+          "venue": "A",
+          "opp": "BRF",
+          "FT": [
+            83,
+            68
+          ],
+          "HT": [
+            43,
+            26
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-19",
+          "venue": "H",
+          "opp": "SC",
+          "FT": [
+            101,
+            79
+          ],
+          "HT": [
+            54,
+            44
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-16",
+          "venue": "A",
+          "opp": "JS",
+          "FT": [
+            87,
+            77
+          ],
+          "HT": [
+            42,
+            35
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-14",
+          "venue": "A",
+          "opp": "JL",
+          "FT": [
+            97,
+            93
+          ],
+          "HT": [
+            54,
+            40
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "H",
+          "opp": "BRF",
+          "FT": [
+            79,
+            110
+          ],
+          "HT": [
+            48,
+            63
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-08",
+          "venue": "A",
+          "opp": "SD",
+          "FT": [
+            94,
+            101
+          ],
+          "HT": [
+            54,
+            51
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "H",
+          "opp": "NAN",
+          "FT": [
+            95,
+            93
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-12-04",
+          "venue": "H",
+          "opp": "SD",
+          "FT": [
+            99,
+            78
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-03",
+          "venue": "A",
+          "opp": "TJ",
+          "FT": [
+            99,
+            88
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-01",
+          "venue": "A",
+          "opp": "BJ",
+          "FT": [
+            76,
+            114
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-30",
+          "venue": "A",
+          "opp": "TJ",
+          "FT": [
+            95,
+            92
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-27",
+          "venue": "H",
+          "opp": "LN",
+          "FT": [
+            90,
+            84
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-24",
+          "venue": "H",
+          "opp": "JL",
+          "FT": [
+            81,
+            82
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-22",
+          "venue": "A",
+          "opp": "GD",
+          "FT": [
+            78,
+            96
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-20",
+          "venue": "A",
+          "opp": "FJ",
+          "FT": [
+            99,
+            94
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-17",
+          "venue": "H",
+          "opp": "SX",
+          "FT": [
+            115,
+            109
+          ],
+          "HT": null,
+          "OT": true
+        }
+      ],
+      "SC": [
+        {
+          "date": "2026-12-23",
+          "venue": "A",
+          "opp": "SH",
+          "FT": [
+            91,
+            120
+          ],
+          "HT": [
+            46,
+            57
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-21",
+          "venue": "H",
+          "opp": "GD",
+          "FT": [
+            70,
+            86
+          ],
+          "HT": [
+            41,
+            41
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-19",
+          "venue": "A",
+          "opp": "ZGL",
+          "FT": [
+            79,
+            101
+          ],
+          "HT": [
+            44,
+            54
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-16",
+          "venue": "A",
+          "opp": "GZ",
+          "FT": [
+            85,
+            91
+          ],
+          "HT": [
+            40,
+            48
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-14",
+          "venue": "A",
+          "opp": "GD",
+          "FT": [
+            67,
+            99
+          ],
+          "HT": [
+            28,
+            56
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "H",
+          "opp": "SZ",
+          "FT": [
+            62,
+            86
+          ],
+          "HT": [
+            26,
+            46
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-09",
+          "venue": "H",
+          "opp": "GD",
+          "FT": [
+            72,
+            82
+          ],
+          "HT": [
+            41,
+            39
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-07",
+          "venue": "A",
+          "opp": "BRF",
+          "FT": [
+            80,
+            106
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-12-04",
+          "venue": "A",
+          "opp": "JS",
+          "FT": [
+            73,
+            87
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-03",
+          "venue": "H",
+          "opp": "FJ",
+          "FT": [
+            74,
+            82
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-01",
+          "venue": "A",
+          "opp": "SX",
+          "FT": [
+            89,
+            95
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-29",
+          "venue": "A",
+          "opp": "BRF",
+          "FT": [
+            64,
+            115
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-27",
+          "venue": "H",
+          "opp": "NAN",
+          "FT": [
+            81,
+            91
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-25",
+          "venue": "H",
+          "opp": "ZCB",
+          "FT": [
+            49,
+            91
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-23",
+          "venue": "A",
+          "opp": "LN",
+          "FT": [
+            93,
+            104
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-20",
+          "venue": "A",
+          "opp": "JL",
+          "FT": [
+            91,
+            88
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-17",
+          "venue": "H",
+          "opp": "TJ",
+          "FT": [
+            97,
+            85
+          ],
+          "HT": null,
+          "OT": false
+        }
+      ],
+      "GZ": [
+        {
+          "date": "2026-12-23",
+          "venue": "H",
+          "opp": "ZGL",
+          "FT": [
+            101,
+            105
+          ],
+          "HT": [
+            57,
+            57
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-21",
+          "venue": "A",
+          "opp": "XJ",
+          "FT": [
+            87,
+            83
+          ],
+          "HT": [
+            46,
+            39
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-18",
+          "venue": "A",
+          "opp": "SD",
+          "FT": [
+            92,
+            98
+          ],
+          "HT": [
+            57,
+            51
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-16",
+          "venue": "H",
+          "opp": "SC",
+          "FT": [
+            91,
+            85
+          ],
+          "HT": [
+            48,
+            40
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-14",
+          "venue": "H",
+          "opp": "BRF",
+          "FT": [
+            104,
+            105
+          ],
+          "HT": [
+            51,
+            59
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "H",
+          "opp": "QD",
+          "FT": [
+            84,
+            82
+          ],
+          "HT": [
+            52,
+            45
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-09",
+          "venue": "H",
+          "opp": "XJ",
+          "FT": [
+            77,
+            88
+          ],
+          "HT": [
+            41,
+            40
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-07",
+          "venue": "A",
+          "opp": "FJ",
+          "FT": [
+            103,
+            110
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "A",
+          "opp": "QD",
+          "FT": [
+            72,
+            93
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-03",
+          "venue": "A",
+          "opp": "LN",
+          "FT": [
+            93,
+            100
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-11-01",
+          "venue": "A",
+          "opp": "JL",
+          "FT": [
+            90,
+            79
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-30",
+          "venue": "H",
+          "opp": "SX",
+          "FT": [
+            93,
+            113
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-27",
+          "venue": "H",
+          "opp": "BRF",
+          "FT": [
+            91,
+            90
+          ],
+          "HT": null,
+          "OT": true
+        },
+        {
+          "date": "2026-10-25",
+          "venue": "A",
+          "opp": "BJ",
+          "FT": [
+            73,
+            117
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-23",
+          "venue": "A",
+          "opp": "TJ",
+          "FT": [
+            86,
+            102
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-20",
+          "venue": "A",
+          "opp": "NAN",
+          "FT": [
+            114,
+            81
+          ],
+          "HT": null,
+          "OT": false
+        },
+        {
+          "date": "2026-10-18",
+          "venue": "H",
+          "opp": "ZCB",
+          "FT": [
+            90,
+            79
+          ],
+          "HT": null,
+          "OT": false
+        }
+      ]
+    },
+    "teams": {
+      "NAN": {
+        "FT7": {
+          "n": 7,
+          "W": 1,
+          "L": 6,
+          "D": 0,
+          "PF": 89,
+          "PA": 98.42857142857143
+        },
+        "FT17": {
+          "n": 17,
+          "W": 4,
+          "L": 13,
+          "D": 0,
+          "PF": 90.05882352941177,
+          "PA": 98
+        },
+        "FT60d_date_proxy": {
+          "n": 13,
+          "W": 3,
+          "L": 10,
+          "D": 0,
+          "PF": 90.53846153846153,
+          "PA": 96.15384615384616
+        },
+        "HT7": {
+          "n": 7,
+          "W": 2,
+          "L": 4,
+          "D": 1,
+          "PF": 46.42857142857143,
+          "PA": 47.857142857142854
+        },
+        "HT5": {
+          "n": 5,
+          "W": 2,
+          "L": 2,
+          "D": 1,
+          "PF": 47.2,
+          "PA": 46.2
+        },
+        "rest_full_days": 1,
+        "last5": "LLLWL"
+      },
+      "ZCB": {
+        "FT7": {
+          "n": 7,
+          "W": 7,
+          "L": 0,
+          "D": 0,
+          "PF": 90.57142857142857,
+          "PA": 77.57142857142857
+        },
+        "FT17": {
+          "n": 17,
+          "W": 14,
+          "L": 3,
+          "D": 0,
+          "PF": 87.05882352941177,
+          "PA": 77.41176470588235
+        },
+        "FT60d_date_proxy": {
+          "n": 13,
+          "W": 11,
+          "L": 2,
+          "D": 0,
+          "PF": 87.15384615384616,
+          "PA": 78.61538461538461
+        },
+        "HT7": {
+          "n": 7,
+          "W": 6,
+          "L": 1,
+          "D": 0,
+          "PF": 45.42857142857143,
+          "PA": 38.42857142857143
+        },
+        "HT5": {
+          "n": 5,
+          "W": 4,
+          "L": 1,
+          "D": 0,
+          "PF": 41.4,
+          "PA": 39.6
+        },
+        "rest_full_days": 1,
+        "last5": "WWWWW"
+      },
+      "NB": {
+        "FT7": {
+          "n": 7,
+          "W": 1,
+          "L": 6,
+          "D": 0,
+          "PF": 74.28571428571429,
+          "PA": 87.71428571428571
+        },
+        "FT17": {
+          "n": 17,
+          "W": 1,
+          "L": 16,
+          "D": 0,
+          "PF": 78.76470588235294,
+          "PA": 94.41176470588235
+        },
+        "FT60d_date_proxy": {
+          "n": 13,
+          "W": 1,
+          "L": 12,
+          "D": 0,
+          "PF": 80.15384615384616,
+          "PA": 94.3076923076923
+        },
+        "HT7": {
+          "n": 7,
+          "W": 1,
+          "L": 6,
+          "D": 0,
+          "PF": 36.142857142857146,
+          "PA": 48.857142857142854
+        },
+        "HT5": {
+          "n": 5,
+          "W": 1,
+          "L": 4,
+          "D": 0,
+          "PF": 36.2,
+          "PA": 47
+        },
+        "rest_full_days": 1,
+        "last5": "LLWLL"
+      },
+      "JS": {
+        "FT7": {
+          "n": 7,
+          "W": 2,
+          "L": 5,
+          "D": 0,
+          "PF": 83.57142857142857,
+          "PA": 90.85714285714286
+        },
+        "FT17": {
+          "n": 17,
+          "W": 6,
+          "L": 11,
+          "D": 0,
+          "PF": 83.47058823529412,
+          "PA": 87.29411764705883
+        },
+        "FT60d_date_proxy": {
+          "n": 13,
+          "W": 6,
+          "L": 7,
+          "D": 0,
+          "PF": 84,
+          "PA": 85.53846153846153
+        },
+        "HT7": {
+          "n": 7,
+          "W": 3,
+          "L": 4,
+          "D": 0,
+          "PF": 43.142857142857146,
+          "PA": 42.142857142857146
+        },
+        "HT5": {
+          "n": 5,
+          "W": 2,
+          "L": 3,
+          "D": 0,
+          "PF": 43.2,
+          "PA": 41.4
+        },
+        "rest_full_days": 2,
+        "last5": "LLWLL"
+      },
+      "SH": {
+        "FT7": {
+          "n": 7,
+          "W": 7,
+          "L": 0,
+          "D": 0,
+          "PF": 96.71428571428571,
+          "PA": 84.14285714285714
+        },
+        "FT17": {
+          "n": 17,
+          "W": 14,
+          "L": 3,
+          "D": 0,
+          "PF": 96.6470588235294,
+          "PA": 87.76470588235294
+        },
+        "FT60d_date_proxy": {
+          "n": 13,
+          "W": 11,
+          "L": 2,
+          "D": 0,
+          "PF": 96.15384615384616,
+          "PA": 87.6923076923077
+        },
+        "HT7": {
+          "n": 7,
+          "W": 4,
+          "L": 2,
+          "D": 1,
+          "PF": 47.142857142857146,
+          "PA": 43.857142857142854
+        },
+        "HT5": {
+          "n": 5,
+          "W": 2,
+          "L": 2,
+          "D": 1,
+          "PF": 44.8,
+          "PA": 44.2
+        },
+        "rest_full_days": 1,
+        "last5": "WWWWW"
+      },
+      "SD": {
+        "FT7": {
+          "n": 7,
+          "W": 5,
+          "L": 2,
+          "D": 0,
+          "PF": 90.57142857142857,
+          "PA": 81.42857142857143
+        },
+        "FT17": {
+          "n": 17,
+          "W": 9,
+          "L": 8,
+          "D": 0,
+          "PF": 91,
+          "PA": 89.52941176470588
+        },
+        "FT60d_date_proxy": {
+          "n": 13,
+          "W": 7,
+          "L": 6,
+          "D": 0,
+          "PF": 90.53846153846153,
+          "PA": 88.3076923076923
+        },
+        "HT7": {
+          "n": 7,
+          "W": 3,
+          "L": 4,
+          "D": 0,
+          "PF": 45.714285714285715,
+          "PA": 45.142857142857146
+        },
+        "HT5": {
+          "n": 5,
+          "W": 3,
+          "L": 2,
+          "D": 0,
+          "PF": 45.8,
+          "PA": 41.8
+        },
+        "rest_full_days": 2,
+        "last5": "LWWWW"
+      },
+      "SZ": {
+        "FT7": {
+          "n": 7,
+          "W": 4,
+          "L": 3,
+          "D": 0,
+          "PF": 86,
+          "PA": 84.71428571428571
+        },
+        "FT17": {
+          "n": 17,
+          "W": 8,
+          "L": 9,
+          "D": 0,
+          "PF": 81.76470588235294,
+          "PA": 89.29411764705883
+        },
+        "FT60d_date_proxy": {
+          "n": 13,
+          "W": 7,
+          "L": 6,
+          "D": 0,
+          "PF": 84.6923076923077,
+          "PA": 85.53846153846153
+        },
+        "HT7": {
+          "n": 7,
+          "W": 4,
+          "L": 3,
+          "D": 0,
+          "PF": 46,
+          "PA": 42.42857142857143
+        },
+        "HT5": {
+          "n": 5,
+          "W": 2,
+          "L": 3,
+          "D": 0,
+          "PF": 46,
+          "PA": 46
+        },
+        "rest_full_days": 1,
+        "last5": "WLLLW"
+      },
+      "ZGL": {
+        "FT7": {
+          "n": 7,
+          "W": 5,
+          "L": 2,
+          "D": 0,
+          "PF": 92.28571428571429,
+          "PA": 89.85714285714286
+        },
+        "FT17": {
+          "n": 17,
+          "W": 12,
+          "L": 5,
+          "D": 0,
+          "PF": 92.52941176470588,
+          "PA": 91.70588235294117
+        },
+        "FT60d_date_proxy": {
+          "n": 13,
+          "W": 10,
+          "L": 3,
+          "D": 0,
+          "PF": 92.3076923076923,
+          "PA": 90.61538461538461
+        },
+        "HT7": {
+          "n": 7,
+          "W": 5,
+          "L": 1,
+          "D": 1,
+          "PF": 50.285714285714285,
+          "PA": 45.142857142857146
+        },
+        "HT5": {
+          "n": 5,
+          "W": 4,
+          "L": 0,
+          "D": 1,
+          "PF": 50,
+          "PA": 40.4
+        },
+        "rest_full_days": 1,
+        "last5": "WWWWW"
+      },
+      "SC": {
+        "FT7": {
+          "n": 7,
+          "W": 0,
+          "L": 7,
+          "D": 0,
+          "PF": 75.14285714285714,
+          "PA": 95
+        },
+        "FT17": {
+          "n": 17,
+          "W": 2,
+          "L": 15,
+          "D": 0,
+          "PF": 77.47058823529412,
+          "PA": 94.6470588235294
+        },
+        "FT60d_date_proxy": {
+          "n": 13,
+          "W": 0,
+          "L": 13,
+          "D": 0,
+          "PF": 75.92307692307692,
+          "PA": 95.46153846153847
+        },
+        "HT7": {
+          "n": 7,
+          "W": 1,
+          "L": 5,
+          "D": 1,
+          "PF": 38,
+          "PA": 48.714285714285715
+        },
+        "HT5": {
+          "n": 5,
+          "W": 0,
+          "L": 4,
+          "D": 1,
+          "PF": 39.8,
+          "PA": 51.2
+        },
+        "rest_full_days": 1,
+        "last5": "LLLLL"
+      },
+      "GZ": {
+        "FT7": {
+          "n": 7,
+          "W": 3,
+          "L": 4,
+          "D": 0,
+          "PF": 90.85714285714286,
+          "PA": 92.28571428571429
+        },
+        "FT17": {
+          "n": 17,
+          "W": 7,
+          "L": 10,
+          "D": 0,
+          "PF": 90.6470588235294,
+          "PA": 94.70588235294117
+        },
+        "FT60d_date_proxy": {
+          "n": 13,
+          "W": 5,
+          "L": 8,
+          "D": 0,
+          "PF": 90.61538461538461,
+          "PA": 94.6923076923077
+        },
+        "HT7": {
+          "n": 7,
+          "W": 5,
+          "L": 1,
+          "D": 1,
+          "PF": 50.285714285714285,
+          "PA": 47.285714285714285
+        },
+        "HT5": {
+          "n": 5,
+          "W": 3,
+          "L": 1,
+          "D": 1,
+          "PF": 51.8,
+          "PA": 49.2
+        },
+        "rest_full_days": 1,
+        "last5": "LWLWL"
+      }
+    },
+    "team_rows": 170,
+    "unique_games": 130,
+    "HT_team_rows": 70,
+    "HT_unique_games": 49,
+    "checks": {
+      "each_team_17_FT": true,
+      "each_team_7_HT": true,
+      "official_win_records_match": true,
+      "shared_fixture_FT_HT_OT_consistency": true
+    },
+    "limitations": "Regular season only; no Cup, friendly or prior season substituted. Date-level as-of, no original provider publication time for all rows; 60-day window is date-only sensitivity, exact timestamp boundary not known. No full primary quarter audit. FT includes OT."
+  },
+  "formula": {
+    "precedent": "B012 and B013 R1 diagnostic; FT arithmetic blend of recent7 and current season17, HT recent7 and recent5; 17 substituted explicitly because strict 20/60 unavailable. Not a weight change or Champion execution.",
+    "matchup": "H=(PF_H+PA_A)/2; A=(PF_A+PA_H)/2",
+    "normalized": "min abs signed gap / pooled observed last7 sample SD when both gaps have same sign; no probability",
+    "marker": "one highest normalized concordant direction per fixture solely for exploratory postmortem; no official selections or groups because lineups and strict data gates fail"
+  },
+  "context": {
+    "official_lineups_confirmed": 0,
+    "roster_notes": "Only historical box scores/depth charts, not confirmed current availability. Stale previews show inconsistent season counts, no quantitative roster adjustment.",
+    "h2h": {
+      "NAN_ZCB": "No verified current-season regular fixture; older five not audited",
+      "NB_JS": [
+        [
+          "2026-12-11",
+          84,
+          88
+        ],
+        [
+          "2026-12-06",
+          80,
+          95
+        ],
+        [
+          "2026-01-25",
+          84,
+          86
+        ],
+        [
+          "2026-01-01",
+          84,
+          79
+        ]
+      ],
+      "SH_SD": [
+        [
+          "2026-12-11",
+          90,
+          85
+        ],
+        [
+          "2026-05-09",
+          96,
+          68
+        ],
+        [
+          "2026-05-06",
+          84,
+          79
+        ],
+        [
+          "2026-04-24",
+          94,
+          88
+        ],
+        [
+          "2026-03-18",
+          112,
+          96
+        ]
+      ],
+      "SZ_ZGL": [
+        [
+          "2026-05-23",
+          88,
+          97
+        ],
+        [
+          "2026-05-21",
+          91,
+          80
+        ],
+        [
+          "2026-05-18",
+          85,
+          92
+        ],
+        [
+          "2026-05-16",
+          102,
+          111
+        ],
+        [
+          "2026-04-02",
+          109,
+          94
+        ]
+      ],
+      "SC_GZ": [
+        [
+          "2026-12-16",
+          85,
+          91
+        ]
+      ]
+    },
+    "h2h_sources": [
+      "https://basketball.realgm.com/international/preview/2026-12-25/Jiangsu-Kendia-at-Ningbo-Rockets/545517",
+      "https://basketball.realgm.com/international/preview/2026-12-25/Shandong-at-Shanghai-Dongfang/545518",
+      "https://basketball.realgm.com/international/preview/2026-12-25/Zhejiang-Guangsha-at-Shenzhen/545519"
+    ],
+    "workload": "Rest full days computed from most recent league fixture; travel and fatigue numerical adjustments not applied."
+  },
+  "odds_policy": {
+    "keep_original_prices": true,
+    "original_snapshot_immutable": true,
+    "reference_source": "Bovada individual event page main lines; source timestamps unknown, cross-book reference not verified movement at original bookmaker.",
+    "secondary_sources": [
+      "https://www.ozoon.eu/sports/basketball/asia/china/cba",
+      "https://www.oddsjet.com/en/chinese-basketball-association/odds",
+      "https://www.propvig.com/hoopsleague/china-cba",
+      "https://www.bovada.lv/sports/basketball/asia/china/cba"
+    ],
+    "conflicts": "Shanghai reference event 181.5/-9.5 vs league snapshots 180.5/-12 to -14 and aggregator 184.5/-12.5; Ningbo event +5 vs league +4; Sichuan event +11.5 vs league +10.5. Cannot establish time order. No 50/25/25, no independent-source confirmation, no HAR/PLAY/KU claims; original odds at altered lines are synthetic reference pairings, not verified executable prices."
+  },
+  "games": [
+    {
+      "id": "100110886",
+      "home": "NAN",
+      "away": "ZCB",
+      "tipoff": "2026-12-25T18:35:00+07:00",
+      "user_snapshot": {
+        "league": "CBA",
+        "id": "100110886",
+        "home": "Nanjing Monkey King",
+        "away": "Zhejiang Golden Bulls",
+        "tipoff_vn": "2026-12-25T18:35:00+07:00",
+        "FT": [
+          175.5,
+          0.97,
+          0.92,
+          10.5,
+          0.97,
+          0.92
+        ],
+        "HT": [
+          88.5,
+          0.92,
+          0.96,
+          6,
+          0.92,
+          0.97
+        ],
+        "disposition": "excluded_outside_window"
+      },
+      "reference_scenario": {
+        "FT": [
+          175.5,
+          0.97,
+          0.92,
+          10.5,
+          0.97,
+          0.92
+        ],
+        "HT": [
+          88.5,
+          0.92,
+          0.96,
+          6,
+          0.92,
+          0.97
+        ]
+      },
+      "reference_url": "https://www.bovada.lv/sports/basketball/asia/china/cba/zhejiang-golden-bulls-nanjing-monkey-king-202612250635",
+      "source_main_price_american": {
+        "fields": [
+          "over",
+          "under",
+          "home",
+          "away"
+        ],
+        "FT": [
+          -110,
+          -120,
+          -115,
+          -115
+        ],
+        "HT": [
+          -120,
+          -110,
+          -115,
+          -115
+        ]
+      },
+      "reference_timestamp": null,
+      "variants": {
+        "FT": {
+          "recent7": {
+            "home": 83.28571428571428,
+            "away": 94.5,
+            "total": 177.78571428571428,
+            "margin": -11.214285714285722
+          },
+          "second_window": {
+            "home": 83.73529411764706,
+            "away": 92.52941176470588,
+            "total": 176.26470588235293,
+            "margin": -8.794117647058826
+          },
+          "second_window_label": "season17",
+          "blend": {
+            "home": 83.51050420168067,
+            "away": 93.51470588235294,
+            "total": 177.0252100840336,
+            "margin": -10.004201680672274
+          },
+          "within60d_date_proxy": {
+            "home": 84.57692307692307,
+            "away": 91.65384615384616,
+            "total": 176.23076923076923,
+            "margin": -7.076923076923094
+          },
+          "home_away_season": {
+            "home": 83.05555555555556,
+            "away": 92.72222222222223,
+            "total": 175.77777777777777,
+            "margin": -9.666666666666671
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 42.42857142857143,
+            "away": 46.64285714285714,
+            "total": 89.07142857142857,
+            "margin": -4.214285714285708
+          },
+          "second_window": {
+            "home": 43.400000000000006,
+            "away": 43.8,
+            "total": 87.2,
+            "margin": -0.3999999999999915
+          },
+          "second_window_label": "recent5",
+          "blend": {
+            "home": 42.91428571428572,
+            "away": 45.22142857142857,
+            "total": 88.13571428571429,
+            "margin": -2.30714285714285
+          },
+          "home_away_recent7": {
+            "home": 42.625,
+            "away": 42.425,
+            "total": 85.05,
+            "margin": 0.20000000000000284
+          },
+          "home_away_recent7_n": [
+            5,
+            4
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B013-R2-G02-FT-OU-OVER-175.5",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "line": 175.5,
+          "original_user_price_hk": 0.97,
+          "reference_line_home_or_total": 175.5,
+          "original_line_home_or_total": 175.5,
+          "signed_gaps": [
+            2.2857142857142776,
+            0.7647058823529278
+          ],
+          "mean_signed_gap": 1.5252100840336027,
+          "absolute_gap": 1.5252100840336027,
+          "agreement": true,
+          "normalized_diagnostic": 0.038514853630583185,
+          "pooled_observed_sd": 19.854830286715767,
+          "original_line_gaps": [
+            2.2857142857142776,
+            0.7647058823529278
+          ],
+          "venue_signed_gap": 0.27777777777777146,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G02-FT-AH-NAN-10.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "NAN",
+          "line": 10.5,
+          "original_user_price_hk": 0.97,
+          "reference_line_home_or_total": 10.5,
+          "original_line_home_or_total": 10.5,
+          "signed_gaps": [
+            -0.7142857142857224,
+            1.705882352941174
+          ],
+          "mean_signed_gap": 0.4957983193277258,
+          "absolute_gap": 0.4957983193277258,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "pooled_observed_sd": 7.830039834478737,
+          "original_line_gaps": [
+            -0.7142857142857224,
+            1.705882352941174
+          ],
+          "venue_signed_gap": 0.8333333333333286,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G02-HT-OU-UNDER-88.5",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 88.5,
+          "original_user_price_hk": 0.96,
+          "reference_line_home_or_total": 88.5,
+          "original_line_home_or_total": 88.5,
+          "signed_gaps": [
+            0.5714285714285694,
+            -1.2999999999999972
+          ],
+          "mean_signed_gap": -0.3642857142857139,
+          "absolute_gap": 0.3642857142857139,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "pooled_observed_sd": 9.992854590012948,
+          "original_line_gaps": [
+            0.5714285714285694,
+            -1.2999999999999972
+          ],
+          "venue_signed_gap": -3.450000000000003,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G02-HT-AH-NAN-6",
+          "period": "HT",
+          "market": "spread",
+          "side": "NAN",
+          "line": 6,
+          "original_user_price_hk": 0.92,
+          "reference_line_home_or_total": 6,
+          "original_line_home_or_total": 6,
+          "signed_gaps": [
+            1.7857142857142918,
+            5.6000000000000085
+          ],
+          "mean_signed_gap": 3.69285714285715,
+          "absolute_gap": 3.69285714285715,
+          "agreement": true,
+          "normalized_diagnostic": 0.1867058552212882,
+          "pooled_observed_sd": 9.564318610135825,
+          "original_line_gaps": [
+            1.7857142857142918,
+            5.6000000000000085
+          ],
+          "venue_signed_gap": 6.200000000000003,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        }
+      ],
+      "research_marker": {
+        "code": "B013-R2-G02-HT-AH-NAN-6",
+        "period": "HT",
+        "market": "spread",
+        "side": "NAN",
+        "line": 6,
+        "original_user_price_hk": 0.92,
+        "reference_line_home_or_total": 6,
+        "original_line_home_or_total": 6,
+        "signed_gaps": [
+          1.7857142857142918,
+          5.6000000000000085
+        ],
+        "mean_signed_gap": 3.69285714285715,
+        "absolute_gap": 3.69285714285715,
+        "agreement": true,
+        "normalized_diagnostic": 0.1867058552212882,
+        "pooled_observed_sd": 9.564318610135825,
+        "original_line_gaps": [
+          1.7857142857142918,
+          5.6000000000000085
+        ],
+        "venue_signed_gap": 6.200000000000003,
+        "grade": "U",
+        "probability": null,
+        "EV": null,
+        "price_at_reference_line_verified": false
+      },
+      "confirmed_lineups": false,
+      "official_selection": null
+    },
+    {
+      "id": "100110890",
+      "home": "NB",
+      "away": "JS",
+      "tipoff": "2026-12-25T18:35:00+07:00",
+      "user_snapshot": {
+        "league": "CBA",
+        "id": "100110890",
+        "home": "Ningbo Rockets",
+        "away": "Jiangsu Dragons",
+        "tipoff_vn": "2026-12-25T18:35:00+07:00",
+        "FT": [
+          168,
+          0.96,
+          0.93,
+          4,
+          0.94,
+          0.96
+        ],
+        "HT": [
+          85,
+          0.98,
+          0.91,
+          2,
+          0.93,
+          0.96
+        ],
+        "disposition": "excluded_outside_window"
+      },
+      "reference_scenario": {
+        "FT": [
+          168,
+          0.96,
+          0.93,
+          5,
+          0.94,
+          0.96
+        ],
+        "HT": [
+          85,
+          0.98,
+          0.91,
+          2.5,
+          0.93,
+          0.96
+        ]
+      },
+      "reference_url": "https://www.bovada.lv/sports/basketball/asia/china/cba/jiangsu-dragons-ningbo-rockets-202612250635",
+      "source_main_price_american": {
+        "fields": [
+          "over",
+          "under",
+          "home",
+          "away"
+        ],
+        "FT": [
+          -115,
+          -115,
+          -120,
+          -110
+        ],
+        "HT": [
+          -110,
+          -120,
+          -115,
+          -115
+        ]
+      },
+      "reference_timestamp": null,
+      "variants": {
+        "FT": {
+          "recent7": {
+            "home": 82.57142857142858,
+            "away": 85.64285714285714,
+            "total": 168.21428571428572,
+            "margin": -3.071428571428555
+          },
+          "second_window": {
+            "home": 83.02941176470588,
+            "away": 88.94117647058823,
+            "total": 171.97058823529412,
+            "margin": -5.911764705882348
+          },
+          "second_window_label": "season17",
+          "blend": {
+            "home": 82.80042016806723,
+            "away": 87.29201680672269,
+            "total": 170.0924369747899,
+            "margin": -4.491596638655452
+          },
+          "within60d_date_proxy": {
+            "home": 82.84615384615384,
+            "away": 89.15384615384616,
+            "total": 172,
+            "margin": -6.307692307692321
+          },
+          "home_away_season": {
+            "home": 84.20833333333334,
+            "away": 87.75694444444444,
+            "total": 171.96527777777777,
+            "margin": -3.5486111111111
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 39.142857142857146,
+            "away": 46,
+            "total": 85.14285714285714,
+            "margin": -6.857142857142854
+          },
+          "second_window": {
+            "home": 38.8,
+            "away": 45.1,
+            "total": 83.9,
+            "margin": -6.300000000000004
+          },
+          "second_window_label": "recent5",
+          "blend": {
+            "home": 38.971428571428575,
+            "away": 45.55,
+            "total": 84.52142857142857,
+            "margin": -6.578571428571429
+          },
+          "home_away_recent7": {
+            "home": 40.20833333333333,
+            "away": 42.33333333333333,
+            "total": 82.54166666666666,
+            "margin": -2.125
+          },
+          "home_away_recent7_n": [
+            3,
+            4
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B013-R2-G03-FT-OU-OVER-168",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "line": 168,
+          "original_user_price_hk": 0.96,
+          "reference_line_home_or_total": 168,
+          "original_line_home_or_total": 168,
+          "signed_gaps": [
+            0.2142857142857224,
+            3.970588235294116
+          ],
+          "mean_signed_gap": 2.092436974789919,
+          "absolute_gap": 2.092436974789919,
+          "agreement": true,
+          "normalized_diagnostic": 0.01845580240132785,
+          "pooled_observed_sd": 11.610750355146036,
+          "original_line_gaps": [
+            0.2142857142857224,
+            3.970588235294116
+          ],
+          "venue_signed_gap": 3.9652777777777715,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G03-FT-AH-NB-5",
+          "period": "FT",
+          "market": "spread",
+          "side": "NB",
+          "line": 5,
+          "original_user_price_hk": 0.94,
+          "reference_line_home_or_total": 5,
+          "original_line_home_or_total": 4,
+          "signed_gaps": [
+            1.9285714285714448,
+            -0.9117647058823479
+          ],
+          "mean_signed_gap": 0.5084033613445484,
+          "absolute_gap": 0.5084033613445484,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "pooled_observed_sd": 11.948301333742162,
+          "original_line_gaps": [
+            0.9285714285714448,
+            -1.911764705882348
+          ],
+          "venue_signed_gap": 1.4513888888889,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G03-HT-OU-UNDER-85",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 85,
+          "original_user_price_hk": 0.91,
+          "reference_line_home_or_total": 85,
+          "original_line_home_or_total": 85,
+          "signed_gaps": [
+            0.1428571428571388,
+            -1.0999999999999943
+          ],
+          "mean_signed_gap": -0.47857142857142776,
+          "absolute_gap": 0.47857142857142776,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "pooled_observed_sd": 8.383657572069263,
+          "original_line_gaps": [
+            0.1428571428571388,
+            -1.0999999999999943
+          ],
+          "venue_signed_gap": -2.458333333333343,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G03-HT-AH-JS--2.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "JS",
+          "line": -2.5,
+          "original_user_price_hk": 0.96,
+          "reference_line_home_or_total": 2.5,
+          "original_line_home_or_total": 2,
+          "signed_gaps": [
+            -4.357142857142854,
+            -3.8000000000000043
+          ],
+          "mean_signed_gap": -4.078571428571429,
+          "absolute_gap": 4.078571428571429,
+          "agreement": true,
+          "normalized_diagnostic": 0.3033190188307786,
+          "pooled_observed_sd": 12.52806373516598,
+          "original_line_gaps": [
+            -4.857142857142854,
+            -4.300000000000004
+          ],
+          "venue_signed_gap": 0.375,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        }
+      ],
+      "research_marker": {
+        "code": "B013-R2-G03-HT-AH-JS--2.5",
+        "period": "HT",
+        "market": "spread",
+        "side": "JS",
+        "line": -2.5,
+        "original_user_price_hk": 0.96,
+        "reference_line_home_or_total": 2.5,
+        "original_line_home_or_total": 2,
+        "signed_gaps": [
+          -4.357142857142854,
+          -3.8000000000000043
+        ],
+        "mean_signed_gap": -4.078571428571429,
+        "absolute_gap": 4.078571428571429,
+        "agreement": true,
+        "normalized_diagnostic": 0.3033190188307786,
+        "pooled_observed_sd": 12.52806373516598,
+        "original_line_gaps": [
+          -4.857142857142854,
+          -4.300000000000004
+        ],
+        "venue_signed_gap": 0.375,
+        "grade": "U",
+        "probability": null,
+        "EV": null,
+        "price_at_reference_line_verified": false
+      },
+      "confirmed_lineups": false,
+      "official_selection": null
+    },
+    {
+      "id": "100110893",
+      "home": "SH",
+      "away": "SD",
+      "tipoff": "2026-12-25T18:35:00+07:00",
+      "user_snapshot": {
+        "league": "CBA",
+        "id": "100110893",
+        "home": "Shanghai Sharks",
+        "away": "Shandong Hi Speed",
+        "tipoff_vn": "2026-12-25T18:35:00+07:00",
+        "FT": [
+          180.5,
+          0.95,
+          0.95,
+          -13.5,
+          0.96,
+          0.94
+        ],
+        "HT": [
+          92,
+          0.98,
+          0.91,
+          -7.5,
+          0.95,
+          0.95
+        ],
+        "disposition": "excluded_outside_window"
+      },
+      "reference_scenario": {
+        "FT": [
+          181.5,
+          0.95,
+          0.95,
+          -9.5,
+          0.96,
+          0.94
+        ],
+        "HT": [
+          92,
+          0.98,
+          0.91,
+          -5.5,
+          0.95,
+          0.95
+        ]
+      },
+      "reference_url": "https://static.bovada.lv/sports/basketball/asia/china/cba/shandong-hi-speed-kirin-shanghai-sharks-202612250635",
+      "source_main_price_american": {
+        "fields": [
+          "over",
+          "under",
+          "home",
+          "away"
+        ],
+        "FT": [
+          -115,
+          -115,
+          -120,
+          -110
+        ],
+        "HT": [
+          -120,
+          -110,
+          -115,
+          -115
+        ]
+      },
+      "reference_timestamp": null,
+      "variants": {
+        "FT": {
+          "recent7": {
+            "home": 89.07142857142857,
+            "away": 87.35714285714286,
+            "total": 176.42857142857144,
+            "margin": 1.7142857142857082
+          },
+          "second_window": {
+            "home": 93.08823529411765,
+            "away": 89.38235294117646,
+            "total": 182.47058823529412,
+            "margin": 3.705882352941188
+          },
+          "second_window_label": "season17",
+          "blend": {
+            "home": 91.07983193277312,
+            "away": 88.36974789915966,
+            "total": 179.4495798319328,
+            "margin": 2.710084033613448
+          },
+          "within60d_date_proxy": {
+            "home": 92.23076923076923,
+            "away": 89.11538461538461,
+            "total": 181.34615384615384,
+            "margin": 3.115384615384613
+          },
+          "home_away_season": {
+            "home": 93.94444444444444,
+            "away": 86.02380952380952,
+            "total": 179.96825396825398,
+            "margin": 7.9206349206349245
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 46.142857142857146,
+            "away": 44.785714285714285,
+            "total": 90.92857142857143,
+            "margin": 1.3571428571428612
+          },
+          "second_window": {
+            "home": 43.3,
+            "away": 45,
+            "total": 88.3,
+            "margin": -1.7000000000000028
+          },
+          "second_window_label": "recent5",
+          "blend": {
+            "home": 44.721428571428575,
+            "away": 44.89285714285714,
+            "total": 89.61428571428571,
+            "margin": -0.17142857142857082
+          },
+          "home_away_recent7": {
+            "home": 43.54166666666667,
+            "away": 43.33333333333333,
+            "total": 86.875,
+            "margin": 0.2083333333333428
+          },
+          "home_away_recent7_n": [
+            4,
+            3
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B013-R2-G04-FT-OU-UNDER-181.5",
+          "period": "FT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 181.5,
+          "original_user_price_hk": 0.95,
+          "reference_line_home_or_total": 181.5,
+          "original_line_home_or_total": 180.5,
+          "signed_gaps": [
+            -5.071428571428555,
+            0.970588235294116
+          ],
+          "mean_signed_gap": -2.0504201680672196,
+          "absolute_gap": 2.0504201680672196,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "pooled_observed_sd": 19.02817459903678,
+          "original_line_gaps": [
+            -4.071428571428555,
+            1.970588235294116
+          ],
+          "venue_signed_gap": -1.5317460317460245,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G04-FT-AH-SD-9.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "SD",
+          "line": 9.5,
+          "original_user_price_hk": 0.94,
+          "reference_line_home_or_total": -9.5,
+          "original_line_home_or_total": -13.5,
+          "signed_gaps": [
+            -7.785714285714292,
+            -5.794117647058812
+          ],
+          "mean_signed_gap": -6.789915966386552,
+          "absolute_gap": 6.789915966386552,
+          "agreement": true,
+          "normalized_diagnostic": 0.4910722659659494,
+          "pooled_observed_sd": 11.798910361312426,
+          "original_line_gaps": [
+            -11.785714285714292,
+            -9.794117647058812
+          ],
+          "venue_signed_gap": -1.5793650793650755,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G04-HT-OU-UNDER-92",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 92,
+          "original_user_price_hk": 0.91,
+          "reference_line_home_or_total": 92,
+          "original_line_home_or_total": 92,
+          "signed_gaps": [
+            -1.0714285714285694,
+            -3.700000000000003
+          ],
+          "mean_signed_gap": -2.385714285714286,
+          "absolute_gap": 2.385714285714286,
+          "agreement": true,
+          "normalized_diagnostic": 0.09771071235928798,
+          "pooled_observed_sd": 10.96531327587567,
+          "original_line_gaps": [
+            -1.0714285714285694,
+            -3.700000000000003
+          ],
+          "venue_signed_gap": -5.125,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G04-HT-AH-SD-5.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "SD",
+          "line": 5.5,
+          "original_user_price_hk": 0.95,
+          "reference_line_home_or_total": -5.5,
+          "original_line_home_or_total": -7.5,
+          "signed_gaps": [
+            -4.142857142857139,
+            -7.200000000000003
+          ],
+          "mean_signed_gap": -5.671428571428571,
+          "absolute_gap": 5.671428571428571,
+          "agreement": true,
+          "normalized_diagnostic": 0.44391799728692943,
+          "pooled_observed_sd": 9.332482954457408,
+          "original_line_gaps": [
+            -6.142857142857139,
+            -9.200000000000003
+          ],
+          "venue_signed_gap": -5.291666666666657,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        }
+      ],
+      "research_marker": {
+        "code": "B013-R2-G04-FT-AH-SD-9.5",
+        "period": "FT",
+        "market": "spread",
+        "side": "SD",
+        "line": 9.5,
+        "original_user_price_hk": 0.94,
+        "reference_line_home_or_total": -9.5,
+        "original_line_home_or_total": -13.5,
+        "signed_gaps": [
+          -7.785714285714292,
+          -5.794117647058812
+        ],
+        "mean_signed_gap": -6.789915966386552,
+        "absolute_gap": 6.789915966386552,
+        "agreement": true,
+        "normalized_diagnostic": 0.4910722659659494,
+        "pooled_observed_sd": 11.798910361312426,
+        "original_line_gaps": [
+          -11.785714285714292,
+          -9.794117647058812
+        ],
+        "venue_signed_gap": -1.5793650793650755,
+        "grade": "U",
+        "probability": null,
+        "EV": null,
+        "price_at_reference_line_verified": false
+      },
+      "confirmed_lineups": false,
+      "official_selection": null
+    },
+    {
+      "id": "100110896",
+      "home": "SZ",
+      "away": "ZGL",
+      "tipoff": "2026-12-25T18:35:00+07:00",
+      "user_snapshot": {
+        "league": "CBA",
+        "id": "100110896",
+        "home": "Shenzhen Leopards",
+        "away": "Zhejiang Lions",
+        "tipoff_vn": "2026-12-25T18:35:00+07:00",
+        "FT": [
+          174.5,
+          0.97,
+          0.92,
+          -3.5,
+          0.97,
+          0.92
+        ],
+        "HT": [
+          88.5,
+          0.96,
+          0.92,
+          -2,
+          0.99,
+          0.9
+        ],
+        "disposition": "excluded_outside_window"
+      },
+      "reference_scenario": {
+        "FT": [
+          175,
+          0.97,
+          0.92,
+          -3.5,
+          0.97,
+          0.92
+        ],
+        "HT": [
+          88.5,
+          0.96,
+          0.92,
+          -1.5,
+          0.99,
+          0.9
+        ]
+      },
+      "reference_url": "https://www.bovada.lv/sports/basketball/asia/china/cba/zhejiang-lions-shenzhen-leopards-202612250635",
+      "source_main_price_american": {
+        "fields": [
+          "over",
+          "under",
+          "home",
+          "away"
+        ],
+        "FT": [
+          -110,
+          -120,
+          -115,
+          -115
+        ],
+        "HT": [
+          -120,
+          -110,
+          -120,
+          -110
+        ]
+      },
+      "reference_timestamp": null,
+      "variants": {
+        "FT": {
+          "recent7": {
+            "home": 87.92857142857143,
+            "away": 88.5,
+            "total": 176.42857142857144,
+            "margin": -0.5714285714285694
+          },
+          "second_window": {
+            "home": 86.73529411764706,
+            "away": 90.91176470588235,
+            "total": 177.6470588235294,
+            "margin": -4.17647058823529
+          },
+          "second_window_label": "season17",
+          "blend": {
+            "home": 87.33193277310924,
+            "away": 89.70588235294117,
+            "total": 177.03781512605042,
+            "margin": -2.3739495798319297
+          },
+          "within60d_date_proxy": {
+            "home": 87.65384615384616,
+            "away": 88.92307692307692,
+            "total": 176.5769230769231,
+            "margin": -1.2692307692307594
+          },
+          "home_away_season": {
+            "home": 89.91428571428571,
+            "away": 89.79285714285714,
+            "total": 179.70714285714286,
+            "margin": 0.12142857142856656
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 45.57142857142857,
+            "away": 46.35714285714286,
+            "total": 91.92857142857143,
+            "margin": -0.7857142857142918
+          },
+          "second_window": {
+            "home": 43.2,
+            "away": 48,
+            "total": 91.2,
+            "margin": -4.799999999999997
+          },
+          "second_window_label": "recent5",
+          "blend": {
+            "home": 44.385714285714286,
+            "away": 47.17857142857143,
+            "total": 91.56428571428572,
+            "margin": -2.7928571428571445
+          },
+          "home_away_recent7": {
+            "home": 44.56666666666666,
+            "away": 47.33333333333333,
+            "total": 91.89999999999999,
+            "margin": -2.7666666666666657
+          },
+          "home_away_recent7_n": [
+            3,
+            5
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B013-R2-G05-FT-OU-OVER-175",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "line": 175,
+          "original_user_price_hk": 0.97,
+          "reference_line_home_or_total": 175,
+          "original_line_home_or_total": 174.5,
+          "signed_gaps": [
+            1.4285714285714448,
+            2.6470588235293917
+          ],
+          "mean_signed_gap": 2.0378151260504183,
+          "absolute_gap": 2.0378151260504183,
+          "agreement": true,
+          "normalized_diagnostic": 0.08188610439672503,
+          "pooled_observed_sd": 17.445834541722068,
+          "original_line_gaps": [
+            1.9285714285714448,
+            3.1470588235293917
+          ],
+          "venue_signed_gap": 4.7071428571428555,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G05-FT-AH-ZGL-3.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "ZGL",
+          "line": 3.5,
+          "original_user_price_hk": 0.92,
+          "reference_line_home_or_total": -3.5,
+          "original_line_home_or_total": -3.5,
+          "signed_gaps": [
+            -4.071428571428569,
+            -7.67647058823529
+          ],
+          "mean_signed_gap": -5.87394957983193,
+          "absolute_gap": 5.87394957983193,
+          "agreement": true,
+          "normalized_diagnostic": 0.22609911126475846,
+          "pooled_observed_sd": 18.007273662659344,
+          "original_line_gaps": [
+            -4.071428571428569,
+            -7.67647058823529
+          ],
+          "venue_signed_gap": -3.3785714285714334,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G05-HT-OU-OVER-88.5",
+          "period": "HT",
+          "market": "total",
+          "side": "OVER",
+          "line": 88.5,
+          "original_user_price_hk": 0.96,
+          "reference_line_home_or_total": 88.5,
+          "original_line_home_or_total": 88.5,
+          "signed_gaps": [
+            3.4285714285714306,
+            2.700000000000003
+          ],
+          "mean_signed_gap": 3.0642857142857167,
+          "absolute_gap": 3.0642857142857167,
+          "agreement": true,
+          "normalized_diagnostic": 0.18082468068021387,
+          "pooled_observed_sd": 14.931590034299125,
+          "original_line_gaps": [
+            3.4285714285714306,
+            2.700000000000003
+          ],
+          "venue_signed_gap": 3.3999999999999915,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G05-HT-AH-ZGL-1.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "ZGL",
+          "line": 1.5,
+          "original_user_price_hk": 0.9,
+          "reference_line_home_or_total": -1.5,
+          "original_line_home_or_total": -2,
+          "signed_gaps": [
+            -2.285714285714292,
+            -6.299999999999997
+          ],
+          "mean_signed_gap": -4.2928571428571445,
+          "absolute_gap": 4.2928571428571445,
+          "agreement": true,
+          "normalized_diagnostic": 0.17809687904998497,
+          "pooled_observed_sd": 12.83410634653951,
+          "original_line_gaps": [
+            -2.785714285714292,
+            -6.799999999999997
+          ],
+          "venue_signed_gap": -4.266666666666666,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        }
+      ],
+      "research_marker": {
+        "code": "B013-R2-G05-FT-AH-ZGL-3.5",
+        "period": "FT",
+        "market": "spread",
+        "side": "ZGL",
+        "line": 3.5,
+        "original_user_price_hk": 0.92,
+        "reference_line_home_or_total": -3.5,
+        "original_line_home_or_total": -3.5,
+        "signed_gaps": [
+          -4.071428571428569,
+          -7.67647058823529
+        ],
+        "mean_signed_gap": -5.87394957983193,
+        "absolute_gap": 5.87394957983193,
+        "agreement": true,
+        "normalized_diagnostic": 0.22609911126475846,
+        "pooled_observed_sd": 18.007273662659344,
+        "original_line_gaps": [
+          -4.071428571428569,
+          -7.67647058823529
+        ],
+        "venue_signed_gap": -3.3785714285714334,
+        "grade": "U",
+        "probability": null,
+        "EV": null,
+        "price_at_reference_line_verified": false
+      },
+      "confirmed_lineups": false,
+      "official_selection": null
+    },
+    {
+      "id": "100110898",
+      "home": "SC",
+      "away": "GZ",
+      "tipoff": "2026-12-25T18:35:00+07:00",
+      "user_snapshot": {
+        "league": "CBA",
+        "id": "100110898",
+        "home": "Sichuan Blue Whales",
+        "away": "Guangzhou Loong Lions",
+        "tipoff_vn": "2026-12-25T18:35:00+07:00",
+        "FT": [
+          176.5,
+          0.97,
+          0.92,
+          10.5,
+          0.91,
+          0.98
+        ],
+        "HT": [
+          90,
+          0.92,
+          0.96,
+          6.5,
+          0.92,
+          0.97
+        ],
+        "disposition": "excluded_outside_window"
+      },
+      "reference_scenario": {
+        "FT": [
+          175.5,
+          0.97,
+          0.92,
+          11.5,
+          0.91,
+          0.98
+        ],
+        "HT": [
+          90,
+          0.92,
+          0.96,
+          7,
+          0.92,
+          0.97
+        ]
+      },
+      "reference_url": "https://static.bovada.lv/sports/basketball/asia/china/cba/guangzhou-loong-lions-sichuan-blue-whales-202612250635",
+      "source_main_price_american": {
+        "fields": [
+          "over",
+          "under",
+          "home",
+          "away"
+        ],
+        "FT": [
+          -120,
+          -110,
+          -120,
+          -110
+        ],
+        "HT": [
+          -110,
+          -120,
+          -115,
+          -115
+        ]
+      },
+      "reference_timestamp": null,
+      "variants": {
+        "FT": {
+          "recent7": {
+            "home": 83.71428571428572,
+            "away": 92.92857142857143,
+            "total": 176.64285714285717,
+            "margin": -9.214285714285708
+          },
+          "second_window": {
+            "home": 86.08823529411765,
+            "away": 92.6470588235294,
+            "total": 178.73529411764707,
+            "margin": -6.558823529411754
+          },
+          "second_window_label": "season17",
+          "blend": {
+            "home": 84.90126050420169,
+            "away": 92.78781512605042,
+            "total": 177.68907563025212,
+            "margin": -7.886554621848731
+          },
+          "within60d_date_proxy": {
+            "home": 85.3076923076923,
+            "away": 93.03846153846155,
+            "total": 178.34615384615387,
+            "margin": -7.730769230769241
+          },
+          "home_away_season": {
+            "home": 84.01587301587301,
+            "away": 88.07142857142857,
+            "total": 172.08730158730157,
+            "margin": -4.055555555555557
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 42.64285714285714,
+            "away": 49.5,
+            "total": 92.14285714285714,
+            "margin": -6.857142857142861
+          },
+          "second_window": {
+            "home": 44.5,
+            "away": 51.5,
+            "total": 96,
+            "margin": -7
+          },
+          "second_window_label": "recent5",
+          "blend": {
+            "home": 43.57142857142857,
+            "away": 50.5,
+            "total": 94.07142857142857,
+            "margin": -6.928571428571431
+          },
+          "home_away_recent7": {
+            "home": 40.5,
+            "away": 46.75,
+            "total": 87.25,
+            "margin": -6.25
+          },
+          "home_away_recent7_n": [
+            3,
+            2
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B013-R2-G06-FT-OU-OVER-175.5",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "line": 175.5,
+          "original_user_price_hk": 0.97,
+          "reference_line_home_or_total": 175.5,
+          "original_line_home_or_total": 176.5,
+          "signed_gaps": [
+            1.1428571428571672,
+            3.235294117647072
+          ],
+          "mean_signed_gap": 2.1890756302521197,
+          "absolute_gap": 2.1890756302521197,
+          "agreement": true,
+          "normalized_diagnostic": 0.05682578790074703,
+          "pooled_observed_sd": 20.111593434538957,
+          "original_line_gaps": [
+            0.14285714285716722,
+            2.235294117647072
+          ],
+          "venue_signed_gap": -3.4126984126984325,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G06-FT-AH-SC-11.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "SC",
+          "line": 11.5,
+          "original_user_price_hk": 0.91,
+          "reference_line_home_or_total": 11.5,
+          "original_line_home_or_total": 10.5,
+          "signed_gaps": [
+            2.285714285714292,
+            4.941176470588246
+          ],
+          "mean_signed_gap": 3.613445378151269,
+          "absolute_gap": 3.613445378151269,
+          "agreement": true,
+          "normalized_diagnostic": 0.2848677230069397,
+          "pooled_observed_sd": 8.023774198028779,
+          "original_line_gaps": [
+            1.2857142857142918,
+            3.941176470588246
+          ],
+          "venue_signed_gap": 7.444444444444443,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G06-HT-OU-OVER-90",
+          "period": "HT",
+          "market": "total",
+          "side": "OVER",
+          "line": 90,
+          "original_user_price_hk": 0.92,
+          "reference_line_home_or_total": 90,
+          "original_line_home_or_total": 90,
+          "signed_gaps": [
+            2.142857142857139,
+            6
+          ],
+          "mean_signed_gap": 4.071428571428569,
+          "absolute_gap": 4.071428571428569,
+          "agreement": true,
+          "normalized_diagnostic": 0.17779410274116655,
+          "pooled_observed_sd": 12.052464675820659,
+          "original_line_gaps": [
+            2.142857142857139,
+            6
+          ],
+          "venue_signed_gap": -2.75,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        },
+        {
+          "code": "B013-R2-G06-HT-AH-SC-7",
+          "period": "HT",
+          "market": "spread",
+          "side": "SC",
+          "line": 7,
+          "original_user_price_hk": 0.92,
+          "reference_line_home_or_total": 7,
+          "original_line_home_or_total": 6.5,
+          "signed_gaps": [
+            0.1428571428571388,
+            0
+          ],
+          "mean_signed_gap": 0.0714285714285694,
+          "absolute_gap": 0.0714285714285694,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "pooled_observed_sd": 8.511896436892366,
+          "original_line_gaps": [
+            -0.3571428571428612,
+            -0.5
+          ],
+          "venue_signed_gap": 0.75,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "price_at_reference_line_verified": false
+        }
+      ],
+      "research_marker": {
+        "code": "B013-R2-G06-FT-AH-SC-11.5",
+        "period": "FT",
+        "market": "spread",
+        "side": "SC",
+        "line": 11.5,
+        "original_user_price_hk": 0.91,
+        "reference_line_home_or_total": 11.5,
+        "original_line_home_or_total": 10.5,
+        "signed_gaps": [
+          2.285714285714292,
+          4.941176470588246
+        ],
+        "mean_signed_gap": 3.613445378151269,
+        "absolute_gap": 3.613445378151269,
+        "agreement": true,
+        "normalized_diagnostic": 0.2848677230069397,
+        "pooled_observed_sd": 8.023774198028779,
+        "original_line_gaps": [
+          1.2857142857142918,
+          3.941176470588246
+        ],
+        "venue_signed_gap": 7.444444444444443,
+        "grade": "U",
+        "probability": null,
+        "EV": null,
+        "price_at_reference_line_verified": false
+      },
+      "confirmed_lineups": false,
+      "official_selection": null
+    }
+  ],
+  "paper_groups": [],
+  "coverage": {
+    "eligible_schedule": 5,
+    "confirmed_lineups": 0,
+    "diagnostic_markets": 20,
+    "concordant_markets": 14,
+    "research_markers": 5,
+    "official_selections": 0,
+    "groups": 0
+  },
+  "decision": {
+    "full_engine_ready": false,
+    "C1_full_executed": false,
+    "grade": "U",
+    "weights_changed": false,
+    "champion_changed": false,
+    "probabilities_calibrated": false,
+    "cash_recommendation": "none"
+  },
+  "postmortem": {
+    "next": "P13",
+    "rule": "Preserve R1; score R2 20 directional research codes separately from R1 4; original/reference lines scored separately, no duplicate independent samples, research markers separately; verify actual pregame status and primary scores; no real ROI or C1 validated count increment."
+  }
+}
