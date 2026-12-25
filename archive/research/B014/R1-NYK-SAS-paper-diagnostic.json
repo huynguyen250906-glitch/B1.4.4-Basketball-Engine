@@ -1,0 +1,826 @@
+{
+  "batch": "B014",
+  "revision": "R1-NYK-SAS-paper-diagnostic",
+  "engine": "B1.4.4",
+  "challenger": "B1.4.4-C1",
+  "mode": "paper_research_only",
+  "trigger": "manual odds upload; remediation after assistant incorrectly deferred",
+  "original_received_vn": "2026-12-25T22:28:00+07:00",
+  "analysis_clock_vn": "2026-12-25T22:43:46+07:00",
+  "last_pregame_check_clock_vn": "2026-12-25T22:44:44+07:00",
+  "window_end_base": "2026-12-26T01:43:46+07:00",
+  "window_end_extended": "2026-12-26T02:13:46+07:00",
+  "original_snapshot": {
+    "path": "archive/research/B014/2026-12-25-NBA-user-snapshot.json",
+    "blob": "e4b171a1a4889175e6e430a9a29446f115b43554"
+  },
+  "policy": {
+    "window": "archive/research/B013/2026-12-25-window-policy-addendum.json",
+    "trigger": "archive/research/B014/manual-upload-trigger-addendum.json"
+  },
+  "schedule": {
+    "source": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27",
+    "checked": 5,
+    "eligible": 1,
+    "excluded": [
+      {
+        "id": "401909098",
+        "tipoff_vn": "2026-12-26T02:30:00+07:00",
+        "reason": "16m14s beyond extended boundary; enters at 23:00"
+      },
+      {
+        "id": "401909099",
+        "tipoff_vn": "2026-12-26T05:00:00+07:00",
+        "reason": "outside window"
+      },
+      {
+        "id": "401909100",
+        "tipoff_vn": "2026-12-26T08:00:00+07:00",
+        "reason": "outside window"
+      },
+      {
+        "id": "401909101",
+        "tipoff_vn": "2026-12-26T10:30:00+07:00",
+        "reason": "outside window"
+      }
+    ]
+  },
+  "history": {
+    "columns": [
+      "date_2026_ET",
+      "venue",
+      "opponent",
+      "FT_PF",
+      "FT_PA",
+      "HT_PF",
+      "HT_PA",
+      "OT_if_known"
+    ],
+    "NYK": [
+      [
+        "12-23",
+        "H",
+        "UTA",
+        114,
+        127,
+        59,
+        65
+      ],
+      [
+        "12-21",
+        "A",
+        "CLE",
+        100,
+        107,
+        47,
+        53
+      ],
+      [
+        "12-18",
+        "A",
+        "WAS",
+        105,
+        108,
+        52,
+        56
+      ],
+      [
+        "12-16",
+        "A",
+        "NOP",
+        114,
+        113,
+        57,
+        48
+      ],
+      [
+        "12-14",
+        "A",
+        "HOU",
+        113,
+        107,
+        55,
+        56
+      ],
+      [
+        "12-12",
+        "A",
+        "MIA",
+        98,
+        104,
+        44,
+        54
+      ],
+      [
+        "12-10",
+        "A",
+        "CHA",
+        114,
+        103,
+        51,
+        62
+      ],
+      [
+        "12-06",
+        "H",
+        "WAS",
+        112,
+        115
+      ],
+      [
+        "12-02",
+        "A",
+        "MIL",
+        103,
+        114
+      ],
+      [
+        "12-01",
+        "A",
+        "CHI",
+        117,
+        123
+      ],
+      [
+        "11-29",
+        "H",
+        "ATL",
+        108,
+        132
+      ],
+      [
+        "11-27",
+        "H",
+        "MIA",
+        105,
+        108
+      ],
+      [
+        "11-25",
+        "H",
+        "CLE",
+        121,
+        102
+      ],
+      [
+        "11-22",
+        "H",
+        "IND",
+        113,
+        106
+      ],
+      [
+        "11-21",
+        "H",
+        "POR",
+        97,
+        96
+      ],
+      [
+        "11-19",
+        "A",
+        "MIN",
+        102,
+        99
+      ],
+      [
+        "11-17",
+        "A",
+        "TOR",
+        111,
+        102
+      ],
+      [
+        "11-15",
+        "A",
+        "TOR",
+        112,
+        108
+      ],
+      [
+        "11-13",
+        "A",
+        "IND",
+        104,
+        106
+      ],
+      [
+        "11-11",
+        "H",
+        "CLE",
+        107,
+        115
+      ]
+    ],
+    "SAS": [
+      [
+        "12-23",
+        "A",
+        "BKN",
+        94,
+        90,
+        44,
+        36
+      ],
+      [
+        "12-21",
+        "H",
+        "MIL",
+        118,
+        103,
+        50,
+        47
+      ],
+      [
+        "12-20",
+        "A",
+        "NOP",
+        109,
+        96,
+        53,
+        47
+      ],
+      [
+        "12-18",
+        "H",
+        "CHI",
+        107,
+        111,
+        50,
+        46
+      ],
+      [
+        "12-16",
+        "A",
+        "TOR",
+        106,
+        93,
+        56,
+        50
+      ],
+      [
+        "12-15",
+        "A",
+        "CLE",
+        117,
+        113,
+        65,
+        59
+      ],
+      [
+        "12-13",
+        "H",
+        "LAC",
+        111,
+        106,
+        44,
+        62,
+        1
+      ],
+      [
+        "12-08",
+        "A",
+        "MEM",
+        109,
+        91
+      ],
+      [
+        "12-04",
+        "A",
+        "DAL",
+        129,
+        122
+      ],
+      [
+        "12-02",
+        "H",
+        "TOR",
+        120,
+        109
+      ],
+      [
+        "11-30",
+        "A",
+        "MIL",
+        125,
+        132
+      ],
+      [
+        "11-29",
+        "H",
+        "BOS",
+        126,
+        105
+      ],
+      [
+        "11-27",
+        "H",
+        "LAL",
+        99,
+        96
+      ],
+      [
+        "11-25",
+        "A",
+        "POR",
+        111,
+        116
+      ],
+      [
+        "11-23",
+        "A",
+        "SAC",
+        123,
+        107
+      ],
+      [
+        "11-21",
+        "H",
+        "NOP",
+        114,
+        91
+      ],
+      [
+        "11-19",
+        "H",
+        "LAC",
+        124,
+        112
+      ],
+      [
+        "11-17",
+        "H",
+        "DET",
+        93,
+        105
+      ],
+      [
+        "11-15",
+        "A",
+        "UTA",
+        110,
+        102
+      ],
+      [
+        "11-13",
+        "H",
+        "GSW",
+        123,
+        85
+      ]
+    ],
+    "team_rows": 40,
+    "HT_rows": 14,
+    "FT_last20_within60d": true,
+    "excluded_Cup_final": "2026-12-11 SAS BOS 84-94 non-regular-season final; other Cup fixtures counted in regular season",
+    "sources": [
+      "https://betiq.teamrankings.com/nba/matchups/spurs-knicks-2026-12-25/season-results/",
+      "https://www.betexplorer.com/basketball/team/new-york-knicks/WCNO4nbt/results/",
+      "https://www.betexplorer.com/basketball/team/san-antonio-spurs/IwmkErSH/",
+      "https://www.statmuse.com/nba/ask/knicks-first-half-stats-this-season-by-game-last-6-games",
+      "https://www.statmuse.com/nba/ask/spurs-first-half-game-logs",
+      "https://www.nba.com/game/0022600366-spurs-vs-cavaliers-cleveland-oh-12-15-2026",
+      "https://www.nba.com/game/0022600353-clippers-vs-spurs-san-antonio-tx-12-13-2026"
+    ],
+    "limitations": "BetExplorer indexed 2026 half scores, direct Knicks results open returned stale 2025 data; corroborate via StatMuse own team scores and FT log, full primary half audit not complete. Date normalized to ET. No target game results used. FT contains overtime."
+  },
+  "formula": "Prior B012/B013 diagnostic arithmetic: mean own scoring and opposing conceded; FT blend 7/20, HT blend 7/5, minimum concordant signed gap divided by pooled recent7 sample SD, not probability. Use original user lines as primary comparison, cross-source differing lines as separate sensitivity; no timestamped same-book movement established.",
+  "games": [
+    {
+      "id": "401909097",
+      "nba_game_id": "0022600010",
+      "league": "NBA",
+      "home": "NYK",
+      "away": "SAS",
+      "tipoff_vn": "2026-12-26T00:00:00+07:00",
+      "status_source": "https://www.nba.com/game/0022600010?watch=",
+      "variants": {
+        "FT": {
+          "recent7": {
+            "home": 105,
+            "away": 109.35714285714286,
+            "total": 214.35714285714286,
+            "margin": -4.357142857142861
+          },
+          "second": {
+            "home": 106.375,
+            "away": 111.575,
+            "total": 217.95,
+            "margin": -5.200000000000003
+          },
+          "n2": 20,
+          "blend": {
+            "home": 105.6875,
+            "away": 110.46607142857144,
+            "total": 216.1535714285714,
+            "margin": -4.778571428571432
+          },
+          "venue": {
+            "home": 107.9125,
+            "away": 112.9625,
+            "total": 220.875,
+            "margin": -5.050000000000011
+          },
+          "team7": [
+            {
+              "n": 7,
+              "W": 3,
+              "PF": 108.28571428571429,
+              "PA": 109.85714285714286
+            },
+            {
+              "n": 7,
+              "W": 6,
+              "PF": 108.85714285714286,
+              "PA": 101.71428571428571
+            }
+          ],
+          "teamSecond": [
+            {
+              "n": 20,
+              "W": 9,
+              "PF": 108.5,
+              "PA": 109.75
+            },
+            {
+              "n": 20,
+              "W": 16,
+              "PF": 113.4,
+              "PA": 104.25
+            }
+          ],
+          "venue_n": [
+            8,
+            10
+          ]
+        },
+        "HT": {
+          "recent7": {
+            "home": 50.85714285714286,
+            "away": 54,
+            "total": 104.85714285714286,
+            "margin": -3.142857142857139
+          },
+          "second": {
+            "home": 49.6,
+            "away": 53.1,
+            "total": 102.7,
+            "margin": -3.5
+          },
+          "n2": 5,
+          "blend": {
+            "home": 50.22857142857143,
+            "away": 53.55,
+            "total": 103.77857142857144,
+            "margin": -3.3214285714285694
+          },
+          "venue": {
+            "home": 53.5,
+            "away": 59.75,
+            "total": 113.25,
+            "margin": -6.25
+          },
+          "team7": [
+            {
+              "n": 7,
+              "W": 1,
+              "PF": 52.142857142857146,
+              "PA": 56.285714285714285
+            },
+            {
+              "n": 7,
+              "W": 6,
+              "PF": 51.714285714285715,
+              "PA": 49.57142857142857
+            }
+          ],
+          "teamSecond": [
+            {
+              "n": 5,
+              "W": 1,
+              "PF": 54,
+              "PA": 55.6
+            },
+            {
+              "n": 5,
+              "W": 5,
+              "PF": 50.6,
+              "PA": 45.2
+            }
+          ],
+          "venue_n": [
+            1,
+            4
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B014-R1-G01-FT-TX",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "line": 214,
+          "odds_hk": 0.96,
+          "gaps": [
+            0.3571428571428612,
+            3.9499999999999886
+          ],
+          "mean": 2.153571428571425,
+          "agree": true,
+          "sd": 14.348552274740209,
+          "norm": 0.024890515105944897,
+          "venue_gap": 6.875,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "reference_sensitivity": {
+            "period": "FT",
+            "market": "total",
+            "side": "OVER",
+            "line": 213.5,
+            "odds_hk": 0.96,
+            "gaps": [
+              0.8571428571428612,
+              4.449999999999989
+            ],
+            "mean": 2.653571428571425,
+            "agree": true,
+            "sd": 14.348552274740209,
+            "norm": 0.059737236254267356,
+            "venue_gap": 7.375,
+            "grade": "U",
+            "probability": null,
+            "EV": null
+          },
+          "reference_price_verified": false
+        },
+        {
+          "code": "B014-R1-G01-FT-HDC",
+          "period": "FT",
+          "market": "spread",
+          "side": "NYK",
+          "line": 5,
+          "odds_hk": 0.93,
+          "gaps": [
+            0.6428571428571388,
+            -0.20000000000000284
+          ],
+          "mean": 0.22142857142856798,
+          "agree": false,
+          "sd": 7.5419461931886245,
+          "norm": null,
+          "venue_gap": -0.05000000000001137,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "reference_sensitivity": {
+            "period": "FT",
+            "market": "spread",
+            "side": "NYK",
+            "line": 5.5,
+            "odds_hk": 0.93,
+            "gaps": [
+              1.1428571428571388,
+              0.29999999999999716
+            ],
+            "mean": 0.721428571428568,
+            "agree": true,
+            "sd": 7.5419461931886245,
+            "norm": 0.03977753119890153,
+            "venue_gap": 0.44999999999998863,
+            "grade": "U",
+            "probability": null,
+            "EV": null
+          },
+          "reference_price_verified": false
+        },
+        {
+          "code": "B014-R1-G01-HT-TX",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 108.5,
+          "odds_hk": 0.98,
+          "gaps": [
+            -3.642857142857139,
+            -5.799999999999997
+          ],
+          "mean": -4.721428571428568,
+          "agree": true,
+          "sd": 11.266258093465257,
+          "norm": 0.32334224128684724,
+          "venue_gap": 4.75,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "reference_sensitivity": {
+            "period": "HT",
+            "market": "total",
+            "side": "UNDER",
+            "line": 110.5,
+            "odds_hk": 0.98,
+            "gaps": [
+              -5.642857142857139,
+              -7.799999999999997
+            ],
+            "mean": -6.721428571428568,
+            "agree": true,
+            "sd": 11.266258093465257,
+            "norm": 0.5008634717972734,
+            "venue_gap": 2.75,
+            "grade": "U",
+            "probability": null,
+            "EV": null
+          },
+          "reference_price_verified": false
+        },
+        {
+          "code": "B014-R1-G01-HT-HDC",
+          "period": "HT",
+          "market": "spread",
+          "side": "SAS",
+          "line": -2.5,
+          "odds_hk": 0.95,
+          "gaps": [
+            -0.6428571428571388,
+            -1
+          ],
+          "mean": -0.8214285714285694,
+          "agree": true,
+          "sd": 7.956728210107708,
+          "norm": 0.08079415632677953,
+          "venue_gap": -3.75,
+          "grade": "U",
+          "probability": null,
+          "EV": null,
+          "reference_sensitivity": {
+            "period": "HT",
+            "market": "spread",
+            "side": "SAS",
+            "line": -2.5,
+            "odds_hk": 0.95,
+            "gaps": [
+              -0.6428571428571388,
+              -1
+            ],
+            "mean": -0.8214285714285694,
+            "agree": true,
+            "sd": 7.956728210107708,
+            "norm": 0.08079415632677953,
+            "venue_gap": -3.75,
+            "grade": "U",
+            "probability": null,
+            "EV": null
+          },
+          "reference_price_verified": false
+        }
+      ],
+      "selected": {
+        "code": "B014-R1-G01-HT-TX",
+        "period": "HT",
+        "market": "total",
+        "side": "UNDER",
+        "line": 108.5,
+        "odds_hk": 0.98,
+        "gaps": [
+          -3.642857142857139,
+          -5.799999999999997
+        ],
+        "mean": -4.721428571428568,
+        "agree": true,
+        "sd": 11.266258093465257,
+        "norm": 0.32334224128684724,
+        "venue_gap": 4.75,
+        "grade": "U",
+        "probability": null,
+        "EV": null,
+        "reference_sensitivity": {
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 110.5,
+          "odds_hk": 0.98,
+          "gaps": [
+            -5.642857142857139,
+            -7.799999999999997
+          ],
+          "mean": -6.721428571428568,
+          "agree": true,
+          "sd": 11.266258093465257,
+          "norm": 0.5008634717972734,
+          "venue_gap": 2.75,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        "reference_price_verified": false
+      },
+      "context": {
+        "lineups_confirmed": false,
+        "source": "https://www.rotowire.com/basketball/nba-lineups.php?hl=en_US",
+        "projected": {
+          "NYK": [
+            "Jalen Brunson",
+            "Josh Hart",
+            "Mikal Bridges",
+            "OG Anunoby",
+            "Karl-Anthony Towns"
+          ],
+          "SAS": [
+            "Dylan Harper",
+            "Stephon Castle",
+            "Julian Champagnie",
+            "Devin Vassell",
+            "Victor Wembanyama"
+          ]
+        },
+        "reported_out": {
+          "NYK": [
+            "Mohamed Diawara",
+            "Miles McBride",
+            "Landry Shamet"
+          ],
+          "SAS": [
+            "De'Aaron Fox",
+            "Keldon Johnson",
+            "Jayden Quaintance"
+          ]
+        },
+        "rest_days_full": {
+          "NYK": 1,
+          "SAS": 1
+        },
+        "H2H_last5_NYK_SAS": [
+          [
+            94,
+            90
+          ],
+          [
+            107,
+            106
+          ],
+          [
+            111,
+            115
+          ],
+          [
+            105,
+            104
+          ],
+          [
+            105,
+            95
+          ]
+        ],
+        "H2H_source": "https://www.nba.com/game/0022600010?resume=true",
+        "note": "No quantitative lineup, H2H, pace, workload or rotation adjustment. HT venue sensitivity only 1 NYK home and 4 SAS away games."
+      },
+      "market_sources": [
+        "https://runtoyourbets.com/nba/matchups/knicks-vs-spurs/",
+        "https://evanalytics.com/nba/odds/?g=25401&t=lh",
+        "https://www.rotowire.com/basketball/nba-lineups.php?hl=en_US",
+        "https://www.fanduel.com/research/knicks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-25-2026"
+      ],
+      "reference": {
+        "FT": [
+          213.5,
+          0.96,
+          0.96,
+          5.5,
+          0.93,
+          1.01
+        ],
+        "HT": [
+          110.5,
+          0.94,
+          0.98,
+          2.5,
+          0.99,
+          0.95
+        ],
+        "note": "RTYB direct page shows these lines; other sources show different spreads. Original odds are reference-only at different lines. No verified same bookmaker movement or quote timestamp. No 50/25/25, HAR/PLAY."
+      },
+      "official_selection": null
+    }
+  ],
+  "coverage": {
+    "markets": 4,
+    "paper_markers": 1,
+    "groups": 0,
+    "confirmed_lineups": 0
+  },
+  "paper_groups": [],
+  "decision": {
+    "full_engine_ready": false,
+    "C1_full_executed": false,
+    "grade": "U",
+    "weights_changed": false,
+    "champion_changed": false,
+    "probabilities_calibrated": false
+  },
+  "postmortem": {
+    "next": "P14",
+    "note": "Score four frozen original codes separately from alternate line sensitivity; do not double count scenarios; check exact commit creation time and actual tipoff; P13 remains open independently."
+  }
+}
