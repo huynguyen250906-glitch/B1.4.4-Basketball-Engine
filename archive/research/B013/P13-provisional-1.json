@@ -1,0 +1,950 @@
+{
+  "batch": "B013",
+  "postmortem": "P13",
+  "revision": "provisional-1",
+  "request_time_vn": "2026-12-25T21:29:04+07:00",
+  "status": "OPEN_PENDING_PRIMARY_AND_CBA_RESULTS",
+  "frozen": [
+    {
+      "path": "archive/research/B013/R1-NBL-paper-diagnostic.json",
+      "sha": "85f5894db96281c6f1d0377555e20d8991edfc73"
+    },
+    {
+      "path": "archive/research/B013/R2-CBA-paper-diagnostic.json",
+      "sha": "99a6957131847f3bf2b6938d7820fc7f5765f7a0"
+    }
+  ],
+  "commit_metadata": [
+    {
+      "sha": "32729e6033e3afe64ac58d432d6c18182ee355e8",
+      "created_at": "2026-12-25T08:54:46Z",
+      "author": {
+        "login": "titnguyendinh3105-pixel",
+        "name": null,
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/370827929?v=4",
+        "id": 370827929
+      },
+      "committer": {
+        "login": "titnguyendinh3105-pixel",
+        "name": null,
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/370827929?v=4",
+        "id": 370827929
+      }
+    },
+    {
+      "sha": "fa83b466c20b58a7ed1812a9f4959bdcd7a0f2d1",
+      "created_at": "2026-12-25T09:58:59Z",
+      "author": {
+        "login": "titnguyendinh3105-pixel",
+        "name": null,
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/370827929?v=4",
+        "id": 370827929
+      },
+      "committer": {
+        "login": "titnguyendinh3105-pixel",
+        "name": null,
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/370827929?v=4",
+        "id": 370827929
+      }
+    }
+  ],
+  "policy": {
+    "path": "archive/research/B013/2026-12-25-window-policy-addendum.json",
+    "sha": "808788009e449a531cc699ed0ce4ac573bbecdf0",
+    "base_minutes": 180,
+    "scan_horizon": 210
+  },
+  "collector": {
+    "path": "archive/daily/run-51735625161-1",
+    "blob": "1953b62a277e56ac7f2f52cb7b7b5e42134911d8",
+    "collected_utc": "2026-12-25T05:57:59.147289+00:00",
+    "assessment": "Pregame snapshot, not final; no current final archived source."
+  },
+  "sources": [
+    {
+      "url": "https://www.flashscore.com/basketball/china/cba/results/",
+      "finding": "Results through Dec 24; none of Dec 25 round 18"
+    },
+    {
+      "url": "https://cba.sports.sina.com.cn/cba/schedule/all/?dpc=1",
+      "finding": "Dec 25 seven fixtures displayed VS, no confirmed scores"
+    },
+    {
+      "url": "https://cba.sports.sina.com.cn/cba/schedule/live/",
+      "finding": "Zero placeholders not valid game scores"
+    },
+    {
+      "url": "https://www.livescores.com/basketball/china/cba/fixtures/?page=4",
+      "finding": "All seven Dec 25 no scores"
+    },
+    {
+      "url": "https://data-server.cbaleague.com/api/schedules/day?auto=0&day=2026-12-25",
+      "finding": "Direct API inaccessible to web reader"
+    },
+    {
+      "url": "https://www.cbaleague.com/data/?in=article_content",
+      "finding": "No readable score data"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nbl/summary?event=401875333",
+      "finding": "Inaccessible"
+    },
+    {
+      "url": "https://www.hawks.com.au/schedule",
+      "finding": "Dec 25 still listed without score"
+    },
+    {
+      "url": "https://nbl.com.au/news/christmas-joy-for-kings-over-hawks",
+      "finding": "Reject 108-84: content explicitly NBL 2025/26, not current NBL27"
+    },
+    {
+      "url": "https://www.news.com.au/sport/basketball/hawks-mount-epic-comeback-to-claim-thrilling-onepoint-christmas-win-over-the-kings/news-story/5db10f18d48ed1e47fe15063dc082c9d",
+      "finding": "Provisional 2026 report, HT 52-54 FT 97-98; metadata conflict (07:55 UTC before 08:30 tipoff), no official cross-check"
+    },
+    {
+      "url": "https://www.fancrew.com.au/games/sydney-kings-vs-illawarra-hawks-men-25-12-2026",
+      "finding": "Lists 108-84 specifically as Dec25 2025; supports rejecting stale article"
+    },
+    {
+      "url": "https://www.basketball.com.au/news/nbl-injury-report?adc525d8_page=1",
+      "finding": "Retrospectively accessible injury report says Maker available, cites Fox Sports Dec24; contemporaneous publication provenance not yet verified"
+    }
+  ],
+  "coverage": {
+    "fixtures_frozen": 6,
+    "unique_fixtures": 6,
+    "unique_market_codes": 24,
+    "markets_frozen": 24,
+    "selected": 6,
+    "final_primary_confirmed": 0,
+    "fixtures_provisional": 1,
+    "cba_pending": 5,
+    "markets_confirmed": 0,
+    "markets_provisional": 4,
+    "markets_no_result": 20,
+    "markets_pending_final": 24,
+    "changed_reference_lines": 14,
+    "changed_R2_lines": 10
+  },
+  "rows": [
+    {
+      "id": "401875333",
+      "home": "SYD",
+      "away": "ILL",
+      "actual": {
+        "status": "PROVISIONAL_SOURCE_TIMESTAMP_CONFLICT",
+        "HT": {
+          "home": 52,
+          "away": 54,
+          "total": 106,
+          "margin": -2
+        },
+        "FT": {
+          "home": 97,
+          "away": 98,
+          "total": 195,
+          "margin": -1
+        },
+        "quarters": {
+          "Q1": null,
+          "Q2": null,
+          "Q3": [
+            21,
+            8
+          ],
+          "Q4": [
+            24,
+            36
+          ],
+          "Q3_Q4_derivation": "Q4=24-36 reported; Q3=FT minus HT minus Q4; source also reports away Q3=8"
+        },
+        "OT": false,
+        "OT_basis": "report describes finish in Q4, unverified primary",
+        "source": "https://www.news.com.au/sport/basketball/hawks-mount-epic-comeback-to-claim-thrilling-onepoint-christmas-win-over-the-kings/news-story/5db10f18d48ed1e47fe15063dc082c9d",
+        "source_metadata_published_utc": "2026-12-25T07:55:00Z",
+        "scheduled_tipoff_utc": "2026-12-25T08:30:00Z",
+        "note": "Full indexed text reports HT 52-54 and FT 97-98, but metadata timestamp predates scheduled tipoff. Direct article open failed. Primary ESPN summary/boxscore inaccessible; club schedule remains pregame. Do not finalize."
+      },
+      "forecasts": {
+        "HT": {
+          "home": 48.57857142857143,
+          "away": 43.35714285714286,
+          "total": 91.93571428571428,
+          "margin": 5.2214285714285715
+        },
+        "FT": {
+          "home": 96.39821428571429,
+          "away": 92.73035714285714,
+          "total": 189.12857142857143,
+          "margin": 3.6678571428571374
+        }
+      },
+      "errors_actual_minus_forecast_provisional": {
+        "HT": {
+          "total": 14.064285714285717,
+          "margin": -7.2214285714285715,
+          "home": 3.421428571428571,
+          "away": 10.642857142857139
+        },
+        "FT": {
+          "total": 5.871428571428567,
+          "margin": -4.667857142857137,
+          "home": 0.601785714285711,
+          "away": 5.2696428571428555
+        }
+      },
+      "markets": [
+        {
+          "code": "B013-R1-G01-FT-OU-UNDER-190",
+          "period": "FT",
+          "market": "total",
+          "side": "UNDER",
+          "reference_line": 190,
+          "original_line": 190.5,
+          "original_hk": 0.94,
+          "changed_line": true,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": "L",
+          "provisional_original_grade": "L",
+          "provisional_ref_settlement_margin": -5,
+          "provisional_original_settlement_margin": -4.5
+        },
+        {
+          "code": "B013-R1-G01-FT-AH-ILL-6",
+          "period": "FT",
+          "market": "spread",
+          "side": "ILL",
+          "reference_line": 6,
+          "original_line": 5.5,
+          "original_hk": 0.97,
+          "changed_line": true,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": "W",
+          "provisional_original_grade": "W",
+          "provisional_ref_settlement_margin": 7,
+          "provisional_original_settlement_margin": 6.5
+        },
+        {
+          "code": "B013-R1-G01-HT-OU-UNDER-95.5",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "reference_line": 95.5,
+          "original_line": 96,
+          "original_hk": 0.94,
+          "changed_line": true,
+          "agreement": true,
+          "normalized_diagnostic": 0.1080339539253598,
+          "chosen": true,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": "L",
+          "provisional_original_grade": "L",
+          "provisional_ref_settlement_margin": -10.5,
+          "provisional_original_settlement_margin": -10
+        },
+        {
+          "code": "B013-R1-G01-HT-AH-SYD--3.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "SYD",
+          "reference_line": -3.5,
+          "original_line": -2.5,
+          "original_hk": 0.91,
+          "changed_line": true,
+          "agreement": true,
+          "normalized_diagnostic": 0.014483630075779514,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": "L",
+          "provisional_original_grade": "L",
+          "provisional_ref_settlement_margin": -5.5,
+          "provisional_original_settlement_margin": -4.5
+        }
+      ],
+      "selected_code": "B013-R1-G01-HT-OU-UNDER-95.5"
+    },
+    {
+      "id": "100110886",
+      "home": "NAN",
+      "away": "ZCB",
+      "actual": {
+        "status": "PENDING_UNVERIFIED",
+        "HT": null,
+        "FT": null,
+        "quarters": null,
+        "OT": null
+      },
+      "forecasts": {
+        "HT": {
+          "home": 42.91428571428572,
+          "away": 45.22142857142857,
+          "total": 88.13571428571429,
+          "margin": -2.30714285714285
+        },
+        "FT": {
+          "home": 83.51050420168067,
+          "away": 93.51470588235294,
+          "total": 177.0252100840336,
+          "margin": -10.004201680672274
+        }
+      },
+      "errors_actual_minus_forecast_provisional": null,
+      "markets": [
+        {
+          "code": "B013-R2-G02-FT-OU-OVER-175.5",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "reference_line": 175.5,
+          "original_line": 175.5,
+          "original_hk": 0.97,
+          "changed_line": false,
+          "agreement": true,
+          "normalized_diagnostic": 0.038514853630583185,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G02-FT-AH-NAN-10.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "NAN",
+          "reference_line": 10.5,
+          "original_line": 10.5,
+          "original_hk": 0.97,
+          "changed_line": false,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G02-HT-OU-UNDER-88.5",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "reference_line": 88.5,
+          "original_line": 88.5,
+          "original_hk": 0.96,
+          "changed_line": false,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G02-HT-AH-NAN-6",
+          "period": "HT",
+          "market": "spread",
+          "side": "NAN",
+          "reference_line": 6,
+          "original_line": 6,
+          "original_hk": 0.92,
+          "changed_line": false,
+          "agreement": true,
+          "normalized_diagnostic": 0.1867058552212882,
+          "chosen": true,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        }
+      ],
+      "selected_code": "B013-R2-G02-HT-AH-NAN-6"
+    },
+    {
+      "id": "100110890",
+      "home": "NB",
+      "away": "JS",
+      "actual": {
+        "status": "PENDING_UNVERIFIED",
+        "HT": null,
+        "FT": null,
+        "quarters": null,
+        "OT": null
+      },
+      "forecasts": {
+        "HT": {
+          "home": 38.971428571428575,
+          "away": 45.55,
+          "total": 84.52142857142857,
+          "margin": -6.578571428571429
+        },
+        "FT": {
+          "home": 82.80042016806723,
+          "away": 87.29201680672269,
+          "total": 170.0924369747899,
+          "margin": -4.491596638655452
+        }
+      },
+      "errors_actual_minus_forecast_provisional": null,
+      "markets": [
+        {
+          "code": "B013-R2-G03-FT-OU-OVER-168",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "reference_line": 168,
+          "original_line": 168,
+          "original_hk": 0.96,
+          "changed_line": false,
+          "agreement": true,
+          "normalized_diagnostic": 0.01845580240132785,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G03-FT-AH-NB-5",
+          "period": "FT",
+          "market": "spread",
+          "side": "NB",
+          "reference_line": 5,
+          "original_line": 4,
+          "original_hk": 0.94,
+          "changed_line": true,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G03-HT-OU-UNDER-85",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "reference_line": 85,
+          "original_line": 85,
+          "original_hk": 0.91,
+          "changed_line": false,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G03-HT-AH-JS--2.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "JS",
+          "reference_line": -2.5,
+          "original_line": -2,
+          "original_hk": 0.96,
+          "changed_line": true,
+          "agreement": true,
+          "normalized_diagnostic": 0.3033190188307786,
+          "chosen": true,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        }
+      ],
+      "selected_code": "B013-R2-G03-HT-AH-JS--2.5"
+    },
+    {
+      "id": "100110893",
+      "home": "SH",
+      "away": "SD",
+      "actual": {
+        "status": "PENDING_UNVERIFIED",
+        "HT": null,
+        "FT": null,
+        "quarters": null,
+        "OT": null
+      },
+      "forecasts": {
+        "HT": {
+          "home": 44.721428571428575,
+          "away": 44.89285714285714,
+          "total": 89.61428571428571,
+          "margin": -0.17142857142857082
+        },
+        "FT": {
+          "home": 91.07983193277312,
+          "away": 88.36974789915966,
+          "total": 179.4495798319328,
+          "margin": 2.710084033613448
+        }
+      },
+      "errors_actual_minus_forecast_provisional": null,
+      "markets": [
+        {
+          "code": "B013-R2-G04-FT-OU-UNDER-181.5",
+          "period": "FT",
+          "market": "total",
+          "side": "UNDER",
+          "reference_line": 181.5,
+          "original_line": 180.5,
+          "original_hk": 0.95,
+          "changed_line": true,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G04-FT-AH-SD-9.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "SD",
+          "reference_line": 9.5,
+          "original_line": 13.5,
+          "original_hk": 0.94,
+          "changed_line": true,
+          "agreement": true,
+          "normalized_diagnostic": 0.4910722659659494,
+          "chosen": true,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G04-HT-OU-UNDER-92",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "reference_line": 92,
+          "original_line": 92,
+          "original_hk": 0.91,
+          "changed_line": false,
+          "agreement": true,
+          "normalized_diagnostic": 0.09771071235928798,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G04-HT-AH-SD-5.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "SD",
+          "reference_line": 5.5,
+          "original_line": 7.5,
+          "original_hk": 0.95,
+          "changed_line": true,
+          "agreement": true,
+          "normalized_diagnostic": 0.44391799728692943,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        }
+      ],
+      "selected_code": "B013-R2-G04-FT-AH-SD-9.5"
+    },
+    {
+      "id": "100110896",
+      "home": "SZ",
+      "away": "ZGL",
+      "actual": {
+        "status": "PENDING_UNVERIFIED",
+        "HT": null,
+        "FT": null,
+        "quarters": null,
+        "OT": null
+      },
+      "forecasts": {
+        "HT": {
+          "home": 44.385714285714286,
+          "away": 47.17857142857143,
+          "total": 91.56428571428572,
+          "margin": -2.7928571428571445
+        },
+        "FT": {
+          "home": 87.33193277310924,
+          "away": 89.70588235294117,
+          "total": 177.03781512605042,
+          "margin": -2.3739495798319297
+        }
+      },
+      "errors_actual_minus_forecast_provisional": null,
+      "markets": [
+        {
+          "code": "B013-R2-G05-FT-OU-OVER-175",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "reference_line": 175,
+          "original_line": 174.5,
+          "original_hk": 0.97,
+          "changed_line": true,
+          "agreement": true,
+          "normalized_diagnostic": 0.08188610439672503,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G05-FT-AH-ZGL-3.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "ZGL",
+          "reference_line": 3.5,
+          "original_line": 3.5,
+          "original_hk": 0.92,
+          "changed_line": false,
+          "agreement": true,
+          "normalized_diagnostic": 0.22609911126475846,
+          "chosen": true,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G05-HT-OU-OVER-88.5",
+          "period": "HT",
+          "market": "total",
+          "side": "OVER",
+          "reference_line": 88.5,
+          "original_line": 88.5,
+          "original_hk": 0.96,
+          "changed_line": false,
+          "agreement": true,
+          "normalized_diagnostic": 0.18082468068021387,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G05-HT-AH-ZGL-1.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "ZGL",
+          "reference_line": 1.5,
+          "original_line": 2,
+          "original_hk": 0.9,
+          "changed_line": true,
+          "agreement": true,
+          "normalized_diagnostic": 0.17809687904998497,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        }
+      ],
+      "selected_code": "B013-R2-G05-FT-AH-ZGL-3.5"
+    },
+    {
+      "id": "100110898",
+      "home": "SC",
+      "away": "GZ",
+      "actual": {
+        "status": "PENDING_UNVERIFIED",
+        "HT": null,
+        "FT": null,
+        "quarters": null,
+        "OT": null
+      },
+      "forecasts": {
+        "HT": {
+          "home": 43.57142857142857,
+          "away": 50.5,
+          "total": 94.07142857142857,
+          "margin": -6.928571428571431
+        },
+        "FT": {
+          "home": 84.90126050420169,
+          "away": 92.78781512605042,
+          "total": 177.68907563025212,
+          "margin": -7.886554621848731
+        }
+      },
+      "errors_actual_minus_forecast_provisional": null,
+      "markets": [
+        {
+          "code": "B013-R2-G06-FT-OU-OVER-175.5",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "reference_line": 175.5,
+          "original_line": 176.5,
+          "original_hk": 0.97,
+          "changed_line": true,
+          "agreement": true,
+          "normalized_diagnostic": 0.05682578790074703,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G06-FT-AH-SC-11.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "SC",
+          "reference_line": 11.5,
+          "original_line": 10.5,
+          "original_hk": 0.91,
+          "changed_line": true,
+          "agreement": true,
+          "normalized_diagnostic": 0.2848677230069397,
+          "chosen": true,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G06-HT-OU-OVER-90",
+          "period": "HT",
+          "market": "total",
+          "side": "OVER",
+          "reference_line": 90,
+          "original_line": 90,
+          "original_hk": 0.92,
+          "changed_line": false,
+          "agreement": true,
+          "normalized_diagnostic": 0.17779410274116655,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        },
+        {
+          "code": "B013-R2-G06-HT-AH-SC-7",
+          "period": "HT",
+          "market": "spread",
+          "side": "SC",
+          "reference_line": 7,
+          "original_line": 6.5,
+          "original_hk": 0.92,
+          "changed_line": true,
+          "agreement": false,
+          "normalized_diagnostic": null,
+          "chosen": false,
+          "classification": "U",
+          "confirmed_grade": null,
+          "provisional_ref_grade": null,
+          "provisional_original_grade": null,
+          "provisional_ref_settlement_margin": null,
+          "provisional_original_settlement_margin": null
+        }
+      ],
+      "selected_code": "B013-R2-G06-FT-AH-SC-11.5"
+    }
+  ],
+  "counts": {
+    "official": {
+      "W": 0,
+      "L": 0,
+      "P": 0,
+      "pending": 24
+    },
+    "provisional_reference": {
+      "W": 1,
+      "L": 3,
+      "P": 0,
+      "pending": 20
+    },
+    "provisional_original": {
+      "W": 1,
+      "L": 3,
+      "P": 0,
+      "pending": 20
+    },
+    "provisional_chosen": {
+      "W": 0,
+      "L": 1,
+      "P": 0,
+      "pending": 5
+    },
+    "provisional_not_chosen": {
+      "W": 1,
+      "L": 2,
+      "P": 0,
+      "pending": 15
+    },
+    "hypothetical_equal_unit_reference": {
+      "n": 4,
+      "net_units": -2.0300000000000002,
+      "roi_pct": -50.75000000000001
+    },
+    "hypothetical_equal_unit_original": {
+      "n": 4,
+      "net_units": -2.0300000000000002,
+      "roi_pct": -50.75000000000001
+    },
+    "hypothetical_selected_reference": {
+      "n": 1,
+      "net_units": -1,
+      "roi_pct": -100
+    },
+    "note": "No real stake or offered-price verification. Hypothetical calculations isolated from main ledger and confirmed postmortem."
+  },
+  "groups": [],
+  "missed_fixtures": [
+    {
+      "id": "100110882",
+      "home": "Liaoning Flying Leopards",
+      "away": "Tianjin Pioneers",
+      "scheduled": "2026-12-25T19:00:00+07:00",
+      "pregame_forecast_frozen": false,
+      "actual": {
+        "status": "PENDING_UNVERIFIED",
+        "FT": null,
+        "HT": null
+      },
+      "missed_market_count": 4,
+      "excluded_from_prediction_metrics": true
+    },
+    {
+      "id": "100110900",
+      "home": "Xinjiang Flying Tigers",
+      "away": "Fujian Sturgeons",
+      "scheduled": "2026-12-25T19:00:00+07:00",
+      "pregame_forecast_frozen": false,
+      "actual": {
+        "status": "PENDING_UNVERIFIED",
+        "FT": null,
+        "HT": null
+      },
+      "missed_market_count": 4,
+      "excluded_from_prediction_metrics": true
+    }
+  ],
+  "P1": "Partial only; all confirmed results pending, NBL tentative. Do not score 0-0 placeholders or forecasts as actuals.",
+  "P2": {
+    "identity_and_code_unique": true,
+    "original_prices_preserved": true,
+    "official_lineups": 0,
+    "strict_20_60_missing": true,
+    "history_primary_audit_incomplete": true,
+    "quote_times_unverified": true,
+    "changed_R2_lines_correction": "10 of 20 (prior visible summary said 9); frozen values unchanged",
+    "no_lookahead_in_calculation_claim": "frozen records use prior match dates; complete publication timestamps not independently established",
+    "freeze_metadata": "Compare actual tipoff with recorded pre-tip clocks/commit creation; actual tipoff unverified"
+  },
+  "P3": {
+    "B00": "Pending exact final source and as-of audit; stale season and publication-time conflict caught",
+    "B01": "NBL tentative signed residuals retained; CBA unscored; strict 20/60 unavailable",
+    "B02": "NBL report provisionally Maker 28 points/9 rebounds and Neto 14/12 assists; Maker status originally uncertain. Injury report cites availability Dec24; verify original report before classing as pregame omission.",
+    "B03": "No quantified rotation/coach effects; full box score not available",
+    "B04": "NBL report supports provisional third-quarter slowdown and fourth-quarter reversal; Q1,Q2 separate unavailable",
+    "B05": "Current H2H data incomplete; NBL outcome if confirmed matches last matchup direction, not proof of independent signal",
+    "B06": "Rest days known; travel/load quantitative impacts not validated",
+    "B07": "10/20 CBA lines differ; 4/4 NBL; no same-source timestamps/independence/price-at-new-line evidence"
+  },
+  "P4": {
+    "concordant": 16,
+    "disagreement": 8,
+    "selection_value": "No reliable estimate with all official grades pending; NBL one provisional example only.",
+    "venue_sensitivity": "NBL HT total venue forecast 98.964 versus reference 95.5; opposite sign to selected under, while pooled two-window blend=91.936. CBA Ningbo/Jiangsu selected HT spread also flips under venue sensitivity; keep for eventual audit."
+  },
+  "P5": {
+    "confirmed_operational": "Two CBA fixtures at 19:00 missed by 5m23s at 16:54:37; eight markets no pregame forecasts; original odds still saved. Also omitted marker display and misstated 9 changed CBA lines (actual 10).",
+    "provisional_model_error": "NBL HT total low and margin wrong if scores verified; possible missing roster/pace contribution; not causal proof.",
+    "unknown": "Other market and module error attribution pending primary results."
+  },
+  "P6": {
+    "approved_operation": "180 min default, +30 boundary scan; display marker table first; already approved addendum.",
+    "research_proposals_unapproved": [
+      "Require date-season-event ID and publication time consistency before FINAL, including rejection of previous-year holiday result.",
+      "Keep venue sign reversal as diagnostic audit flag; test prospective ablation before any selection rule change.",
+      "Record original lineup availability evidence with timestamp, not inferred from postgame report."
+    ],
+    "changes_to_engine": false
+  },
+  "P7": "No new C1 validated samples; no fit/calibration/holdout; wait for confirmed matched data. Do not promote.",
+  "P8": "GitHub read/commit and public source checks executed. Daily collector snapshot old; direct primary endpoints inaccessible. HAR/PLAY and full C1 not executed. No new workflow dispatch performed.",
+  "P9": "Append provisional report; preserve R1/R2/P12 and historical main ledger unchanged.",
+  "state": {
+    "official_engine": "B1.4.4",
+    "challenger": "B1.4.4-C1",
+    "last_complete_postmortem": "P12",
+    "active_postmortem": "P13",
+    "pending_unscored_frozen_markets": 24,
+    "provisional_scored_not_final": 4,
+    "grade": "U",
+    "historical_main_unchanged": true,
+    "C1_P9_review_count": 10,
+    "C1_validated_increment": 0,
+    "weights_changed": false,
+    "champion_replaced": false,
+    "actual_cash_bets_known": false
+  }
+}
