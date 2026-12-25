@@ -1,0 +1,1270 @@
+{
+  "batch": "B013",
+  "postmortem": "P13",
+  "revision": "CBA-scoring-2",
+  "supersedes_CBA": "archive/research/B013/P13-provisional-1.json",
+  "retains_NBL_quarantine": "archive/research/B013/P13-freeze-audit-addendum.json",
+  "status": "CBA_SECONDARY_SCORED_PRIMARY_RECONCILIATION_PENDING_NBL_QUARANTINE",
+  "date_vn": "2026-12-25",
+  "frozen": {
+    "path": "archive/research/B013/R2-CBA-paper-diagnostic.json",
+    "sha": "99a6957131847f3bf2b6938d7820fc7f5765f7a0",
+    "commit": "fa83b466c20b58a7ed1812a9f4959bdcd7a0f2d1"
+  },
+  "source_audit": {
+    "method": "Direct-open Sina schedule and round live pages, individual match pages. Earlier search snippets displayed VS or 0 placeholders; direct opened pages now report all 7 final. No primary API/collector final or independent complete quarter feed verified.",
+    "urls": [
+      "https://cba.sports.sina.com.cn/cba/schedule/live/",
+      "https://cba.sports.sina.com.cn/cba/schedule/all/?dpc=1",
+      "https://www.365scores.com/basketball/league/cba-5911"
+    ],
+    "settlement": "Research FT uses OT-inclusive final scores. Original bookmaker OT rules unverified. No actual cash claims."
+  },
+  "coverage": {
+    "CBA_final_reported": 7,
+    "CBA_predicted": 5,
+    "CBA_markets_scored_secondary": 20,
+    "CBA_markers_scored_secondary": 5,
+    "CBA_primary_confirmed": 0,
+    "missed_fixtures": 2,
+    "missed_markets": 8,
+    "NBL_quarantined": 4
+  },
+  "rows": [
+    {
+      "id": "100110886",
+      "home": "NAN",
+      "away": "ZCB",
+      "actual": {
+        "id": "100110886",
+        "home": "NAN",
+        "away": "ZCB",
+        "league": "CBA",
+        "date": "2026-12-25",
+        "status": "FINAL_REPORTED_SINA",
+        "HT": {
+          "home": 40,
+          "away": 39,
+          "total": 79,
+          "margin": 1
+        },
+        "FT": {
+          "home": 66,
+          "away": 83,
+          "total": 149,
+          "margin": -17
+        },
+        "regulation": {
+          "home": 66,
+          "away": 83,
+          "total": 149,
+          "margin": -17
+        },
+        "quarters": {
+          "home": [
+            18,
+            22,
+            17,
+            9
+          ],
+          "away": [
+            20,
+            19,
+            24,
+            20
+          ]
+        },
+        "OT": false,
+        "sources": [
+          "https://cba.sports.sina.com.cn/cba/schedule/live/",
+          "https://cba.sports.sina.com.cn/cba/schedule/all/?dpc=1",
+          "https://cba.sports.sina.com.cn/cba/schedule/show/22661/"
+        ],
+        "source_quality": "Sina round marked finished, matching individual score pages and schedule FT; same provider. 365Scores independently matches FT for Nanjing, Shanghai, Shenzhen (just ended), Sichuan 97-82 Q4; other snapshots in progress. Primary league collector/API final still unavailable. Secondary result settlement, pending primary reconciliation."
+      },
+      "forecast": {
+        "FT": {
+          "recent7": {
+            "home": 83.28571428571428,
+            "away": 94.5,
+            "total": 177.78571428571428,
+            "margin": -11.214285714285722
+          },
+          "second_window": {
+            "home": 83.73529411764706,
+            "away": 92.52941176470588,
+            "total": 176.26470588235293,
+            "margin": -8.794117647058826
+          },
+          "second_window_label": "season17",
+          "blend": {
+            "home": 83.51050420168067,
+            "away": 93.51470588235294,
+            "total": 177.0252100840336,
+            "margin": -10.004201680672274
+          },
+          "within60d_date_proxy": {
+            "home": 84.57692307692307,
+            "away": 91.65384615384616,
+            "total": 176.23076923076923,
+            "margin": -7.076923076923094
+          },
+          "home_away_season": {
+            "home": 83.05555555555556,
+            "away": 92.72222222222223,
+            "total": 175.77777777777777,
+            "margin": -9.666666666666671
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 42.42857142857143,
+            "away": 46.64285714285714,
+            "total": 89.07142857142857,
+            "margin": -4.214285714285708
+          },
+          "second_window": {
+            "home": 43.400000000000006,
+            "away": 43.8,
+            "total": 87.2,
+            "margin": -0.3999999999999915
+          },
+          "second_window_label": "recent5",
+          "blend": {
+            "home": 42.91428571428572,
+            "away": 45.22142857142857,
+            "total": 88.13571428571429,
+            "margin": -2.30714285714285
+          },
+          "home_away_recent7": {
+            "home": 42.625,
+            "away": 42.425,
+            "total": 85.05,
+            "margin": 0.20000000000000284
+          },
+          "home_away_recent7_n": [
+            5,
+            4
+          ]
+        }
+      },
+      "errors_actual_minus_forecast": {
+        "FT": {
+          "home": -17.510504201680675,
+          "away": -10.514705882352942,
+          "total": -28.025210084033603,
+          "margin": -6.995798319327726
+        },
+        "HT": {
+          "home": -2.914285714285718,
+          "away": -6.221428571428568,
+          "total": -9.135714285714286,
+          "margin": 3.30714285714285
+        }
+      },
+      "markets": [
+        {
+          "code": "B013-R2-G02-FT-OU-OVER-175.5",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "reference_line": 175.5,
+          "original_line": 175.5,
+          "odds_hk": 0.97,
+          "chosen": false,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "L",
+          "original_grade": "L",
+          "reference_settlement_margin": -26.5,
+          "original_settlement_margin": -26.5,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G02-FT-AH-NAN-10.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "NAN",
+          "reference_line": 10.5,
+          "original_line": 10.5,
+          "odds_hk": 0.97,
+          "chosen": false,
+          "agreement": false,
+          "classification": "U",
+          "reference_grade": "L",
+          "original_grade": "L",
+          "reference_settlement_margin": -6.5,
+          "original_settlement_margin": -6.5,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G02-HT-OU-UNDER-88.5",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "reference_line": 88.5,
+          "original_line": 88.5,
+          "odds_hk": 0.96,
+          "chosen": false,
+          "agreement": false,
+          "classification": "U",
+          "reference_grade": "W",
+          "original_grade": "W",
+          "reference_settlement_margin": 9.5,
+          "original_settlement_margin": 9.5,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G02-HT-AH-NAN-6",
+          "period": "HT",
+          "market": "spread",
+          "side": "NAN",
+          "reference_line": 6,
+          "original_line": 6,
+          "odds_hk": 0.92,
+          "chosen": true,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "W",
+          "original_grade": "W",
+          "reference_settlement_margin": 7,
+          "original_settlement_margin": 7,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        }
+      ]
+    },
+    {
+      "id": "100110890",
+      "home": "NB",
+      "away": "JS",
+      "actual": {
+        "id": "100110890",
+        "home": "NB",
+        "away": "JS",
+        "league": "CBA",
+        "date": "2026-12-25",
+        "status": "FINAL_REPORTED_SINA",
+        "HT": {
+          "home": 48,
+          "away": 53,
+          "total": 101,
+          "margin": -5
+        },
+        "FT": {
+          "home": 104,
+          "away": 98,
+          "total": 202,
+          "margin": 6
+        },
+        "regulation": {
+          "home": 87,
+          "away": 87,
+          "total": 174,
+          "margin": 0
+        },
+        "quarters": {
+          "home": [
+            25,
+            23,
+            28,
+            11,
+            17
+          ],
+          "away": [
+            24,
+            29,
+            20,
+            14,
+            11
+          ]
+        },
+        "OT": true,
+        "sources": [
+          "https://cba.sports.sina.com.cn/cba/schedule/live/",
+          "https://cba.sports.sina.com.cn/cba/schedule/all/?dpc=1",
+          "https://cba.sports.sina.com.cn/cba/schedule/show/22662/"
+        ],
+        "source_quality": "Sina round marked finished, matching individual score pages and schedule FT; same provider. 365Scores independently matches FT for Nanjing, Shanghai, Shenzhen (just ended), Sichuan 97-82 Q4; other snapshots in progress. Primary league collector/API final still unavailable. Secondary result settlement, pending primary reconciliation."
+      },
+      "forecast": {
+        "FT": {
+          "recent7": {
+            "home": 82.57142857142858,
+            "away": 85.64285714285714,
+            "total": 168.21428571428572,
+            "margin": -3.071428571428555
+          },
+          "second_window": {
+            "home": 83.02941176470588,
+            "away": 88.94117647058823,
+            "total": 171.97058823529412,
+            "margin": -5.911764705882348
+          },
+          "second_window_label": "season17",
+          "blend": {
+            "home": 82.80042016806723,
+            "away": 87.29201680672269,
+            "total": 170.0924369747899,
+            "margin": -4.491596638655452
+          },
+          "within60d_date_proxy": {
+            "home": 82.84615384615384,
+            "away": 89.15384615384616,
+            "total": 172,
+            "margin": -6.307692307692321
+          },
+          "home_away_season": {
+            "home": 84.20833333333334,
+            "away": 87.75694444444444,
+            "total": 171.96527777777777,
+            "margin": -3.5486111111111
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 39.142857142857146,
+            "away": 46,
+            "total": 85.14285714285714,
+            "margin": -6.857142857142854
+          },
+          "second_window": {
+            "home": 38.8,
+            "away": 45.1,
+            "total": 83.9,
+            "margin": -6.300000000000004
+          },
+          "second_window_label": "recent5",
+          "blend": {
+            "home": 38.971428571428575,
+            "away": 45.55,
+            "total": 84.52142857142857,
+            "margin": -6.578571428571429
+          },
+          "home_away_recent7": {
+            "home": 40.20833333333333,
+            "away": 42.33333333333333,
+            "total": 82.54166666666666,
+            "margin": -2.125
+          },
+          "home_away_recent7_n": [
+            3,
+            4
+          ]
+        }
+      },
+      "errors_actual_minus_forecast": {
+        "FT": {
+          "home": 21.199579831932766,
+          "away": 10.707983193277315,
+          "total": 31.907563025210095,
+          "margin": 10.491596638655452
+        },
+        "HT": {
+          "home": 9.028571428571425,
+          "away": 7.450000000000003,
+          "total": 16.478571428571428,
+          "margin": 1.5785714285714292
+        }
+      },
+      "markets": [
+        {
+          "code": "B013-R2-G03-FT-OU-OVER-168",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "reference_line": 168,
+          "original_line": 168,
+          "odds_hk": 0.96,
+          "chosen": false,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "W",
+          "original_grade": "W",
+          "reference_settlement_margin": 34,
+          "original_settlement_margin": 34,
+          "regulation_only_sensitivity": "W",
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G03-FT-AH-NB-5",
+          "period": "FT",
+          "market": "spread",
+          "side": "NB",
+          "reference_line": 5,
+          "original_line": 4,
+          "odds_hk": 0.94,
+          "chosen": false,
+          "agreement": false,
+          "classification": "U",
+          "reference_grade": "W",
+          "original_grade": "W",
+          "reference_settlement_margin": 11,
+          "original_settlement_margin": 10,
+          "regulation_only_sensitivity": "W",
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G03-HT-OU-UNDER-85",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "reference_line": 85,
+          "original_line": 85,
+          "odds_hk": 0.91,
+          "chosen": false,
+          "agreement": false,
+          "classification": "U",
+          "reference_grade": "L",
+          "original_grade": "L",
+          "reference_settlement_margin": -16,
+          "original_settlement_margin": -16,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G03-HT-AH-JS--2.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "JS",
+          "reference_line": -2.5,
+          "original_line": -2,
+          "odds_hk": 0.96,
+          "chosen": true,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "W",
+          "original_grade": "W",
+          "reference_settlement_margin": 2.5,
+          "original_settlement_margin": 3,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        }
+      ]
+    },
+    {
+      "id": "100110893",
+      "home": "SH",
+      "away": "SD",
+      "actual": {
+        "id": "100110893",
+        "home": "SH",
+        "away": "SD",
+        "league": "CBA",
+        "date": "2026-12-25",
+        "status": "FINAL_REPORTED_SINA",
+        "HT": {
+          "home": 49,
+          "away": 50,
+          "total": 99,
+          "margin": -1
+        },
+        "FT": {
+          "home": 92,
+          "away": 96,
+          "total": 188,
+          "margin": -4
+        },
+        "regulation": {
+          "home": 92,
+          "away": 96,
+          "total": 188,
+          "margin": -4
+        },
+        "quarters": {
+          "home": [
+            28,
+            21,
+            15,
+            28
+          ],
+          "away": [
+            28,
+            22,
+            21,
+            25
+          ]
+        },
+        "OT": false,
+        "sources": [
+          "https://cba.sports.sina.com.cn/cba/schedule/live/",
+          "https://cba.sports.sina.com.cn/cba/schedule/all/?dpc=1",
+          "https://cba.sports.sina.com.cn/cba/schedule/show/22663/"
+        ],
+        "source_quality": "Sina round marked finished, matching individual score pages and schedule FT; same provider. 365Scores independently matches FT for Nanjing, Shanghai, Shenzhen (just ended), Sichuan 97-82 Q4; other snapshots in progress. Primary league collector/API final still unavailable. Secondary result settlement, pending primary reconciliation."
+      },
+      "forecast": {
+        "FT": {
+          "recent7": {
+            "home": 89.07142857142857,
+            "away": 87.35714285714286,
+            "total": 176.42857142857144,
+            "margin": 1.7142857142857082
+          },
+          "second_window": {
+            "home": 93.08823529411765,
+            "away": 89.38235294117646,
+            "total": 182.47058823529412,
+            "margin": 3.705882352941188
+          },
+          "second_window_label": "season17",
+          "blend": {
+            "home": 91.07983193277312,
+            "away": 88.36974789915966,
+            "total": 179.4495798319328,
+            "margin": 2.710084033613448
+          },
+          "within60d_date_proxy": {
+            "home": 92.23076923076923,
+            "away": 89.11538461538461,
+            "total": 181.34615384615384,
+            "margin": 3.115384615384613
+          },
+          "home_away_season": {
+            "home": 93.94444444444444,
+            "away": 86.02380952380952,
+            "total": 179.96825396825398,
+            "margin": 7.9206349206349245
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 46.142857142857146,
+            "away": 44.785714285714285,
+            "total": 90.92857142857143,
+            "margin": 1.3571428571428612
+          },
+          "second_window": {
+            "home": 43.3,
+            "away": 45,
+            "total": 88.3,
+            "margin": -1.7000000000000028
+          },
+          "second_window_label": "recent5",
+          "blend": {
+            "home": 44.721428571428575,
+            "away": 44.89285714285714,
+            "total": 89.61428571428571,
+            "margin": -0.17142857142857082
+          },
+          "home_away_recent7": {
+            "home": 43.54166666666667,
+            "away": 43.33333333333333,
+            "total": 86.875,
+            "margin": 0.2083333333333428
+          },
+          "home_away_recent7_n": [
+            4,
+            3
+          ]
+        }
+      },
+      "errors_actual_minus_forecast": {
+        "FT": {
+          "home": 0.9201680672268822,
+          "away": 7.6302521008403374,
+          "total": 8.550420168067205,
+          "margin": -6.710084033613448
+        },
+        "HT": {
+          "home": 4.278571428571425,
+          "away": 5.107142857142861,
+          "total": 9.385714285714286,
+          "margin": -0.8285714285714292
+        }
+      },
+      "markets": [
+        {
+          "code": "B013-R2-G04-FT-OU-UNDER-181.5",
+          "period": "FT",
+          "market": "total",
+          "side": "UNDER",
+          "reference_line": 181.5,
+          "original_line": 180.5,
+          "odds_hk": 0.95,
+          "chosen": false,
+          "agreement": false,
+          "classification": "U",
+          "reference_grade": "L",
+          "original_grade": "L",
+          "reference_settlement_margin": -6.5,
+          "original_settlement_margin": -7.5,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G04-FT-AH-SD-9.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "SD",
+          "reference_line": 9.5,
+          "original_line": 13.5,
+          "odds_hk": 0.94,
+          "chosen": true,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "W",
+          "original_grade": "W",
+          "reference_settlement_margin": 13.5,
+          "original_settlement_margin": 17.5,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G04-HT-OU-UNDER-92",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "reference_line": 92,
+          "original_line": 92,
+          "odds_hk": 0.91,
+          "chosen": false,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "L",
+          "original_grade": "L",
+          "reference_settlement_margin": -7,
+          "original_settlement_margin": -7,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G04-HT-AH-SD-5.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "SD",
+          "reference_line": 5.5,
+          "original_line": 7.5,
+          "odds_hk": 0.95,
+          "chosen": false,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "W",
+          "original_grade": "W",
+          "reference_settlement_margin": 6.5,
+          "original_settlement_margin": 8.5,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        }
+      ]
+    },
+    {
+      "id": "100110896",
+      "home": "SZ",
+      "away": "ZGL",
+      "actual": {
+        "id": "100110896",
+        "home": "SZ",
+        "away": "ZGL",
+        "league": "CBA",
+        "date": "2026-12-25",
+        "status": "FINAL_REPORTED_SINA",
+        "HT": {
+          "home": 37,
+          "away": 37,
+          "total": 74,
+          "margin": 0
+        },
+        "FT": {
+          "home": 69,
+          "away": 70,
+          "total": 139,
+          "margin": -1
+        },
+        "regulation": {
+          "home": 69,
+          "away": 70,
+          "total": 139,
+          "margin": -1
+        },
+        "quarters": {
+          "home": [
+            21,
+            16,
+            10,
+            22
+          ],
+          "away": [
+            14,
+            23,
+            15,
+            18
+          ]
+        },
+        "OT": false,
+        "sources": [
+          "https://cba.sports.sina.com.cn/cba/schedule/live/",
+          "https://cba.sports.sina.com.cn/cba/schedule/all/?dpc=1",
+          "https://cba.sports.sina.com.cn/cba/schedule/show/22664/"
+        ],
+        "source_quality": "Sina round marked finished, matching individual score pages and schedule FT; same provider. 365Scores independently matches FT for Nanjing, Shanghai, Shenzhen (just ended), Sichuan 97-82 Q4; other snapshots in progress. Primary league collector/API final still unavailable. Secondary result settlement, pending primary reconciliation."
+      },
+      "forecast": {
+        "FT": {
+          "recent7": {
+            "home": 87.92857142857143,
+            "away": 88.5,
+            "total": 176.42857142857144,
+            "margin": -0.5714285714285694
+          },
+          "second_window": {
+            "home": 86.73529411764706,
+            "away": 90.91176470588235,
+            "total": 177.6470588235294,
+            "margin": -4.17647058823529
+          },
+          "second_window_label": "season17",
+          "blend": {
+            "home": 87.33193277310924,
+            "away": 89.70588235294117,
+            "total": 177.03781512605042,
+            "margin": -2.3739495798319297
+          },
+          "within60d_date_proxy": {
+            "home": 87.65384615384616,
+            "away": 88.92307692307692,
+            "total": 176.5769230769231,
+            "margin": -1.2692307692307594
+          },
+          "home_away_season": {
+            "home": 89.91428571428571,
+            "away": 89.79285714285714,
+            "total": 179.70714285714286,
+            "margin": 0.12142857142856656
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 45.57142857142857,
+            "away": 46.35714285714286,
+            "total": 91.92857142857143,
+            "margin": -0.7857142857142918
+          },
+          "second_window": {
+            "home": 43.2,
+            "away": 48,
+            "total": 91.2,
+            "margin": -4.799999999999997
+          },
+          "second_window_label": "recent5",
+          "blend": {
+            "home": 44.385714285714286,
+            "away": 47.17857142857143,
+            "total": 91.56428571428572,
+            "margin": -2.7928571428571445
+          },
+          "home_away_recent7": {
+            "home": 44.56666666666666,
+            "away": 47.33333333333333,
+            "total": 91.89999999999999,
+            "margin": -2.7666666666666657
+          },
+          "home_away_recent7_n": [
+            3,
+            5
+          ]
+        }
+      },
+      "errors_actual_minus_forecast": {
+        "FT": {
+          "home": -18.331932773109244,
+          "away": -19.705882352941174,
+          "total": -38.03781512605042,
+          "margin": 1.3739495798319297
+        },
+        "HT": {
+          "home": -7.385714285714286,
+          "away": -10.17857142857143,
+          "total": -17.564285714285717,
+          "margin": 2.7928571428571445
+        }
+      },
+      "markets": [
+        {
+          "code": "B013-R2-G05-FT-OU-OVER-175",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "reference_line": 175,
+          "original_line": 174.5,
+          "odds_hk": 0.97,
+          "chosen": false,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "L",
+          "original_grade": "L",
+          "reference_settlement_margin": -36,
+          "original_settlement_margin": -35.5,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G05-FT-AH-ZGL-3.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "ZGL",
+          "reference_line": 3.5,
+          "original_line": 3.5,
+          "odds_hk": 0.92,
+          "chosen": true,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "W",
+          "original_grade": "W",
+          "reference_settlement_margin": 4.5,
+          "original_settlement_margin": 4.5,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G05-HT-OU-OVER-88.5",
+          "period": "HT",
+          "market": "total",
+          "side": "OVER",
+          "reference_line": 88.5,
+          "original_line": 88.5,
+          "odds_hk": 0.96,
+          "chosen": false,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "L",
+          "original_grade": "L",
+          "reference_settlement_margin": -14.5,
+          "original_settlement_margin": -14.5,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G05-HT-AH-ZGL-1.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "ZGL",
+          "reference_line": 1.5,
+          "original_line": 2,
+          "odds_hk": 0.9,
+          "chosen": false,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "W",
+          "original_grade": "W",
+          "reference_settlement_margin": 1.5,
+          "original_settlement_margin": 2,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        }
+      ]
+    },
+    {
+      "id": "100110898",
+      "home": "SC",
+      "away": "GZ",
+      "actual": {
+        "id": "100110898",
+        "home": "SC",
+        "away": "GZ",
+        "league": "CBA",
+        "date": "2026-12-25",
+        "status": "FINAL_REPORTED_SINA",
+        "HT": {
+          "home": 43,
+          "away": 38,
+          "total": 81,
+          "margin": 5
+        },
+        "FT": {
+          "home": 97,
+          "away": 82,
+          "total": 179,
+          "margin": 15
+        },
+        "regulation": {
+          "home": 97,
+          "away": 82,
+          "total": 179,
+          "margin": 15
+        },
+        "quarters": {
+          "home": [
+            26,
+            17,
+            29,
+            25
+          ],
+          "away": [
+            20,
+            18,
+            25,
+            19
+          ]
+        },
+        "OT": false,
+        "sources": [
+          "https://cba.sports.sina.com.cn/cba/schedule/live/",
+          "https://cba.sports.sina.com.cn/cba/schedule/all/?dpc=1",
+          "https://cba.sports.sina.com.cn/cba/schedule/show/22665/"
+        ],
+        "source_quality": "Sina round marked finished, matching individual score pages and schedule FT; same provider. 365Scores independently matches FT for Nanjing, Shanghai, Shenzhen (just ended), Sichuan 97-82 Q4; other snapshots in progress. Primary league collector/API final still unavailable. Secondary result settlement, pending primary reconciliation."
+      },
+      "forecast": {
+        "FT": {
+          "recent7": {
+            "home": 83.71428571428572,
+            "away": 92.92857142857143,
+            "total": 176.64285714285717,
+            "margin": -9.214285714285708
+          },
+          "second_window": {
+            "home": 86.08823529411765,
+            "away": 92.6470588235294,
+            "total": 178.73529411764707,
+            "margin": -6.558823529411754
+          },
+          "second_window_label": "season17",
+          "blend": {
+            "home": 84.90126050420169,
+            "away": 92.78781512605042,
+            "total": 177.68907563025212,
+            "margin": -7.886554621848731
+          },
+          "within60d_date_proxy": {
+            "home": 85.3076923076923,
+            "away": 93.03846153846155,
+            "total": 178.34615384615387,
+            "margin": -7.730769230769241
+          },
+          "home_away_season": {
+            "home": 84.01587301587301,
+            "away": 88.07142857142857,
+            "total": 172.08730158730157,
+            "margin": -4.055555555555557
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 42.64285714285714,
+            "away": 49.5,
+            "total": 92.14285714285714,
+            "margin": -6.857142857142861
+          },
+          "second_window": {
+            "home": 44.5,
+            "away": 51.5,
+            "total": 96,
+            "margin": -7
+          },
+          "second_window_label": "recent5",
+          "blend": {
+            "home": 43.57142857142857,
+            "away": 50.5,
+            "total": 94.07142857142857,
+            "margin": -6.928571428571431
+          },
+          "home_away_recent7": {
+            "home": 40.5,
+            "away": 46.75,
+            "total": 87.25,
+            "margin": -6.25
+          },
+          "home_away_recent7_n": [
+            3,
+            2
+          ]
+        }
+      },
+      "errors_actual_minus_forecast": {
+        "FT": {
+          "home": 12.098739495798313,
+          "away": -10.787815126050418,
+          "total": 1.3109243697478803,
+          "margin": 22.88655462184873
+        },
+        "HT": {
+          "home": -0.5714285714285694,
+          "away": -12.5,
+          "total": -13.07142857142857,
+          "margin": 11.92857142857143
+        }
+      },
+      "markets": [
+        {
+          "code": "B013-R2-G06-FT-OU-OVER-175.5",
+          "period": "FT",
+          "market": "total",
+          "side": "OVER",
+          "reference_line": 175.5,
+          "original_line": 176.5,
+          "odds_hk": 0.97,
+          "chosen": false,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "W",
+          "original_grade": "W",
+          "reference_settlement_margin": 3.5,
+          "original_settlement_margin": 2.5,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G06-FT-AH-SC-11.5",
+          "period": "FT",
+          "market": "spread",
+          "side": "SC",
+          "reference_line": 11.5,
+          "original_line": 10.5,
+          "odds_hk": 0.91,
+          "chosen": true,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "W",
+          "original_grade": "W",
+          "reference_settlement_margin": 26.5,
+          "original_settlement_margin": 25.5,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G06-HT-OU-OVER-90",
+          "period": "HT",
+          "market": "total",
+          "side": "OVER",
+          "reference_line": 90,
+          "original_line": 90,
+          "odds_hk": 0.92,
+          "chosen": false,
+          "agreement": true,
+          "classification": "U",
+          "reference_grade": "L",
+          "original_grade": "L",
+          "reference_settlement_margin": -9,
+          "original_settlement_margin": -9,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        },
+        {
+          "code": "B013-R2-G06-HT-AH-SC-7",
+          "period": "HT",
+          "market": "spread",
+          "side": "SC",
+          "reference_line": 7,
+          "original_line": 6.5,
+          "odds_hk": 0.92,
+          "chosen": false,
+          "agreement": false,
+          "classification": "U",
+          "reference_grade": "W",
+          "original_grade": "W",
+          "reference_settlement_margin": 12,
+          "original_settlement_margin": 11.5,
+          "regulation_only_sensitivity": null,
+          "price_at_reference_verified": false
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "all": {
+      "n": 20,
+      "W": 12,
+      "L": 8,
+      "P": 0
+    },
+    "original": {
+      "n": 20,
+      "W": 12,
+      "L": 8,
+      "P": 0
+    },
+    "selected": {
+      "n": 5,
+      "W": 5,
+      "L": 0,
+      "P": 0
+    },
+    "selected_original": {
+      "n": 5,
+      "W": 5,
+      "L": 0,
+      "P": 0
+    },
+    "not_selected": {
+      "n": 15,
+      "W": 7,
+      "L": 8,
+      "P": 0
+    },
+    "concordant": {
+      "n": 14,
+      "W": 9,
+      "L": 5,
+      "P": 0
+    },
+    "disagreement": {
+      "n": 6,
+      "W": 3,
+      "L": 3,
+      "P": 0
+    },
+    "by_period": {
+      "HT": {
+        "n": 10,
+        "W": 6,
+        "L": 4,
+        "P": 0
+      },
+      "FT": {
+        "n": 10,
+        "W": 6,
+        "L": 4,
+        "P": 0
+      }
+    },
+    "grade_changes_original_to_reference": []
+  },
+  "errors": {
+    "HT": {
+      "total": {
+        "MAE": 13.127142857142857,
+        "bias_actual_minus_forecast": -2.7814285714285716
+      },
+      "margin": {
+        "MAE": 4.087142857142856,
+        "bias_actual_minus_forecast": 3.755714285714285
+      }
+    },
+    "FT": {
+      "total": {
+        "MAE": 21.56638655462184,
+        "bias_actual_minus_forecast": -4.858823529411768
+      },
+      "margin": {
+        "MAE": 9.691596638655458,
+        "bias_actual_minus_forecast": 4.209243697478987
+      }
+    }
+  },
+  "missed_fixtures": [
+    {
+      "id": "100110882",
+      "home": "LN",
+      "away": "TJ",
+      "league": "CBA",
+      "date": "2026-12-25",
+      "status": "FINAL_REPORTED_SINA",
+      "HT": {
+        "home": 67,
+        "away": 60,
+        "total": 127,
+        "margin": 7
+      },
+      "FT": {
+        "home": 109,
+        "away": 103,
+        "total": 212,
+        "margin": 6
+      },
+      "regulation": {
+        "home": 109,
+        "away": 103,
+        "total": 212,
+        "margin": 6
+      },
+      "quarters": {
+        "home": [
+          29,
+          38,
+          17,
+          25
+        ],
+        "away": [
+          28,
+          32,
+          28,
+          15
+        ]
+      },
+      "OT": false,
+      "sources": [
+        "https://cba.sports.sina.com.cn/cba/schedule/live/",
+        "https://cba.sports.sina.com.cn/cba/schedule/all/?dpc=1",
+        "https://cba.sports.sina.com.cn/cba/schedule/show/22660/"
+      ],
+      "source_quality": "Sina round marked finished, matching individual score pages and schedule FT; same provider. 365Scores independently matches FT for Nanjing, Shanghai, Shenzhen (just ended), Sichuan 97-82 Q4; other snapshots in progress. Primary league collector/API final still unavailable. Secondary result settlement, pending primary reconciliation.",
+      "pregame_forecast_frozen": false,
+      "excluded_from_prediction_metrics": true
+    },
+    {
+      "id": "100110900",
+      "home": "XJ",
+      "away": "FJ",
+      "league": "CBA",
+      "date": "2026-12-25",
+      "status": "FINAL_REPORTED_SINA",
+      "HT": {
+        "home": 44,
+        "away": 45,
+        "total": 89,
+        "margin": -1
+      },
+      "FT": {
+        "home": 74,
+        "away": 81,
+        "total": 155,
+        "margin": -7
+      },
+      "regulation": {
+        "home": 74,
+        "away": 81,
+        "total": 155,
+        "margin": -7
+      },
+      "quarters": {
+        "home": [
+          22,
+          22,
+          9,
+          21
+        ],
+        "away": [
+          23,
+          22,
+          20,
+          16
+        ]
+      },
+      "OT": false,
+      "sources": [
+        "https://cba.sports.sina.com.cn/cba/schedule/live/",
+        "https://cba.sports.sina.com.cn/cba/schedule/all/?dpc=1",
+        "https://cba.sports.sina.com.cn/cba/schedule/show/22666/"
+      ],
+      "source_quality": "Sina round marked finished, matching individual score pages and schedule FT; same provider. 365Scores independently matches FT for Nanjing, Shanghai, Shenzhen (just ended), Sichuan 97-82 Q4; other snapshots in progress. Primary league collector/API final still unavailable. Secondary result settlement, pending primary reconciliation.",
+      "pregame_forecast_frozen": false,
+      "excluded_from_prediction_metrics": true
+    }
+  ],
+  "P2": "Original frozen directions and odds preserved; five fixtures unique, no duplicates. Still no strict 20/60 window or confirmed pregame lineups. R2 commit precedes scheduled tipoff; actual start verification remains incomplete.",
+  "P3": "B00 direct source retrieval fixed; B01 total/margin residuals computed; B02/B03 detailed lineup and rotation causal audits remain incomplete despite individual box scores; B04 quarter scores and Ningbo OT retained; B05/B06 independent effect not validated; B07 unchanged quote timestamp limitations.",
+  "P4": "Five selected markers all correct in this small CBA sample, but seven of fifteen other markets correct. This is descriptive, not independent evidence of selection efficacy. No probability claims.",
+  "P5": "Large total errors for Ningbo and Shenzhen; Ningbo OT materially inflates FT total, regulation total 174. Two missing fixtures retained separately.",
+  "P6": "No new approval or Engine modifications. Existing window addendum retained.",
+  "P7": "No valid C1 increment or calibration; no prospective validation conclusion from five fixtures.",
+  "P8": "Direct page opening succeeds where indexed snippet stale. Primary final feed still unavailable; no HAR/PLAY execution.",
+  "P9": "Append-only secondary scoring revision; no overwrite of P12, R1, R2, provisional or quarantine record.",
+  "state": {
+    "engine": "B1.4.4",
+    "challenger": "B1.4.4-C1",
+    "grade": "U",
+    "last_complete_postmortem": "P12",
+    "active_postmortem": "P13",
+    "CBA_secondary_scoring_complete": true,
+    "CBA_primary_reconciliation_pending": true,
+    "NBL_quarantined": 4,
+    "main_ledger_unchanged": true,
+    "C1_validated_increment": 0,
+    "weights_changed": false,
+    "champion_changed": false
+  }
+}
