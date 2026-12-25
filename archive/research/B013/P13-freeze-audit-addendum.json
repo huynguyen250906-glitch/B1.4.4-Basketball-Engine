@@ -1,0 +1,40 @@
+{
+  "batch": "B013",
+  "postmortem": "P13",
+  "revision": "freeze-audit-addendum",
+  "applies_to": "archive/research/B013/P13-provisional-1.json",
+  "applies_to_blob": "1031e3e46f9caecca6f84c260f8ca37e9ceb45b3",
+  "R1": {
+    "commit": "32729e6033e3afe64ac58d432d6c18182ee355e8",
+    "claimed_clock_vn": "2026-12-25T15:23:37+07:00",
+    "commit_created_vn": "2026-12-25T15:54:46+07:00",
+    "scheduled_tipoff_vn": "2026-12-25T15:30:00+07:00",
+    "seconds_after_scheduled_tipoff": 1486,
+    "actual_tipoff_verified": false,
+    "status": "QUARANTINE_PREMATCH_FREEZE_UNPROVEN",
+    "markets": 4,
+    "selected_markers": 1,
+    "decision": "Do not include in confirmed prospective W/L, MAE, ROI, selection validation or C1 sample count unless independent immutable pretip evidence establishes exact prediction and actual tipoff. No accusation of intentional lookahead; timing evidence insufficient. Retain tentative arithmetic only in isolated audit record."
+  },
+  "R2": {
+    "commit": "fa83b466c20b58a7ed1812a9f4959bdcd7a0f2d1",
+    "commit_created_vn": "2026-12-25T16:58:59+07:00",
+    "scheduled_tipoff_vn": "2026-12-25T18:35:00+07:00",
+    "status": "COMMIT_PRE_SCHEDULED_TIPOFF_ACTUAL_START_UNVERIFIED",
+    "markets": 20,
+    "selected_markers": 5
+  },
+  "state": {
+    "markets_frozen_records": 24,
+    "markets_pending_result_confirmation": 24,
+    "markets_quarantined_freeze": 4,
+    "markets_pending_without_freeze_quarantine": 20,
+    "grade": "U",
+    "last_complete_postmortem": "P12",
+    "active_postmortem": "P13",
+    "weights_changed": false,
+    "champion_changed": false,
+    "C1_validated_increment": 0
+  },
+  "research_proposal_unapproved": "Require independently verifiable pretip freeze timestamp and explicit quarantine when commit or content evidence is delayed. Existing actual-start and immutable-freeze rules enforced; no Engine modification."
+}
