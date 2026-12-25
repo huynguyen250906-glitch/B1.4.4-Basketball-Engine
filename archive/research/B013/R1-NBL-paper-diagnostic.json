@@ -1,0 +1,1328 @@
+{
+  "schema_version": 1,
+  "batch": "B013",
+  "revision": "R1-NBL-paper-diagnostic",
+  "engine": "B1.4.4",
+  "challenger": "B1.4.4-C1",
+  "mode": "paper_research_only",
+  "command_time_vn": "2026-12-25T15:21:00+07:00",
+  "latest_clock_verified_before_freeze": "2026-12-25T15:23:37+07:00",
+  "window_end_vn": "2026-12-25T17:21:00+07:00",
+  "checkpoint": "archive/handoffs/P12-2026-12-25/checkpoint.json",
+  "schedule": {
+    "path": "archive/daily/run-51735625161-1/2026-12-25/",
+    "collected_at": "2026-12-25T05:57:59.147289+00:00",
+    "blobs": {
+      "NBA": "7238b201d95efbdd3e40d653d1d375bec1133535",
+      "CBA": "cbbb2fb0f51d50b4fa7b32e564e12d66efcf4e2a",
+      "KBL": "14d468e970d601ee5d1487bb9bc7700af58951db",
+      "NBL": "5d506f0be33117a4498b9f1bd7e34ba12b5a4939"
+    },
+    "nba": "5 fixtures provider Dec25, first at 00:00 VN Dec26; none eligible",
+    "cba": "official collector local CST prioritized over conflicting RealGM times; seven outside window",
+    "kbl": "three scheduled starts elapsed; noon games already live at collector time",
+    "nbl": "scheduled 15:30 VN; official NBL and team preview match; live verification unavailable, no result used"
+  },
+  "original_user_snapshot": {
+    "quote_timestamp": null,
+    "bookmaker": null,
+    "convention": "HK assumed",
+    "settlement_OT_rule": null,
+    "fields": [
+      "total",
+      "over_hk",
+      "under_hk",
+      "home_handicap",
+      "home_hk",
+      "away_hk"
+    ],
+    "entries": [
+      {
+        "league": "CBA",
+        "id": "100110886",
+        "home": "Nanjing Monkey King",
+        "away": "Zhejiang Golden Bulls",
+        "tipoff_vn": "2026-12-25T18:35:00+07:00",
+        "FT": [
+          175.5,
+          0.97,
+          0.92,
+          10.5,
+          0.97,
+          0.92
+        ],
+        "HT": [
+          88.5,
+          0.92,
+          0.96,
+          6,
+          0.92,
+          0.97
+        ],
+        "disposition": "excluded_outside_window"
+      },
+      {
+        "league": "CBA",
+        "id": "100110890",
+        "home": "Ningbo Rockets",
+        "away": "Jiangsu Dragons",
+        "tipoff_vn": "2026-12-25T18:35:00+07:00",
+        "FT": [
+          168,
+          0.96,
+          0.93,
+          4,
+          0.94,
+          0.96
+        ],
+        "HT": [
+          85,
+          0.98,
+          0.91,
+          2,
+          0.93,
+          0.96
+        ],
+        "disposition": "excluded_outside_window"
+      },
+      {
+        "league": "CBA",
+        "id": "100110893",
+        "home": "Shanghai Sharks",
+        "away": "Shandong Hi Speed",
+        "tipoff_vn": "2026-12-25T18:35:00+07:00",
+        "FT": [
+          180.5,
+          0.95,
+          0.95,
+          -13.5,
+          0.96,
+          0.94
+        ],
+        "HT": [
+          92,
+          0.98,
+          0.91,
+          -7.5,
+          0.95,
+          0.95
+        ],
+        "disposition": "excluded_outside_window"
+      },
+      {
+        "league": "CBA",
+        "id": "100110896",
+        "home": "Shenzhen Leopards",
+        "away": "Zhejiang Lions",
+        "tipoff_vn": "2026-12-25T18:35:00+07:00",
+        "FT": [
+          174.5,
+          0.97,
+          0.92,
+          -3.5,
+          0.97,
+          0.92
+        ],
+        "HT": [
+          88.5,
+          0.96,
+          0.92,
+          -2,
+          0.99,
+          0.9
+        ],
+        "disposition": "excluded_outside_window"
+      },
+      {
+        "league": "CBA",
+        "id": "100110898",
+        "home": "Sichuan Blue Whales",
+        "away": "Guangzhou Loong Lions",
+        "tipoff_vn": "2026-12-25T18:35:00+07:00",
+        "FT": [
+          176.5,
+          0.97,
+          0.92,
+          10.5,
+          0.91,
+          0.98
+        ],
+        "HT": [
+          90,
+          0.92,
+          0.96,
+          6.5,
+          0.92,
+          0.97
+        ],
+        "disposition": "excluded_outside_window"
+      },
+      {
+        "league": "CBA",
+        "id": "100110882",
+        "home": "Liaoning Flying Leopards",
+        "away": "Tianjin Pioneers",
+        "tipoff_vn": "2026-12-25T19:00:00+07:00",
+        "FT": [
+          197.5,
+          0.95,
+          0.95,
+          -10.5,
+          0.95,
+          0.95
+        ],
+        "HT": [
+          101,
+          0.92,
+          0.96,
+          -6,
+          0.97,
+          0.92
+        ],
+        "disposition": "excluded_outside_window"
+      },
+      {
+        "league": "CBA",
+        "id": "100110900",
+        "home": "Xinjiang Flying Tigers",
+        "away": "Fujian Sturgeons",
+        "tipoff_vn": "2026-12-25T19:00:00+07:00",
+        "FT": [
+          182,
+          0.95,
+          0.94,
+          -10,
+          0.96,
+          0.94
+        ],
+        "HT": [
+          93,
+          0.95,
+          0.93,
+          -6,
+          0.98,
+          0.91
+        ],
+        "disposition": "excluded_outside_window"
+      },
+      {
+        "league": "KBL",
+        "id": "S49G01N116",
+        "home": "Changwon LG Sakers",
+        "away": "Korea Gas Corporation",
+        "tipoff_vn": "2026-12-25T12:00:00+07:00",
+        "FT": [
+          164,
+          0.94,
+          0.96,
+          4,
+          0.94,
+          0.96
+        ],
+        "HT": [
+          84,
+          0.97,
+          0.92,
+          1.5,
+          0.94,
+          0.96
+        ],
+        "disposition": "excluded_started_or_scheduled_start_elapsed"
+      },
+      {
+        "league": "KBL",
+        "id": "S49G01N115",
+        "home": "Goyang Sono Sky Gunners",
+        "away": "Ulsan Hyundai Mobis Phoebus",
+        "tipoff_vn": "2026-12-25T12:00:00+07:00",
+        "FT": [
+          169.5,
+          0.95,
+          0.95,
+          -3.5,
+          0.95,
+          0.95
+        ],
+        "HT": [
+          87.5,
+          0.97,
+          0.92,
+          -2,
+          0.98,
+          0.91
+        ],
+        "disposition": "excluded_started_or_scheduled_start_elapsed"
+      },
+      {
+        "league": "KBL",
+        "id": "S49G01N117",
+        "home": "Seoul SK Knights",
+        "away": "Seoul Samsung Thunders",
+        "tipoff_vn": "2026-12-25T14:30:00+07:00",
+        "FT": [
+          159,
+          0.91,
+          0.98,
+          -5.5,
+          0.95,
+          0.95
+        ],
+        "HT": [
+          83,
+          0.99,
+          0.9,
+          -3,
+          0.97,
+          0.92
+        ],
+        "disposition": "excluded_started_or_scheduled_start_elapsed"
+      },
+      {
+        "league": "NBL",
+        "id": "401875333",
+        "home": "Sydney Kings",
+        "away": "Illawarra Hawks",
+        "tipoff_vn": "2026-12-25T15:30:00+07:00",
+        "FT": [
+          190.5,
+          0.96,
+          0.94,
+          -5.5,
+          0.93,
+          0.97
+        ],
+        "HT": [
+          96,
+          0.96,
+          0.94,
+          -2.5,
+          0.91,
+          0.99
+        ],
+        "disposition": "eligible_by_schedule"
+      }
+    ]
+  },
+  "history": {
+    "sources": [
+      "https://www.betexplorer.com/basketball/team/sydney-kings/j5mhp12F/results/",
+      "https://www.betexplorer.com/basketball/team/illawarra-hawks/W21MSYWs/results/",
+      "https://www.aussportstipping.com/fixtures/nbl/2026/12/25/sydney_kings_vs_illawarra_hawks/",
+      "https://www.hawks.com.au/news/game-preview-christmas-in-sydney-as-hawks-sydney-kings-rd14-nbl27"
+    ],
+    "columns": [
+      "date_2026_mmdd",
+      "opponent",
+      "venue",
+      "FT_PF",
+      "FT_PA",
+      "HT_PF",
+      "HT_PA",
+      "OT"
+    ],
+    "SYD": [
+      [
+        "12-19",
+        "SEM",
+        "A",
+        86,
+        72,
+        51,
+        38,
+        0
+      ],
+      [
+        "12-17",
+        "CNS",
+        "H",
+        97,
+        70,
+        53,
+        26,
+        0
+      ],
+      [
+        "12-13",
+        "ADL",
+        "A",
+        83,
+        62,
+        42,
+        32,
+        0
+      ],
+      [
+        "12-11",
+        "NZL",
+        "A",
+        87,
+        81,
+        52,
+        38,
+        0
+      ],
+      [
+        "12-06",
+        "PER",
+        "H",
+        89,
+        90,
+        49,
+        48,
+        0
+      ],
+      [
+        "12-04",
+        "ILL",
+        "A",
+        87,
+        100,
+        45,
+        45,
+        0
+      ],
+      [
+        "11-22",
+        "BRI",
+        "A",
+        104,
+        115,
+        52,
+        54,
+        0
+      ],
+      [
+        "11-15",
+        "NZL",
+        "H",
+        111,
+        102,
+        45,
+        45,
+        1
+      ],
+      [
+        "11-13",
+        "CNS",
+        "A",
+        82,
+        84,
+        53,
+        32,
+        0
+      ],
+      [
+        "11-08",
+        "SEM",
+        "H",
+        110,
+        99,
+        54,
+        51,
+        0
+      ],
+      [
+        "10-30",
+        "TAS",
+        "A",
+        71,
+        68,
+        37,
+        31,
+        0
+      ],
+      [
+        "10-28",
+        "PER",
+        "A",
+        99,
+        91,
+        59,
+        42,
+        0
+      ],
+      [
+        "10-25",
+        "MEL",
+        "A",
+        95,
+        105,
+        51,
+        56,
+        0
+      ],
+      [
+        "10-22",
+        "ILL",
+        "A",
+        108,
+        82,
+        48,
+        36,
+        0
+      ],
+      [
+        "10-17",
+        "PER",
+        "H",
+        102,
+        81,
+        52,
+        43,
+        0
+      ],
+      [
+        "10-14",
+        "NZL",
+        "H",
+        101,
+        102,
+        61,
+        51,
+        0
+      ],
+      [
+        "10-11",
+        "ADL",
+        "H",
+        78,
+        84,
+        44,
+        41,
+        0
+      ],
+      [
+        "09-30",
+        "BRI",
+        "H",
+        93,
+        78,
+        43,
+        44,
+        0
+      ],
+      [
+        "09-27",
+        "ILL",
+        "H",
+        121,
+        100,
+        65,
+        45,
+        0
+      ],
+      [
+        "09-20",
+        "CNS",
+        "H",
+        111,
+        90,
+        59,
+        53,
+        0
+      ]
+    ],
+    "ILL": [
+      [
+        "12-20",
+        "MEL",
+        "H",
+        112,
+        97,
+        63,
+        50,
+        0
+      ],
+      [
+        "12-10",
+        "TAS",
+        "H",
+        92,
+        87,
+        43,
+        49,
+        0
+      ],
+      [
+        "12-04",
+        "SYD",
+        "H",
+        100,
+        87,
+        45,
+        45,
+        0
+      ],
+      [
+        "11-21",
+        "TAS",
+        "A",
+        82,
+        95,
+        36,
+        43,
+        0
+      ],
+      [
+        "11-19",
+        "ADL",
+        "H",
+        103,
+        97,
+        46,
+        49,
+        0
+      ],
+      [
+        "11-14",
+        "PER",
+        "A",
+        100,
+        111,
+        48,
+        50,
+        1
+      ],
+      [
+        "11-11",
+        "SEM",
+        "A",
+        120,
+        110,
+        71,
+        54,
+        0
+      ],
+      [
+        "11-07",
+        "ADL",
+        "A",
+        78,
+        106,
+        37,
+        49,
+        0
+      ],
+      [
+        "11-05",
+        "CNS",
+        "A",
+        107,
+        95,
+        61,
+        62,
+        0
+      ],
+      [
+        "10-31",
+        "PER",
+        "A",
+        105,
+        98,
+        51,
+        44,
+        0
+      ],
+      [
+        "10-24",
+        "BRI",
+        "H",
+        81,
+        98,
+        35,
+        55,
+        0
+      ],
+      [
+        "10-22",
+        "SYD",
+        "H",
+        82,
+        108,
+        36,
+        48,
+        0
+      ],
+      [
+        "10-18",
+        "MEL",
+        "A",
+        91,
+        89,
+        56,
+        43,
+        0
+      ],
+      [
+        "10-11",
+        "CNS",
+        "H",
+        100,
+        110,
+        50,
+        57,
+        0
+      ],
+      [
+        "10-09",
+        "TAS",
+        "H",
+        112,
+        122,
+        47,
+        67,
+        0
+      ],
+      [
+        "10-04",
+        "SEM",
+        "A",
+        96,
+        113,
+        41,
+        59,
+        0
+      ],
+      [
+        "10-02",
+        "ADL",
+        "H",
+        114,
+        92,
+        65,
+        35,
+        0
+      ],
+      [
+        "09-27",
+        "SYD",
+        "A",
+        100,
+        121,
+        45,
+        65,
+        0
+      ],
+      [
+        "09-25",
+        "BRI",
+        "A",
+        95,
+        103,
+        42,
+        50,
+        0
+      ],
+      [
+        "09-20",
+        "NZL",
+        "A",
+        81,
+        95,
+        47,
+        54,
+        0
+      ]
+    ],
+    "team_rows": 40,
+    "unique_games": 37,
+    "complete_20_per_team_season": true,
+    "within_60d": {
+      "SYD": 12,
+      "ILL": 10
+    },
+    "quality": "Actual halftime scores transcribed from secondary results pages, FT partial cross-check via club and form guide; season records 13-7 and 9-11, season PA 87.8 and 101.7 match official club preview. Primary full HT/FT audit incomplete; date-level keys only, not verified original publication times. No postgame target input. Historical FT includes OT."
+  },
+  "formula": {
+    "precedent": "B012 R1 diagnostic (FT recent7 + season; HT recent7 + recent5); not full Champion or strict B01 20/60",
+    "matchup": "H=(PF_H+PA_A)/2; A=(PF_A+PA_H)/2; blend arithmetic average of both variant scores",
+    "normalized": "min abs signed gap / pooled observed last7 sample SD only if variant signs agree; not probability",
+    "selection": "B012 exploratory selection rule, highest normalized score among concordant markets, one per fixture; no groups for N<3",
+    "sensitivity": "home/away and 60-day windows shown separately, not fitted weights"
+  },
+  "calculations": {
+    "FT": {
+      "recent7": {
+        "home": 94.07142857142857,
+        "away": 92.78571428571429,
+        "total": 186.85714285714286,
+        "margin": 1.2857142857142776
+      },
+      "season20": {
+        "home": 98.725,
+        "away": 92.675,
+        "total": 191.39999999999998,
+        "margin": 6.049999999999997
+      },
+      "recent5": {
+        "home": 90.5,
+        "away": 86.4,
+        "total": 176.9,
+        "margin": 4.099999999999994
+      },
+      "within60d": {
+        "home": 95.23333333333333,
+        "away": 93.03333333333333,
+        "total": 188.26666666666665,
+        "margin": 2.200000000000003
+      },
+      "home_away_season": {
+        "home": 102.28636363636363,
+        "away": 92.75454545454545,
+        "total": 195.04090909090908,
+        "margin": 9.531818181818181
+      },
+      "blend": {
+        "home": 96.39821428571429,
+        "away": 92.73035714285714,
+        "total": 189.12857142857143,
+        "margin": 3.6678571428571374
+      },
+      "alternate_blend_7_60d": {
+        "home": 94.65238095238095,
+        "away": 92.90952380952382,
+        "total": 187.56190476190477,
+        "margin": 1.7428571428571402
+      },
+      "alternate_blend_7_season": {
+        "home": 96.39821428571429,
+        "away": 92.73035714285714,
+        "total": 189.12857142857143,
+        "margin": 3.6678571428571374
+      },
+      "sd7": {
+        "total": 21.66300335331448,
+        "margin": 13.492502327130392
+      }
+    },
+    "HT": {
+      "recent7": {
+        "home": 48.85714285714286,
+        "away": 45.214285714285715,
+        "total": 94.07142857142858,
+        "margin": 3.642857142857146
+      },
+      "season20": {
+        "home": 51.075,
+        "away": 45.4,
+        "total": 96.475,
+        "margin": 5.675000000000004
+      },
+      "recent5": {
+        "home": 48.3,
+        "away": 41.5,
+        "total": 89.8,
+        "margin": 6.799999999999997
+      },
+      "within60d": {
+        "home": 49.41666666666667,
+        "away": 45.13333333333333,
+        "total": 94.55000000000001,
+        "margin": 4.2833333333333385
+      },
+      "home_away_season": {
+        "home": 52.29545454545455,
+        "away": 46.66818181818182,
+        "total": 98.96363636363637,
+        "margin": 5.627272727272725
+      },
+      "blend": {
+        "home": 48.57857142857143,
+        "away": 43.35714285714286,
+        "total": 91.93571428571428,
+        "margin": 5.2214285714285715
+      },
+      "alternate_blend_7_60d": {
+        "home": 49.136904761904766,
+        "away": 45.173809523809524,
+        "total": 94.3107142857143,
+        "margin": 3.9630952380952422
+      },
+      "alternate_blend_7_season": {
+        "home": 49.96607142857143,
+        "away": 45.30714285714286,
+        "total": 95.27321428571429,
+        "margin": 4.658928571428575
+      },
+      "sd7": {
+        "total": 13.223355960464154,
+        "margin": 9.863352081605639
+      }
+    }
+  },
+  "context": {
+    "sources": [
+      "https://nbl.com.au/news/how-to-watch-talking-points-sydney-v-illawarra-nbl27-christmas",
+      "https://www.sydneykings.com/news/round-14-preview---kings-vs-hawks",
+      "https://www.hawks.com.au/news/game-preview-christmas-in-sydney-as-hawks-sydney-kings-rd14-nbl27",
+      "https://www.nblfixtures.com/games/sydney-kings-vs-illawarra-hawks-2026-12-25"
+    ],
+    "lineups_confirmed": false,
+    "projected": {
+      "SYD": [
+        "Kendric Davis",
+        "Jayden Stone",
+        "Torrey Craig",
+        "Xavier Cooks",
+        "Andrew Carr"
+      ],
+      "ILL": [
+        "Raul Neto",
+        "Tyler Harvey",
+        "Milton Doyle",
+        "Kelan Martin",
+        "Sam Froling"
+      ]
+    },
+    "missing": {
+      "SYD": [
+        "Matthew Dellavedova",
+        "Will Johnston",
+        "Keli Leaupepe",
+        "Makuach Maluach"
+      ],
+      "ILL": [
+        "Mason Peatling"
+      ]
+    },
+    "uncertain": "Makur Maker availability",
+    "rest_full_days": {
+      "SYD": 5,
+      "ILL": 4
+    },
+    "h2h": [
+      [
+        "2026-12-04",
+        87,
+        100
+      ],
+      [
+        "2026-10-22",
+        108,
+        82
+      ],
+      [
+        "2026-09-27",
+        121,
+        100
+      ],
+      [
+        "2026-02-13",
+        120,
+        94
+      ],
+      [
+        "2026-01-29",
+        122,
+        104
+      ]
+    ],
+    "qualitative": "Neto addition, recent Sydney defense, home rebounding; no numerical adjustment. Q1-Q4/pace/possessions/injury/rotation incomplete."
+  },
+  "odds_reconciliation": {
+    "user": {
+      "FT": [
+        190.5,
+        0.96,
+        0.94,
+        -5.5,
+        0.93,
+        0.97
+      ],
+      "HT": [
+        96,
+        0.96,
+        0.94,
+        -2.5,
+        0.91,
+        0.99
+      ]
+    },
+    "reference_scenario": {
+      "FT": [
+        190,
+        0.96,
+        0.94,
+        -6,
+        0.93,
+        0.97
+      ],
+      "HT": [
+        95.5,
+        0.96,
+        0.94,
+        -3.5,
+        0.91,
+        0.99
+      ]
+    },
+    "reference_line_source": "https://static.bovada.lv/sports/basketball/asia/australia/nbl/illawarra-hawks-sydney-kings-202612250330",
+    "reference_source_prices_american": {
+      "FT": [
+        -115,
+        -115,
+        -120,
+        -110
+      ],
+      "HT": [
+        -115,
+        -115,
+        -110,
+        -120
+      ]
+    },
+    "source_price_fields": [
+      "over",
+      "under",
+      "home",
+      "away"
+    ],
+    "other_observed_sources": [
+      {
+        "url": "https://www.ozoon.eu/sports/basketball/asia/australia/nbl/illawarra-hawks-sydney-kings-202612250330",
+        "FT": [
+          190,
+          -6
+        ],
+        "HT": [
+          95.5,
+          -3
+        ]
+      },
+      {
+        "url": "https://www.betfair.com/betting/basketball/australian-nbl/sydney-kings-v-illawarra-hawks/e-36459694",
+        "FT": [
+          189.5,
+          -5.5
+        ]
+      },
+      {
+        "url": "https://agentbets.ai/odds/pinnacle/nbl/",
+        "reported_snapshot_utc": "2026-12-25T05:00:00Z",
+        "FT": [
+          190.5,
+          -6.5
+        ]
+      }
+    ],
+    "policy": "User requested line reconciliation with unchanged original odds. Bovada event page used as single complete cross-book comparison scenario, not verified same-book movement; Ozoon agreement on three lines does not prove independence. Source quote timestamps not established except Pinnacle aggregator. Original snapshot preserved, reference prices synthetic; do not score as actual offered combined prices or real ROI. No 50/25/25, no KU/HAR/PLAY confirmation."
+  },
+  "games": [
+    {
+      "id": "401875333",
+      "league": "NBL",
+      "home": "SYD",
+      "away": "ILL",
+      "tipoff_vn": "2026-12-25T15:30:00+07:00",
+      "user_quote": {
+        "FT": [
+          190.5,
+          0.96,
+          0.94,
+          -5.5,
+          0.93,
+          0.97
+        ],
+        "HT": [
+          96,
+          0.96,
+          0.94,
+          -2.5,
+          0.91,
+          0.99
+        ]
+      },
+      "reference_scenario": {
+        "FT": [
+          190,
+          0.96,
+          0.94,
+          -6,
+          0.93,
+          0.97
+        ],
+        "HT": [
+          95.5,
+          0.96,
+          0.94,
+          -3.5,
+          0.91,
+          0.99
+        ]
+      },
+      "variants": {
+        "FT": {
+          "recent7": {
+            "home": 94.07142857142857,
+            "away": 92.78571428571429,
+            "total": 186.85714285714286,
+            "margin": 1.2857142857142776
+          },
+          "season20": {
+            "home": 98.725,
+            "away": 92.675,
+            "total": 191.39999999999998,
+            "margin": 6.049999999999997
+          },
+          "recent5": {
+            "home": 90.5,
+            "away": 86.4,
+            "total": 176.9,
+            "margin": 4.099999999999994
+          },
+          "within60d": {
+            "home": 95.23333333333333,
+            "away": 93.03333333333333,
+            "total": 188.26666666666665,
+            "margin": 2.200000000000003
+          },
+          "home_away_season": {
+            "home": 102.28636363636363,
+            "away": 92.75454545454545,
+            "total": 195.04090909090908,
+            "margin": 9.531818181818181
+          },
+          "blend": {
+            "home": 96.39821428571429,
+            "away": 92.73035714285714,
+            "total": 189.12857142857143,
+            "margin": 3.6678571428571374
+          },
+          "alternate_blend_7_60d": {
+            "home": 94.65238095238095,
+            "away": 92.90952380952382,
+            "total": 187.56190476190477,
+            "margin": 1.7428571428571402
+          },
+          "alternate_blend_7_season": {
+            "home": 96.39821428571429,
+            "away": 92.73035714285714,
+            "total": 189.12857142857143,
+            "margin": 3.6678571428571374
+          },
+          "sd7": {
+            "total": 21.66300335331448,
+            "margin": 13.492502327130392
+          }
+        },
+        "HT": {
+          "recent7": {
+            "home": 48.85714285714286,
+            "away": 45.214285714285715,
+            "total": 94.07142857142858,
+            "margin": 3.642857142857146
+          },
+          "season20": {
+            "home": 51.075,
+            "away": 45.4,
+            "total": 96.475,
+            "margin": 5.675000000000004
+          },
+          "recent5": {
+            "home": 48.3,
+            "away": 41.5,
+            "total": 89.8,
+            "margin": 6.799999999999997
+          },
+          "within60d": {
+            "home": 49.41666666666667,
+            "away": 45.13333333333333,
+            "total": 94.55000000000001,
+            "margin": 4.2833333333333385
+          },
+          "home_away_season": {
+            "home": 52.29545454545455,
+            "away": 46.66818181818182,
+            "total": 98.96363636363637,
+            "margin": 5.627272727272725
+          },
+          "blend": {
+            "home": 48.57857142857143,
+            "away": 43.35714285714286,
+            "total": 91.93571428571428,
+            "margin": 5.2214285714285715
+          },
+          "alternate_blend_7_60d": {
+            "home": 49.136904761904766,
+            "away": 45.173809523809524,
+            "total": 94.3107142857143,
+            "margin": 3.9630952380952422
+          },
+          "alternate_blend_7_season": {
+            "home": 49.96607142857143,
+            "away": 45.30714285714286,
+            "total": 95.27321428571429,
+            "margin": 4.658928571428575
+          },
+          "sd7": {
+            "total": 13.223355960464154,
+            "margin": 9.863352081605639
+          }
+        }
+      },
+      "markets": [
+        {
+          "code": "B013-R1-G01-FT-OU-UNDER-190",
+          "period": "FT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 190,
+          "odds_hk": 0.94,
+          "price_is_original_user_reference_not_actual_at_new_line": true,
+          "signed_gaps": [
+            -3.142857142857139,
+            1.3999999999999773
+          ],
+          "mean_signed_gap": -0.8714285714285808,
+          "agreement": false,
+          "min_gap": null,
+          "pooled_observed_sd": 21.66300335331448,
+          "normalized_diagnostic": null,
+          "original_home_or_total_line": 190.5,
+          "original_signed_gaps": [
+            -3.642857142857139,
+            0.8999999999999773
+          ],
+          "venue_sensitivity_signed_gap": 5.040909090909082,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        {
+          "code": "B013-R1-G01-FT-AH-ILL-6",
+          "period": "FT",
+          "market": "spread",
+          "side": "ILL",
+          "line": 6,
+          "odds_hk": 0.97,
+          "price_is_original_user_reference_not_actual_at_new_line": true,
+          "signed_gaps": [
+            -4.714285714285722,
+            0.04999999999999716
+          ],
+          "mean_signed_gap": -2.3321428571428626,
+          "agreement": false,
+          "min_gap": null,
+          "pooled_observed_sd": 13.492502327130392,
+          "normalized_diagnostic": null,
+          "original_home_or_total_line": -5.5,
+          "original_signed_gaps": [
+            -4.214285714285722,
+            0.5499999999999972
+          ],
+          "venue_sensitivity_signed_gap": 3.5318181818181813,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        {
+          "code": "B013-R1-G01-HT-OU-UNDER-95.5",
+          "period": "HT",
+          "market": "total",
+          "side": "UNDER",
+          "line": 95.5,
+          "odds_hk": 0.94,
+          "price_is_original_user_reference_not_actual_at_new_line": true,
+          "signed_gaps": [
+            -1.4285714285714164,
+            -5.700000000000003
+          ],
+          "mean_signed_gap": -3.5642857142857096,
+          "agreement": true,
+          "min_gap": 1.4285714285714164,
+          "pooled_observed_sd": 13.223355960464154,
+          "normalized_diagnostic": 0.1080339539253598,
+          "original_home_or_total_line": 96,
+          "original_signed_gaps": [
+            -1.9285714285714164,
+            -6.200000000000003
+          ],
+          "venue_sensitivity_signed_gap": 3.4636363636363683,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        },
+        {
+          "code": "B013-R1-G01-HT-AH-SYD--3.5",
+          "period": "HT",
+          "market": "spread",
+          "side": "SYD",
+          "line": -3.5,
+          "odds_hk": 0.91,
+          "price_is_original_user_reference_not_actual_at_new_line": true,
+          "signed_gaps": [
+            0.1428571428571459,
+            3.299999999999997
+          ],
+          "mean_signed_gap": 1.7214285714285715,
+          "agreement": true,
+          "min_gap": 0.1428571428571459,
+          "pooled_observed_sd": 9.863352081605639,
+          "normalized_diagnostic": 0.014483630075779514,
+          "original_home_or_total_line": -2.5,
+          "original_signed_gaps": [
+            1.142857142857146,
+            4.299999999999997
+          ],
+          "venue_sensitivity_signed_gap": 2.127272727272725,
+          "grade": "U",
+          "probability": null,
+          "EV": null
+        }
+      ],
+      "selected": {
+        "code": "B013-R1-G01-HT-OU-UNDER-95.5",
+        "period": "HT",
+        "market": "total",
+        "side": "UNDER",
+        "line": 95.5,
+        "odds_hk": 0.94,
+        "price_is_original_user_reference_not_actual_at_new_line": true,
+        "signed_gaps": [
+          -1.4285714285714164,
+          -5.700000000000003
+        ],
+        "mean_signed_gap": -3.5642857142857096,
+        "agreement": true,
+        "min_gap": 1.4285714285714164,
+        "pooled_observed_sd": 13.223355960464154,
+        "normalized_diagnostic": 0.1080339539253598,
+        "original_home_or_total_line": 96,
+        "original_signed_gaps": [
+          -1.9285714285714164,
+          -6.200000000000003
+        ],
+        "venue_sensitivity_signed_gap": 3.4636363636363683,
+        "grade": "U",
+        "probability": null,
+        "EV": null
+      },
+      "confirmed_lineup": false,
+      "official_selection": null
+    }
+  ],
+  "paper_groups": [],
+  "coverage": {
+    "fixtures_checked_user": 11,
+    "fixtures_checked_all": 16,
+    "eligible_schedule": 1,
+    "confirmed_lineups": 0,
+    "diagnostic_markets": 4,
+    "paper_selected_marker": 1,
+    "groups": 0
+  },
+  "decision": {
+    "full_engine_ready": false,
+    "official_cash_selections": [],
+    "cash_recommendation": "none",
+    "C1_full_executed": false,
+    "grade": "U",
+    "weights_changed": false,
+    "champion_changed": false,
+    "probabilities_calibrated": false
+  },
+  "postmortem": {
+    "next": "P13",
+    "rule": "Score four frozen directional reference-scenario codes (including disagreement) with original/reference line comparisons separately; label simulated reference price not executable or real ROI, actual HT/FT and OT audit; paper-selected marker separately; no groups, no double count, no C1 validated count increment; if actual start earlier than freeze or cutoff evidence conflicts quarantine record; source audit; no model promotion."
+  }
+}
