@@ -1,0 +1,1778 @@
+{
+  "schema_version": "B014-R3-reanalysis-1",
+  "batch": "B014",
+  "revision": "R3",
+  "analysis_record_created_at": "2026-12-25T16:38:54.455955+00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "mode": "paper_research_only",
+  "engine": "B1.4.4 + approved C1 operating overlay",
+  "analysis_type": "Manual evidence-based B00-B08 review plus proposed A1 arithmetic comparator; not a trained full engine run.",
+  "authorization": "User requested detailed reanalysis of all five manually supplied fixtures. Prior archive-update authorization persists.",
+  "scope": {
+    "fixtures": 5,
+    "markets": 20,
+    "odds_sides": 40,
+    "manual_upload_window_filter_applied": false,
+    "naked_analysis_discovery_horizon_minutes": 180,
+    "discovery_extension_minutes": 30
+  },
+  "original": {
+    "path": "archive/research/B014/2026-12-25-NBA-user-snapshot.json",
+    "blob_sha": "e4b171a1a4889175e6e430a9a29446f115b43554",
+    "bookmaker": null,
+    "quote_timestamp": null
+  },
+  "prior_snapshots": [
+    {
+      "path": "archive/research/B014/R1-NYK-SAS-paper-diagnostic.json",
+      "commit": "55b0b3393177cf58c99d90e2f99c5054bf06e570"
+    },
+    {
+      "path": "archive/research/B014/R2-remaining-NBA-paper-diagnostic.json",
+      "commit": "835fa916729bb0ec512b902b5365a683f35ca44f"
+    },
+    {
+      "path": "archive/research/B014/R2-paper-group-supplement.json",
+      "commit": "0fb75dd2da864bfdfd8273dad7295cc534b79bad"
+    }
+  ],
+  "prior_findings": "Original arithmetic reproduces. HT7/5 was a limited diagnostic, not the specified observed HT7/20. Expanded data changes market robustness and three markers.",
+  "methods": {
+    "A1": "Baseline-A1-proposed: cross PF/PA per 7 and 20 windows, equal blend; observed HT separately.",
+    "overlap": "Seven recent games collectively 67.5%; older thirteen 32.5%. Windows are not independent evidence.",
+    "index": "min same-direction window gap / pooled observed last7 SD. Not a fitted residual SD, win probability, edge or EV.",
+    "box_possessions": "Shared=(own(FGA+0.44FTA-ORB+team_TOV)+opponent(...))/2; regulation Q1-Q4 only for strength rates. Not official NBA pace.",
+    "weights": "No 45/25/20/10 default, no newly fitted module weights, no majority voting.",
+    "B07": "Preserve original HK odds. No book identity, opening/closing movement or market consensus inferred. KU/HAR/PLAY source weighting not executed without those observations."
+  },
+  "source_cutoff": {
+    "injury": {
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_11_30AM.pdf",
+      "published_at": "2026-12-25T11:30:00-05:00",
+      "retrieved_at": "2026-12-25T16:39:08.603890+00:00",
+      "sha256": "edbc1ad2eed6974ec6c878c64cf6b1d6941e1ba995afc9491ec9a77e959b4d41",
+      "pages": 4,
+      "comparison_to_1115_report": "Only report header time differs; all listed statuses and reasons unchanged."
+    },
+    "latest_historical_game_date": "2026-12-23",
+    "game_status_check_url": "https://www.nba.com/game/sas-vs-nyk-0022600010",
+    "game_status_check_at": "2026-12-25T16:39:08+00:00",
+    "game_status_observed": "Schedule remains December25 12:00PMET. No live/final score displayed. First scheduled tipoff17:00UTC."
+  },
+  "coverage": {
+    "B00": "Identity/date/points/counts checked; original publication time, player IDs, bookmaker timestamp and confirmed future lineups remain unresolved.",
+    "B01": "200 target regular team-games,181 unique official books; actual FT/HT/Q/OT,7vs13,20,venue,shot counts and estimated rates. Full-season opponent-adjusted model absent.",
+    "B02": "Full active/DNP FT and HT player boxes in evidence. Team5/7/20 and available appearance windows audited; absent players and current statuses separated. No quantified injury values or verified future minute caps.",
+    "B03": "Current coach/roster and observed rotation reviewed. No unsupported coaching intention or fitted lineup effect.",
+    "B04": "One linked Q1-Q4/HT/OT trajectory per game; no six independent votes. PBP retrieved in gamebooks, but no possession/stint/clutch/garbage model executed.",
+    "B05": "Five verified dated official H2H per pairing,25total; stage/roster/time mismatch and overlap retained.",
+    "B06": "Last-game venues,intervening calendar rest,exact observed player minutes,and Cup workload reviewed; exact flights/hourly load incomplete.",
+    "B07": "All20markets and40odds preserved; FT-OT settlement assumption explicit; no price-movement claim.",
+    "B08": "Pair-specific contradictory evidence and scenario sensitivity change decisions. No probability/EV calibration."
+  },
+  "validation": {
+    "input_gamebook_records": 196,
+    "unique_regular_games": 181,
+    "duplicated_gamebook_records": 15,
+    "target_team_observations_expected": 200,
+    "target_team_observations_found": 200,
+    "target_team_count": 10,
+    "known_original_FT_rows_verified": 200,
+    "known_original_HT_rows_verified": 70,
+    "unique_regular_pdf_pages": 3427,
+    "all_input_pdf_pages_including_duplicates": 3705,
+    "unique_regular_FT_player_box_rows_including_DNP_both_sides": 4701,
+    "all_input_FT_player_rows_including_duplicates": 5101,
+    "date_min": "2026-11-08",
+    "date_max": "2026-12-23",
+    "all_games_before_target_provider_date": true,
+    "datasets": [
+      {
+        "path": "/workspace/scratch/2ca1ed62a03b/engine_audit/primary_books/boxscores_parsed.json",
+        "created_at": "2026-12-25T16:31:24.847709+00:00",
+        "coverage": {
+          "pdfs": 40,
+          "games_with_all_validation_checks_passed": 40,
+          "games_with_errors": 0,
+          "FT_player_rows": 1012
+        }
+      },
+      {
+        "path": "/workspace/scratch/2ca1ed62a03b/boston_lakers/primary_books/boxscores_parsed.json",
+        "created_at": "2026-12-25T16:32:31.997273+00:00",
+        "coverage": {
+          "pdfs": 78,
+          "games_with_all_validation_checks_passed": 78,
+          "games_with_errors": 0,
+          "FT_player_rows": 2083
+        }
+      },
+      {
+        "path": "/workspace/scratch/2ca1ed62a03b/min_gsw/primary_books/boxscores_parsed.json",
+        "created_at": "2026-12-25T16:31:49.068355+00:00",
+        "coverage": {
+          "pdfs": 78,
+          "games_with_all_validation_checks_passed": 78,
+          "games_with_errors": 0,
+          "FT_player_rows": 2006
+        }
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "fixture_code": "B014-G01",
+      "home": "NYK",
+      "away": "SAS",
+      "nba_game_id": "0022600010",
+      "scheduled_start_vn": "2026-12-26T00:00:00+07:00",
+      "history": {
+        "FT": {
+          "last5": {
+            "home": 103.9,
+            "away": 109.6,
+            "total": 213.5,
+            "home_margin": -5.699999999999989,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 105.0,
+            "away": 109.35714285714286,
+            "total": 214.35714285714286,
+            "home_margin": -4.357142857142861,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 106.375,
+            "away": 111.575,
+            "total": 217.95,
+            "home_margin": -5.200000000000003,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 107.11538461538461,
+            "away": 112.76923076923077,
+            "total": 219.8846153846154,
+            "home_margin": -5.65384615384616,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 107.9125,
+            "away": 112.9625,
+            "total": 220.875,
+            "home_margin": -5.050000000000011,
+            "n": [
+              8,
+              10
+            ]
+          },
+          "blend7_20": {
+            "home": 105.6875,
+            "away": 110.46607142857144,
+            "total": 216.1535714285714,
+            "home_margin": -4.778571428571432
+          }
+        },
+        "HT": {
+          "last5": {
+            "home": 49.6,
+            "away": 53.1,
+            "total": 102.7,
+            "home_margin": -3.5,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 50.85714285714286,
+            "away": 54.0,
+            "total": 104.85714285714286,
+            "home_margin": -3.142857142857139,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 52.849999999999994,
+            "away": 55.5,
+            "total": 108.35,
+            "home_margin": -2.6500000000000057,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 53.92307692307692,
+            "away": 56.30769230769231,
+            "total": 110.23076923076923,
+            "home_margin": -2.384615384615387,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 53.9125,
+            "away": 57.9125,
+            "total": 111.825,
+            "home_margin": -4.0,
+            "n": [
+              8,
+              10
+            ]
+          },
+          "blend7_20": {
+            "home": 51.85357142857143,
+            "away": 54.75,
+            "total": 106.60357142857143,
+            "home_margin": -2.8964285714285722
+          }
+        },
+        "regulation": {
+          "last5": {
+            "home": 103.9,
+            "away": 109.6,
+            "total": 213.5,
+            "home_margin": -5.699999999999989,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 104.35714285714286,
+            "away": 108.35714285714286,
+            "total": 212.71428571428572,
+            "home_margin": -4.0,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 105.725,
+            "away": 110.9,
+            "total": 216.625,
+            "home_margin": -5.175000000000011,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 106.46153846153845,
+            "away": 112.26923076923077,
+            "total": 218.73076923076923,
+            "home_margin": -5.807692307692321,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 107.9125,
+            "away": 112.9625,
+            "total": 220.875,
+            "home_margin": -5.050000000000011,
+            "n": [
+              8,
+              10
+            ]
+          },
+          "blend7_20": {
+            "home": 105.04107142857143,
+            "away": 109.62857142857143,
+            "total": 214.66964285714286,
+            "home_margin": -4.587500000000006
+          }
+        }
+      },
+      "markets": [
+        {
+          "code": "B014-R3-G01-FT-TX",
+          "period": "FT",
+          "market": "total",
+          "line": 214,
+          "odds_HK": {
+            "OVER": 0.96,
+            "UNDER": 0.96
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "OVER",
+          "gaps_positive_over_or_home": {
+            "last5": -0.5,
+            "last7": 0.3571428571428612,
+            "last20": 3.9499999999999886,
+            "older13": 5.884615384615387,
+            "venue20": 6.875,
+            "blend7_20": 2.1535714285714107
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 14.348552274740207,
+          "descriptive_min_gap_over_sd": 0.0248905151059449,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "Tài FT214 chỉ vượt 0.357 điểm ở mẫu7; mốc regulation gộp214.670. Độ nhạy OT và roster làm hướng này yếu."
+        },
+        {
+          "code": "B014-R3-G01-FT-HDC",
+          "period": "FT",
+          "market": "handicap",
+          "line": 5,
+          "odds_HK": {
+            "NYK": 0.93,
+            "SAS": 1.01
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "NYK",
+          "gaps_positive_over_or_home": {
+            "last5": -0.6999999999999886,
+            "last7": 0.6428571428571388,
+            "last20": -0.20000000000000284,
+            "older13": -0.6538461538461604,
+            "venue20": -0.05000000000001137,
+            "blend7_20": 0.22142857142856798
+          },
+          "windows7_20_agree": false,
+          "observed_sd7": 7.5419461931886245,
+          "descriptive_min_gap_over_sd": null,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "NYK+5 FT: mẫu7 còn đệm0.643 nhưng mẫu20 âm0.200 và mẫu sân âm0.050; không đồng thuận."
+        },
+        {
+          "code": "B014-R3-G01-HT-TX",
+          "period": "HT",
+          "market": "total",
+          "line": 108.5,
+          "odds_HK": {
+            "OVER": 0.94,
+            "UNDER": 0.98
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "UNDER",
+          "gaps_positive_over_or_home": {
+            "last5": -5.799999999999997,
+            "last7": -3.642857142857139,
+            "last20": -0.15000000000000568,
+            "older13": 1.7307692307692264,
+            "venue20": 3.325000000000003,
+            "blend7_20": -1.8964285714285722
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 11.266258093465257,
+          "descriptive_min_gap_over_sd": 0.013314092288282465,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "Xỉu HT108.5: mẫu20 chỉ còn đệm0.150, mẫu đúng sân cho111.825; hạ mã cũ vì phản chứng có tác động thực tế."
+        },
+        {
+          "code": "B014-R3-G01-HT-HDC",
+          "period": "HT",
+          "market": "handicap",
+          "line": 2.5,
+          "odds_HK": {
+            "NYK": 0.99,
+            "SAS": 0.95
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "SAS",
+          "gaps_positive_over_or_home": {
+            "last5": -1.0,
+            "last7": -0.6428571428571388,
+            "last20": -0.15000000000000568,
+            "older13": 0.1153846153846132,
+            "venue20": -1.5,
+            "blend7_20": -0.39642857142857224
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 7.956728210107708,
+          "descriptive_min_gap_over_sd": 0.018851969809582723,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "SAS-2.5 HT cùng hướng7/20/đúng sân, nhưng đệm20 chỉ0.150 và blend0.396; nghiêng nhẹ, U, ngoài nhóm."
+        }
+      ],
+      "module_evidence": {
+        "B01": "NYK7 FT108.286/109.857, older13 108.615/109.692; SAS7 108.857/101.714, older13 115.846/105.615. Reg-possession proxy7 NYK97.81,SAS99.29; SAS DRtg proxy101.14.",
+        "B02_B03": "Brunson trở lại37:33 ngày23/12 sau vắng21/12; Clarkson không ra sân cả7 trận (0/7 appearances), hiệnAvailable. Fox/Keldon vắng trọn7 đã nằm trong baseline. Wembanyama/Vassell cùng trở lại23/12; không trừ lại PPG người vắng.",
+        "B04": "NYK23/12 Q23/36/31/24 so vớiUTA30/35/38/24; SAS23/12 Q9/35/24/26 so vớiBKN21/15/26/28. SAS Q1 3/23FG rồi đảo HT44-36; một trận lạnh ném không tạo quy luật Q1.",
+        "B05": "Năm Finals: FTmean206.4,HTmean107.2; SAS HTmean+5.6 nhưng bỏ duy nhất outlier+27 còn+0.25. Dùng độ nhạy, không xóa trận để chọn cửa.",
+        "B08": "Đổi UnderHT sang SASHT vì phản chứng sân bác total mạnh hơn handicap. Đệm0.15 nhỏ; M01 không vàoD1. Kịch bản Clarkson hỗ trợ bench/Brunson đầy đủ làm biên SAS dễ mất; không gán xác suất."
+      }
+    },
+    {
+      "fixture_code": "B014-G02",
+      "home": "BOS",
+      "away": "MIA",
+      "nba_game_id": "0022600011",
+      "scheduled_start_vn": "2026-12-26T02:30:00+07:00",
+      "history": {
+        "FT": {
+          "last5": {
+            "home": 121.30000000000001,
+            "away": 114.5,
+            "total": 235.8,
+            "home_margin": 6.800000000000011,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 118.35714285714286,
+            "away": 112.57142857142857,
+            "total": 230.92857142857144,
+            "home_margin": 5.785714285714292,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 113.75,
+            "away": 112.225,
+            "total": 225.975,
+            "home_margin": 1.5250000000000057,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 111.26923076923077,
+            "away": 112.03846153846155,
+            "total": 223.30769230769232,
+            "home_margin": -0.7692307692307736,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 116.4920634920635,
+            "away": 109.9047619047619,
+            "total": 226.3968253968254,
+            "home_margin": 6.587301587301596,
+            "n": [
+              9,
+              7
+            ]
+          },
+          "blend7_20": {
+            "home": 116.05357142857143,
+            "away": 112.39821428571429,
+            "total": 228.45178571428573,
+            "home_margin": 3.6553571428571487
+          }
+        },
+        "HT": {
+          "last5": {
+            "home": 59.9,
+            "away": 57.7,
+            "total": 117.6,
+            "home_margin": 2.1999999999999957,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 57.785714285714285,
+            "away": 57.5,
+            "total": 115.28571428571428,
+            "home_margin": 0.2857142857142847,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 56.425,
+            "away": 56.075,
+            "total": 112.5,
+            "home_margin": 0.3499999999999943,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 55.69230769230769,
+            "away": 55.30769230769231,
+            "total": 111.0,
+            "home_margin": 0.3846153846153868,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 58.16666666666667,
+            "away": 55.920634920634924,
+            "total": 114.0873015873016,
+            "home_margin": 2.246031746031747,
+            "n": [
+              9,
+              7
+            ]
+          },
+          "blend7_20": {
+            "home": 57.105357142857144,
+            "away": 56.7875,
+            "total": 113.89285714285714,
+            "home_margin": 0.3178571428571395
+          }
+        },
+        "regulation": {
+          "last5": {
+            "home": 119.6,
+            "away": 113.1,
+            "total": 232.7,
+            "home_margin": 6.5,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 117.14285714285714,
+            "away": 111.57142857142857,
+            "total": 228.71428571428572,
+            "home_margin": 5.571428571428569,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 113.32499999999999,
+            "away": 111.875,
+            "total": 225.2,
+            "home_margin": 1.4499999999999886,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 111.26923076923077,
+            "away": 112.03846153846155,
+            "total": 223.30769230769232,
+            "home_margin": -0.7692307692307736,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 115.54761904761905,
+            "away": 109.12698412698413,
+            "total": 224.6746031746032,
+            "home_margin": 6.4206349206349245,
+            "n": [
+              9,
+              7
+            ]
+          },
+          "blend7_20": {
+            "home": 115.23392857142856,
+            "away": 111.72321428571428,
+            "total": 226.95714285714286,
+            "home_margin": 3.510714285714279
+          }
+        }
+      },
+      "markets": [
+        {
+          "code": "B014-R3-G02-FT-TX",
+          "period": "FT",
+          "market": "total",
+          "line": 227,
+          "odds_HK": {
+            "OVER": 0.95,
+            "UNDER": 0.99
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "OVER",
+          "gaps_positive_over_or_home": {
+            "last5": 8.800000000000011,
+            "last7": 3.928571428571445,
+            "last20": -1.0250000000000057,
+            "older13": -3.692307692307679,
+            "venue20": -0.6031746031746081,
+            "blend7_20": 1.4517857142857338
+          },
+          "windows7_20_agree": false,
+          "observed_sd7": 20.35576436435495,
+          "descriptive_min_gap_over_sd": null,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "Tổng FT227: mẫu7 230.929, mẫu20 225.975; mốc bỏ riêng OT226.957. Không giữ đồng thuận Tài."
+        },
+        {
+          "code": "B014-R3-G02-FT-HDC",
+          "period": "FT",
+          "market": "handicap",
+          "line": -6.5,
+          "odds_HK": {
+            "BOS": 0.97,
+            "MIA": 0.97
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "MIA",
+          "gaps_positive_over_or_home": {
+            "last5": 0.30000000000001137,
+            "last7": -0.7142857142857082,
+            "last20": -4.974999999999994,
+            "older13": -7.269230769230774,
+            "venue20": 0.08730158730159587,
+            "blend7_20": -2.8446428571428513
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 13.190003429726259,
+          "descriptive_min_gap_over_sd": 0.05415356547034137,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "MIA+6.5 FT: chung7/20 có hỗ trợ, nhưng đúng sân BOS+6.587 vượt line; yếu hơn lựa chọn HT."
+        },
+        {
+          "code": "B014-R3-G02-HT-TX",
+          "period": "HT",
+          "market": "total",
+          "line": 117,
+          "odds_HK": {
+            "OVER": 0.99,
+            "UNDER": 0.92
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "UNDER",
+          "gaps_positive_over_or_home": {
+            "last5": 0.5999999999999943,
+            "last7": -1.7142857142857224,
+            "last20": -4.5,
+            "older13": -6.0,
+            "venue20": -2.912698412698404,
+            "blend7_20": -3.107142857142861
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 12.542309349139966,
+          "descriptive_min_gap_over_sd": 0.13668022902044527,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "Xỉu HT117: mốc7/20 113.893 và đúng sân114.087, nhưng last5 117.600 là phản chứng; phương án phụ."
+        },
+        {
+          "code": "B014-R3-G02-HT-HDC",
+          "period": "HT",
+          "market": "handicap",
+          "line": -3.5,
+          "odds_HK": {
+            "BOS": 0.99,
+            "MIA": 0.95
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "MIA",
+          "gaps_positive_over_or_home": {
+            "last5": -1.3000000000000043,
+            "last7": -3.2142857142857153,
+            "last20": -3.1500000000000057,
+            "older13": -3.115384615384613,
+            "venue20": -1.253968253968253,
+            "blend7_20": -3.1821428571428605
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 11.381898745271767,
+          "descriptive_min_gap_over_sd": 0.27675522955329124,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "MIA+3.5 HT: mốc7 BOS+0.286,20 BOS+0.350,đúng sân BOS+2.246; giữ làm mã paper chính của trận."
+        }
+      ],
+      "module_evidence": {
+        "B01": "BOS7 121.143/109.571 vs older13 108.462/101.923; MIA7 115.571/115.571 vs older13 122.154/114.077. MIA HT gần như không đổi nhưng Q4 mẫu7 26-33.",
+        "B02_B03": "WigginsAvailable. Boston có Tatum/White/George/Queta chỉ4/5 appearances, Pritchard3/5; mẫu trộn nghỉ luân phiên. Miami Giannis/Bam5/5, khoảng30.75/34.45 phút mỗi lần ra sân. Không coi25phút trận thua cách biệt là bằng chứng giới hạn y tế.",
+        "B04": "BOS23/12 HT40-51,reg90-90,FT107-104OT; Q29/11/28/22/17 vsPOR31/20/15/24/14. MIA23/12 HT55-64,FT110-143; CHI21/41three vàQ4 44-27.",
+        "B05": "BOS4-1FT trong5H2H nhưng personnel cũ; không suy FT win streak thành HT cover. Chuỗi mùa thường hiện10W, khác với thắng7/7 cửa sổ.",
+        "B08": "MIAHT phù hợp hơn MIAFT vì dữ liệu late-game và sân. Các trụ cột Boston không bị báo Out trong report hiện tại, nhưng lineup chưa xác nhận; tính đại diện của mẫu nghỉ luân phiên là phản chứng; chỉ U. XỉuHT phụ có phản chứng last5."
+      }
+    },
+    {
+      "fixture_code": "B014-G03",
+      "home": "LAL",
+      "away": "PHI",
+      "nba_game_id": "0022600012",
+      "scheduled_start_vn": "2026-12-26T05:00:00+07:00",
+      "history": {
+        "FT": {
+          "last5": {
+            "home": 117.5,
+            "away": 108.5,
+            "total": 226.0,
+            "home_margin": 9.0,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 115.85714285714286,
+            "away": 107.07142857142857,
+            "total": 222.92857142857144,
+            "home_margin": 8.785714285714292,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 114.975,
+            "away": 111.075,
+            "total": 226.05,
+            "home_margin": 3.8999999999999915,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 114.5,
+            "away": 113.23076923076923,
+            "total": 227.73076923076923,
+            "home_margin": 1.2692307692307736,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 112.75,
+            "away": 110.375,
+            "total": 223.125,
+            "home_margin": 2.375,
+            "n": [
+              8,
+              8
+            ]
+          },
+          "blend7_20": {
+            "home": 115.41607142857143,
+            "away": 109.07321428571429,
+            "total": 224.48928571428573,
+            "home_margin": 6.342857142857142
+          }
+        },
+        "HT": {
+          "last5": {
+            "home": 62.4,
+            "away": 56.8,
+            "total": 119.19999999999999,
+            "home_margin": 5.600000000000001,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 61.357142857142854,
+            "away": 56.35714285714286,
+            "total": 117.71428571428572,
+            "home_margin": 4.999999999999993,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 59.6,
+            "away": 56.925,
+            "total": 116.525,
+            "home_margin": 2.6750000000000043,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 58.65384615384615,
+            "away": 57.230769230769226,
+            "total": 115.88461538461539,
+            "home_margin": 1.423076923076927,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 57.9375,
+            "away": 59.5,
+            "total": 117.4375,
+            "home_margin": -1.5625,
+            "n": [
+              8,
+              8
+            ]
+          },
+          "blend7_20": {
+            "home": 60.47857142857143,
+            "away": 56.64107142857143,
+            "total": 117.11964285714286,
+            "home_margin": 3.8374999999999986
+          }
+        },
+        "regulation": {
+          "last5": {
+            "home": 117.5,
+            "away": 108.5,
+            "total": 226.0,
+            "home_margin": 9.0,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 115.85714285714286,
+            "away": 107.07142857142857,
+            "total": 222.92857142857144,
+            "home_margin": 8.785714285714292,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 114.8,
+            "away": 111.0,
+            "total": 225.8,
+            "home_margin": 3.799999999999997,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 114.23076923076923,
+            "away": 113.11538461538461,
+            "total": 227.34615384615384,
+            "home_margin": 1.1153846153846132,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 112.3125,
+            "away": 110.1875,
+            "total": 222.5,
+            "home_margin": 2.125,
+            "n": [
+              8,
+              8
+            ]
+          },
+          "blend7_20": {
+            "home": 115.32857142857142,
+            "away": 109.03571428571428,
+            "total": 224.36428571428573,
+            "home_margin": 6.2928571428571445
+          }
+        }
+      },
+      "markets": [
+        {
+          "code": "B014-R3-G03-FT-TX",
+          "period": "FT",
+          "market": "total",
+          "line": 220,
+          "odds_HK": {
+            "OVER": 0.96,
+            "UNDER": 0.98
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "OVER",
+          "gaps_positive_over_or_home": {
+            "last5": 6.0,
+            "last7": 2.928571428571445,
+            "last20": 6.050000000000011,
+            "older13": 7.730769230769226,
+            "venue20": 3.125,
+            "blend7_20": 4.489285714285728
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 12.650051759728477,
+          "descriptive_min_gap_over_sd": 0.23150667556116816,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "Tài FT220 có mốc7/20 224.489; ghép ba trận gần không Luka với PHI7 ra219.524 nên hướng tổng không ổn định theo roster."
+        },
+        {
+          "code": "B014-R3-G03-FT-HDC",
+          "period": "FT",
+          "market": "handicap",
+          "line": -1,
+          "odds_HK": {
+            "LAL": 1.03,
+            "PHI": 0.9
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "LAL",
+          "gaps_positive_over_or_home": {
+            "last5": 8.0,
+            "last7": 7.785714285714292,
+            "last20": 2.8999999999999915,
+            "older13": 0.2692307692307736,
+            "venue20": 1.375,
+            "blend7_20": 5.342857142857142
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 11.705716958982459,
+          "descriptive_min_gap_over_sd": 0.24774219384953242,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "LAL-1 FT cùng hướng7/20/đúng sân: +8.786/+3.900/+2.375; ưu tiên thay mã HT cũ, nhưng LeBron probable và Brown trở lại là phản chứng."
+        },
+        {
+          "code": "B014-R3-G03-HT-TX",
+          "period": "HT",
+          "market": "total",
+          "line": 115,
+          "odds_HK": {
+            "OVER": 0.98,
+            "UNDER": 0.94
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "OVER",
+          "gaps_positive_over_or_home": {
+            "last5": 4.199999999999989,
+            "last7": 2.7142857142857224,
+            "last20": 1.5250000000000057,
+            "older13": 0.8846153846153868,
+            "venue20": 2.4375,
+            "blend7_20": 2.119642857142864
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 6.1663449079507,
+          "descriptive_min_gap_over_sd": 0.2473102012236968,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "Tài HT115 có mốc7/20 117.120, đúng sân117.438; phương án phụ gần FT handicap theo index, không gọi thấp xa."
+        },
+        {
+          "code": "B014-R3-G03-HT-HDC",
+          "period": "HT",
+          "market": "handicap",
+          "line": -0.5,
+          "odds_HK": {
+            "LAL": 0.98,
+            "PHI": 0.96
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "LAL",
+          "gaps_positive_over_or_home": {
+            "last5": 5.100000000000001,
+            "last7": 4.499999999999993,
+            "last20": 2.1750000000000043,
+            "older13": 0.9230769230769269,
+            "venue20": -2.0625,
+            "blend7_20": 3.3374999999999986
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 9.684302467690395,
+          "descriptive_min_gap_over_sd": 0.22459025905649133,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "LAL-0.5 HT: trung bình chung LAL+3.838 nhưng đúng sân PHI+1.563; bỏ khỏi ưu tiên chính."
+        }
+      ],
+      "module_evidence": {
+        "B01": "LAL7 116.429/114.714 vs older13 113.769/109.692. PHI7 PF99.429 giảm so116.769 older13, PA115.286 gần115.231: vấn đề mẫu gần là tấn công.",
+        "B02_B03": "DoncicOUT,EmbiidOUT,LeBron/BonaProbable. Luka4/7,16/20; Reaves7/7,14/20; Brown3/7,10/20 với phút25:22,31:50,31:18 khi trở lại. Reaves/Kessler/Grimes có rotation thực tế; không gán thay thế hoàn toàn giá trị Luka.",
+        "B04": "LAL23/12 Q37/21/24/28 vsDEN41/30/36/25,HT58-71,FT110-132. PHI23/12 Q20/27/20/30 vsHOU27/38/32/27,HT47-65,FT97-124; HOU17/33three, không cho rằng lặp lại chắc chắn.",
+        "B05": "LAL4-1FT5H2H, nhưng nhiều trận2024/25; LeBron đã ởPHI. H2H cũ không đủ bảo vệ LALHT.",
+        "B08": "Đổi sangLALFT-1 vì đúng sânFT vẫn+2.375,HT lạiPHI+1.5625. Nếu LeBron ra sân theo trạng thái Probable, cùng Brown đã trở lại và tăng tải có thể làm mẫuPHI99.43PPG không đại diện; không đẩy grade. FT/HTover chỉ phụ."
+      }
+    },
+    {
+      "fixture_code": "B014-G04",
+      "home": "MIN",
+      "away": "OKC",
+      "nba_game_id": "0022600013",
+      "scheduled_start_vn": "2026-12-26T08:00:00+07:00",
+      "history": {
+        "FT": {
+          "last5": {
+            "home": 112.8,
+            "away": 114.9,
+            "total": 227.7,
+            "home_margin": -2.1000000000000085,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 112.78571428571429,
+            "away": 115.42857142857142,
+            "total": 228.21428571428572,
+            "home_margin": -2.6428571428571246,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 114.15,
+            "away": 111.5,
+            "total": 225.65,
+            "home_margin": 2.6500000000000057,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 114.88461538461539,
+            "away": 109.38461538461539,
+            "total": 224.26923076923077,
+            "home_margin": 5.5,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 113.125,
+            "away": 111.54166666666667,
+            "total": 224.66666666666669,
+            "home_margin": 1.5833333333333286,
+            "n": [
+              12,
+              12
+            ]
+          },
+          "blend7_20": {
+            "home": 113.46785714285716,
+            "away": 113.46428571428571,
+            "total": 226.93214285714288,
+            "home_margin": 0.003571428571440549
+          }
+        },
+        "HT": {
+          "last5": {
+            "home": 56.599999999999994,
+            "away": 57.4,
+            "total": 114.0,
+            "home_margin": -0.8000000000000043,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 57.14285714285714,
+            "away": 56.42857142857143,
+            "total": 113.57142857142857,
+            "home_margin": 0.7142857142857082,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 57.0,
+            "away": 55.349999999999994,
+            "total": 112.35,
+            "home_margin": 1.6500000000000057,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 56.92307692307692,
+            "away": 54.769230769230774,
+            "total": 111.6923076923077,
+            "home_margin": 2.153846153846146,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 56.70833333333333,
+            "away": 56.125,
+            "total": 112.83333333333333,
+            "home_margin": 0.5833333333333286,
+            "n": [
+              12,
+              12
+            ]
+          },
+          "blend7_20": {
+            "home": 57.07142857142857,
+            "away": 55.88928571428571,
+            "total": 112.96071428571429,
+            "home_margin": 1.182142857142857
+          }
+        },
+        "regulation": {
+          "last5": {
+            "home": 112.8,
+            "away": 114.9,
+            "total": 227.7,
+            "home_margin": -2.1000000000000085,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 112.78571428571429,
+            "away": 115.42857142857142,
+            "total": 228.21428571428572,
+            "home_margin": -2.6428571428571246,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 114.15,
+            "away": 111.5,
+            "total": 225.65,
+            "home_margin": 2.6500000000000057,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 114.88461538461539,
+            "away": 109.38461538461539,
+            "total": 224.26923076923077,
+            "home_margin": 5.5,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 113.125,
+            "away": 111.54166666666667,
+            "total": 224.66666666666669,
+            "home_margin": 1.5833333333333286,
+            "n": [
+              12,
+              12
+            ]
+          },
+          "blend7_20": {
+            "home": 113.46785714285716,
+            "away": 113.46428571428571,
+            "total": 226.93214285714288,
+            "home_margin": 0.003571428571440549
+          }
+        }
+      },
+      "markets": [
+        {
+          "code": "B014-R3-G04-FT-TX",
+          "period": "FT",
+          "market": "total",
+          "line": 223.5,
+          "odds_HK": {
+            "OVER": 0.96,
+            "UNDER": 0.98
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "OVER",
+          "gaps_positive_over_or_home": {
+            "last5": 4.199999999999989,
+            "last7": 4.714285714285722,
+            "last20": 2.1500000000000057,
+            "older13": 0.7692307692307736,
+            "venue20": 1.1666666666666856,
+            "blend7_20": 3.4321428571428783
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 15.230764605763902,
+          "descriptive_min_gap_over_sd": 0.14116165902704345,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "Tài FT223.5: mốc7/20 226.932, đúng sân224.667; hỗ trợ mô tả nhưng nhạy rotation hiện tại."
+        },
+        {
+          "code": "B014-R3-G04-FT-HDC",
+          "period": "FT",
+          "market": "handicap",
+          "line": -4.5,
+          "odds_HK": {
+            "MIN": 0.95,
+            "OKC": 0.99
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "OKC",
+          "gaps_positive_over_or_home": {
+            "last5": -6.6000000000000085,
+            "last7": -7.142857142857125,
+            "last20": -1.8499999999999943,
+            "older13": 1.0,
+            "venue20": -2.9166666666666714,
+            "blend7_20": -4.4964285714285595
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 10.402609562714815,
+          "descriptive_min_gap_over_sd": 0.1778399918642329,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "OKC+4.5 FT: mốc7/20 gần hòa, đúng sân MIN+1.583; giữ. Phản chứng older13 MIN+5.5 và trạng thái Kuminga/DiVincenzo."
+        },
+        {
+          "code": "B014-R3-G04-HT-TX",
+          "period": "HT",
+          "market": "total",
+          "line": 113.5,
+          "odds_HK": {
+            "OVER": 0.94,
+            "UNDER": 0.98
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "UNDER",
+          "gaps_positive_over_or_home": {
+            "last5": 0.5,
+            "last7": 0.0714285714285694,
+            "last20": -1.1500000000000057,
+            "older13": -1.8076923076923066,
+            "venue20": -0.6666666666666714,
+            "blend7_20": -0.539285714285711
+          },
+          "windows7_20_agree": false,
+          "observed_sd7": 10.349833216967683,
+          "descriptive_min_gap_over_sd": null,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "Tổng HT113.5: mẫu7 113.571 trên line,20 112.350 dưới line; không còn đồng thuận Tài như HT7/5 cũ."
+        },
+        {
+          "code": "B014-R3-G04-HT-HDC",
+          "period": "HT",
+          "market": "handicap",
+          "line": -2.5,
+          "odds_HK": {
+            "MIN": 0.96,
+            "OKC": 0.98
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "OKC",
+          "gaps_positive_over_or_home": {
+            "last5": -3.3000000000000043,
+            "last7": -1.7857142857142918,
+            "last20": -0.8499999999999943,
+            "older13": -0.3461538461538538,
+            "venue20": -1.9166666666666714,
+            "blend7_20": -1.317857142857143
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 10.077083856335575,
+          "descriptive_min_gap_over_sd": 0.08434979921950236,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "OKC+2.5 HT có đệm7/20 1.786/0.850, nhỏ hơn FT; dữ liệu Q4 MIN yếu hỗ trợ chọn FT."
+        }
+      ],
+      "module_evidence": {
+        "B01": "MIN7 margin-0.429 vs older13+7.769; OKC7+4.857 vsolder13-3.231. Opponent-adjustment chưa fit nên không quy đổi xu hướng thành xác suất.",
+        "B02_B03": "Edwards/DiVincenzo vàHolmgren/JalenWilliams/Wallace0 appearances20: không trừ lần nữa. Kuminga19/20 và5/5 hiệnQ,Hyland18:40trận23 hiệnOUT; đây là biến mới. DiVincenzoQ có thể trở lại với phút chưa biết.",
+        "B04": "MIN Q4 last7 0-7,mean25.286-31.286; HTmean+3.571,secondhalf-4.000. OKC Q4mean+1.857. Không tự gọi tất cả là clutch/garbage hoặc lỗi HLV khi chưa phân loạiPBP.",
+        "B05": "25/11 MIN113-106OKC dùHT47-53; phản chứng chống việc đồng nhất dẫnHT với thắngFT. NămH2HFTmean221.8.",
+        "B08": "GiữOKCFT+4.5; phản chứngolder13MIN+5.5 được lưu. Kịch bảnMIN phục hồi rotation hoặcQ4 không lặp làm cửa kém; mức nghiên cứuU."
+      }
+    },
+    {
+      "fixture_code": "B014-G05",
+      "home": "GSW",
+      "away": "DEN",
+      "nba_game_id": "0022600014",
+      "scheduled_start_vn": "2026-12-26T10:30:00+07:00",
+      "history": {
+        "FT": {
+          "last5": {
+            "home": 110.6,
+            "away": 118.6,
+            "total": 229.2,
+            "home_margin": -8.0,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 115.42857142857142,
+            "away": 120.07142857142858,
+            "total": 235.5,
+            "home_margin": -4.642857142857167,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 113.05,
+            "away": 115.125,
+            "total": 228.175,
+            "home_margin": -2.075000000000003,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 111.76923076923077,
+            "away": 112.46153846153845,
+            "total": 224.23076923076923,
+            "home_margin": -0.6923076923076792,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 117.40109890109889,
+            "away": 112.86263736263737,
+            "total": 230.26373626373626,
+            "home_margin": 4.538461538461519,
+            "n": [
+              7,
+              13
+            ]
+          },
+          "blend7_20": {
+            "home": 114.2392857142857,
+            "away": 117.59821428571429,
+            "total": 231.8375,
+            "home_margin": -3.358928571428585
+          }
+        },
+        "HT": {
+          "last5": {
+            "home": 51.900000000000006,
+            "away": 60.8,
+            "total": 112.7,
+            "home_margin": -8.899999999999991,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 54.214285714285715,
+            "away": 61.214285714285715,
+            "total": 115.42857142857143,
+            "home_margin": -7.0,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 54.150000000000006,
+            "away": 56.675,
+            "total": 110.825,
+            "home_margin": -2.5249999999999915,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 54.11538461538461,
+            "away": 54.230769230769226,
+            "total": 108.34615384615384,
+            "home_margin": -0.1153846153846132,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 58.01648351648352,
+            "away": 54.72527472527473,
+            "total": 112.74175824175825,
+            "home_margin": 3.2912087912087884,
+            "n": [
+              7,
+              13
+            ]
+          },
+          "blend7_20": {
+            "home": 54.182142857142864,
+            "away": 58.94464285714285,
+            "total": 113.12678571428572,
+            "home_margin": -4.762499999999996
+          }
+        },
+        "regulation": {
+          "last5": {
+            "home": 110.6,
+            "away": 118.6,
+            "total": 229.2,
+            "home_margin": -8.0,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "last7": {
+            "home": 115.42857142857142,
+            "away": 120.07142857142858,
+            "total": 235.5,
+            "home_margin": -4.642857142857167,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "last20": {
+            "home": 112.69999999999999,
+            "away": 114.625,
+            "total": 227.325,
+            "home_margin": -1.9250000000000114,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "older13": {
+            "home": 111.23076923076923,
+            "away": 111.6923076923077,
+            "total": 222.9230769230769,
+            "home_margin": -0.461538461538467,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "venue20": {
+            "home": 116.86263736263737,
+            "away": 112.0934065934066,
+            "total": 228.95604395604397,
+            "home_margin": 4.769230769230774,
+            "n": [
+              7,
+              13
+            ]
+          },
+          "blend7_20": {
+            "home": 114.0642857142857,
+            "away": 117.34821428571429,
+            "total": 231.4125,
+            "home_margin": -3.2839285714285893
+          }
+        }
+      },
+      "markets": [
+        {
+          "code": "B014-R3-G05-FT-TX",
+          "period": "FT",
+          "market": "total",
+          "line": 235,
+          "odds_HK": {
+            "OVER": 0.99,
+            "UNDER": 0.95
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "UNDER",
+          "gaps_positive_over_or_home": {
+            "last5": -5.800000000000011,
+            "last7": 0.5,
+            "last20": -6.824999999999989,
+            "older13": -10.769230769230774,
+            "venue20": -4.736263736263737,
+            "blend7_20": -3.1624999999999943
+          },
+          "windows7_20_agree": false,
+          "observed_sd7": 17.164470502146216,
+          "descriptive_min_gap_over_sd": null,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "Xỉu FT235: mốcgộp231.838 nhưng mẫu7 235.500 trên line,20 228.175 dưới line; không đồng thuận."
+        },
+        {
+          "code": "B014-R3-G05-FT-HDC",
+          "period": "FT",
+          "market": "handicap",
+          "line": 5,
+          "odds_HK": {
+            "GSW": 1,
+            "DEN": 0.94
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "GSW",
+          "gaps_positive_over_or_home": {
+            "last5": -3.0,
+            "last7": 0.3571428571428328,
+            "last20": 2.924999999999997,
+            "older13": 4.307692307692321,
+            "venue20": 9.538461538461519,
+            "blend7_20": 1.641071428571415
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 17.401423039783953,
+          "descriptive_min_gap_over_sd": 0.020523773045820214,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "GSW+5 FT: mốc7 DEN+4.643,20 DEN+2.075,đúng sân GSW+4.538; hướng paper yếu, CurryQ và roster Denver mới còn bất định."
+        },
+        {
+          "code": "B014-R3-G05-HT-TX",
+          "period": "HT",
+          "market": "total",
+          "line": 114.5,
+          "odds_HK": {
+            "OVER": 0.99,
+            "UNDER": 0.92
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "UNDER",
+          "gaps_positive_over_or_home": {
+            "last5": -1.7999999999999972,
+            "last7": 0.9285714285714306,
+            "last20": -3.674999999999997,
+            "older13": -6.15384615384616,
+            "venue20": -1.758241758241752,
+            "blend7_20": -1.3732142857142833
+          },
+          "windows7_20_agree": false,
+          "observed_sd7": 11.670067531530234,
+          "descriptive_min_gap_over_sd": null,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "Xỉu HT114.5: mẫu7 115.429 trên line,20 110.825 dưới line; không đồng thuận."
+        },
+        {
+          "code": "B014-R3-G05-HT-HDC",
+          "period": "HT",
+          "market": "handicap",
+          "line": 2.5,
+          "odds_HK": {
+            "GSW": 0.98,
+            "DEN": 0.96
+          },
+          "original_bookmaker": null,
+          "quote_timestamp": null,
+          "baseline_side": "DEN",
+          "gaps_positive_over_or_home": {
+            "last5": -6.3999999999999915,
+            "last7": -4.5,
+            "last20": -0.024999999999991473,
+            "older13": 2.384615384615387,
+            "venue20": 5.791208791208788,
+            "blend7_20": -2.2624999999999957
+          },
+          "windows7_20_agree": true,
+          "observed_sd7": 5.851332774513447,
+          "descriptive_min_gap_over_sd": 0.004272530885422131,
+          "probability": null,
+          "EV": null,
+          "assessment_vi": "DEN-2.5 HT: mẫu20 DEN+2.525 chỉ còn0.025 đệm; đúng sân lại GSW+3.291. Bỏ ưu tiên mã cũ."
+        }
+      ],
+      "module_evidence": {
+        "B01": "GSW7 FT115.143/118.286 vs older13 108.077/111.385; DEN7 121.857/115.714 vs older13 113.538/115.462. GSW6/7away,HT0-7; venue20 đảo hướng handicapHT.",
+        "B02_B03": "CurryQ,GreenProbable. Curry5/7,9/20; Green3/7,14/20. GSW Butler/Moody/Porzingis0/20. Denver có3trận bộ ba mới thực sự ra sân (4trận sau thông báo trade), opponentsLAL-LAC-LAL; DeRozanOUT sau5/5 appearances, gần nhất6:18.",
+        "B04": "DEN23/12 HT71-58,FT132-110;Murray39điểm8/12three,team22/47. GSW23/12 HT46-58,FT109-114;Q4 37-25 thu hẹp chênh. Không coi71HTDenver hayQ4GSW là phân phối bình thường.",
+        "B05": "GSW thắng2H2H mùa này,đều trước tradeDEN; H2H5không độc lập với20. Không tự biến2-0 thành pcover.",
+        "B08": "BỏDENHT khỏiD1 vì20cushion.025 vàvenue đảo chiều. GSWFT+5 ghi hướng nghiên cứu tạm; CurryQ là bất định chưa giải. Chấm snapshot này nguyên trạng ởP14, không hồi tố vô hiệu hóa dự báo sau kết quả."
+      }
+    }
+  ],
+  "selected_markers": [
+    {
+      "id": "B014-R3-M01",
+      "fixture": "NYK-SAS",
+      "market_code": "B014-R3-G01-HT-HDC",
+      "period": "HT",
+      "side": "SAS",
+      "line": -2.5,
+      "odds_hk": 0.95,
+      "priority": "weak_outside_group",
+      "change": "Changed from R1 Under HT108.5 @0.98; venue counterevidence.",
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "status": "pending",
+      "cash_stake": null
+    },
+    {
+      "id": "B014-R3-M02",
+      "fixture": "BOS-MIA",
+      "market_code": "B014-R3-G02-HT-HDC",
+      "period": "HT",
+      "side": "MIA",
+      "line": 3.5,
+      "odds_hk": 0.95,
+      "priority": "paper_group",
+      "change": "Retained R2 direction and price; expanded HT20 and venue.",
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "status": "pending",
+      "cash_stake": null
+    },
+    {
+      "id": "B014-R3-M03",
+      "fixture": "LAL-PHI",
+      "market_code": "B014-R3-G03-FT-HDC",
+      "period": "FT",
+      "side": "LAL",
+      "line": -1,
+      "odds_hk": 1.03,
+      "priority": "paper_group",
+      "change": "Changed from R2 LAL HT-0.5 @0.98 to FT; venue HT reverses.",
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "status": "pending",
+      "cash_stake": null
+    },
+    {
+      "id": "B014-R3-M04",
+      "fixture": "MIN-OKC",
+      "market_code": "B014-R3-G04-FT-HDC",
+      "period": "FT",
+      "side": "OKC",
+      "line": 4.5,
+      "odds_hk": 0.99,
+      "priority": "paper_group",
+      "change": "Retained R2 direction and price; Q4, venue and roster context added.",
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "status": "pending",
+      "cash_stake": null
+    },
+    {
+      "id": "B014-R3-M05",
+      "fixture": "GSW-DEN",
+      "market_code": "B014-R3-G05-FT-HDC",
+      "period": "FT",
+      "side": "GSW",
+      "line": 5,
+      "odds_hk": 1.0,
+      "priority": "provisional_outside_group",
+      "change": "Changed from R2 DEN HT-2.5 @0.96. Weak provisional paper direction; Curry remains Questionable.",
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "status": "pending",
+      "cash_stake": null
+    }
+  ],
+  "paper_groups": [
+    {
+      "id": "B014-R3-D1",
+      "legs": [
+        "B014-R3-M02",
+        "B014-R3-M03",
+        "B014-R3-M04"
+      ],
+      "decimal_product_if_all_win": 7.877415,
+      "grade": "U",
+      "probability": null,
+      "EV": null,
+      "paper_only": true,
+      "status": "pending",
+      "basis": "Three distinct fixtures with better support than M01/M05 in this batch; research comparison only, not evidence of positive EV."
+    }
+  ],
+  "group_cap": {
+    "N": 5,
+    "ceil_N_over5": 1,
+    "floor_N_over3": 1,
+    "maximum_groups": 1
+  },
+  "settlement": {
+    "odds_format": "positive HK assumed; decimal=1+HK",
+    "FT": "Includes OT for paper grading assumption; bookmaker rules unverified.",
+    "HT": "Q1+Q2 only",
+    "spread": "score_selected-score_opponent+signed_line: >0WIN,0PUSH,<0LOSS",
+    "push_in_group": "Assumed decimal multiplier1; e.g.LALwinsby1 on-1 isPUSH,notWIN. Book terms unverified."
+  },
+  "status": {
+    "full_trained_engine_executed": false,
+    "C1_full_executed": false,
+    "manual_evidence_review_completed": true,
+    "champion_changed": false,
+    "weights_changed": false,
+    "engine_version_bumped": false,
+    "official_cash_selections": 0,
+    "calibrated": false
+  },
+  "postmortem": {
+    "next": "P14",
+    "keep_originals_immutable": true,
+    "paired_comparison": "Compare original R1+R2 set and R3 set separately; never pool revisions into one win rate.",
+    "main_ledger_changed": false,
+    "conditional_hindsight_voiding_allowed": false,
+    "late_news": "Record later information as a new timestamped revision; retain this snapshot and its uncertainty for analysis.",
+    "actual_tipoff_check_required": true,
+    "do_not_include_P13_CBA_in_this_revision": true
+  },
+  "artifact_paths": [
+    "R3-primary-evidence.json",
+    "R3-primary-boxes-01.json",
+    "R3-primary-boxes-02.json",
+    "R3-context-evidence.json",
+    "R3-engine-reanalysis.json"
+  ],
+  "finalized_at": "2026-12-25T16:40:49.928114+00:00",
+  "review_checks": {
+    "original_odds_and_lines": "40 odds and20 signed lines match original snapshot",
+    "selected_odds_and_signs": "all5 match original snapshot",
+    "all20_market_arithmetic": "independently checked",
+    "D1_distinct_fixtures": 3,
+    "D1_decimal_product": 7.877415,
+    "secondary_review": "completed; clarified Clarkson0/7,trade transition,Probable/lineup status",
+    "hard_errors": []
+  }
+}
