@@ -243,7 +243,7 @@
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
   "common_core_test_count": 38,
-  "status_note": "Registered archive and recent DuckDB; bounded collector retry/observation metadata; B001-B012 separate historical replay; no live model pipeline, training or promotion.",
+  "status_note": "Technical archive and provider adapters plus retrospective NBA FT point research; CBA period source unresolved, live collector and full operational pipeline not certified, no model promotion, no primary cohort increment.",
   "controls": {
     "run_contract": "engine/run-contract.mjs",
     "core": "engine/c20-core.mjs",
@@ -257,17 +257,98 @@
     "recent_ledger_replay": "engine/export-ledger.mjs",
     "recent_warehouse": "engine/materialize-research-db.py",
     "collector_retry": "engine/collect-daily.py",
-    "historical_replay": "engine/export-historical.mjs"
+    "historical_replay": "engine/export-historical.mjs",
+    "score_archive": "engine/export-score-archive.mjs",
+    "period_archive": "engine/period_archive.py",
+    "provider_probe": "engine/provider-period-smoke.py",
+    "historical_backfill": "engine/nba_backfill.py",
+    "point_baseline": "engine/point-baseline.mjs",
+    "retrospective_point_research": "engine/point_research.py"
   },
   "c20_progress": {
     "scope": "basketball",
     "C20_1": "REGISTERED_ARCHIVE_REPLAY_ADAPTER",
-    "C20_2": "COLLECTOR_RETRY_METADATA_AND_ARCHIVED_INVENTORY_PENDING_PROVIDER_RUN",
-    "C20_3": "RECENT_DUCKDB_PLUS_HISTORICAL_JSON_REPLAY",
-    "C20_4": "UNCHANGED_BASELINE_REFERENCE",
-    "C20_5": "NOT_VALIDATED",
-    "C20_6": "NOT_VALIDATED",
+    "C20_2": "PERIOD_ADAPTERS_PROBED_3_OF_4_NBA_THREE_SEASON_RETROSPECTIVE_BACKFILL_CBA_UNRESOLVED",
+    "C20_3": "HISTORICAL_AND_RECENT_DUCKDB_PLUS_PINNED_SCORE_ARCHIVE",
+    "C20_4": "RECONSTRUCTED_BASELINE_AND_RETROSPECTIVE_NBA_FT_RIDGE_EXPERIMENT",
+    "C20_5": "RETROSPECTIVE_POINT_INTERVALS_MEASURED_NO_MARKET_PROBABILITY_CALIBRATION",
+    "C20_6": "PAIRED_RETROSPECTIVE_POINT_COMPARISON_ONLY",
     "C20_7": "NOT_ELIGIBLE",
     "model_change": false
+  },
+  "c20_foundation_evidence": {
+    "scope": "basketball",
+    "tested_commit": "972c57d6dcd2a1485752bb2b3114fee71a798d0b",
+    "workflows": {
+      "integrity": 52003126889,
+      "warehouse": 52003126906,
+      "provider_probe": 52003126997,
+      "historical_point_research": 52003126983
+    },
+    "provider_probe": {
+      "NBA": "RECONCILED_ONE_FIXTURE",
+      "NBL": "RECONCILED_ONE_FIXTURE",
+      "KBL": "RECONCILED_ONE_FIXTURE",
+      "CBA": "SOURCE_FAILED_ASSET_FETCH_ERROR"
+    },
+    "archive": {
+      "recent_rows": 104,
+      "older_diagnostics": 179,
+      "older_published_decisions": 50,
+      "counterfactual_quotes": 416,
+      "score_games": 302,
+      "score_HT": 280,
+      "team_period_boxes": 2172,
+      "player_period_boxes": 9402,
+      "missing_player_ids": 9402
+    },
+    "backfill": {
+      "season_starts": [
+        2022,
+        2023,
+        2024
+      ],
+      "games": 3690,
+      "expected_count_match": true,
+      "independent_calendar_verified": false,
+      "as_of_verified": false
+    },
+    "point_research": {
+      "test_season_start": 2024,
+      "n": 765,
+      "MAE": {
+        "league_average": 15.567587445712384,
+        "A1_reconstructed": 14.431498599439777,
+        "opponent_adjusted": 14.219628544637159,
+        "ridge": 14.208793379422914
+      },
+      "paired_ridge_minus_A1": -0.22270522001686185,
+      "day_cluster_bootstrap_95pct": [
+        -0.4483559679851681,
+        -0.004812947670258962
+      ],
+      "interval_coverage": {
+        "80": 0.8209150326797385,
+        "90": 0.9084967320261438
+      },
+      "interval_mean_width": {
+        "80": 47.74076367261195,
+        "90": 59.93383857070767
+      },
+      "market_comparison": null,
+      "primary_eligible": 0,
+      "promotion_eligible": false
+    },
+    "remaining": [
+      "Actual scheduled collector execution after merge",
+      "CBA HT source repair and source independence",
+      "Verified actual start and publication timestamps",
+      "Complete current-season calendar and historical price provenance",
+      "Normalize player IDs and quantify lineup/rotation effects",
+      "Integrate preflight/postmortem into routine runner and append future ledger records",
+      "Prospective paired comparison, market probability calibration and ablation",
+      "Recover missing originals and normalize older research groups"
+    ],
+    "notes": "All findings are code/data research evidence, not claims of verified odds, prospective model accuracy, or promotion. Existing official model flags unchanged."
   }
 }
