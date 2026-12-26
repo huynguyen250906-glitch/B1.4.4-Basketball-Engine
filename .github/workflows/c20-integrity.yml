@@ -45,3 +45,4 @@ jobs:
       - run: node engine/export-historical.mjs --summary
       - run: node tests/score-archive.test.mjs
       - run: node engine/replay-point-baseline.mjs
+      - run: python3 tests/period-archive.test.py
