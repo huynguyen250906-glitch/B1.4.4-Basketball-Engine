@@ -1,0 +1,15 @@
+import assert from "node:assert/strict";
+import {replayLedger} from "../engine/replay-ledger.mjs";
+const a=replayLedger(process.cwd());
+assert.deepEqual(a.summary,{records:104,primary:0,unique_fixtures:21,scored:76,quarantined:4,pending:28,selected:26,groups:3});
+assert.deepEqual(a.strata.P13_CBA_PAPER.grades,{W:12,L:8,P:0,HW:0,HL:0,PENDING:0});
+assert.deepEqual(a.strata.P13_NBL_QUARANTINED.grades,{W:1,L:3,P:0,HW:0,HL:0,PENDING:0});
+assert.deepEqual(a.strata.P14_R1_R2.grades,{W:9,L:11,P:0,HW:0,HL:0,PENDING:0});
+assert.deepEqual(a.strata.P14_R3.grades,{W:10,L:10,P:0,HW:0,HL:0,PENDING:0});
+assert.deepEqual(a.strata.P15_AUTHORIZED_EXCEPTION.grades,{W:3,L:9,P:0,HW:0,HL:0,PENDING:0});
+assert.equal(a.strata.P16_PENDING_AT_PINNED_SNAPSHOT.grades.PENDING,28);
+assert.equal(a.rows.filter(r=>r.stratum==="P15_AUTHORIZED_EXCEPTION"&&r.selection_timing==="NEW_EXPLICIT_WEAK_MARKER_IN_ADDENDUM_NOT_BACKDATED").length,1);
+assert.equal(new Set(a.rows.map(r=>r.prediction_id)).size,104);
+assert.equal(a.groups.filter(g=>g.grade==="L").length,2);
+assert.equal(a.groups.filter(g=>g.grade===null).length,1);
+console.log(JSON.stringify({assertions:11,summary:a.summary,strata:a.strata}));
