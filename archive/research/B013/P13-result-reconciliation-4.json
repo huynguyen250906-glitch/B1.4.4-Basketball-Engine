@@ -1,0 +1,294 @@
+{
+  "schema": 1,
+  "batch": "B013",
+  "postmortem": "P13",
+  "revision": "P13-result-reconciliation-4",
+  "as_of_vn": "2026-12-27T00:05:00+07:00",
+  "source_records": [
+    {
+      "path": "archive/research/B013/P13-CBA-scoring-2.json",
+      "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+    },
+    {
+      "path": "archive/research/B013/P13-provider-FT-reconciliation-3.json",
+      "blob_sha": "12a56f0041649e039a1375f98367e5eabce92c70"
+    },
+    {
+      "path": "archive/research/B013/R1-NBL-paper-diagnostic.json",
+      "blob_sha": "85f5894db96281c6f1d0377555e20d8991edfc73"
+    },
+    {
+      "path": "archive/research/B013/P13-freeze-audit-addendum.json",
+      "blob_sha": "38b8c40c4ad95a6b7efa48741c2e8acf6abe06b2"
+    }
+  ],
+  "CBA": {
+    "checks": [
+      {
+        "fixture_id": "100110886",
+        "match": true,
+        "HT": [
+          40,
+          39
+        ],
+        "FT": [
+          66,
+          83
+        ],
+        "predicted": true
+      },
+      {
+        "fixture_id": "100110890",
+        "match": true,
+        "HT": [
+          48,
+          53
+        ],
+        "FT": [
+          104,
+          98
+        ],
+        "predicted": true
+      },
+      {
+        "fixture_id": "100110893",
+        "match": true,
+        "HT": [
+          49,
+          50
+        ],
+        "FT": [
+          92,
+          96
+        ],
+        "predicted": true
+      },
+      {
+        "fixture_id": "100110896",
+        "match": true,
+        "HT": [
+          37,
+          37
+        ],
+        "FT": [
+          69,
+          70
+        ],
+        "predicted": true
+      },
+      {
+        "fixture_id": "100110898",
+        "match": true,
+        "HT": [
+          43,
+          38
+        ],
+        "FT": [
+          97,
+          82
+        ],
+        "predicted": true
+      },
+      {
+        "fixture_id": "100110882",
+        "match": true,
+        "HT": [
+          67,
+          60
+        ],
+        "FT": [
+          109,
+          103
+        ],
+        "predicted": false
+      },
+      {
+        "fixture_id": "100110900",
+        "match": true,
+        "HT": [
+          44,
+          45
+        ],
+        "FT": [
+          74,
+          81
+        ],
+        "predicted": false
+      }
+    ],
+    "quarter_sources": [
+      "https://cba.sports.sina.com.cn/cba/schedule/live/",
+      "https://www.lvscore.com/basketball/china/china-cba/results/",
+      "https://ninjascore.com/en-us/league/cba-1367"
+    ],
+    "counts": {
+      "all": {
+        "n": 20,
+        "W": 12,
+        "L": 8,
+        "P": 0
+      },
+      "original": {
+        "n": 20,
+        "W": 12,
+        "L": 8,
+        "P": 0
+      },
+      "selected": {
+        "n": 5,
+        "W": 5,
+        "L": 0,
+        "P": 0
+      },
+      "selected_original": {
+        "n": 5,
+        "W": 5,
+        "L": 0,
+        "P": 0
+      },
+      "not_selected": {
+        "n": 15,
+        "W": 7,
+        "L": 8,
+        "P": 0
+      },
+      "concordant": {
+        "n": 14,
+        "W": 9,
+        "L": 5,
+        "P": 0
+      },
+      "disagreement": {
+        "n": 6,
+        "W": 3,
+        "L": 3,
+        "P": 0
+      },
+      "by_period": {
+        "HT": {
+          "n": 10,
+          "W": 6,
+          "L": 4,
+          "P": 0
+        },
+        "FT": {
+          "n": 10,
+          "W": 6,
+          "L": 4,
+          "P": 0
+        }
+      },
+      "grade_changes_original_to_reference": []
+    },
+    "errors": {
+      "HT": {
+        "total": {
+          "MAE": 13.127142857142857,
+          "bias_actual_minus_forecast": -2.7814285714285716
+        },
+        "margin": {
+          "MAE": 4.087142857142856,
+          "bias_actual_minus_forecast": 3.755714285714285
+        }
+      },
+      "FT": {
+        "total": {
+          "MAE": 21.56638655462184,
+          "bias_actual_minus_forecast": -4.858823529411768
+        },
+        "margin": {
+          "MAE": 9.691596638655458,
+          "bias_actual_minus_forecast": 4.209243697478987
+        }
+      }
+    },
+    "notes": "All seven reported quarter lines matched; FT league-provider collector already reconciled. Upstream feed independence and official HT confirmation not established; actual tipoffs remain unverified. No grade changes."
+  },
+  "NBL": {
+    "actual": {
+      "HT": [
+        52,
+        54
+      ],
+      "FT": [
+        97,
+        98
+      ],
+      "h": [
+        23,
+        29,
+        21,
+        24
+      ],
+      "a": [
+        24,
+        30,
+        8,
+        36
+      ]
+    },
+    "sources": [
+      "https://schedule.nbl.com.au/nbl",
+      "https://www.basketball.com.au/news/nbl27-round-14-sydney-kings-illawarra-hawks-match-report",
+      "https://www.smoance.com/basketball/sydney-vs-illawarra-hawks-australia-nbl-2026-12-25"
+    ],
+    "market_arithmetic": [
+      {
+        "code": "B013-R1-G01-FT-OU-UNDER-190",
+        "period": "FT",
+        "side": "UNDER",
+        "reference_line": 190,
+        "original_line": 190.5,
+        "reference_grade": "L",
+        "original_grade": "L",
+        "selected": false,
+        "role": "QUARANTINED_NOT_PROSPECTIVE"
+      },
+      {
+        "code": "B013-R1-G01-FT-AH-ILL-6",
+        "period": "FT",
+        "side": "ILL",
+        "reference_line": 6,
+        "original_line": 5.5,
+        "reference_grade": "W",
+        "original_grade": "W",
+        "selected": false,
+        "role": "QUARANTINED_NOT_PROSPECTIVE"
+      },
+      {
+        "code": "B013-R1-G01-HT-OU-UNDER-95.5",
+        "period": "HT",
+        "side": "UNDER",
+        "reference_line": 95.5,
+        "original_line": 96,
+        "reference_grade": "L",
+        "original_grade": "L",
+        "selected": true,
+        "role": "QUARANTINED_NOT_PROSPECTIVE"
+      },
+      {
+        "code": "B013-R1-G01-HT-AH-SYD--3.5",
+        "period": "HT",
+        "side": "SYD",
+        "reference_line": -3.5,
+        "original_line": -2.5,
+        "reference_grade": "L",
+        "original_grade": "L",
+        "selected": false,
+        "role": "QUARANTINED_NOT_PROSPECTIVE"
+      }
+    ],
+    "freeze_quarantine_preserved": true,
+    "note": "Official FT and corroborated quarters; no result-based rescue of late freeze. Reference odds not verified at changed line; no ROI."
+  },
+  "status": "PAPER_RESULTS_RECONCILED_STRICT_PROVENANCE_PENDING",
+  "paper_outcome_complete": true,
+  "strict_provenance_pending": [
+    "CBA league official HT/actual tipoff",
+    "NBL pretip freeze not established"
+  ],
+  "main_ledger_changed": false,
+  "C1_validated_increment": 0,
+  "weights_changed": false,
+  "grade": "U"
+}
