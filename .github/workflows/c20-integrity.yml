@@ -9,6 +9,7 @@ on:
       - 'archive/research/**'
       - 'STATE.json'
       - '.github/workflows/c20-integrity.yml'
+      - '.github/workflows/daily-collector.yml'
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -39,3 +40,4 @@ jobs:
       - run: node tests/collector-inventory.test.mjs
       - run: node engine/collector-inventory.mjs
       - run: node engine/collector-inventory.mjs --latest
+      - run: python3 tests/collector-retry.test.py
