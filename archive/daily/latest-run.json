@@ -1,13 +1,13 @@
 {
-  "path": "archive/daily/run-51904785046-1",
-  "collected_at": "2026-12-26T05:46:15.372231+00:00",
+  "path": "archive/daily/run-51976996849-1",
+  "collected_at": "2026-12-26T16:42:37.713504+00:00",
   "date_basis": "provider_calendar",
   "results": {
     "2026-12-25": {
       "NBA": {
         "status": "OK",
         "rows": 5,
-        "sha256": "6158810ead5d99c0a02b30537a72f594526d74fbbbb64f207fd17dcbee2ef6cc"
+        "sha256": "354b2a551627181f9119dfe2a09c2e0332f4a7f2faff964aa9cc0d11068fd6ae"
       },
       "CBA": {
         "status": "OK",
@@ -34,17 +34,17 @@
       "CBA": {
         "status": "OK",
         "rows": 3,
-        "sha256": "e32443ba4239d31cfbfd18f1e9d1bf1431429b137a27501cb0adab76d633da62"
+        "sha256": "d2dc51afddcb65aef3a75b16c3eff0cdb4ec7fa8b495b04e8cee66c4cdc18394"
       },
       "KBL": {
         "status": "OK",
         "rows": 2,
-        "sha256": "919498ae1d74eaedc2b73ad9d54086c01948cc140af8e0276eafe7250b029a1a"
+        "sha256": "2907d3d5225ef1988983f55dc73c41bf1b21349422416186755bb2a9312fb3d1"
       },
       "NBL": {
         "status": "OK",
         "rows": 2,
-        "sha256": "0bc04287bfbef7c4e9bbef81aa337c99d98a2c66b25595af05663f09d54f9219"
+        "sha256": "11655890d8fd0307c3609a4773d037d944a029d7712cd1de6f33c498ae877a37"
       }
     }
   }
