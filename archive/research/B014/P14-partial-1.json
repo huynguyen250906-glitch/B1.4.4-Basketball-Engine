@@ -1,0 +1,1887 @@
+{
+  "schema": 1,
+  "batch": "B014",
+  "postmortem": "P14",
+  "revision": "P14-partial-1",
+  "as_of_vn": "2026-12-26T12:14:00+07:00",
+  "scope": "Historical paper outcome audit. Partial live/secondary data, no new forecasts.",
+  "sources": [
+    {
+      "path": "archive/research/B014/R1-NYK-SAS-paper-diagnostic.json",
+      "blob_sha": "168259718bc4a027f49af7b48d344d7e461d3fab"
+    },
+    {
+      "path": "archive/research/B014/R2-remaining-NBA-paper-diagnostic.json",
+      "blob_sha": "5bdbede34e1fc2f9461ae2ab8a087277e8d285ad"
+    },
+    {
+      "path": "archive/research/B014/R3-engine-reanalysis.json",
+      "blob_sha": "8a591bdb388969356fb6e4c27ea3aaf4bc78347c"
+    },
+    {
+      "path": "archive/research/B014/R2-paper-group-supplement.json",
+      "blob_sha": "85810bb1c49476cce24f5fd5b63a0185b1ced809"
+    }
+  ],
+  "observations": [
+    {
+      "fixture": "NYK-SAS",
+      "id": "401909097",
+      "nba": "0022600010",
+      "home": "NYK",
+      "away": "SAS",
+      "h": [
+        18,
+        24,
+        19,
+        30
+      ],
+      "a": [
+        21,
+        33,
+        14,
+        25
+      ],
+      "final": true,
+      "source_tier": "A",
+      "sources": [
+        "https://www.nba.com/game/0022600010-spurs-vs-knicks-new-york-ny-12-25-2026?watch=",
+        "https://plaintextsports.com/nba/2026-12-25/sas-nyk"
+      ],
+      "actual_tipoff_reported": "2026-12-26T00:10:00+07:00",
+      "HT": [
+        42,
+        54
+      ],
+      "FT": [
+        91,
+        93
+      ]
+    },
+    {
+      "fixture": "BOS-MIA",
+      "id": "401909098",
+      "nba": "0022600011",
+      "home": "BOS",
+      "away": "MIA",
+      "h": [
+        33,
+        27,
+        33,
+        38
+      ],
+      "a": [
+        24,
+        17,
+        18,
+        26
+      ],
+      "final": true,
+      "source_tier": "A",
+      "sources": [
+        "https://www.nba.com/game/mia-vs-bos-0022600011?watchFullGame=",
+        "https://plaintextsports.com/nba/2026-12-25/mia-bos"
+      ],
+      "actual_tipoff_reported": "2026-12-26T02:49:00+07:00",
+      "HT": [
+        60,
+        41
+      ],
+      "FT": [
+        131,
+        85
+      ]
+    },
+    {
+      "fixture": "LAL-PHI",
+      "id": "401909099",
+      "nba": "0022600012",
+      "home": "LAL",
+      "away": "PHI",
+      "h": [
+        39,
+        22,
+        27,
+        16
+      ],
+      "a": [
+        26,
+        37,
+        32,
+        31
+      ],
+      "final": true,
+      "source_tier": "A",
+      "sources": [
+        "https://www.nba.com/game/phi-vs-lal-0022600012?watchFullGame=",
+        "https://plaintextsports.com/nba/2026-12-25/phi-lal"
+      ],
+      "actual_tipoff_reported": "2026-12-26T05:13:00+07:00",
+      "HT": [
+        61,
+        63
+      ],
+      "FT": [
+        104,
+        126
+      ]
+    },
+    {
+      "fixture": "MIN-OKC",
+      "id": "401909100",
+      "nba": "0022600013",
+      "home": "MIN",
+      "away": "OKC",
+      "h": [
+        35,
+        21,
+        22,
+        29
+      ],
+      "a": [
+        26,
+        26,
+        28,
+        34
+      ],
+      "final": true,
+      "source_tier": "B_SINGLE_ORIGIN",
+      "sources": [
+        "https://plaintextsports.com/nba/2026-12-25/okc-min",
+        "https://www.reddit.com/r/nba/comments/1ytqzsp/post_game_thread_the_oklahoma_city_thunder_1714/"
+      ],
+      "actual_tipoff_reported": "2026-12-26T08:12:00+07:00",
+      "note": "NBA page snapshot stale/live Q1; Reddit quotes ESPN box, independence not established.",
+      "HT": [
+        56,
+        52
+      ],
+      "FT": [
+        107,
+        114
+      ]
+    },
+    {
+      "fixture": "GSW-DEN",
+      "id": "401909101",
+      "nba": "0022600014",
+      "home": "GSW",
+      "away": "DEN",
+      "h": [
+        30,
+        29
+      ],
+      "a": [
+        24,
+        31
+      ],
+      "final": false,
+      "source_tier": "B_SINGLE_ORIGIN",
+      "sources": [
+        "https://plaintextsports.com/nba/2026-12-25/den-gsw",
+        "https://www.reddit.com/r/nba/comments/1ytpulq/game_thread_denver_nuggets_1612_vs_golden_state/"
+      ],
+      "actual_tipoff_reported": null,
+      "note": "HT complete reported; Q3 live snapshot, FT unavailable. Do not assume final result.",
+      "HT": [
+        59,
+        55
+      ],
+      "FT": null
+    }
+  ],
+  "freeze": {
+    "R1": {
+      "commit": "55b0b3393177cf58c99d90e2f99c5054bf06e570",
+      "created_at": "2026-12-25T15:45:13Z"
+    },
+    "R2": {
+      "commit": "835fa916729bb0ec512b902b5365a683f35ca44f",
+      "created_at": "2026-12-25T15:48:36Z"
+    },
+    "group_R1_R2": {
+      "commit": "0fb75dd2da864bfdfd8273dad7295cc534b79bad",
+      "created_at": "2026-12-25T15:49:01Z"
+    },
+    "R3": {
+      "commit": "95415df8374bf160c53053722648c2f96ad08b54",
+      "created_at": "2026-12-25T16:42:04Z"
+    },
+    "note": "Commit timestamps from path-specific GitHub commit history. All pre scheduled tipoff; first four actual tipoff times reported by PlainTextSports. No independently confirmed exact actual start for GSW. Original bookmaker/quote timestamps/settlement unknown; no verified primary financial or probability validation."
+  },
+  "P1": {
+    "R1_R2": {
+      "rows": [
+        {
+          "fixture": "NYK-SAS",
+          "fixture_id": "401909097",
+          "forecasts": {
+            "FT": {
+              "home": 105.6875,
+              "away": 110.46607142857144,
+              "total": 216.1535714285714,
+              "margin": -4.778571428571432
+            },
+            "HT": {
+              "home": 50.22857142857143,
+              "away": 53.55,
+              "total": 103.77857142857144,
+              "margin": -3.3214285714285694
+            }
+          },
+          "markets": [
+            {
+              "code": "B014-R1-G01-FT-TX",
+              "period": "FT",
+              "market": "total",
+              "side": "OVER",
+              "line": 214,
+              "odds_hk": 0.96,
+              "selected": false,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -30,
+              "actual": [
+                91,
+                93
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R1-G01-FT-HDC",
+              "period": "FT",
+              "market": "handicap",
+              "side": "NYK",
+              "line": 5,
+              "odds_hk": 0.93,
+              "selected": false,
+              "agreement": false,
+              "grade": "W",
+              "settlement_margin": 3,
+              "actual": [
+                91,
+                93
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R1-G01-HT-TX",
+              "period": "HT",
+              "market": "total",
+              "side": "UNDER",
+              "line": 108.5,
+              "odds_hk": 0.98,
+              "selected": true,
+              "agreement": true,
+              "grade": "W",
+              "settlement_margin": 12.5,
+              "actual": [
+                42,
+                54
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R1-G01-HT-HDC",
+              "period": "HT",
+              "market": "handicap",
+              "side": "SAS",
+              "line": -2.5,
+              "odds_hk": 0.95,
+              "selected": false,
+              "agreement": true,
+              "grade": "W",
+              "settlement_margin": 9.5,
+              "actual": [
+                42,
+                54
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            }
+          ]
+        },
+        {
+          "fixture": "BOS-MIA",
+          "fixture_id": "401909098",
+          "forecasts": {
+            "FT": {
+              "home": 116.05357142857143,
+              "away": 112.39821428571429,
+              "total": 228.45178571428573,
+              "margin": 3.6553571428571487
+            },
+            "HT": {
+              "home": 58.84285714285714,
+              "away": 57.6,
+              "total": 116.44285714285714,
+              "margin": 1.2428571428571402
+            }
+          },
+          "markets": [
+            {
+              "code": "B014-R2-G02-FT-TX",
+              "period": "FT",
+              "market": "total",
+              "side": "OVER",
+              "line": 227,
+              "odds_hk": 0.95,
+              "selected": false,
+              "agreement": false,
+              "grade": "L",
+              "settlement_margin": -11,
+              "actual": [
+                131,
+                85
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R2-G02-FT-HDC",
+              "period": "FT",
+              "market": "handicap",
+              "side": "MIA",
+              "line": 6.5,
+              "odds_hk": 0.97,
+              "selected": false,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -39.5,
+              "actual": [
+                131,
+                85
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R2-G02-HT-TX",
+              "period": "HT",
+              "market": "total",
+              "side": "UNDER",
+              "line": 117,
+              "odds_hk": 0.92,
+              "selected": false,
+              "agreement": false,
+              "grade": "W",
+              "settlement_margin": 16,
+              "actual": [
+                60,
+                41
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R2-G02-HT-HDC",
+              "period": "HT",
+              "market": "handicap",
+              "side": "MIA",
+              "line": 3.5,
+              "odds_hk": 0.95,
+              "selected": true,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -15.5,
+              "actual": [
+                60,
+                41
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            }
+          ]
+        },
+        {
+          "fixture": "LAL-PHI",
+          "fixture_id": "401909099",
+          "forecasts": {
+            "FT": {
+              "home": 115.41607142857143,
+              "away": 109.07321428571429,
+              "total": 224.48928571428573,
+              "margin": 6.342857142857142
+            },
+            "HT": {
+              "home": 61.878571428571426,
+              "away": 56.57857142857143,
+              "total": 118.45714285714286,
+              "margin": 5.299999999999997
+            }
+          },
+          "markets": [
+            {
+              "code": "B014-R2-G03-FT-TX",
+              "period": "FT",
+              "market": "total",
+              "side": "OVER",
+              "line": 220,
+              "odds_hk": 0.96,
+              "selected": false,
+              "agreement": true,
+              "grade": "W",
+              "settlement_margin": 10,
+              "actual": [
+                104,
+                126
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R2-G03-FT-HDC",
+              "period": "FT",
+              "market": "handicap",
+              "side": "LAL",
+              "line": -1,
+              "odds_hk": 1.03,
+              "selected": false,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -23,
+              "actual": [
+                104,
+                126
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R2-G03-HT-TX",
+              "period": "HT",
+              "market": "total",
+              "side": "OVER",
+              "line": 115,
+              "odds_hk": 0.98,
+              "selected": false,
+              "agreement": true,
+              "grade": "W",
+              "settlement_margin": 9,
+              "actual": [
+                61,
+                63
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R2-G03-HT-HDC",
+              "period": "HT",
+              "market": "handicap",
+              "side": "LAL",
+              "line": -0.5,
+              "odds_hk": 0.98,
+              "selected": true,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -2.5,
+              "actual": [
+                61,
+                63
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            }
+          ]
+        },
+        {
+          "fixture": "MIN-OKC",
+          "fixture_id": "401909100",
+          "forecasts": {
+            "FT": {
+              "home": 113.46785714285716,
+              "away": 113.46428571428571,
+              "total": 226.93214285714288,
+              "margin": 0.003571428571440549
+            },
+            "HT": {
+              "home": 56.87142857142857,
+              "away": 56.91428571428571,
+              "total": 113.78571428571428,
+              "margin": -0.042857142857148034
+            }
+          },
+          "markets": [
+            {
+              "code": "B014-R2-G04-FT-TX",
+              "period": "FT",
+              "market": "total",
+              "side": "OVER",
+              "line": 223.5,
+              "odds_hk": 0.96,
+              "selected": false,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -2.5,
+              "actual": [
+                107,
+                114
+              ],
+              "result_quality": "PROVISIONAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R2-G04-FT-HDC",
+              "period": "FT",
+              "market": "handicap",
+              "side": "OKC",
+              "line": 4.5,
+              "odds_hk": 0.99,
+              "selected": true,
+              "agreement": true,
+              "grade": "W",
+              "settlement_margin": 11.5,
+              "actual": [
+                107,
+                114
+              ],
+              "result_quality": "PROVISIONAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R2-G04-HT-TX",
+              "period": "HT",
+              "market": "total",
+              "side": "OVER",
+              "line": 113.5,
+              "odds_hk": 0.94,
+              "selected": false,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -5.5,
+              "actual": [
+                56,
+                52
+              ],
+              "result_quality": "PROVISIONAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R2-G04-HT-HDC",
+              "period": "HT",
+              "market": "handicap",
+              "side": "OKC",
+              "line": 2.5,
+              "odds_hk": 0.98,
+              "selected": false,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -1.5,
+              "actual": [
+                56,
+                52
+              ],
+              "result_quality": "PROVISIONAL_SCORE_PAPER_RULE"
+            }
+          ]
+        },
+        {
+          "fixture": "GSW-DEN",
+          "fixture_id": "401909101",
+          "forecasts": {
+            "FT": {
+              "home": 114.2392857142857,
+              "away": 117.59821428571429,
+              "total": 231.8375,
+              "margin": -3.358928571428585
+            },
+            "HT": {
+              "home": 53.057142857142864,
+              "away": 61.00714285714285,
+              "total": 114.06428571428572,
+              "margin": -7.949999999999996
+            }
+          },
+          "markets": [
+            {
+              "code": "B014-R2-G05-FT-TX",
+              "period": "FT",
+              "market": "total",
+              "side": "UNDER",
+              "line": 235,
+              "odds_hk": 0.95,
+              "selected": false,
+              "agreement": false,
+              "grade": "PENDING",
+              "settlement_margin": null,
+              "actual": null,
+              "result_quality": "PENDING"
+            },
+            {
+              "code": "B014-R2-G05-FT-HDC",
+              "period": "FT",
+              "market": "handicap",
+              "side": "GSW",
+              "line": 5,
+              "odds_hk": 1,
+              "selected": false,
+              "agreement": true,
+              "grade": "PENDING",
+              "settlement_margin": null,
+              "actual": null,
+              "result_quality": "PENDING"
+            },
+            {
+              "code": "B014-R2-G05-HT-TX",
+              "period": "HT",
+              "market": "total",
+              "side": "UNDER",
+              "line": 114.5,
+              "odds_hk": 0.92,
+              "selected": false,
+              "agreement": false,
+              "grade": "W",
+              "settlement_margin": 0.5,
+              "actual": [
+                59,
+                55
+              ],
+              "result_quality": "PROVISIONAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R2-G05-HT-HDC",
+              "period": "HT",
+              "market": "handicap",
+              "side": "DEN",
+              "line": -2.5,
+              "odds_hk": 0.96,
+              "selected": true,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -6.5,
+              "actual": [
+                59,
+                55
+              ],
+              "result_quality": "PROVISIONAL_SCORE_PAPER_RULE"
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "all": {
+          "n": 20,
+          "W": 8,
+          "L": 10,
+          "P": 0,
+          "PENDING": 2
+        },
+        "selected": {
+          "n": 5,
+          "W": 2,
+          "L": 3,
+          "P": 0,
+          "PENDING": 0
+        },
+        "unselected": {
+          "n": 15,
+          "W": 6,
+          "L": 7,
+          "P": 0,
+          "PENDING": 2
+        },
+        "official_scores": {
+          "n": 12,
+          "W": 6,
+          "L": 6,
+          "P": 0,
+          "PENDING": 0
+        },
+        "secondary_scores": {
+          "n": 6,
+          "W": 2,
+          "L": 4,
+          "P": 0,
+          "PENDING": 0
+        },
+        "HT": {
+          "n": 10,
+          "W": 5,
+          "L": 5,
+          "P": 0,
+          "PENDING": 0
+        },
+        "FT": {
+          "n": 10,
+          "W": 3,
+          "L": 5,
+          "P": 0,
+          "PENDING": 2
+        },
+        "agree": {
+          "n": 15,
+          "W": 5,
+          "L": 9,
+          "P": 0,
+          "PENDING": 1
+        },
+        "disagree": {
+          "n": 5,
+          "W": 3,
+          "L": 1,
+          "P": 0,
+          "PENDING": 1
+        }
+      },
+      "errors": {
+        "FT": {
+          "n": 4,
+          "rows": [
+            {
+              "fixture": "NYK-SAS",
+              "home": -14.6875,
+              "away": -17.46607142857144,
+              "total": -32.15357142857141,
+              "margin": 2.778571428571439,
+              "market_total": -30,
+              "market_margin": 3
+            },
+            {
+              "fixture": "BOS-MIA",
+              "home": 14.94642857142857,
+              "away": -27.39821428571429,
+              "total": -12.451785714285734,
+              "margin": 42.34464285714286,
+              "market_total": -11,
+              "market_margin": 39.5
+            },
+            {
+              "fixture": "LAL-PHI",
+              "home": -11.416071428571428,
+              "away": 16.926785714285714,
+              "total": 5.510714285714272,
+              "margin": -28.34285714285714,
+              "market_total": 10,
+              "market_margin": -23
+            },
+            {
+              "fixture": "MIN-OKC",
+              "home": -6.467857142857156,
+              "away": 0.5357142857142918,
+              "total": -5.932142857142878,
+              "margin": -7.003571428571448,
+              "market_total": -2.5,
+              "market_margin": -11.5
+            }
+          ],
+          "metrics": {
+            "home": {
+              "MAE": 11.879464285714288,
+              "RMSE": 12.362020932815451,
+              "bias": -4.4062500000000036
+            },
+            "away": {
+              "MAE": 15.581696428571433,
+              "RMSE": 18.320267885644736,
+              "bias": -6.850446428571431
+            },
+            "total": {
+              "MAE": 14.012053571428574,
+              "RMSE": 17.70916015726791,
+              "bias": -11.256696428571438
+            },
+            "margin": {
+              "MAE": 20.11741071428572,
+              "RMSE": 25.754401573605644,
+              "bias": 2.444196428571427
+            },
+            "market_total": {
+              "MAE": 13.375,
+              "RMSE": 16.787271964199544,
+              "bias": -8.375
+            },
+            "market_margin": {
+              "MAE": 19.25,
+              "RMSE": 23.614084780062935,
+              "bias": 2
+            }
+          }
+        },
+        "HT": {
+          "n": 5,
+          "rows": [
+            {
+              "fixture": "NYK-SAS",
+              "home": -8.228571428571428,
+              "away": 0.45000000000000284,
+              "total": -7.778571428571439,
+              "margin": -8.67857142857143,
+              "market_total": -12.5,
+              "market_margin": -9.5
+            },
+            {
+              "fixture": "BOS-MIA",
+              "home": 1.1571428571428584,
+              "away": -16.6,
+              "total": -15.442857142857136,
+              "margin": 17.75714285714286,
+              "market_total": -16,
+              "market_margin": 15.5
+            },
+            {
+              "fixture": "LAL-PHI",
+              "home": -0.8785714285714263,
+              "away": 6.421428571428571,
+              "total": 5.5428571428571445,
+              "margin": -7.299999999999997,
+              "market_total": 9,
+              "market_margin": -2.5
+            },
+            {
+              "fixture": "MIN-OKC",
+              "home": -0.8714285714285666,
+              "away": -4.914285714285711,
+              "total": -5.785714285714278,
+              "margin": 4.0428571428571445,
+              "market_total": -5.5,
+              "market_margin": 1.5
+            },
+            {
+              "fixture": "GSW-DEN",
+              "home": 5.942857142857136,
+              "away": -6.007142857142853,
+              "total": -0.06428571428571672,
+              "margin": 11.949999999999989,
+              "market_total": -0.5,
+              "market_margin": 6.5
+            }
+          ],
+          "metrics": {
+            "home": {
+              "MAE": 3.415714285714283,
+              "RMSE": 4.602112425344494,
+              "bias": -0.5757142857142853
+            },
+            "away": {
+              "MAE": 6.878571428571428,
+              "RMSE": 8.686002697279275,
+              "bias": -4.129999999999998
+            },
+            "total": {
+              "MAE": 6.922857142857143,
+              "RMSE": 8.522791772173992,
+              "bias": -4.705714285714285
+            },
+            "margin": {
+              "MAE": 9.945714285714285,
+              "RMSE": 10.982448892367739,
+              "bias": 3.554285714285713
+            },
+            "market_total": {
+              "MAE": 8.7,
+              "RMSE": 10.23474474522936,
+              "bias": -5.1
+            },
+            "market_margin": {
+              "MAE": 7.1,
+              "RMSE": 8.73212459828649,
+              "bias": 2.3
+            }
+          }
+        },
+        "official_FT": {
+          "n": 3,
+          "rows": [
+            {
+              "fixture": "NYK-SAS",
+              "home": -14.6875,
+              "away": -17.46607142857144,
+              "total": -32.15357142857141,
+              "margin": 2.778571428571439,
+              "market_total": -30,
+              "market_margin": 3
+            },
+            {
+              "fixture": "BOS-MIA",
+              "home": 14.94642857142857,
+              "away": -27.39821428571429,
+              "total": -12.451785714285734,
+              "margin": 42.34464285714286,
+              "market_total": -11,
+              "market_margin": 39.5
+            },
+            {
+              "fixture": "LAL-PHI",
+              "home": -11.416071428571428,
+              "away": 16.926785714285714,
+              "total": 5.510714285714272,
+              "margin": -28.34285714285714,
+              "market_total": 10,
+              "market_margin": -23
+            }
+          ],
+          "metrics": {
+            "home": {
+              "MAE": 13.683333333333332,
+              "RMSE": 13.777337311119073,
+              "bias": -3.7190476190476196
+            },
+            "away": {
+              "MAE": 20.597023809523815,
+              "RMSE": 21.15216199990933,
+              "bias": -9.312500000000005
+            },
+            "total": {
+              "MAE": 16.70535714285714,
+              "RMSE": 20.15991976691631,
+              "bias": -13.031547619047624
+            },
+            "margin": {
+              "MAE": 24.48869047619048,
+              "RMSE": 29.462443827710906,
+              "bias": 5.593452380952385
+            },
+            "market_total": {
+              "MAE": 17,
+              "RMSE": 19.330459556530638,
+              "bias": -10.333333333333334
+            },
+            "market_margin": {
+              "MAE": 21.833333333333332,
+              "RMSE": 26.44648684923324,
+              "bias": 6.5
+            }
+          }
+        },
+        "official_HT": {
+          "n": 3,
+          "rows": [
+            {
+              "fixture": "NYK-SAS",
+              "home": -8.228571428571428,
+              "away": 0.45000000000000284,
+              "total": -7.778571428571439,
+              "margin": -8.67857142857143,
+              "market_total": -12.5,
+              "market_margin": -9.5
+            },
+            {
+              "fixture": "BOS-MIA",
+              "home": 1.1571428571428584,
+              "away": -16.6,
+              "total": -15.442857142857136,
+              "margin": 17.75714285714286,
+              "market_total": -16,
+              "market_margin": 15.5
+            },
+            {
+              "fixture": "LAL-PHI",
+              "home": -0.8785714285714263,
+              "away": 6.421428571428571,
+              "total": 5.5428571428571445,
+              "margin": -7.299999999999997,
+              "market_total": 9,
+              "market_margin": -2.5
+            }
+          ],
+          "metrics": {
+            "home": {
+              "MAE": 3.421428571428571,
+              "RMSE": 4.824253140885844,
+              "bias": -2.6499999999999986
+            },
+            "away": {
+              "MAE": 7.823809523809525,
+              "RMSE": 10.279384626490037,
+              "bias": -3.2428571428571424
+            },
+            "total": {
+              "MAE": 9.58809523809524,
+              "RMSE": 10.483499344369768,
+              "bias": -5.892857142857143
+            },
+            "margin": {
+              "MAE": 11.245238095238095,
+              "RMSE": 12.164480047660566,
+              "bias": 0.592857142857144
+            },
+            "market_total": {
+              "MAE": 12.5,
+              "RMSE": 12.822506255278906,
+              "bias": -6.5
+            },
+            "market_margin": {
+              "MAE": 9.166666666666666,
+              "RMSE": 10.594810050208546,
+              "bias": 1.1666666666666667
+            }
+          }
+        }
+      },
+      "group": {
+        "id": "B014-D1",
+        "legs": [
+          {
+            "code": "B014-R2-G05-HT-HDC",
+            "grade": "L",
+            "quality": "PROVISIONAL_SCORE_PAPER_RULE"
+          },
+          {
+            "code": "B014-R2-G03-HT-HDC",
+            "grade": "L",
+            "quality": "OFFICIAL_SCORE_PAPER_RULE"
+          },
+          {
+            "code": "B014-R1-G01-HT-TX",
+            "grade": "W",
+            "quality": "OFFICIAL_SCORE_PAPER_RULE"
+          }
+        ],
+        "grade": "L",
+        "reason": "LAL HT official loss; independent of remaining legs"
+      }
+    },
+    "R3": {
+      "rows": [
+        {
+          "fixture": "NYK-SAS",
+          "fixture_id": "401909097",
+          "forecasts": {
+            "FT": {
+              "home": 105.6875,
+              "away": 110.46607142857144,
+              "total": 216.1535714285714,
+              "home_margin": -4.778571428571432
+            },
+            "HT": {
+              "home": 51.85357142857143,
+              "away": 54.75,
+              "total": 106.60357142857143,
+              "home_margin": -2.8964285714285722
+            }
+          },
+          "markets": [
+            {
+              "code": "B014-R3-G01-FT-TX",
+              "period": "FT",
+              "market": "total",
+              "side": "OVER",
+              "line": 214,
+              "odds_hk": 0.96,
+              "selected": false,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -30,
+              "actual": [
+                91,
+                93
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G01-FT-HDC",
+              "period": "FT",
+              "market": "handicap",
+              "side": "NYK",
+              "line": 5,
+              "odds_hk": 0.93,
+              "selected": false,
+              "agreement": false,
+              "grade": "W",
+              "settlement_margin": 3,
+              "actual": [
+                91,
+                93
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G01-HT-TX",
+              "period": "HT",
+              "market": "total",
+              "side": "UNDER",
+              "line": 108.5,
+              "odds_hk": 0.98,
+              "selected": false,
+              "agreement": true,
+              "grade": "W",
+              "settlement_margin": 12.5,
+              "actual": [
+                42,
+                54
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G01-HT-HDC",
+              "period": "HT",
+              "market": "handicap",
+              "side": "SAS",
+              "line": -2.5,
+              "odds_hk": 0.95,
+              "selected": true,
+              "agreement": true,
+              "grade": "W",
+              "settlement_margin": 9.5,
+              "actual": [
+                42,
+                54
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            }
+          ]
+        },
+        {
+          "fixture": "BOS-MIA",
+          "fixture_id": "401909098",
+          "forecasts": {
+            "FT": {
+              "home": 116.05357142857143,
+              "away": 112.39821428571429,
+              "total": 228.45178571428573,
+              "home_margin": 3.6553571428571487
+            },
+            "HT": {
+              "home": 57.105357142857144,
+              "away": 56.7875,
+              "total": 113.89285714285714,
+              "home_margin": 0.3178571428571395
+            }
+          },
+          "markets": [
+            {
+              "code": "B014-R3-G02-FT-TX",
+              "period": "FT",
+              "market": "total",
+              "side": "OVER",
+              "line": 227,
+              "odds_hk": 0.95,
+              "selected": false,
+              "agreement": false,
+              "grade": "L",
+              "settlement_margin": -11,
+              "actual": [
+                131,
+                85
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G02-FT-HDC",
+              "period": "FT",
+              "market": "handicap",
+              "side": "MIA",
+              "line": 6.5,
+              "odds_hk": 0.97,
+              "selected": false,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -39.5,
+              "actual": [
+                131,
+                85
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G02-HT-TX",
+              "period": "HT",
+              "market": "total",
+              "side": "UNDER",
+              "line": 117,
+              "odds_hk": 0.92,
+              "selected": false,
+              "agreement": true,
+              "grade": "W",
+              "settlement_margin": 16,
+              "actual": [
+                60,
+                41
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G02-HT-HDC",
+              "period": "HT",
+              "market": "handicap",
+              "side": "MIA",
+              "line": 3.5,
+              "odds_hk": 0.95,
+              "selected": true,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -15.5,
+              "actual": [
+                60,
+                41
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            }
+          ]
+        },
+        {
+          "fixture": "LAL-PHI",
+          "fixture_id": "401909099",
+          "forecasts": {
+            "FT": {
+              "home": 115.41607142857143,
+              "away": 109.07321428571429,
+              "total": 224.48928571428573,
+              "home_margin": 6.342857142857142
+            },
+            "HT": {
+              "home": 60.47857142857143,
+              "away": 56.64107142857143,
+              "total": 117.11964285714286,
+              "home_margin": 3.8374999999999986
+            }
+          },
+          "markets": [
+            {
+              "code": "B014-R3-G03-FT-TX",
+              "period": "FT",
+              "market": "total",
+              "side": "OVER",
+              "line": 220,
+              "odds_hk": 0.96,
+              "selected": false,
+              "agreement": true,
+              "grade": "W",
+              "settlement_margin": 10,
+              "actual": [
+                104,
+                126
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G03-FT-HDC",
+              "period": "FT",
+              "market": "handicap",
+              "side": "LAL",
+              "line": -1,
+              "odds_hk": 1.03,
+              "selected": true,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -23,
+              "actual": [
+                104,
+                126
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G03-HT-TX",
+              "period": "HT",
+              "market": "total",
+              "side": "OVER",
+              "line": 115,
+              "odds_hk": 0.98,
+              "selected": false,
+              "agreement": true,
+              "grade": "W",
+              "settlement_margin": 9,
+              "actual": [
+                61,
+                63
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G03-HT-HDC",
+              "period": "HT",
+              "market": "handicap",
+              "side": "LAL",
+              "line": -0.5,
+              "odds_hk": 0.98,
+              "selected": false,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -2.5,
+              "actual": [
+                61,
+                63
+              ],
+              "result_quality": "OFFICIAL_SCORE_PAPER_RULE"
+            }
+          ]
+        },
+        {
+          "fixture": "MIN-OKC",
+          "fixture_id": "401909100",
+          "forecasts": {
+            "FT": {
+              "home": 113.46785714285716,
+              "away": 113.46428571428571,
+              "total": 226.93214285714288,
+              "home_margin": 0.003571428571440549
+            },
+            "HT": {
+              "home": 57.07142857142857,
+              "away": 55.88928571428571,
+              "total": 112.96071428571429,
+              "home_margin": 1.182142857142857
+            }
+          },
+          "markets": [
+            {
+              "code": "B014-R3-G04-FT-TX",
+              "period": "FT",
+              "market": "total",
+              "side": "OVER",
+              "line": 223.5,
+              "odds_hk": 0.96,
+              "selected": false,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -2.5,
+              "actual": [
+                107,
+                114
+              ],
+              "result_quality": "PROVISIONAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G04-FT-HDC",
+              "period": "FT",
+              "market": "handicap",
+              "side": "OKC",
+              "line": 4.5,
+              "odds_hk": 0.99,
+              "selected": true,
+              "agreement": true,
+              "grade": "W",
+              "settlement_margin": 11.5,
+              "actual": [
+                107,
+                114
+              ],
+              "result_quality": "PROVISIONAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G04-HT-TX",
+              "period": "HT",
+              "market": "total",
+              "side": "UNDER",
+              "line": 113.5,
+              "odds_hk": 0.98,
+              "selected": false,
+              "agreement": false,
+              "grade": "W",
+              "settlement_margin": 5.5,
+              "actual": [
+                56,
+                52
+              ],
+              "result_quality": "PROVISIONAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G04-HT-HDC",
+              "period": "HT",
+              "market": "handicap",
+              "side": "OKC",
+              "line": 2.5,
+              "odds_hk": 0.98,
+              "selected": false,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -1.5,
+              "actual": [
+                56,
+                52
+              ],
+              "result_quality": "PROVISIONAL_SCORE_PAPER_RULE"
+            }
+          ]
+        },
+        {
+          "fixture": "GSW-DEN",
+          "fixture_id": "401909101",
+          "forecasts": {
+            "FT": {
+              "home": 114.2392857142857,
+              "away": 117.59821428571429,
+              "total": 231.8375,
+              "home_margin": -3.358928571428585
+            },
+            "HT": {
+              "home": 54.182142857142864,
+              "away": 58.94464285714285,
+              "total": 113.12678571428572,
+              "home_margin": -4.762499999999996
+            }
+          },
+          "markets": [
+            {
+              "code": "B014-R3-G05-FT-TX",
+              "period": "FT",
+              "market": "total",
+              "side": "UNDER",
+              "line": 235,
+              "odds_hk": 0.95,
+              "selected": false,
+              "agreement": false,
+              "grade": "PENDING",
+              "settlement_margin": null,
+              "actual": null,
+              "result_quality": "PENDING"
+            },
+            {
+              "code": "B014-R3-G05-FT-HDC",
+              "period": "FT",
+              "market": "handicap",
+              "side": "GSW",
+              "line": 5,
+              "odds_hk": 1,
+              "selected": true,
+              "agreement": true,
+              "grade": "PENDING",
+              "settlement_margin": null,
+              "actual": null,
+              "result_quality": "PENDING"
+            },
+            {
+              "code": "B014-R3-G05-HT-TX",
+              "period": "HT",
+              "market": "total",
+              "side": "UNDER",
+              "line": 114.5,
+              "odds_hk": 0.92,
+              "selected": false,
+              "agreement": false,
+              "grade": "W",
+              "settlement_margin": 0.5,
+              "actual": [
+                59,
+                55
+              ],
+              "result_quality": "PROVISIONAL_SCORE_PAPER_RULE"
+            },
+            {
+              "code": "B014-R3-G05-HT-HDC",
+              "period": "HT",
+              "market": "handicap",
+              "side": "DEN",
+              "line": -2.5,
+              "odds_hk": 0.96,
+              "selected": false,
+              "agreement": true,
+              "grade": "L",
+              "settlement_margin": -6.5,
+              "actual": [
+                59,
+                55
+              ],
+              "result_quality": "PROVISIONAL_SCORE_PAPER_RULE"
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "all": {
+          "n": 20,
+          "W": 9,
+          "L": 9,
+          "P": 0,
+          "PENDING": 2
+        },
+        "selected": {
+          "n": 5,
+          "W": 2,
+          "L": 2,
+          "P": 0,
+          "PENDING": 1
+        },
+        "unselected": {
+          "n": 15,
+          "W": 7,
+          "L": 7,
+          "P": 0,
+          "PENDING": 1
+        },
+        "official_scores": {
+          "n": 12,
+          "W": 6,
+          "L": 6,
+          "P": 0,
+          "PENDING": 0
+        },
+        "secondary_scores": {
+          "n": 6,
+          "W": 3,
+          "L": 3,
+          "P": 0,
+          "PENDING": 0
+        },
+        "HT": {
+          "n": 10,
+          "W": 6,
+          "L": 4,
+          "P": 0,
+          "PENDING": 0
+        },
+        "FT": {
+          "n": 10,
+          "W": 3,
+          "L": 5,
+          "P": 0,
+          "PENDING": 2
+        },
+        "agree": {
+          "n": 15,
+          "W": 6,
+          "L": 8,
+          "P": 0,
+          "PENDING": 1
+        },
+        "disagree": {
+          "n": 5,
+          "W": 3,
+          "L": 1,
+          "P": 0,
+          "PENDING": 1
+        }
+      },
+      "errors": {
+        "FT": {
+          "n": 4,
+          "rows": [
+            {
+              "fixture": "NYK-SAS",
+              "home": -14.6875,
+              "away": -17.46607142857144,
+              "total": -32.15357142857141,
+              "margin": 2.778571428571439,
+              "market_total": -30,
+              "market_margin": 3
+            },
+            {
+              "fixture": "BOS-MIA",
+              "home": 14.94642857142857,
+              "away": -27.39821428571429,
+              "total": -12.451785714285734,
+              "margin": 42.34464285714286,
+              "market_total": -11,
+              "market_margin": 39.5
+            },
+            {
+              "fixture": "LAL-PHI",
+              "home": -11.416071428571428,
+              "away": 16.926785714285714,
+              "total": 5.510714285714272,
+              "margin": -28.34285714285714,
+              "market_total": 10,
+              "market_margin": -23
+            },
+            {
+              "fixture": "MIN-OKC",
+              "home": -6.467857142857156,
+              "away": 0.5357142857142918,
+              "total": -5.932142857142878,
+              "margin": -7.003571428571448,
+              "market_total": -2.5,
+              "market_margin": -11.5
+            }
+          ],
+          "metrics": {
+            "home": {
+              "MAE": 11.879464285714288,
+              "RMSE": 12.362020932815451,
+              "bias": -4.4062500000000036
+            },
+            "away": {
+              "MAE": 15.581696428571433,
+              "RMSE": 18.320267885644736,
+              "bias": -6.850446428571431
+            },
+            "total": {
+              "MAE": 14.012053571428574,
+              "RMSE": 17.70916015726791,
+              "bias": -11.256696428571438
+            },
+            "margin": {
+              "MAE": 20.11741071428572,
+              "RMSE": 25.754401573605644,
+              "bias": 2.444196428571427
+            },
+            "market_total": {
+              "MAE": 13.375,
+              "RMSE": 16.787271964199544,
+              "bias": -8.375
+            },
+            "market_margin": {
+              "MAE": 19.25,
+              "RMSE": 23.614084780062935,
+              "bias": 2
+            }
+          }
+        },
+        "HT": {
+          "n": 5,
+          "rows": [
+            {
+              "fixture": "NYK-SAS",
+              "home": -9.853571428571428,
+              "away": -0.75,
+              "total": -10.603571428571428,
+              "margin": -9.103571428571428,
+              "market_total": -12.5,
+              "market_margin": -9.5
+            },
+            {
+              "fixture": "BOS-MIA",
+              "home": 2.8946428571428555,
+              "away": -15.787500000000001,
+              "total": -12.892857142857139,
+              "margin": 18.682142857142857,
+              "market_total": -16,
+              "market_margin": 15.5
+            },
+            {
+              "fixture": "LAL-PHI",
+              "home": 0.5214285714285722,
+              "away": 6.358928571428571,
+              "total": 6.880357142857136,
+              "margin": -5.837499999999999,
+              "market_total": 9,
+              "market_margin": -2.5
+            },
+            {
+              "fixture": "MIN-OKC",
+              "home": -1.0714285714285694,
+              "away": -3.8892857142857125,
+              "total": -4.960714285714289,
+              "margin": 2.817857142857143,
+              "market_total": -5.5,
+              "market_margin": 1.5
+            },
+            {
+              "fixture": "GSW-DEN",
+              "home": 4.817857142857136,
+              "away": -3.9446428571428527,
+              "total": 0.8732142857142833,
+              "margin": 8.762499999999989,
+              "market_total": -0.5,
+              "market_margin": 6.5
+            }
+          ],
+          "metrics": {
+            "home": {
+              "MAE": 3.8317857142857124,
+              "RMSE": 5.1010473739443425,
+              "bias": -0.5382142857142866
+            },
+            "away": {
+              "MAE": 6.146071428571427,
+              "RMSE": 8.011621302386748,
+              "bias": -3.602499999999999
+            },
+            "total": {
+              "MAE": 7.242142857142855,
+              "RMSE": 8.382982717069972,
+              "bias": -4.140714285714287
+            },
+            "margin": {
+              "MAE": 9.040714285714284,
+              "RMSE": 10.494718727696773,
+              "bias": 3.0642857142857123
+            },
+            "market_total": {
+              "MAE": 8.7,
+              "RMSE": 10.23474474522936,
+              "bias": -5.1
+            },
+            "market_margin": {
+              "MAE": 7.1,
+              "RMSE": 8.73212459828649,
+              "bias": 2.3
+            }
+          }
+        },
+        "official_FT": {
+          "n": 3,
+          "rows": [
+            {
+              "fixture": "NYK-SAS",
+              "home": -14.6875,
+              "away": -17.46607142857144,
+              "total": -32.15357142857141,
+              "margin": 2.778571428571439,
+              "market_total": -30,
+              "market_margin": 3
+            },
+            {
+              "fixture": "BOS-MIA",
+              "home": 14.94642857142857,
+              "away": -27.39821428571429,
+              "total": -12.451785714285734,
+              "margin": 42.34464285714286,
+              "market_total": -11,
+              "market_margin": 39.5
+            },
+            {
+              "fixture": "LAL-PHI",
+              "home": -11.416071428571428,
+              "away": 16.926785714285714,
+              "total": 5.510714285714272,
+              "margin": -28.34285714285714,
+              "market_total": 10,
+              "market_margin": -23
+            }
+          ],
+          "metrics": {
+            "home": {
+              "MAE": 13.683333333333332,
+              "RMSE": 13.777337311119073,
+              "bias": -3.7190476190476196
+            },
+            "away": {
+              "MAE": 20.597023809523815,
+              "RMSE": 21.15216199990933,
+              "bias": -9.312500000000005
+            },
+            "total": {
+              "MAE": 16.70535714285714,
+              "RMSE": 20.15991976691631,
+              "bias": -13.031547619047624
+            },
+            "margin": {
+              "MAE": 24.48869047619048,
+              "RMSE": 29.462443827710906,
+              "bias": 5.593452380952385
+            },
+            "market_total": {
+              "MAE": 17,
+              "RMSE": 19.330459556530638,
+              "bias": -10.333333333333334
+            },
+            "market_margin": {
+              "MAE": 21.833333333333332,
+              "RMSE": 26.44648684923324,
+              "bias": 6.5
+            }
+          }
+        },
+        "official_HT": {
+          "n": 3,
+          "rows": [
+            {
+              "fixture": "NYK-SAS",
+              "home": -9.853571428571428,
+              "away": -0.75,
+              "total": -10.603571428571428,
+              "margin": -9.103571428571428,
+              "market_total": -12.5,
+              "market_margin": -9.5
+            },
+            {
+              "fixture": "BOS-MIA",
+              "home": 2.8946428571428555,
+              "away": -15.787500000000001,
+              "total": -12.892857142857139,
+              "margin": 18.682142857142857,
+              "market_total": -16,
+              "market_margin": 15.5
+            },
+            {
+              "fixture": "LAL-PHI",
+              "home": 0.5214285714285722,
+              "away": 6.358928571428571,
+              "total": 6.880357142857136,
+              "margin": -5.837499999999999,
+              "market_total": 9,
+              "market_margin": -2.5
+            }
+          ],
+          "metrics": {
+            "home": {
+              "MAE": 4.423214285714285,
+              "RMSE": 5.936994607921569,
+              "bias": -2.1458333333333335
+            },
+            "away": {
+              "MAE": 7.632142857142857,
+              "RMSE": 9.83604983087775,
+              "bias": -3.3928571428571437
+            },
+            "total": {
+              "MAE": 10.125595238095235,
+              "RMSE": 10.424343412739942,
+              "bias": -5.538690476190477
+            },
+            "margin": {
+              "MAE": 11.207738095238094,
+              "RMSE": 12.462930109459224,
+              "bias": 1.2470238095238102
+            },
+            "market_total": {
+              "MAE": 12.5,
+              "RMSE": 12.822506255278906,
+              "bias": -6.5
+            },
+            "market_margin": {
+              "MAE": 9.166666666666666,
+              "RMSE": 10.594810050208546,
+              "bias": 1.1666666666666667
+            }
+          }
+        }
+      },
+      "group": {
+        "id": "B014-R3-D1",
+        "legs": [
+          {
+            "code": "B014-R3-G02-HT-HDC",
+            "grade": "L",
+            "quality": "OFFICIAL_SCORE_PAPER_RULE"
+          },
+          {
+            "code": "B014-R3-G03-FT-HDC",
+            "grade": "L",
+            "quality": "OFFICIAL_SCORE_PAPER_RULE"
+          },
+          {
+            "code": "B014-R3-G04-FT-HDC",
+            "grade": "W",
+            "quality": "PROVISIONAL_SCORE_PAPER_RULE"
+          }
+        ],
+        "grade": "L",
+        "reason": "MIA HT and LAL FT official losses; independent of remaining legs"
+      }
+    },
+    "comparison": "Paired revisions; do not sum as independent predictions."
+  },
+  "P2": {
+    "identity": "NBA event IDs and teams matched archived user snapshot",
+    "odds": "Original HK quotes, bookmaker and settlement unknown; research scores only",
+    "data": "3 official NBA FT/HT, 1 secondary FT/HT, 1 secondary completed HT and FT pending; secondary sources not treated as independent just because two web pages",
+    "time": "Recorded commit order and secondary actual tipoffs; no prospective primary admission"
+  },
+  "P3": {
+    "B00": "Original quote provenance incomplete; result source gate mixed",
+    "B01": "Large FT total overestimate NYK-SAS and margin miss BOS-MIA and LAL-PHI; quantify in P1",
+    "B02_B03": "Late player availability not in freeze; qualitative adjustment not fitted; postgame evidence not used to edit",
+    "B04": "LAL led by 13 after Q1 then trailed at HT and lost second half 43-63; MIN led 56-52 HT then lost H2 51-62 (secondary)",
+    "B05": "No demonstrated independent H2H contribution",
+    "B06": "No causal attribution to rest/travel from one batch",
+    "B07": "User original lines preserved; no CLV or source blend claimed"
+  },
+  "P4": {
+    "selection": "R3 moved NYK selected HT total to handicap (both W); LAL HT to FT (both L); GSW FT unresolved; MIN HT total direction changed and provisional result benefits R3. No proven selection improvement.",
+    "notes": "All markets graded including unselected. One fixture can yield multiple correlated outcomes."
+  },
+  "P5": {
+    "causes": [
+      "large unmodeled scoring/margin variability",
+      "lineup and rotation not quantified",
+      "insufficient independent observations",
+      "source and freeze limitations"
+    ],
+    "causality": "Hypotheses only; no fitted ablation or retrospective re-selection"
+  },
+  "P6": {
+    "recommendations": [
+      "Continue C20 evidence and source gate integration",
+      "Use matched market baseline and temporal holdout",
+      "Quantify roster/rotation effects and residual variance only after verified as-of dataset"
+    ],
+    "approved_model_changes": []
+  },
+  "P7": {
+    "comparison": "FT A1 unchanged; R3 HT7/20 vs old HT7/5 compared on same 5 reported HTs, official subset 3. No fully executed C1, no promotion."
+  },
+  "P8": {
+    "execution": "GitHub archive read and web score reconciliation; settlement arithmetic evaluated in current tool runtime. No HAR/PLAY or training claimed. C20 rules applied in audit; no claim full live pipeline executed."
+  },
+  "P9": {
+    "append_only": true,
+    "main_ledger_changed": false,
+    "C1_validated_increment": 0,
+    "grade": "U",
+    "champion_changed": false,
+    "weights_changed": false,
+    "postmortem_open": true,
+    "remaining": "GSW FT and actual start; MIN/GSW primary result; bookmaker settlement, final audit completeness."
+  }
+}
