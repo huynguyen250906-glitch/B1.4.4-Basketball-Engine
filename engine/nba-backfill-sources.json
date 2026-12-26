@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "repository": "titnguyendinh3105-pixel/nba_data-4.2-",
+  "commit": "46488f0f8e1cab58fc1256511ea808166a443a15",
+  "scope": "regular-season historical score and date reconstruction from pinned public dataset; no pregame odds or original publication timestamps",
+  "seasons": [
+    {
+      "year": 2022,
+      "expected_regular_games": 1230,
+      "files": {
+        "nbastatsv3": {
+          "path": "datasets/nbastatsv3_2022.tar.xz",
+          "size": 8640724,
+          "blob_sha": "c57ba117f3fdde49649282682d7b3e669629c8a2"
+        },
+        "shotdetail": {
+          "path": "datasets/shotdetail_2022.tar.xz",
+          "size": 2792344,
+          "blob_sha": "daeb46e9ec992cd75f5203685c4dd15cf63a99dd"
+        }
+      }
+    },
+    {
+      "year": 2023,
+      "expected_regular_games": 1230,
+      "files": {
+        "nbastatsv3": {
+          "path": "datasets/nbastatsv3_2023.tar.xz",
+          "size": 8622472,
+          "blob_sha": "0675f739922130ef3d9b38c2f94e8b637fa9cade"
+        },
+        "shotdetail": {
+          "path": "datasets/shotdetail_2023.tar.xz",
+          "size": 2812692,
+          "blob_sha": "c71e02c310996c2dd23ed078fefd9aa6709374f6"
+        }
+      }
+    },
+    {
+      "year": 2024,
+      "expected_regular_games": 1230,
+      "files": {
+        "nbastatsv3": {
+          "path": "datasets/nbastatsv3_2024.tar.xz",
+          "size": 8781060,
+          "blob_sha": "7d4cd35da84aa43f677364c3e56a050038f5c850"
+        },
+        "shotdetail": {
+          "path": "datasets/shotdetail_2024.tar.xz",
+          "size": 2832144,
+          "blob_sha": "7d6d667764afbe1c06c92b9627285f8c8c97354c"
+        }
+      }
+    }
+  ]
+}
