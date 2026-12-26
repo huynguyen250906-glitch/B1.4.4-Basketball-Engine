@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "batch": "B013",
+  "postmortem": "P13",
+  "revision": "P13-provider-FT-reconciliation-3",
+  "as_of_vn": "2026-12-26T12:14:00+07:00",
+  "previous": {
+    "path": "archive/research/B013/P13-CBA-scoring-2.json",
+    "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+  },
+  "collector": {
+    "path": "archive/daily/run-51817017790-1/2026-12-25/CBA.json",
+    "blob_sha": "7a2a8342d64d2ae5e3a7067eed42a657e6be4c54",
+    "collected_at": "2026-12-25T16:49:00.603161+00:00",
+    "source": "sportsdataverse cba_schedule_day archived league-provider results"
+  },
+  "CBA": [
+    {
+      "fixture_id": "100110886",
+      "prior": [
+        66,
+        83
+      ],
+      "collector": [
+        66,
+        83
+      ],
+      "status": 4,
+      "match": true,
+      "HT_source": "Sina quarter lines only",
+      "predicted": true
+    },
+    {
+      "fixture_id": "100110890",
+      "prior": [
+        104,
+        98
+      ],
+      "collector": [
+        104,
+        98
+      ],
+      "status": 4,
+      "match": true,
+      "HT_source": "Sina quarter lines only",
+      "predicted": true
+    },
+    {
+      "fixture_id": "100110893",
+      "prior": [
+        92,
+        96
+      ],
+      "collector": [
+        92,
+        96
+      ],
+      "status": 4,
+      "match": true,
+      "HT_source": "Sina quarter lines only",
+      "predicted": true
+    },
+    {
+      "fixture_id": "100110896",
+      "prior": [
+        69,
+        70
+      ],
+      "collector": [
+        69,
+        70
+      ],
+      "status": 4,
+      "match": true,
+      "HT_source": "Sina quarter lines only",
+      "predicted": true
+    },
+    {
+      "fixture_id": "100110898",
+      "prior": [
+        97,
+        82
+      ],
+      "collector": [
+        97,
+        82
+      ],
+      "status": 4,
+      "match": true,
+      "HT_source": "Sina quarter lines only",
+      "predicted": true
+    },
+    {
+      "fixture_id": "100110882",
+      "prior": [
+        109,
+        103
+      ],
+      "collector": [
+        109,
+        103
+      ],
+      "status": 4,
+      "match": true,
+      "HT_source": "Sina quarter lines only",
+      "predicted": false
+    },
+    {
+      "fixture_id": "100110900",
+      "prior": [
+        74,
+        81
+      ],
+      "collector": [
+        74,
+        81
+      ],
+      "status": 4,
+      "match": true,
+      "HT_source": "Sina quarter lines only",
+      "predicted": false
+    }
+  ],
+  "NBL": {
+    "path": "archive/daily/run-51817017790-1/2026-12-25/NBL.json",
+    "blob_sha": "caea0abf6fd8f9f5040bb568f47364049a17d85e",
+    "record": [
+      {
+        "id": 401875333,
+        "FT": [
+          97,
+          98
+        ],
+        "final": true
+      }
+    ],
+    "quarantine_preserved": true
+  },
+  "counts": {
+    "all": {
+      "n": 20,
+      "W": 12,
+      "L": 8,
+      "P": 0
+    },
+    "original": {
+      "n": 20,
+      "W": 12,
+      "L": 8,
+      "P": 0
+    },
+    "selected": {
+      "n": 5,
+      "W": 5,
+      "L": 0,
+      "P": 0
+    },
+    "selected_original": {
+      "n": 5,
+      "W": 5,
+      "L": 0,
+      "P": 0
+    },
+    "not_selected": {
+      "n": 15,
+      "W": 7,
+      "L": 8,
+      "P": 0
+    },
+    "concordant": {
+      "n": 14,
+      "W": 9,
+      "L": 5,
+      "P": 0
+    },
+    "disagreement": {
+      "n": 6,
+      "W": 3,
+      "L": 3,
+      "P": 0
+    },
+    "by_period": {
+      "HT": {
+        "n": 10,
+        "W": 6,
+        "L": 4,
+        "P": 0
+      },
+      "FT": {
+        "n": 10,
+        "W": 6,
+        "L": 4,
+        "P": 0
+      }
+    },
+    "grade_changes_original_to_reference": []
+  },
+  "status": "FT reconciled from archived collector (7/7); 20 paper CBA grades unchanged; HT official confirmation and actual start checks pending; NBL result confirmation does not repair late freeze",
+  "main_ledger_changed": false,
+  "C1_validated_increment": 0,
+  "weights_changed": false,
+  "grade": "U"
+}
