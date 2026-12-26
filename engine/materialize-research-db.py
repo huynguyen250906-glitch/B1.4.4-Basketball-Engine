@@ -11,6 +11,7 @@ import subprocess
 import tempfile
 
 import duckdb
+from archive_warehouse import datasets, add_projections, verify_projections
 
 ROOT = Path(__file__).resolve().parents[1]
 PREDICTION_FIELDS = [
@@ -154,6 +155,7 @@ def verify_db(con, ledger):
 
 def build(output):
     ledger=read_ledger()
+    archives=datasets(ROOT)
     output=output.resolve()
     output.parent.mkdir(parents=True,exist_ok=True)
     require(not output.exists(),"Refusing to overwrite an existing database; choose a fresh output path")
@@ -186,10 +188,12 @@ def build(output):
             ("source_commit",commit),("library_version",duckdb.__version__),
             ("status","PINNED_PAPER_REPLAY_NOT_PRIMARY_VALIDATION")])
         verify_db(con,ledger)
+        add_projections(con,archives)
         con.close()
         con=None
         with duckdb.connect(str(temp),read_only=True) as check:
             result=verify_db(check,ledger)
+            result['archive']=verify_projections(check,archives)
         os.rename(temp,output)
         return result
     finally:
@@ -205,6 +209,7 @@ def main():
     if args.verify:
         with duckdb.connect(str(args.output.resolve()),read_only=True) as con:
             result=verify_db(con,read_ledger())
+            result["archive"]=verify_projections(con,datasets(ROOT))
     else:
         result=build(args.output)
     print(json.dumps(result,sort_keys=True))
