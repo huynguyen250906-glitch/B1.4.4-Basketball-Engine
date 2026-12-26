@@ -1,0 +1,921 @@
+{
+  "schema": 1,
+  "batch": "B015",
+  "postmortem": "P15",
+  "revision": "P15-paper-scoring-1",
+  "as_of_vn": "2026-12-27T00:05:00+07:00",
+  "source_predictions": [
+    {
+      "path": "archive/research/B015-LIVE/R1-user-authorized-exception-addendum.json",
+      "blob_sha": "ff952a90c2d7a210e693d97a8ecee38e3fde6a6c"
+    },
+    {
+      "path": "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+      "blob_sha": "2901b2f6d9d931958a8325d7062567b19e0e3079"
+    }
+  ],
+  "source_results": {
+    "collector": {
+      "path": "archive/daily/run-51976996849-1/2026-12-26/CBA.json",
+      "blob_sha": "a4c466d752b2f508027fbd707c7c547ea0169344",
+      "collected_at": "2026-12-26T16:42:37.713504+00:00"
+    },
+    "quarters_sources": [
+      "https://cba.sports.sina.com.cn/cba/schedule/live/",
+      "https://www.livescores.com/basketball/china/?tz=4"
+    ],
+    "source_independence_caution": "Different public displays corroborate quarter totals; upstream feed independence and league-official HT not established."
+  },
+  "status": "PAPER_OUTCOME_COMPLETE_AUTHORIZED_EXCEPTION",
+  "P1": {
+    "rows": [
+      {
+        "fixture": "Beijing-Guangdong",
+        "fixture_id": "100110912",
+        "forecast": {
+          "HT": {
+            "home": 45.920168067226896,
+            "away": 44.844537815126046,
+            "total": 90.76470588235294,
+            "margin": 1.0756302521008436
+          },
+          "FT": {
+            "home": 90.25840336134453,
+            "away": 85.79411764705883,
+            "total": 176.05252100840337,
+            "margin": 4.464285714285715
+          }
+        },
+        "actual": {
+          "fixture": "Beijing-Guangdong",
+          "id": "100110912",
+          "home": "BJ",
+          "away": "GD",
+          "h": [
+            27,
+            40,
+            31,
+            30
+          ],
+          "a": [
+            29,
+            28,
+            26,
+            21
+          ],
+          "sina": "https://cba.sports.sina.com.cn/cba/schedule/show/22669/",
+          "report": "https://www.qiumiwu.com/news/2069308666072",
+          "HT": [
+            67,
+            57
+          ],
+          "FT": [
+            128,
+            104
+          ],
+          "source_quality": "LEAGUE_PROVIDER_FT_AND_CORROBORATED_SECONDARY_QUARTERS",
+          "sources": [
+            "https://cba.sports.sina.com.cn/cba/schedule/show/22669/",
+            "https://www.qiumiwu.com/news/2069308666072",
+            "https://cba.sports.sina.com.cn/cba/schedule/live/",
+            "https://www.livescores.com/basketball/china/?tz=4"
+          ],
+          "actual_tipoff_verified": false
+        },
+        "markets": [
+          {
+            "code": "B015-LIVE-G01-FT-TX",
+            "period": "FT",
+            "kind": "total",
+            "side": "UNDER",
+            "line": 177,
+            "american": -115,
+            "hk": 0.8695652173913043,
+            "gaps": [
+              -2.571428571428555,
+              0.6764705882353041
+            ],
+            "mean_gap": -0.9474789915966255,
+            "venue_gap": -0.6875,
+            "agreement": false,
+            "venue_support": true,
+            "diagnostic_index": null,
+            "grade": "L",
+            "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+            "settlement_status": "SCORED_PAPER",
+            "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+            "actual": [
+              128,
+              104
+            ],
+            "settlement_margin": -55,
+            "paper_profit": -1
+          },
+          {
+            "code": "B015-LIVE-G01-FT-HDC",
+            "period": "FT",
+            "kind": "handicap",
+            "side": "GD",
+            "line": 12.5,
+            "american": -120,
+            "hk": 0.8333333333333334,
+            "gaps": [
+              -11.07142857142857,
+              -5
+            ],
+            "mean_gap": -8.035714285714285,
+            "venue_gap": 0.7874999999999943,
+            "agreement": true,
+            "venue_support": false,
+            "diagnostic_index": 0.391945236011598,
+            "grade": "L",
+            "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+            "settlement_status": "SCORED_PAPER",
+            "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+            "actual": [
+              128,
+              104
+            ],
+            "settlement_margin": -11.5,
+            "paper_profit": -1
+          },
+          {
+            "code": "B015-LIVE-G01-HT-TX",
+            "period": "HT",
+            "kind": "total",
+            "side": "OVER",
+            "line": 90,
+            "american": -115,
+            "hk": 0.8695652173913043,
+            "gaps": [
+              0,
+              1.529411764705884
+            ],
+            "mean_gap": 0.764705882352942,
+            "venue_gap": 1.1375000000000028,
+            "agreement": false,
+            "venue_support": true,
+            "diagnostic_index": null,
+            "grade": "W",
+            "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+            "settlement_status": "SCORED_PAPER",
+            "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+            "actual": [
+              67,
+              57
+            ],
+            "settlement_margin": 34,
+            "paper_profit": 0.8695652173913043
+          },
+          {
+            "code": "B015-LIVE-G01-HT-HDC",
+            "period": "HT",
+            "kind": "handicap",
+            "side": "GD",
+            "line": 6.5,
+            "american": -110,
+            "hk": 0.9090909090909091,
+            "gaps": [
+              -7.642857142857139,
+              -3.205882352941174
+            ],
+            "mean_gap": -5.424369747899156,
+            "venue_gap": 0.8875000000000028,
+            "agreement": true,
+            "venue_support": false,
+            "diagnostic_index": 0.326551718932534,
+            "grade": "L",
+            "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+            "settlement_status": "SCORED_PAPER",
+            "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+            "actual": [
+              67,
+              57
+            ],
+            "settlement_margin": -3.5,
+            "paper_profit": -1
+          }
+        ]
+      },
+      {
+        "fixture": "Jilin-Royal Fighters",
+        "fixture_id": "100110904",
+        "forecast": {
+          "HT": {
+            "home": 46.71638655462185,
+            "away": 49.726890756302524,
+            "total": 96.44327731092437,
+            "margin": -3.010504201680675
+          },
+          "FT": {
+            "home": 89.3781512605042,
+            "away": 95.1344537815126,
+            "total": 184.5126050420168,
+            "margin": -5.756302521008408
+          }
+        },
+        "actual": {
+          "fixture": "Jilin-Royal Fighters",
+          "id": "100110904",
+          "home": "JL",
+          "away": "BRF",
+          "h": [
+            18,
+            23,
+            14,
+            12
+          ],
+          "a": [
+            27,
+            19,
+            24,
+            19
+          ],
+          "sina": "https://cba.sports.sina.com.cn/cba/schedule/show/22667/",
+          "report": "https://mzht.qiumiwu.com/news/2069300691466",
+          "HT": [
+            41,
+            46
+          ],
+          "FT": [
+            67,
+            89
+          ],
+          "source_quality": "LEAGUE_PROVIDER_FT_AND_CORROBORATED_SECONDARY_QUARTERS",
+          "sources": [
+            "https://cba.sports.sina.com.cn/cba/schedule/show/22667/",
+            "https://mzht.qiumiwu.com/news/2069300691466",
+            "https://cba.sports.sina.com.cn/cba/schedule/live/",
+            "https://www.livescores.com/basketball/china/?tz=4"
+          ],
+          "actual_tipoff_verified": false
+        },
+        "markets": [
+          {
+            "code": "B015-LIVE-G02-FT-TX",
+            "period": "FT",
+            "kind": "total",
+            "side": "UNDER",
+            "line": 185,
+            "american": -115,
+            "hk": 0.8695652173913043,
+            "gaps": [
+              0.6428571428571388,
+              -1.617647058823536
+            ],
+            "mean_gap": -0.48739495798319865,
+            "venue_gap": -1.7847222222222285,
+            "agreement": false,
+            "venue_support": true,
+            "diagnostic_index": null,
+            "grade": "W",
+            "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+            "settlement_status": "SCORED_PAPER",
+            "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+            "actual": [
+              67,
+              89
+            ],
+            "settlement_margin": 29,
+            "paper_profit": 0.8695652173913043
+          },
+          {
+            "code": "B015-LIVE-G02-FT-HDC",
+            "period": "FT",
+            "kind": "handicap",
+            "side": "JL",
+            "line": 7,
+            "american": -120,
+            "hk": 0.8333333333333334,
+            "gaps": [
+              1.9285714285714164,
+              0.558823529411768
+            ],
+            "mean_gap": 1.2436974789915922,
+            "venue_gap": 0.9097222222222285,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.03680014387277641,
+            "grade": "L",
+            "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+            "settlement_status": "SCORED_PAPER",
+            "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+            "actual": [
+              67,
+              89
+            ],
+            "settlement_margin": -15,
+            "paper_profit": -1
+          },
+          {
+            "code": "B015-LIVE-G02-HT-TX",
+            "period": "HT",
+            "kind": "total",
+            "side": "OVER",
+            "line": 93.5,
+            "american": -115,
+            "hk": 0.8695652173913043,
+            "gaps": [
+              4.857142857142861,
+              1.029411764705884
+            ],
+            "mean_gap": 2.9432773109243726,
+            "venue_gap": 3.833333333333343,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.08893553356295264,
+            "grade": "L",
+            "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+            "settlement_status": "SCORED_PAPER",
+            "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+            "actual": [
+              41,
+              46
+            ],
+            "settlement_margin": -6.5,
+            "paper_profit": -1
+          },
+          {
+            "code": "B015-LIVE-G02-HT-HDC",
+            "period": "HT",
+            "kind": "handicap",
+            "side": "JL",
+            "line": 3.5,
+            "american": -110,
+            "hk": 0.9090909090909091,
+            "gaps": [
+              1.7142857142857153,
+              -0.7352941176470651
+            ],
+            "mean_gap": 0.4894957983193251,
+            "venue_gap": -0.5277777777777786,
+            "agreement": false,
+            "venue_support": false,
+            "diagnostic_index": null,
+            "grade": "L",
+            "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+            "settlement_status": "SCORED_PAPER",
+            "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+            "actual": [
+              41,
+              46
+            ],
+            "settlement_margin": -1.5,
+            "paper_profit": -1
+          }
+        ]
+      },
+      {
+        "fixture": "Shanxi-Qingdao",
+        "fixture_id": "100110908",
+        "forecast": {
+          "HT": {
+            "home": 45.285714285714285,
+            "away": 51.40714285714286,
+            "total": 96.69285714285714,
+            "margin": -6.12142857142857
+          },
+          "FT": {
+            "home": 91.74159663865547,
+            "away": 93.61764705882354,
+            "total": 185.35924369747897,
+            "margin": -1.8760504201680703
+          }
+        },
+        "actual": {
+          "fixture": "Shanxi-Qingdao",
+          "id": "100110908",
+          "home": "SX",
+          "away": "QD",
+          "h": [
+            24,
+            28,
+            30,
+            23
+          ],
+          "a": [
+            28,
+            20,
+            24,
+            23
+          ],
+          "sina": "https://cba.sports.sina.com.cn/cba/schedule/show/22668/",
+          "report": "https://www.qiumiwu.com/video/2069343621492",
+          "HT": [
+            52,
+            48
+          ],
+          "FT": [
+            105,
+            95
+          ],
+          "source_quality": "LEAGUE_PROVIDER_FT_AND_CORROBORATED_SECONDARY_QUARTERS",
+          "sources": [
+            "https://cba.sports.sina.com.cn/cba/schedule/show/22668/",
+            "https://www.qiumiwu.com/video/2069343621492",
+            "https://cba.sports.sina.com.cn/cba/schedule/live/",
+            "https://www.livescores.com/basketball/china/?tz=4"
+          ],
+          "actual_tipoff_verified": false
+        },
+        "markets": [
+          {
+            "code": "B015-LIVE-G03-FT-TX",
+            "period": "FT",
+            "kind": "total",
+            "side": "UNDER",
+            "line": 186.5,
+            "american": -115,
+            "hk": 0.8695652173913043,
+            "gaps": [
+              -0.9285714285714448,
+              -1.3529411764706083
+            ],
+            "mean_gap": -1.1407563025210266,
+            "venue_gap": -4.0625,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.06791684032424478,
+            "grade": "L",
+            "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+            "settlement_status": "SCORED_PAPER",
+            "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+            "actual": [
+              105,
+              95
+            ],
+            "settlement_margin": -13.5,
+            "paper_profit": -1
+          },
+          {
+            "code": "B015-LIVE-G03-FT-HDC",
+            "period": "FT",
+            "kind": "handicap",
+            "side": "QD",
+            "line": 6,
+            "american": -115,
+            "hk": 0.8695652173913043,
+            "gaps": [
+              -10.42857142857143,
+              -5.32352941176471
+            ],
+            "mean_gap": -7.87605042016807,
+            "venue_gap": -0.0625,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.3763183918307447,
+            "grade": "L",
+            "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+            "settlement_status": "SCORED_PAPER",
+            "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+            "actual": [
+              105,
+              95
+            ],
+            "settlement_margin": -4,
+            "paper_profit": -1
+          },
+          {
+            "code": "B015-LIVE-G03-HT-TX",
+            "period": "HT",
+            "kind": "total",
+            "side": "OVER",
+            "line": 94.5,
+            "american": -120,
+            "hk": 0.8333333333333334,
+            "gaps": [
+              2.2857142857142776,
+              2.0999999999999943
+            ],
+            "mean_gap": 2.192857142857136,
+            "venue_gap": 5.4375,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.206395000046411,
+            "grade": "W",
+            "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+            "settlement_status": "SCORED_PAPER",
+            "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+            "actual": [
+              52,
+              48
+            ],
+            "settlement_margin": 5.5,
+            "paper_profit": 0.8333333333333334
+          },
+          {
+            "code": "B015-LIVE-G03-HT-HDC",
+            "period": "HT",
+            "kind": "handicap",
+            "side": "QD",
+            "line": 3,
+            "american": -110,
+            "hk": 0.9090909090909091,
+            "gaps": [
+              -8.642857142857139,
+              -9.600000000000001
+            ],
+            "mean_gap": -9.12142857142857,
+            "venue_gap": -0.6875,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.7637858017769913,
+            "grade": "L",
+            "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+            "settlement_status": "SCORED_PAPER",
+            "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+            "actual": [
+              52,
+              48
+            ],
+            "settlement_margin": -1,
+            "paper_profit": -1
+          }
+        ]
+      }
+    ],
+    "counts": {
+      "all": {
+        "n": 12,
+        "W": 3,
+        "L": 9,
+        "P": 0,
+        "paper_profit": -6.4275362318840585,
+        "paper_roi": -0.5356280193236715
+      },
+      "selected": {
+        "n": 3,
+        "W": 0,
+        "L": 3,
+        "P": 0,
+        "paper_profit": -3,
+        "paper_roi": -1
+      },
+      "unselected": {
+        "n": 9,
+        "W": 3,
+        "L": 6,
+        "P": 0,
+        "paper_profit": -3.427536231884058,
+        "paper_roi": -0.3808373590982287
+      },
+      "FT": {
+        "n": 6,
+        "W": 1,
+        "L": 5,
+        "P": 0,
+        "paper_profit": -4.130434782608695,
+        "paper_roi": -0.6884057971014492
+      },
+      "HT": {
+        "n": 6,
+        "W": 2,
+        "L": 4,
+        "P": 0,
+        "paper_profit": -2.2971014492753623,
+        "paper_roi": -0.3828502415458937
+      },
+      "total": {
+        "n": 6,
+        "W": 3,
+        "L": 3,
+        "P": 0,
+        "paper_profit": -0.427536231884058,
+        "paper_roi": -0.07125603864734299
+      },
+      "handicap": {
+        "n": 6,
+        "W": 0,
+        "L": 6,
+        "P": 0,
+        "paper_profit": -6,
+        "paper_roi": -1
+      },
+      "agreement": {
+        "n": 8,
+        "W": 1,
+        "L": 7,
+        "P": 0,
+        "paper_profit": -6.166666666666667,
+        "paper_roi": -0.7708333333333334
+      },
+      "disagreement": {
+        "n": 4,
+        "W": 2,
+        "L": 2,
+        "P": 0,
+        "paper_profit": -0.26086956521739135,
+        "paper_roi": -0.06521739130434784
+      },
+      "original_highlighted": {
+        "n": 2,
+        "W": 0,
+        "L": 2,
+        "P": 0,
+        "paper_profit": -2,
+        "paper_roi": -1
+      },
+      "late_marker": {
+        "n": 1,
+        "W": 0,
+        "L": 1,
+        "P": 0,
+        "paper_profit": -1,
+        "paper_roi": -1
+      },
+      "venue_support": {
+        "n": 9,
+        "W": 3,
+        "L": 6,
+        "P": 0,
+        "paper_profit": -3.427536231884058,
+        "paper_roi": -0.3808373590982287
+      },
+      "no_venue_support": {
+        "n": 3,
+        "W": 0,
+        "L": 3,
+        "P": 0,
+        "paper_profit": -3,
+        "paper_roi": -1
+      }
+    },
+    "selected": [
+      {
+        "code": "B015-LIVE-G01-FT-HDC",
+        "period": "FT",
+        "kind": "handicap",
+        "side": "GD",
+        "line": 12.5,
+        "american": -120,
+        "hk": 0.8333333333333334,
+        "gaps": [
+          -11.07142857142857,
+          -5
+        ],
+        "mean_gap": -8.035714285714285,
+        "venue_gap": 0.7874999999999943,
+        "agreement": true,
+        "venue_support": false,
+        "diagnostic_index": 0.391945236011598,
+        "grade": "L",
+        "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+        "settlement_status": "SCORED_PAPER",
+        "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+        "actual": [
+          128,
+          104
+        ],
+        "settlement_margin": -11.5,
+        "paper_profit": -1,
+        "marker_id": "B015-M01",
+        "selection_provenance": "NEW_EXPLICIT_WEAK_MARKER_IN_ADDENDUM_NOT_BACKDATED"
+      },
+      {
+        "code": "B015-LIVE-G02-HT-TX",
+        "period": "HT",
+        "kind": "total",
+        "side": "OVER",
+        "line": 93.5,
+        "american": -115,
+        "hk": 0.8695652173913043,
+        "gaps": [
+          4.857142857142861,
+          1.029411764705884
+        ],
+        "mean_gap": 2.9432773109243726,
+        "venue_gap": 3.833333333333343,
+        "agreement": true,
+        "venue_support": true,
+        "diagnostic_index": 0.08893553356295264,
+        "grade": "L",
+        "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+        "settlement_status": "SCORED_PAPER",
+        "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+        "actual": [
+          41,
+          46
+        ],
+        "settlement_margin": -6.5,
+        "paper_profit": -1,
+        "marker_id": "B015-M02",
+        "selection_provenance": "PREVIOUSLY_HIGHLIGHTED_IN_ORIGINAL_USER_FACING_ANALYSIS_FORMALIZED_IN_ADDENDUM"
+      },
+      {
+        "code": "B015-LIVE-G03-HT-HDC",
+        "period": "HT",
+        "kind": "handicap",
+        "side": "QD",
+        "line": 3,
+        "american": -110,
+        "hk": 0.9090909090909091,
+        "gaps": [
+          -8.642857142857139,
+          -9.600000000000001
+        ],
+        "mean_gap": -9.12142857142857,
+        "venue_gap": -0.6875,
+        "agreement": true,
+        "venue_support": true,
+        "diagnostic_index": 0.7637858017769913,
+        "grade": "L",
+        "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED",
+        "settlement_status": "SCORED_PAPER",
+        "evaluation_role": "USER_AUTHORIZED_EXCEPTION_PAPER",
+        "actual": [
+          52,
+          48
+        ],
+        "settlement_margin": -1,
+        "paper_profit": -1,
+        "marker_id": "B015-M03",
+        "selection_provenance": "PREVIOUSLY_HIGHLIGHTED_IN_ORIGINAL_USER_FACING_ANALYSIS_FORMALIZED_IN_ADDENDUM"
+      }
+    ],
+    "groups": [],
+    "errors": {
+      "FT": {
+        "n": 3,
+        "rows": [
+          {
+            "fixture": "Beijing-Guangdong",
+            "home": 37.741596638655466,
+            "away": 18.205882352941174,
+            "total": 55.947478991596626,
+            "margin": 19.535714285714292,
+            "market_total": 55,
+            "market_margin": 11.5
+          },
+          {
+            "fixture": "Jilin-Royal Fighters",
+            "home": -22.378151260504197,
+            "away": -6.134453781512605,
+            "total": -28.512605042016787,
+            "margin": -16.243697478991592,
+            "market_total": -29,
+            "market_margin": -15
+          },
+          {
+            "fixture": "Shanxi-Qingdao",
+            "home": 13.258403361344534,
+            "away": 1.382352941176464,
+            "total": 14.640756302521027,
+            "margin": 11.87605042016807,
+            "market_total": 13.5,
+            "market_margin": 4
+          }
+        ],
+        "metrics": {
+          "home": {
+            "MAE": 24.4593837535014,
+            "RMSE": 26.46378047045362,
+            "bias": 9.540616246498601
+          },
+          "away": {
+            "MAE": 8.574229691876747,
+            "RMSE": 11.120500215077683,
+            "bias": 4.484593837535011
+          },
+          "total": {
+            "MAE": 33.033613445378144,
+            "RMSE": 37.226517416607734,
+            "bias": 14.025210084033622
+          },
+          "margin": {
+            "MAE": 15.885154061624652,
+            "RMSE": 16.191998168070896,
+            "bias": 5.05602240896359
+          },
+          "market_total": {
+            "MAE": 32.5,
+            "RMSE": 36.73440712284148,
+            "bias": 13.166666666666666
+          },
+          "market_margin": {
+            "MAE": 10.166666666666666,
+            "RMSE": 11.154221921168086,
+            "bias": 0.16666666666666666
+          }
+        }
+      },
+      "HT": {
+        "n": 3,
+        "rows": [
+          {
+            "fixture": "Beijing-Guangdong",
+            "home": 21.079831932773104,
+            "away": 12.155462184873954,
+            "total": 33.23529411764706,
+            "margin": 8.92436974789915,
+            "market_total": 34,
+            "market_margin": 3.5
+          },
+          {
+            "fixture": "Jilin-Royal Fighters",
+            "home": -5.716386554621849,
+            "away": -3.7268907563025238,
+            "total": -9.443277310924373,
+            "margin": -1.989495798319325,
+            "market_total": -6.5,
+            "market_margin": -1.5
+          },
+          {
+            "fixture": "Shanxi-Qingdao",
+            "home": 6.714285714285715,
+            "away": -3.4071428571428584,
+            "total": 3.307142857142864,
+            "margin": 10.121428571428574,
+            "market_total": 5.5,
+            "market_margin": 1
+          }
+        ],
+        "metrics": {
+          "home": {
+            "MAE": 11.17016806722689,
+            "RMSE": 13.192397080754295,
+            "bias": 7.35924369747899
+          },
+          "away": {
+            "MAE": 6.429831932773112,
+            "RMSE": 7.599420988608133,
+            "bias": 1.673809523809524
+          },
+          "total": {
+            "MAE": 15.328571428571431,
+            "RMSE": 20.039107226746033,
+            "bias": 9.033053221288517
+          },
+          "margin": {
+            "MAE": 7.011764705882349,
+            "RMSE": 7.874976936585877,
+            "bias": 5.685434173669466
+          },
+          "market_total": {
+            "MAE": 15.333333333333334,
+            "RMSE": 20.23610634484806,
+            "bias": 11
+          },
+          "market_margin": {
+            "MAE": 2,
+            "RMSE": 2.273030282830976,
+            "bias": 1
+          }
+        }
+      }
+    },
+    "unit_convention": "One unit per independent paper market for arithmetic only; no actual stake or verified bookmaker financial settlement."
+  },
+  "P2": {
+    "freeze": "Original directions locked at 18:39:09 ICT Dec26 after scheduled 18:35. User expressly authorized this exception. Marker addendum at 19:27:18; M01 added late and not credited as initial marker. Actual start and synchronized odds unavailable.",
+    "data": "All 12 original directions, point forecasts and odds verified unchanged against initial record; 3/3 FT collector match; HT/quarter arithmetic matches Sina and LiveScore. No global rule change.",
+    "limitations": "Only 17 season games/team, some outside 60-day strict cutoff. No full 20-window. Qingdao HT incomplete; 7/5 sensitivity only. Venue subsamples small and not adjusted for opponents. No use of target game outcome."
+  },
+  "P3": {
+    "B00": "Strict 20-game and as-of coverage not met; source metadata incomplete.",
+    "B01": "FT total MAE 33.0336; all six handicap directions lost. Beijing scoring underestimated 37.7416 points.",
+    "B02": "Postmatch secondary reports: Beijing Brown 41 points in 21 minutes; Jilin key scorer Purcell 2 points; no fitted player effect.",
+    "B03": "Confirmed lineups and prior rotation workload missing; no causal attribution.",
+    "B04": "BJ 67-57 HT, JL 26 points in second half, Qingdao Q1 +4 reversed to HT -4; postmatch only.",
+    "B05": "Prior H2H not independently ablated.",
+    "B06": "Rest context not quantified; cannot infer fatigue from final result.",
+    "B07": "Bovada reference only; no observed closing quote or actual settlement.",
+    "B08": "All three markers lost; original two highlighted 0/2; agreement 1/8."
+  },
+  "P4": {
+    "selection": "Do not reward selection score based on window agreement; compare selected vs unselected in same fixture stratum. Late M01 remains separate. G01 venue sensitivity contradicted both GD handicaps; no forced group."
+  },
+  "P5": {
+    "causes": [
+      "data coverage and source limitations",
+      "unmodeled shooting efficiency variance",
+      "unmodeled roster and rotation effects",
+      "unvalidated selection index"
+    ],
+    "note": "Hypotheses not causal findings."
+  },
+  "P6": {
+    "proposals": [
+      "Require period-specific verified historical coverage; label or abstain when strict window unavailable",
+      "Compare venue and opponent-adjusted baselines prospectively",
+      "Fit residual uncertainty only after sufficient independent fixtures",
+      "Test selection index against held-out data; do not change weights from this batch"
+    ],
+    "changes_approved": []
+  },
+  "P7": {
+    "comparison": "No full Champion or C1 model execution. Market line mandatory paired arithmetic comparison; no promotion or calibrated probability."
+  },
+  "P8": {
+    "execution": "GitHub source readback, provider FT and public quarter checks, deterministic JS arithmetic for each code; no claim integrated C20 pipeline, training, HAR/PLAY."
+  },
+  "P9": {
+    "append_only": true,
+    "primary_ledger_increment": 0,
+    "C1_validated_increment": 0,
+    "weights_changed": false,
+    "champion_changed": false,
+    "grade": "U",
+    "paper_postmortem_complete": true,
+    "strict_prematch_eligible": false
+  }
+}
