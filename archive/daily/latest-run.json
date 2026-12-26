@@ -1,35 +1,13 @@
 {
-  "path": "archive/daily/run-51817017790-1",
-  "collected_at": "2026-12-25T16:49:00.603161+00:00",
+  "path": "archive/daily/run-51904785046-1",
+  "collected_at": "2026-12-26T05:46:15.372231+00:00",
   "date_basis": "provider_calendar",
   "results": {
-    "2026-12-24": {
-      "NBA": {
-        "status": "EMPTY_UNVERIFIED",
-        "rows": 0,
-        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
-      },
-      "CBA": {
-        "status": "OK",
-        "rows": 1,
-        "sha256": "2ee0d3d2308fda6d2efdbc973cd32eda9f52923baf1a16b2d80527f1a1e707db"
-      },
-      "KBL": {
-        "status": "OK",
-        "rows": 2,
-        "sha256": "f197b957c69b484b509ff6c3e4ced0861031ac9834d11afca06cb778a398a228"
-      },
-      "NBL": {
-        "status": "OK",
-        "rows": 1,
-        "sha256": "8851407251a147362557bac34f15bd8f57f12135f67d642c82d2f0118613ec01"
-      }
-    },
     "2026-12-25": {
       "NBA": {
         "status": "OK",
         "rows": 5,
-        "sha256": "acb32645172265c6a67db3a563e9f34a2b65d0eb90e671c8ebf58b7c006bda61"
+        "sha256": "6158810ead5d99c0a02b30537a72f594526d74fbbbb64f207fd17dcbee2ef6cc"
       },
       "CBA": {
         "status": "OK",
@@ -45,6 +23,28 @@
         "status": "OK",
         "rows": 1,
         "sha256": "7a6af1009300c9d52cfc9e2c5cd93573607111b9914fd5efc39f8a4f76b336aa"
+      }
+    },
+    "2026-12-26": {
+      "NBA": {
+        "status": "OK",
+        "rows": 8,
+        "sha256": "155310650ce9034cf7809c5ba0dba1412015fdcb5047c93234bcadb2607ec0c1"
+      },
+      "CBA": {
+        "status": "OK",
+        "rows": 3,
+        "sha256": "e32443ba4239d31cfbfd18f1e9d1bf1431429b137a27501cb0adab76d633da62"
+      },
+      "KBL": {
+        "status": "OK",
+        "rows": 2,
+        "sha256": "919498ae1d74eaedc2b73ad9d54086c01948cc140af8e0276eafe7250b029a1a"
+      },
+      "NBL": {
+        "status": "OK",
+        "rows": 2,
+        "sha256": "0bc04287bfbef7c4e9bbef81aa337c99d98a2c66b25595af05663f09d54f9219"
       }
     }
   }
