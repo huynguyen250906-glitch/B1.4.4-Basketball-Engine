@@ -1,0 +1,1680 @@
+{
+  "schema": 1,
+  "batch": "B015-LIVE",
+  "engine": "B1.4.4",
+  "mode": "USER_AUTHORIZED_POST_SCHEDULE_DIAGNOSTIC",
+  "request_clock_vn": "2026-12-26T18:37:35+07:00",
+  "scheduled_start": "2026-12-26T18:35:00+07:00",
+  "actual_live_clock": null,
+  "actual_live_score": null,
+  "live_price_verified": false,
+  "prematch_eligible": false,
+  "source_scope": "Observed public indexed snapshots; no exact quote publication timestamp or synchronized live scoreboard. No claim executable live odds.",
+  "history_sources": {
+    "BJ": "https://www.betexplorer.com/basketball/team/beijing-ducks/SAw2AC7g/results/",
+    "GD": "https://www.betexplorer.com/basketball/team/guangdong/AJ0E9WMa/results/",
+    "JL": "https://www.betexplorer.com/basketball/team/jilin/nirBI7jO/results/",
+    "BRF": "https://www.betexplorer.com/basketball/team/beijing-royal-fighters/n3S3Qcb1/results/",
+    "SX": "https://www.betexplorer.com/basketball/team/shanxi-zhongyu/KWSsNVyg/results/",
+    "QD": "https://www.basketball-reference.com/international/schedules/qingdao/2027.html",
+    "QD_HT_supplement": [
+      "https://www.betexplorer.com/basketball/team/ningbo-rockets/QaJMlMqi/",
+      "https://www.betexplorer.com/basketball/team/shenzhen/Ewp3KTLB/results/",
+      "https://www.betexplorer.com/basketball/team/xinjiang/d2kbL965/",
+      {
+        "path": "archive/research/B013/R2-CBA-paper-diagnostic.json",
+        "blob": "99a6957131847f3bf2b6938d7820fc7f5765f7a0"
+      }
+    ],
+    "schedule": "https://cba.sports.sina.com.cn/cba/schedule/live/"
+  },
+  "history": {
+    "columns": [
+      "date_2026",
+      "venue",
+      "opponent",
+      "FT_PF",
+      "FT_PA",
+      "HT_PF",
+      "HT_PA"
+    ],
+    "teams": {
+      "BJ": [
+        [
+          "12-22",
+          "H",
+          "JS",
+          98,
+          86,
+          53,
+          46
+        ],
+        [
+          "12-20",
+          "H",
+          "LN",
+          94,
+          84,
+          50,
+          38
+        ],
+        [
+          "12-18",
+          "A",
+          "TJ",
+          101,
+          88,
+          50,
+          49
+        ],
+        [
+          "12-16",
+          "A",
+          "LN",
+          96,
+          89,
+          51,
+          41
+        ],
+        [
+          "12-14",
+          "H",
+          "FJ",
+          95,
+          88,
+          43,
+          46
+        ],
+        [
+          "12-12",
+          "H",
+          "TJ",
+          92,
+          91,
+          37,
+          46
+        ],
+        [
+          "12-10",
+          "H",
+          "JL",
+          95,
+          83,
+          46,
+          49
+        ],
+        [
+          "12-07",
+          "A",
+          "SX",
+          84,
+          91,
+          45,
+          46
+        ],
+        [
+          "12-05",
+          "A",
+          "BRF",
+          92,
+          89,
+          33,
+          36
+        ],
+        [
+          "11-03",
+          "H",
+          "NB",
+          120,
+          88,
+          59,
+          42
+        ],
+        [
+          "11-01",
+          "H",
+          "ZGL",
+          114,
+          76,
+          57,
+          45
+        ],
+        [
+          "10-29",
+          "A",
+          "QD",
+          105,
+          86,
+          51,
+          49
+        ],
+        [
+          "10-27",
+          "A",
+          "SD",
+          103,
+          92,
+          55,
+          37
+        ],
+        [
+          "10-25",
+          "H",
+          "GZ",
+          117,
+          73,
+          64,
+          35
+        ],
+        [
+          "10-22",
+          "H",
+          "SZ",
+          120,
+          62,
+          62,
+          29
+        ],
+        [
+          "10-20",
+          "H",
+          "GD",
+          96,
+          78,
+          58,
+          44
+        ],
+        [
+          "10-18",
+          "A",
+          "JL",
+          84,
+          82,
+          37,
+          46
+        ]
+      ],
+      "GD": [
+        [
+          "12-23",
+          "A",
+          "XJ",
+          79,
+          85,
+          45,
+          51
+        ],
+        [
+          "12-21",
+          "A",
+          "SC",
+          86,
+          70,
+          41,
+          41
+        ],
+        [
+          "12-19",
+          "H",
+          "BRF",
+          103,
+          98,
+          57,
+          51
+        ],
+        [
+          "12-17",
+          "H",
+          "ZCB",
+          55,
+          79,
+          34,
+          37
+        ],
+        [
+          "12-14",
+          "H",
+          "SC",
+          99,
+          67,
+          56,
+          28
+        ],
+        [
+          "12-11",
+          "H",
+          "XJ",
+          98,
+          89,
+          51,
+          43
+        ],
+        [
+          "12-09",
+          "A",
+          "SC",
+          82,
+          72,
+          39,
+          41
+        ],
+        [
+          "12-06",
+          "A",
+          "LN",
+          74,
+          81,
+          44,
+          37
+        ],
+        [
+          "12-04",
+          "H",
+          "SZ",
+          82,
+          78,
+          54,
+          47
+        ],
+        [
+          "11-02",
+          "H",
+          "QD",
+          109,
+          112,
+          56,
+          54
+        ],
+        [
+          "10-31",
+          "A",
+          "SD",
+          76,
+          85,
+          39,
+          40
+        ],
+        [
+          "10-29",
+          "H",
+          "JS",
+          82,
+          80,
+          45,
+          45
+        ],
+        [
+          "10-26",
+          "A",
+          "SH",
+          87,
+          99,
+          31,
+          55
+        ],
+        [
+          "10-24",
+          "H",
+          "NB",
+          86,
+          77,
+          46,
+          47
+        ],
+        [
+          "10-22",
+          "H",
+          "ZGL",
+          96,
+          78,
+          43,
+          44
+        ],
+        [
+          "10-20",
+          "A",
+          "BJ",
+          78,
+          96,
+          44,
+          58
+        ],
+        [
+          "10-18",
+          "A",
+          "NAN",
+          95,
+          96,
+          51,
+          42
+        ]
+      ],
+      "JL": [
+        [
+          "12-22",
+          "H",
+          "SD",
+          85,
+          80,
+          48,
+          43
+        ],
+        [
+          "12-20",
+          "A",
+          "TJ",
+          93,
+          87,
+          55,
+          37
+        ],
+        [
+          "12-18",
+          "A",
+          "SX",
+          81,
+          106,
+          38,
+          55
+        ],
+        [
+          "12-16",
+          "A",
+          "NAN",
+          95,
+          104,
+          45,
+          42
+        ],
+        [
+          "12-14",
+          "H",
+          "ZGL",
+          93,
+          97,
+          40,
+          54
+        ],
+        [
+          "12-12",
+          "H",
+          "FJ",
+          99,
+          93,
+          52,
+          46
+        ],
+        [
+          "12-10",
+          "A",
+          "BJ",
+          83,
+          95,
+          49,
+          46
+        ],
+        [
+          "12-06",
+          "A",
+          "SD",
+          99,
+          101,
+          49,
+          52
+        ],
+        [
+          "12-04",
+          "H",
+          "LN",
+          114,
+          106,
+          62,
+          64
+        ],
+        [
+          "11-03",
+          "A",
+          "SH",
+          109,
+          110,
+          49,
+          52
+        ],
+        [
+          "11-01",
+          "H",
+          "GZ",
+          79,
+          90,
+          45,
+          48
+        ],
+        [
+          "10-30",
+          "H",
+          "SZ",
+          81,
+          82,
+          44,
+          45
+        ],
+        [
+          "10-26",
+          "A",
+          "NB",
+          85,
+          76,
+          41,
+          50
+        ],
+        [
+          "10-24",
+          "A",
+          "ZGL",
+          82,
+          81,
+          42,
+          47
+        ],
+        [
+          "10-22",
+          "H",
+          "XJ",
+          89,
+          83,
+          49,
+          39
+        ],
+        [
+          "10-20",
+          "H",
+          "SC",
+          88,
+          91,
+          42,
+          48
+        ],
+        [
+          "10-18",
+          "H",
+          "BJ",
+          82,
+          84,
+          46,
+          37
+        ]
+      ],
+      "BRF": [
+        [
+          "12-24",
+          "H",
+          "QD",
+          96,
+          109,
+          60,
+          55
+        ],
+        [
+          "12-21",
+          "H",
+          "ZGL",
+          68,
+          83,
+          26,
+          43
+        ],
+        [
+          "12-19",
+          "A",
+          "GD",
+          98,
+          103,
+          51,
+          57
+        ],
+        [
+          "12-17",
+          "A",
+          "FJ",
+          98,
+          82,
+          64,
+          49
+        ],
+        [
+          "12-14",
+          "A",
+          "GZ",
+          105,
+          104,
+          59,
+          51
+        ],
+        [
+          "12-11",
+          "A",
+          "ZGL",
+          110,
+          79,
+          63,
+          48
+        ],
+        [
+          "12-09",
+          "H",
+          "FJ",
+          98,
+          75,
+          55,
+          46
+        ],
+        [
+          "12-07",
+          "H",
+          "SC",
+          106,
+          80,
+          55,
+          32
+        ],
+        [
+          "12-05",
+          "H",
+          "BJ",
+          89,
+          92,
+          36,
+          33
+        ],
+        [
+          "11-02",
+          "A",
+          "SD",
+          99,
+          97,
+          42,
+          54
+        ],
+        [
+          "10-31",
+          "H",
+          "XJ",
+          106,
+          84,
+          48,
+          51
+        ],
+        [
+          "10-29",
+          "H",
+          "SC",
+          115,
+          64,
+          59,
+          26
+        ],
+        [
+          "10-27",
+          "A",
+          "GZ",
+          90,
+          91,
+          36,
+          42
+        ],
+        [
+          "10-25",
+          "A",
+          "SZ",
+          103,
+          70,
+          60,
+          33
+        ],
+        [
+          "10-23",
+          "H",
+          "JS",
+          93,
+          82,
+          51,
+          36
+        ],
+        [
+          "10-19",
+          "H",
+          "SH",
+          92,
+          105,
+          50,
+          51
+        ],
+        [
+          "10-17",
+          "A",
+          "NB",
+          95,
+          71,
+          59,
+          32
+        ]
+      ],
+      "SX": [
+        [
+          "12-23",
+          "A",
+          "NAN",
+          98,
+          86,
+          53,
+          55
+        ],
+        [
+          "12-21",
+          "A",
+          "ZCB",
+          91,
+          103,
+          45,
+          50
+        ],
+        [
+          "12-18",
+          "H",
+          "JL",
+          106,
+          81,
+          55,
+          38
+        ],
+        [
+          "12-16",
+          "H",
+          "TJ",
+          105,
+          113,
+          52,
+          58
+        ],
+        [
+          "12-13",
+          "H",
+          "QD",
+          92,
+          83,
+          42,
+          50
+        ],
+        [
+          "12-11",
+          "A",
+          "NAN",
+          103,
+          91,
+          44,
+          43
+        ],
+        [
+          "12-09",
+          "A",
+          "SH",
+          92,
+          105,
+          46,
+          53
+        ],
+        [
+          "12-07",
+          "H",
+          "BJ",
+          91,
+          84,
+          46,
+          45
+        ],
+        [
+          "12-05",
+          "A",
+          "FJ",
+          107,
+          102,
+          59,
+          56
+        ],
+        [
+          "11-03",
+          "H",
+          "XJ",
+          87,
+          84,
+          45,
+          50
+        ],
+        [
+          "11-01",
+          "H",
+          "SC",
+          95,
+          89,
+          54,
+          44
+        ],
+        [
+          "10-30",
+          "A",
+          "GZ",
+          113,
+          93,
+          54,
+          38
+        ],
+        [
+          "10-28",
+          "A",
+          "SZ",
+          83,
+          95,
+          54,
+          49
+        ],
+        [
+          "10-25",
+          "H",
+          "JS",
+          101,
+          79,
+          50,
+          42
+        ],
+        [
+          "10-22",
+          "H",
+          "SH",
+          103,
+          92,
+          54,
+          46
+        ],
+        [
+          "10-20",
+          "A",
+          "NB",
+          103,
+          73,
+          52,
+          31
+        ],
+        [
+          "10-17",
+          "A",
+          "ZGL",
+          109,
+          115,
+          54,
+          47
+        ]
+      ],
+      "QD": [
+        [
+          "12-24",
+          "A",
+          "BRF",
+          109,
+          96,
+          55,
+          60
+        ],
+        [
+          "12-20",
+          "H",
+          "NB",
+          107,
+          76,
+          63,
+          30
+        ],
+        [
+          "12-18",
+          "H",
+          "SZ",
+          95,
+          76,
+          51,
+          37
+        ],
+        [
+          "12-15",
+          "H",
+          "XJ",
+          90,
+          75,
+          46,
+          34
+        ],
+        [
+          "12-13",
+          "A",
+          "SX",
+          83,
+          92,
+          50,
+          42
+        ],
+        [
+          "12-11",
+          "A",
+          "GZ",
+          82,
+          84,
+          45,
+          52
+        ],
+        [
+          "12-09",
+          "H",
+          "NAN",
+          102,
+          82,
+          60,
+          46
+        ],
+        [
+          "12-07",
+          "A",
+          "XJ",
+          75,
+          81,
+          null,
+          null
+        ],
+        [
+          "12-05",
+          "H",
+          "GZ",
+          93,
+          72,
+          null,
+          null
+        ],
+        [
+          "11-02",
+          "A",
+          "GD",
+          112,
+          109,
+          54,
+          56
+        ],
+        [
+          "10-31",
+          "A",
+          "FJ",
+          86,
+          95,
+          null,
+          null
+        ],
+        [
+          "10-29",
+          "H",
+          "BJ",
+          86,
+          105,
+          49,
+          51
+        ],
+        [
+          "10-27",
+          "H",
+          "TJ",
+          94,
+          90,
+          null,
+          null
+        ],
+        [
+          "10-25",
+          "H",
+          "NAN",
+          101,
+          80,
+          null,
+          null
+        ],
+        [
+          "10-23",
+          "A",
+          "ZCB",
+          80,
+          88,
+          null,
+          null
+        ],
+        [
+          "10-21",
+          "H",
+          "LN",
+          93,
+          97,
+          null,
+          null
+        ],
+        [
+          "10-17",
+          "A",
+          "XJ",
+          80,
+          82,
+          null,
+          null
+        ]
+      ]
+    },
+    "FT_observations": 102,
+    "HT_observations": 94,
+    "limitations": "Only 17 season games/team, some outside 60-day strict cutoff. No full 20-window. Qingdao HT incomplete; 7/5 sensitivity only. Venue subsamples small and not adjusted for opponents. No use of target game outcome."
+  },
+  "games": [
+    {
+      "home": "BJ",
+      "away": "GD",
+      "name": "Beijing-Guangdong",
+      "url": "https://www.bovada.lv/sports/basketball/asia/china/cba/guangdong-southern-tigers-beijing-ducks-202612260635",
+      "lines": {
+        "FT": [
+          177,
+          -12.5,
+          -115,
+          -115,
+          -110,
+          -120
+        ],
+        "HT": [
+          90,
+          -6.5,
+          -115,
+          -115,
+          -120,
+          -110
+        ]
+      },
+      "variants": {
+        "FT": {
+          "w7": {
+            "home": 87.92857142857143,
+            "away": 86.5,
+            "total": 174.42857142857144,
+            "margin": 1.4285714285714306,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w2": {
+            "home": 92.58823529411765,
+            "away": 85.08823529411765,
+            "total": 177.6764705882353,
+            "margin": 7.5,
+            "n": [
+              17,
+              17
+            ]
+          },
+          "blend": {
+            "home": 90.25840336134453,
+            "away": 85.79411764705883,
+            "total": 176.05252100840337,
+            "margin": 4.464285714285715
+          },
+          "venue": {
+            "home": 94.8,
+            "away": 81.5125,
+            "total": 176.3125,
+            "margin": 13.287499999999994,
+            "n": [
+              10,
+              8
+            ]
+          },
+          "team7": [
+            {
+              "n": 7,
+              "PF": 95.85714285714286,
+              "PA": 87,
+              "W": 7,
+              "totalsd": 3.891382420536067,
+              "marginsd": 4.220133150686577
+            },
+            {
+              "n": 7,
+              "PF": 86,
+              "PA": 80,
+              "W": 5,
+              "totalsd": 22.128413107737,
+              "marginsd": 17.540429489230494
+            }
+          ],
+          "second_n": 17,
+          "second_label": "season17_not_strict20"
+        },
+        "HT": {
+          "w7": {
+            "home": 44.42857142857143,
+            "away": 45.57142857142857,
+            "total": 90,
+            "margin": -1.1428571428571388,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w2": {
+            "home": 47.411764705882355,
+            "away": 44.11764705882353,
+            "total": 91.52941176470588,
+            "margin": 3.294117647058826,
+            "n": [
+              17,
+              17
+            ]
+          },
+          "blend": {
+            "home": 45.920168067226896,
+            "away": 44.844537815126046,
+            "total": 90.76470588235294,
+            "margin": 1.0756302521008436
+          },
+          "venue": {
+            "home": 49.2625,
+            "away": 41.875,
+            "total": 91.1375,
+            "margin": 7.387500000000003,
+            "n": [
+              10,
+              8
+            ]
+          },
+          "team7": [
+            {
+              "n": 7,
+              "PF": 47.142857142857146,
+              "PA": 45,
+              "W": 4,
+              "totalsd": 5.956189257922424,
+              "marginsd": 7.755182598937123
+            },
+            {
+              "n": 7,
+              "PF": 46.142857142857146,
+              "PA": 41.714285714285715,
+              "W": 3,
+              "totalsd": 12.280452915488247,
+              "marginsd": 11.516034370348486
+            }
+          ],
+          "second_n": 17,
+          "second_label": "season17_not_strict20"
+        }
+      },
+      "markets": [
+        {
+          "code": "B015-LIVE-G01-FT-TX",
+          "period": "FT",
+          "kind": "total",
+          "side": "UNDER",
+          "line": 177,
+          "american": -115,
+          "hk": 0.8695652173913043,
+          "gaps": [
+            -2.571428571428555,
+            0.6764705882353041
+          ],
+          "mean_gap": -0.9474789915966255,
+          "venue_gap": -0.6875,
+          "agreement": false,
+          "venue_support": true,
+          "diagnostic_index": null,
+          "grade": "U",
+          "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED"
+        },
+        {
+          "code": "B015-LIVE-G01-FT-HDC",
+          "period": "FT",
+          "kind": "handicap",
+          "side": "GD",
+          "line": 12.5,
+          "american": -120,
+          "hk": 0.8333333333333334,
+          "gaps": [
+            -11.07142857142857,
+            -5
+          ],
+          "mean_gap": -8.035714285714285,
+          "venue_gap": 0.7874999999999943,
+          "agreement": true,
+          "venue_support": false,
+          "diagnostic_index": 0.391945236011598,
+          "grade": "U",
+          "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED"
+        },
+        {
+          "code": "B015-LIVE-G01-HT-TX",
+          "period": "HT",
+          "kind": "total",
+          "side": "OVER",
+          "line": 90,
+          "american": -115,
+          "hk": 0.8695652173913043,
+          "gaps": [
+            0,
+            1.529411764705884
+          ],
+          "mean_gap": 0.764705882352942,
+          "venue_gap": 1.1375000000000028,
+          "agreement": false,
+          "venue_support": true,
+          "diagnostic_index": null,
+          "grade": "U",
+          "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED"
+        },
+        {
+          "code": "B015-LIVE-G01-HT-HDC",
+          "period": "HT",
+          "kind": "handicap",
+          "side": "GD",
+          "line": 6.5,
+          "american": -110,
+          "hk": 0.9090909090909091,
+          "gaps": [
+            -7.642857142857139,
+            -3.205882352941174
+          ],
+          "mean_gap": -5.424369747899156,
+          "venue_gap": 0.8875000000000028,
+          "agreement": true,
+          "venue_support": false,
+          "diagnostic_index": 0.326551718932534,
+          "grade": "U",
+          "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED"
+        }
+      ],
+      "ranked_diagnostics": []
+    },
+    {
+      "home": "JL",
+      "away": "BRF",
+      "name": "Jilin-Royal Fighters",
+      "url": "https://www.bovada.lv/sports/basketball/asia/china/cba/beijing-royal-fighters-jilin-northeast-tigers-202612260635",
+      "lines": {
+        "FT": [
+          185,
+          7,
+          -115,
+          -115,
+          -120,
+          -110
+        ],
+        "HT": [
+          93.5,
+          3.5,
+          -115,
+          -115,
+          -110,
+          -120
+        ]
+      },
+      "variants": {
+        "FT": {
+          "w7": {
+            "home": 90.28571428571428,
+            "away": 95.35714285714286,
+            "total": 185.64285714285714,
+            "margin": -5.071428571428584,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w2": {
+            "home": 88.47058823529412,
+            "away": 94.91176470588235,
+            "total": 183.38235294117646,
+            "margin": -6.441176470588232,
+            "n": [
+              17,
+              17
+            ]
+          },
+          "blend": {
+            "home": 89.3781512605042,
+            "away": 95.1344537815126,
+            "total": 184.5126050420168,
+            "margin": -5.756302521008408
+          },
+          "venue": {
+            "home": 88.5625,
+            "away": 94.65277777777777,
+            "total": 183.21527777777777,
+            "margin": -6.0902777777777715,
+            "n": [
+              9,
+              8
+            ]
+          },
+          "team7": [
+            {
+              "n": 7,
+              "PF": 89.85714285714286,
+              "PA": 94.57142857142857,
+              "W": 3,
+              "totalsd": 11.148350294358098,
+              "marginsd": 11.600492600378166
+            },
+            {
+              "n": 7,
+              "PF": 96.14285714285714,
+              "PA": 90.71428571428571,
+              "W": 4,
+              "totalsd": 20.61090788416473,
+              "marginsd": 18.072604893015495
+            }
+          ],
+          "second_n": 17,
+          "second_label": "season17_not_strict20"
+        },
+        "HT": {
+          "w7": {
+            "home": 48.285714285714285,
+            "away": 50.07142857142857,
+            "total": 98.35714285714286,
+            "margin": -1.7857142857142847,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w2": {
+            "home": 45.147058823529406,
+            "away": 49.38235294117647,
+            "total": 94.52941176470588,
+            "margin": -4.235294117647065,
+            "n": [
+              17,
+              17
+            ]
+          },
+          "blend": {
+            "home": 46.71638655462185,
+            "away": 49.726890756302524,
+            "total": 96.44327731092437,
+            "margin": -3.010504201680675
+          },
+          "venue": {
+            "home": 46.65277777777778,
+            "away": 50.68055555555556,
+            "total": 97.33333333333334,
+            "margin": -4.027777777777779,
+            "n": [
+              9,
+              8
+            ]
+          },
+          "team7": [
+            {
+              "n": 7,
+              "PF": 46.714285714285715,
+              "PA": 46.142857142857146,
+              "W": 5,
+              "totalsd": 3.4364987719368982,
+              "marginsd": 12.149857925879118
+            },
+            {
+              "n": 7,
+              "PF": 54,
+              "PA": 49.857142857142854,
+              "W": 5,
+              "totalsd": 16.004463663080283,
+              "marginsd": 11.725024114098465
+            }
+          ],
+          "second_n": 17,
+          "second_label": "season17_not_strict20"
+        }
+      },
+      "markets": [
+        {
+          "code": "B015-LIVE-G02-FT-TX",
+          "period": "FT",
+          "kind": "total",
+          "side": "UNDER",
+          "line": 185,
+          "american": -115,
+          "hk": 0.8695652173913043,
+          "gaps": [
+            0.6428571428571388,
+            -1.617647058823536
+          ],
+          "mean_gap": -0.48739495798319865,
+          "venue_gap": -1.7847222222222285,
+          "agreement": false,
+          "venue_support": true,
+          "diagnostic_index": null,
+          "grade": "U",
+          "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED"
+        },
+        {
+          "code": "B015-LIVE-G02-FT-HDC",
+          "period": "FT",
+          "kind": "handicap",
+          "side": "JL",
+          "line": 7,
+          "american": -120,
+          "hk": 0.8333333333333334,
+          "gaps": [
+            1.9285714285714164,
+            0.558823529411768
+          ],
+          "mean_gap": 1.2436974789915922,
+          "venue_gap": 0.9097222222222285,
+          "agreement": true,
+          "venue_support": true,
+          "diagnostic_index": 0.03680014387277641,
+          "grade": "U",
+          "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED"
+        },
+        {
+          "code": "B015-LIVE-G02-HT-TX",
+          "period": "HT",
+          "kind": "total",
+          "side": "OVER",
+          "line": 93.5,
+          "american": -115,
+          "hk": 0.8695652173913043,
+          "gaps": [
+            4.857142857142861,
+            1.029411764705884
+          ],
+          "mean_gap": 2.9432773109243726,
+          "venue_gap": 3.833333333333343,
+          "agreement": true,
+          "venue_support": true,
+          "diagnostic_index": 0.08893553356295264,
+          "grade": "U",
+          "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED"
+        },
+        {
+          "code": "B015-LIVE-G02-HT-HDC",
+          "period": "HT",
+          "kind": "handicap",
+          "side": "JL",
+          "line": 3.5,
+          "american": -110,
+          "hk": 0.9090909090909091,
+          "gaps": [
+            1.7142857142857153,
+            -0.7352941176470651
+          ],
+          "mean_gap": 0.4894957983193251,
+          "venue_gap": -0.5277777777777786,
+          "agreement": false,
+          "venue_support": false,
+          "diagnostic_index": null,
+          "grade": "U",
+          "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED"
+        }
+      ],
+      "ranked_diagnostics": [
+        "B015-LIVE-G02-HT-TX",
+        "B015-LIVE-G02-FT-HDC"
+      ]
+    },
+    {
+      "home": "SX",
+      "away": "QD",
+      "name": "Shanxi-Qingdao",
+      "url": "https://www.bovada.lv/sports/basketball/asia/china/cba/qingdao-eagles-shanxi-loongs-202612260635",
+      "lines": {
+        "FT": [
+          186.5,
+          -6,
+          -115,
+          -115,
+          -115,
+          -115
+        ],
+        "HT": [
+          94.5,
+          -3,
+          -120,
+          -110,
+          -120,
+          -110
+        ]
+      },
+      "variants": {
+        "FT": {
+          "w7": {
+            "home": 90.57142857142857,
+            "away": 95,
+            "total": 185.57142857142856,
+            "margin": -4.428571428571431,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w2": {
+            "home": 92.91176470588235,
+            "away": 92.23529411764706,
+            "total": 185.1470588235294,
+            "margin": 0.6764705882352899,
+            "n": [
+              17,
+              17
+            ]
+          },
+          "blend": {
+            "home": 91.74159663865547,
+            "away": 93.61764705882354,
+            "total": 185.35924369747897,
+            "margin": -1.8760504201680703
+          },
+          "venue": {
+            "home": 94.1875,
+            "away": 88.25,
+            "total": 182.4375,
+            "margin": 5.9375,
+            "n": [
+              8,
+              8
+            ]
+          },
+          "team7": [
+            {
+              "n": 7,
+              "PF": 98.14285714285714,
+              "PA": 94.57142857142857,
+              "W": 4,
+              "totalsd": 13.437686875776967,
+              "marginsd": 14.615712354142977
+            },
+            {
+              "n": 7,
+              "PF": 95.42857142857143,
+              "PA": 83,
+              "W": 5,
+              "totalsd": 13.902723268687842,
+              "marginsd": 13.660858231423369
+            }
+          ],
+          "second_n": 17,
+          "second_label": "season17_not_strict20"
+        },
+        "HT": {
+          "w7": {
+            "home": 45.57142857142857,
+            "away": 51.21428571428571,
+            "total": 96.78571428571428,
+            "margin": -5.642857142857139,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w2": {
+            "home": 45,
+            "away": 51.6,
+            "total": 96.6,
+            "margin": -6.600000000000001,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "blend": {
+            "home": 45.285714285714285,
+            "away": 51.40714285714286,
+            "total": 96.69285714285714,
+            "margin": -6.12142857142857
+          },
+          "venue": {
+            "home": 51.125,
+            "away": 48.8125,
+            "total": 99.9375,
+            "margin": 2.3125,
+            "n": [
+              8,
+              4
+            ]
+          },
+          "team7": [
+            {
+              "n": 7,
+              "PF": 48.142857142857146,
+              "PA": 49.57142857142857,
+              "W": 2,
+              "totalsd": 8.518886580500327,
+              "marginsd": 8.695921320886454
+            },
+            {
+              "n": 7,
+              "PF": 52.857142857142854,
+              "PA": 43,
+              "W": 5,
+              "totalsd": 11.596386957849866,
+              "marginsd": 13.434142714598146
+            }
+          ],
+          "second_n": 5,
+          "second_label": "recent5_not_strict20"
+        }
+      },
+      "markets": [
+        {
+          "code": "B015-LIVE-G03-FT-TX",
+          "period": "FT",
+          "kind": "total",
+          "side": "UNDER",
+          "line": 186.5,
+          "american": -115,
+          "hk": 0.8695652173913043,
+          "gaps": [
+            -0.9285714285714448,
+            -1.3529411764706083
+          ],
+          "mean_gap": -1.1407563025210266,
+          "venue_gap": -4.0625,
+          "agreement": true,
+          "venue_support": true,
+          "diagnostic_index": 0.06791684032424478,
+          "grade": "U",
+          "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED"
+        },
+        {
+          "code": "B015-LIVE-G03-FT-HDC",
+          "period": "FT",
+          "kind": "handicap",
+          "side": "QD",
+          "line": 6,
+          "american": -115,
+          "hk": 0.8695652173913043,
+          "gaps": [
+            -10.42857142857143,
+            -5.32352941176471
+          ],
+          "mean_gap": -7.87605042016807,
+          "venue_gap": -0.0625,
+          "agreement": true,
+          "venue_support": true,
+          "diagnostic_index": 0.3763183918307447,
+          "grade": "U",
+          "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED"
+        },
+        {
+          "code": "B015-LIVE-G03-HT-TX",
+          "period": "HT",
+          "kind": "total",
+          "side": "OVER",
+          "line": 94.5,
+          "american": -120,
+          "hk": 0.8333333333333334,
+          "gaps": [
+            2.2857142857142776,
+            2.0999999999999943
+          ],
+          "mean_gap": 2.192857142857136,
+          "venue_gap": 5.4375,
+          "agreement": true,
+          "venue_support": true,
+          "diagnostic_index": 0.206395000046411,
+          "grade": "U",
+          "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED"
+        },
+        {
+          "code": "B015-LIVE-G03-HT-HDC",
+          "period": "HT",
+          "kind": "handicap",
+          "side": "QD",
+          "line": 3,
+          "american": -110,
+          "hk": 0.9090909090909091,
+          "gaps": [
+            -8.642857142857139,
+            -9.600000000000001
+          ],
+          "mean_gap": -9.12142857142857,
+          "venue_gap": -0.6875,
+          "agreement": true,
+          "venue_support": true,
+          "diagnostic_index": 0.7637858017769913,
+          "grade": "U",
+          "status": "REFERENCE_ONLY_NOT_LIVE_VERIFIED"
+        }
+      ],
+      "ranked_diagnostics": [
+        "B015-LIVE-G03-HT-HDC",
+        "B015-LIVE-G03-FT-HDC",
+        "B015-LIVE-G03-HT-TX",
+        "B015-LIVE-G03-FT-TX"
+      ]
+    }
+  ],
+  "selected_markers": [],
+  "paper_groups": [],
+  "no_group_reason": "No synchronized live quotes/score, strict 7/20 gate fails, lineup unverified. Diagnostic indices only, no eligible selected group.",
+  "module_status": {
+    "B00": "identity and odds reference checked; live timestamp unresolved",
+    "B01": "partial PF/PA diagnostic",
+    "B02": "roster pages only; today's confirmed active lineup missing",
+    "B03": "coach/rotation not quantitatively evaluated",
+    "B04": "HT actual past scores, current state missing",
+    "B05": "limited dated H2H",
+    "B06": "last game calendar dates only",
+    "B07": "single book snapshots, other source differs; no KU/HAR/PLAY blend",
+    "B08": "comparison and counterevidence only, no calibrated probability"
+  },
+  "C1_full_executed": false,
+  "weights_changed": false,
+  "grade": "U",
+  "primary_ledger_increment": 0
+}
