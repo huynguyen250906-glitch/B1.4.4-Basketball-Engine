@@ -3,7 +3,7 @@
   "sport": "basketball",
   "champion": "B1.4.4",
   "challenger": "B1.4.4-C1",
-  "deployment_status": "FOUNDATION_CODE_AVAILABLE_NOT_PIPELINE_INTEGRATED",
+  "deployment_status": "ARCHIVE_REPLAY_AND_COLLECTOR_AUDIT_CODE_NOT_LIVE_PIPELINE",
   "last_archived_batch": "B016",
   "postmortems": {
     "last_completed": "P12",
@@ -243,7 +243,7 @@
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
   "common_core_test_count": 38,
-  "status_note": "Read STATE and pinned policy references first. Tested foundation, not wired into live data-to-prediction pipeline. Update state only from verified archive, no retroactive edits.",
+  "status_note": "Read STATE and pinned references; registered B016 archive, recent ledger and collector replay code. CI required; no trained model, no claim live pipeline. Preserve immutable archives.",
   "controls": {
     "run_contract": "engine/run-contract.mjs",
     "core": "engine/c20-core.mjs",
@@ -251,6 +251,20 @@
     "preflight_required_for_future_reports": true,
     "automatic_pipeline_integration": false,
     "strict_identity": "engine/strict-evidence.mjs",
-    "archive_replay": "tests/archive-replay.test.mjs"
+    "archive_replay": "tests/archive-replay.test.mjs",
+    "registered_manual_replay": "engine/audit-registered-runs.mjs",
+    "collector_inventory": "engine/collector-inventory.mjs",
+    "recent_ledger_replay": "engine/export-ledger.mjs"
+  },
+  "c20_progress": {
+    "scope": "basketball",
+    "C20_1": "REGISTERED_ARCHIVE_REPLAY_ADAPTER",
+    "C20_2": "COLLECTOR_STATUS_AND_PAYLOAD_AUDIT_ONLY",
+    "C20_3": "B013_B016_REPLAY_ONLY",
+    "C20_4": "UNCHANGED_BASELINE_REFERENCE",
+    "C20_5": "NOT_VALIDATED",
+    "C20_6": "NOT_VALIDATED",
+    "C20_7": "NOT_ELIGIBLE",
+    "model_change": false
   }
 }
