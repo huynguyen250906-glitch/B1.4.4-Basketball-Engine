@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "sport": "basketball",
+  "scope": "B013-B016 only; B001-B012 not normalized",
+  "sources": {
+    "legacy": {
+      "path": "ledger/legacy-audit.json",
+      "blob_sha": "7da86b177c03f213098f3d162034035437369977"
+    },
+    "P13": {
+      "path": "archive/research/B013/P13-CBA-scoring-2.json",
+      "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+    },
+    "P13reconcile": {
+      "path": "archive/research/B013/P13-result-reconciliation-4.json",
+      "blob_sha": "ebe66aa2434450774b7099507e6a58d8aaa6441b"
+    },
+    "P14": {
+      "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+      "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+    },
+    "B015original": {
+      "path": "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+      "blob_sha": "2901b2f6d9d931958a8325d7062567b19e0e3079"
+    },
+    "B015": {
+      "path": "archive/research/B015-LIVE/R1-user-authorized-exception-addendum.json",
+      "blob_sha": "ff952a90c2d7a210e693d97a8ecee38e3fde6a6c"
+    },
+    "P15": {
+      "path": "archive/research/B015-LIVE/P15-paper-scoring-1.json",
+      "blob_sha": "31f1788bbd5cc1e4ed51924a8cd99b6a9825ef8f"
+    },
+    "B016": {
+      "path": "archive/research/B016/R1-paper-engine-analysis.json",
+      "blob_sha": "86c494118baf42c5e10e212bdeb89aaa1622c499"
+    }
+  }
+}

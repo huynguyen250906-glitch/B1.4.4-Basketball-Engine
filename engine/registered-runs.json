@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "sport": "basketball",
+  "runs": [
+    {
+      "batch": "B016",
+      "snapshot": {
+        "path": "archive/research/B016/2026-12-27-NBA-user-snapshot.json",
+        "blob_sha": "9bed3cfac910a5afc7d328851ff53be8de118119"
+      },
+      "report": {
+        "path": "archive/research/B016/R1-paper-engine-analysis.json",
+        "blob_sha": "86c494118baf42c5e10e212bdeb89aaa1622c499"
+      },
+      "schedule": {
+        "path": "archive/daily/run-51976996849-1/2026-12-26/NBA.json",
+        "blob_sha": "7485dba91d40b0abddefa245c8458d7b295ade49"
+      },
+      "computed": {
+        "path": "archive/research/B016/R1-computed-evidence.json",
+        "blob_sha": "ab935908f97e916debe7dcbc723887ac486127a5"
+      },
+      "freeze_commit": "4baed29a0f794e097af59ba88e02068cfa041acb",
+      "freeze_at": "2026-12-26T18:21:59Z"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "summary": {
+    "path": "archive/daily/run-51976996849-1/summary.json",
+    "blob_sha": "996d7a3558469cd025d718f4c680fc7c958b4968"
+  },
+  "base": "archive/daily/run-51976996849-1",
+  "expected_days": [
+    "2026-12-25",
+    "2026-12-26"
+  ]
+}

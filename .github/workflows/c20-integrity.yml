@@ -1,7 +1,14 @@
 name: C20 research integrity checks
 on:
   push:
-    branches: ['c20/**']
+    branches: ['c20/**', main]
+    paths:
+      - 'engine/**'
+      - 'tests/**'
+      - 'ledger/**'
+      - 'archive/research/**'
+      - 'STATE.json'
+      - '.github/workflows/c20-integrity.yml'
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -10,11 +17,12 @@ permissions:
 jobs:
   integrity:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 7
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -24,3 +32,10 @@ jobs:
       - run: node engine/check-legacy.mjs
       - run: node tests/strict-evidence.test.mjs
       - run: node tests/archive-replay.test.mjs
+      - run: node tests/operational-replay.test.mjs
+      - run: node engine/audit-registered-runs.mjs
+      - run: node tests/ledger-replay.test.mjs
+      - run: node engine/export-ledger.mjs --summary
+      - run: node tests/collector-inventory.test.mjs
+      - run: node engine/collector-inventory.mjs
+      - run: node engine/collector-inventory.mjs --latest
