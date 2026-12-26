@@ -1,0 +1,43 @@
+name: C20 basketball research warehouse
+on:
+  push:
+    branches: ['c20/**', main]
+    paths:
+      - 'engine/**'
+      - 'ledger/**'
+      - 'tests/warehouse-replay.test.py'
+      - '.github/workflows/c20-warehouse.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'engine/**'
+      - 'ledger/**'
+      - 'tests/warehouse-replay.test.py'
+      - '.github/workflows/c20-warehouse.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  warehouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r engine/requirements-warehouse.txt
+      - run: python tests/warehouse-replay.test.py
+      - run: python engine/materialize-research-db.py --output warehouse/c20-research.duckdb
+      - run: python engine/materialize-research-db.py --output warehouse/c20-research.duckdb --verify
+      - uses: actions/upload-artifact@v4
+        if: github.event.repository.private == true
+        with:
+          name: c20-basketball-research-warehouse
+          path: warehouse/c20-research.duckdb
+          retention-days: 7
