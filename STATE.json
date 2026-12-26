@@ -243,7 +243,7 @@
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
   "common_core_test_count": 38,
-  "status_note": "Read STATE and pinned references. Registered B016 archive, collector inventory, recent ledger and rebuildable DuckDB projection; no live pipeline or model change.",
+  "status_note": "Registered archive and recent DuckDB; bounded collector retry/observation metadata; B001-B012 separate historical replay; no live model pipeline, training or promotion.",
   "controls": {
     "run_contract": "engine/run-contract.mjs",
     "core": "engine/c20-core.mjs",
@@ -255,13 +255,15 @@
     "registered_manual_replay": "engine/audit-registered-runs.mjs",
     "collector_inventory": "engine/collector-inventory.mjs",
     "recent_ledger_replay": "engine/export-ledger.mjs",
-    "recent_warehouse": "engine/materialize-research-db.py"
+    "recent_warehouse": "engine/materialize-research-db.py",
+    "collector_retry": "engine/collect-daily.py",
+    "historical_replay": "engine/export-historical.mjs"
   },
   "c20_progress": {
     "scope": "basketball",
     "C20_1": "REGISTERED_ARCHIVE_REPLAY_ADAPTER",
-    "C20_2": "COLLECTOR_STATUS_AND_PAYLOAD_AUDIT_ONLY",
-    "C20_3": "B013_B016_REPLAY_AND_DUCKDB_PROJECTION",
+    "C20_2": "COLLECTOR_RETRY_METADATA_AND_ARCHIVED_INVENTORY_PENDING_PROVIDER_RUN",
+    "C20_3": "RECENT_DUCKDB_PLUS_HISTORICAL_JSON_REPLAY",
     "C20_4": "UNCHANGED_BASELINE_REFERENCE",
     "C20_5": "NOT_VALIDATED",
     "C20_6": "NOT_VALIDATED",

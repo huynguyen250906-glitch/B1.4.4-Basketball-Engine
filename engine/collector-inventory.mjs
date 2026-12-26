@@ -55,7 +55,7 @@ export function inspectCollector(root,report,base,expectedDays){
       else {need(payload.length===0,"Nonempty empty-state payload");if(m.status!=="EMPTY_CONFIRMED"||!m.empty_confirmation_source)issues.push({day,league,reason:"EMPTY_UNVERIFIED"});}
       for(const raw of payload){
         const r=normalizeProviderRow(league,raw,day);
-        r.source_path=file;r.payload_sha256=m.sha256;r.collection_run_started_at=report.collected_at;
+        r.source_path=file;r.payload_sha256=m.sha256;r.collection_run_started_at=report.collection_started_at??report.collected_at;r.observed_at=m.observed_at??null;r.available_at=null;
         const k=league+":"+r.fixture_id;
         if(r.fixture_id&&seen.has(k))issues.push({day,league,fixture_id:r.fixture_id,reason:"DUPLICATE_PROVIDER_FIXTURE",previous_day:seen.get(k)});
         if(r.fixture_id)seen.set(k,day);
@@ -76,7 +76,7 @@ export function replayCollector(root){
 if(process.argv[1]&&path.resolve(process.argv[1])===path.resolve("engine/collector-inventory.mjs")){
   const root=process.cwd();
   const report=process.argv.includes("--latest")?readJSON(root,"archive/daily/latest-run.json"):null;
-  const out=report?inspectCollector(root,report,report.path,Object.keys(report.results)):replayCollector(root);
+  const out=report?inspectCollector(root,report,report.path,report.expected_days??Object.keys(report.results)):replayCollector(root);
   console.log(JSON.stringify({scope:out.scope,counts:out.counts,records:out.records,issues:out.issues,transport_ready:out.transport_ready,schedule_completeness_verified:out.schedule_completeness_verified,HT_coverage:out.HT_coverage,note:out.note},null,2));
   if(process.argv.includes("--strict")&&out.issues.length)process.exitCode=2;
 }

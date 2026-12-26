@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "sport": "basketball",
+  "scope": "B001-B012 archived extracts and paper diagnostics, no prospective primary cohort",
+  "sources": {
+    "master": {
+      "path": "B1.4.4_MASTER_P9_C1.json",
+      "blob_sha": "2d8ed5289ceae35fd9231ae26b0b9dc0f9170254"
+    },
+    "r9": {
+      "path": "B1.4.4_B009_R1_snapshot.json",
+      "blob_sha": "a1988b2a621df0e8240300747fe6413491e04651"
+    },
+    "p9": {
+      "path": "B1.4.4_B009_P9.json",
+      "blob_sha": "00b9d8a73af7f8daecdea5db25eacb3bddbe8e3e"
+    },
+    "r10": {
+      "path": "archive/research/B010/R1-diagnostic.json",
+      "blob_sha": "f27e1c3bd9547ce7f2b8ee1ea0b6409a9a47a335"
+    },
+    "r10b": {
+      "path": "archive/research/B010/R2-FT-window-audit.json",
+      "blob_sha": "b60fef823c5059b400bdc6db17c55947373ed6df"
+    },
+    "p10": {
+      "path": "archive/research/B010/P10-complete-scoring-2.json",
+      "blob_sha": "010d647d78684d5b14f1e61a0f97b1d603abfcc1"
+    },
+    "r11": {
+      "path": "archive/research/B011/R1-prelineup-diagnostic.json",
+      "blob_sha": "e9678a999f8c06a3b6ba7ed1961a18e95f87c7fc"
+    },
+    "s11": {
+      "path": "archive/research/B011/R1-paper-group-supplement.json",
+      "blob_sha": "1521de64946d93906484f7390b7042a6f1a37a55"
+    },
+    "p11": {
+      "path": "archive/research/B011/P11-complete-scoring-2.json",
+      "blob_sha": "9bf42d2d3a5844f9e24cc7a2475fe832ef9bf0bc"
+    },
+    "r12": {
+      "path": "archive/research/B012/R1-asia-paper-diagnostic.json",
+      "blob_sha": "f6194731b7484b0d5dfaa880af26f9a51f196f7b"
+    },
+    "p12": {
+      "path": "archive/research/B012/P12-complete-scoring-2.json",
+      "blob_sha": "e6c1bfacba1f86c658887feb8f44181bad175985"
+    },
+    "checkpoint": {
+      "path": "archive/handoffs/P12-2026-12-25/checkpoint.json",
+      "blob_sha": "32896418253acdd43e819182bc84d246cc65d266"
+    }
+  }
+}
