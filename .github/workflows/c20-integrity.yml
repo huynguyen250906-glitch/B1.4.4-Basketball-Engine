@@ -41,3 +41,5 @@ jobs:
       - run: node engine/collector-inventory.mjs
       - run: node engine/collector-inventory.mjs --latest
       - run: python3 tests/collector-retry.test.py
+      - run: node tests/historical-replay.test.mjs
+      - run: node engine/export-historical.mjs --summary
