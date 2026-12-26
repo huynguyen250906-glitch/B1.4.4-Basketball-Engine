@@ -1,0 +1,42 @@
+name: C20 historical NBA point research
+on:
+  push:
+    branches: ['c20/**']
+    paths:
+      - 'engine/nba_backfill.py'
+      - 'engine/nba-backfill-sources.json'
+      - 'engine/point_research.py'
+      - 'engine/requirements-point-research.txt'
+      - 'tests/nba-backfill.test.py'
+      - 'tests/point-research.test.py'
+      - '.github/workflows/c20-point-research.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  point-research:
+    if: github.event.repository.private == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r engine/requirements-point-research.txt
+      - run: python tests/nba-backfill.test.py
+      - run: python tests/point-research.test.py
+      - run: python engine/nba_backfill.py --output warehouse/nba-backfill.json
+      - run: python engine/point_research.py --input warehouse/nba-backfill.json --output warehouse/nba-point-research.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: c20-nba-historical-point-research
+          path: |
+            warehouse/nba-backfill.json
+            warehouse/nba-point-research.json
+          retention-days: 7
