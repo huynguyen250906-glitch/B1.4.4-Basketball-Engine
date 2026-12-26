@@ -54,7 +54,7 @@ def fetch_cell(fetch, *, clock=utc_now, sleep=time.sleep):
         sleep(BACKOFF[i])
     raise RuntimeError("Retry state inconsistent")
 
-def collect(root, days, sources, *, clock=utc_now, sleep=time.sleep):
+def collect(root, days, sources, *, clock=utc_now, sleep=time.sleep, period_sources=None):
     if not days or len(set(days))!=len(days) or set(sources)!=set(LEAGUES):
         raise ValueError("Expected unique provider days and all four leagues")
     for d in days:
@@ -75,6 +75,10 @@ def collect(root, days, sources, *, clock=utc_now, sleep=time.sleep):
             if payload is not None:
                 (out / (league+".json")).write_bytes(payload)
             report["results"][d][league] = cell
+    if period_sources is not None:
+        from period_archive import enrich_run, verify_run
+        report["period_results"] = enrich_run(root,report,period_sources,clock)
+        report["reconciled_period_records"] = verify_run(root,report)
     report["collection_completed_at"] = clock()
     (root/"summary.json").write_text(json.dumps(report, indent=2)+"\n", encoding="utf-8")
     return report
@@ -122,6 +126,12 @@ def main():
     if args.check:
         report=json.loads(latest.read_text(encoding="utf-8"))
         issues=health(report)
+        from period_archive import verify_run
+        verify_run(Path(report["path"]),report)
+        for day,ls in report.get("period_results",{}).items():
+            for league,cell in ls.items():
+                if cell["status"] != "OK":
+                    issues.append({"day":day,"league":league,"status":"PERIOD_"+cell["status"]})
         print(json.dumps({"unresolved_cells":issues,"schedule_completeness_verified":False}))
         if issues:
             raise SystemExit(2)
@@ -132,7 +142,15 @@ def main():
         raise ValueError("Invalid run identity")
     days=requested_days(os.environ.get("MATCH_DATE","").strip())
     root=Path("archive/daily")/f"run-{run_id}-{attempt}"
-    report=collect(root,days,sources())
+    from period_archive import sources as period_sources
+    try:
+        enrich_sources=period_sources()
+    except (ImportError,AttributeError):
+        # Preserve base archive if the provider wrapper is unavailable.
+        def unavailable(_):
+            raise ImportError("Period provider unavailable")
+        enrich_sources={l:unavailable for l in LEAGUES}
+    report=collect(root,days,sources(),period_sources=enrich_sources)
     tmp=latest.with_suffix(".tmp")
     tmp.write_text(json.dumps({"path":str(root),**report},indent=2)+"\n",encoding="utf-8")
     os.replace(tmp,latest)

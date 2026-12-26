@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "sport": "basketball",
+  "league": "NBA",
+  "gamebooks": [
+    {
+      "path": "archive/research/B014/R3-primary-boxes-01.json",
+      "blob_sha": "d9bf514283dd46e7fa2a4948098a7b7f3864e87d"
+    },
+    {
+      "path": "archive/research/B014/R3-primary-boxes-02.json",
+      "blob_sha": "2b6508926b42dded88f068d8efcd588736c5016b"
+    }
+  ],
+  "history": {
+    "path": "archive/research/B016/R1-computed-evidence.json",
+    "blob_sha": "ab935908f97e916debe7dcbc723887ac486127a5"
+  }
+}
