@@ -1,0 +1,6941 @@
+{
+  "schema": 1,
+  "batch": "B016",
+  "phase": "history_assembly",
+  "source_refs": [
+    {
+      "path": "archive/research/B010/R2-FT-window-audit.json",
+      "blob_sha": "b60fef823c5059b400bdc6db17c55947373ed6df"
+    },
+    {
+      "path": "archive/research/B014/R3-primary-boxes-01.json",
+      "blob_sha": "d9bf514283dd46e7fa2a4948098a7b7f3864e87d"
+    },
+    {
+      "path": "archive/research/B014/R3-primary-boxes-02.json",
+      "blob_sha": "2b6508926b42dded88f068d8efcd588736c5016b"
+    },
+    {
+      "path": "archive/research/B016/2026-12-27-NBA-user-snapshot.json",
+      "blob_sha": "9bed3cfac910a5afc7d328851ff53be8de118119"
+    }
+  ],
+  "secondary_urls": {
+    "ATL": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+    "CHA": "https://runtoyourbets.com/nba/teams/cha/",
+    "UTA": "https://runtoyourbets.com/nba/teams/utah/",
+    "IND": "https://runtoyourbets.com/nba/teams/ind/",
+    "BKN": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+    "NOP": "https://runtoyourbets.com/nba/teams/no/",
+    "ORL": "https://runtoyourbets.com/nba/teams/orl/",
+    "TOR": "https://runtoyourbets.com/nba/teams/tor/",
+    "DAL": "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/",
+    "PHX": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/",
+    "CHI": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/",
+    "DET": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/",
+    "LAC": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/",
+    "MEM": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+  },
+  "additional_sources": [
+    "https://www.nba.com/game/mil-vs-mem-0022600341?watchFullGame=",
+    "https://www.nba.com/game/ind-vs-phx-0022600434?watchFullGame=",
+    "https://runtoyourbets.com/nba/teams/orl/"
+  ],
+  "notes": "Archive compact FT dates through Dec20 and gamebook pack, added explicitly observed results. Secondary source dates aligned by fixture identity and score within 1 day. Coverage not proof of full league schedule or strict as-of publication. Cup regular-counting games retained, preseason and Cup final excluded. Conflict records preserved; no outcome of target fixtures used.",
+  "teams": {
+    "ATL": [
+      {
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "DET",
+        "FT": [
+          129,
+          102
+        ],
+        "HT": [
+          80,
+          65
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "OKC",
+        "FT": [
+          110,
+          120
+        ],
+        "HT": [
+          52,
+          54
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261220/20261220_OKCATL_book.pdf",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-12-19",
+        "venue": "H",
+        "opp": "ORL",
+        "FT": [
+          99,
+          91
+        ],
+        "HT": [
+          57,
+          50
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+          "https://runtoyourbets.com/nba/teams/orl/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/orl/"
+      },
+      {
+        "date": "2026-12-17",
+        "venue": "A",
+        "opp": "DEN",
+        "FT": [
+          122,
+          115
+        ],
+        "HT": [
+          56,
+          66
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261217/20261217_ATLDEN_book.pdf",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "PHX",
+        "FT": [
+          106,
+          124
+        ],
+        "HT": [
+          58,
+          64
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "POR",
+        "FT": [
+          121,
+          114
+        ],
+        "HT": [
+          62,
+          61
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-12-08",
+        "venue": "H",
+        "opp": "BOS",
+        "FT": [
+          97,
+          111
+        ],
+        "HT": [
+          45,
+          62
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261208/20261208_BOSATL_book.pdf",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-12-04",
+        "venue": "H",
+        "opp": "PHI",
+        "FT": [
+          107,
+          98
+        ],
+        "HT": [
+          51,
+          59
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261204/20261204_PHIATL_book.pdf",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "H",
+        "opp": "IND",
+        "FT": [
+          119,
+          127
+        ],
+        "HT": [
+          63,
+          67
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+          "https://runtoyourbets.com/nba/teams/ind/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/ind/"
+      },
+      {
+        "date": "2026-12-01",
+        "venue": "A",
+        "opp": "MIA",
+        "FT": [
+          100,
+          105
+        ],
+        "HT": [
+          55,
+          55
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261201/20261201_ATLMIA_book.pdf",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-11-29",
+        "venue": "A",
+        "opp": "NYK",
+        "FT": [
+          132,
+          108
+        ],
+        "HT": [
+          71,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261129/20261129_ATLNYK_book.pdf",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-11-27",
+        "venue": "A",
+        "opp": "BOS",
+        "FT": [
+          87,
+          86
+        ],
+        "HT": [
+          39,
+          51
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261127/20261127_ATLBOS_book.pdf",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-11-22",
+        "venue": "H",
+        "opp": "DET",
+        "FT": [
+          107,
+          97
+        ],
+        "HT": [
+          51,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-11-20",
+        "venue": "H",
+        "opp": "CHA",
+        "FT": [
+          111,
+          97
+        ],
+        "HT": [
+          56,
+          57
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-11-18",
+        "venue": "A",
+        "opp": "OKC",
+        "FT": [
+          117,
+          112
+        ],
+        "HT": [
+          64,
+          51
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261118/20261118_ATLOKC_book.pdf",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-11-15",
+        "venue": "A",
+        "opp": "MIL",
+        "FT": [
+          113,
+          106
+        ],
+        "HT": [
+          55,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-11-13",
+        "venue": "A",
+        "opp": "CHI",
+        "FT": [
+          117,
+          125
+        ],
+        "HT": [
+          53,
+          60
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-11-09",
+        "venue": "H",
+        "opp": "LAL",
+        "FT": [
+          114,
+          124
+        ],
+        "HT": [
+          57,
+          68
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261109/20261109_LALATL_book.pdf",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-11-07",
+        "venue": "H",
+        "opp": "BKN",
+        "FT": [
+          124,
+          121
+        ],
+        "HT": [
+          66,
+          70
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-11-06",
+        "venue": "H",
+        "opp": "WSH",
+        "FT": [
+          139,
+          132
+        ],
+        "HT": [
+          66,
+          59
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      }
+    ],
+    "CHA": [
+      {
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "ORL",
+        "FT": [
+          129,
+          114
+        ],
+        "HT": [
+          60,
+          55
+        ],
+        "sources": [
+          "https://runtoyourbets.com/nba/teams/cha/",
+          "https://runtoyourbets.com/nba/teams/orl/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/orl/"
+      },
+      {
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "PHI",
+        "FT": [
+          107,
+          96
+        ],
+        "HT": [
+          61,
+          55
+        ],
+        "sources": [
+          "https://statsdmz.nba.com/pdfs/20261221/20261221_PHICHA_book.pdf",
+          "https://runtoyourbets.com/nba/teams/cha/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/cha/"
+      },
+      {
+        "date": "2026-12-19",
+        "venue": "H",
+        "opp": "POR",
+        "FT": [
+          108,
+          119
+        ],
+        "HT": [
+          56,
+          49
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/cha/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/cha/"
+      },
+      {
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "OKC",
+        "FT": [
+          121,
+          109
+        ],
+        "HT": [
+          58,
+          57
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261218/20261218_OKCCHA_book.pdf",
+          "https://runtoyourbets.com/nba/teams/cha/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/cha/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "LAC",
+        "FT": [
+          109,
+          86
+        ],
+        "HT": [
+          48,
+          47
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/cha/",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "TOR",
+        "FT": [
+          110,
+          99
+        ],
+        "HT": [
+          53,
+          49
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/cha/",
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "WSH",
+        "FT": [
+          96,
+          90
+        ],
+        "HT": [
+          43,
+          58
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/cha/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/cha/"
+      },
+      {
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "NYK",
+        "FT": [
+          103,
+          114
+        ],
+        "HT": [
+          62,
+          51
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261210/20261210_NYKCHA_book.pdf",
+          "https://runtoyourbets.com/nba/teams/cha/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/cha/"
+      },
+      {
+        "date": "2026-12-07",
+        "venue": "A",
+        "opp": "TOR",
+        "FT": [
+          111,
+          117
+        ],
+        "HT": [
+          53,
+          61
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/cha/",
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "A",
+        "opp": "BOS",
+        "FT": [
+          99,
+          105
+        ],
+        "HT": [
+          46,
+          51
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261202/20261202_CHABOS_book.pdf",
+          "https://runtoyourbets.com/nba/teams/cha/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/cha/"
+      },
+      {
+        "date": "2026-11-30",
+        "venue": "H",
+        "opp": "WSH",
+        "FT": [
+          115,
+          103
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "H",
+        "opp": "BKN",
+        "FT": [
+          116,
+          118
+        ],
+        "HT": [
+          50,
+          73
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/cha/",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-11-25",
+        "venue": "H",
+        "opp": "CHI",
+        "FT": [
+          105,
+          107
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "H",
+        "opp": "MEM",
+        "FT": [
+          111,
+          117
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-20",
+        "venue": "A",
+        "opp": "ATL",
+        "FT": [
+          97,
+          111
+        ],
+        "HT": [
+          57,
+          56
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/"
+      },
+      {
+        "date": "2026-11-17",
+        "venue": "A",
+        "opp": "LAL",
+        "FT": [
+          114,
+          118
+        ],
+        "HT": [
+          66,
+          59
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261117/20261117_CHALAL_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261117/20261117_CHALAL_book.pdf"
+      },
+      {
+        "date": "2026-11-15",
+        "venue": "A",
+        "opp": "LAC",
+        "FT": [
+          105,
+          113
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-12",
+        "venue": "A",
+        "opp": "PHX",
+        "FT": [
+          96,
+          101
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-09",
+        "venue": "H",
+        "opp": "CLE",
+        "FT": [
+          124,
+          112
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-06",
+        "venue": "H",
+        "opp": "BOS",
+        "FT": [
+          80,
+          119
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      }
+    ],
+    "UTA": [
+      {
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "NYK",
+        "FT": [
+          127,
+          114
+        ],
+        "HT": [
+          65,
+          59
+        ],
+        "sources": [
+          "https://statsdmz.nba.com/pdfs/20261223/20261223_UTANYK_book.pdf",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-12-20",
+        "venue": "A",
+        "opp": "CLE",
+        "FT": [
+          115,
+          119
+        ],
+        "HT": [
+          62,
+          65
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "BOS",
+        "FT": [
+          129,
+          144
+        ],
+        "HT": [
+          51,
+          71
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261218/20261218_UTABOS_book.pdf",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "CHI",
+        "FT": [
+          96,
+          131
+        ],
+        "HT": [
+          51,
+          72
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "MIN",
+        "FT": [
+          115,
+          119
+        ],
+        "HT": [
+          42,
+          61
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261214/20261214_MINUTA_book.pdf",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-12-12",
+        "venue": "H",
+        "opp": "DEN",
+        "FT": [
+          123,
+          137
+        ],
+        "HT": [
+          65,
+          70
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261212/20261212_DENUTA_book.pdf",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "LAL",
+        "FT": [
+          120,
+          119
+        ],
+        "HT": [
+          64,
+          62
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261210/20261210_UTALAL_book.pdf",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-12-06",
+        "venue": "H",
+        "opp": "MIL",
+        "FT": [
+          136,
+          109
+        ],
+        "HT": [
+          62,
+          59
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-12-03",
+        "venue": "A",
+        "opp": "POR",
+        "FT": [
+          109,
+          118
+        ],
+        "HT": [
+          52,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-12-01",
+        "venue": "A",
+        "opp": "GSW",
+        "FT": [
+          114,
+          110
+        ],
+        "HT": [
+          47,
+          60
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261201/20261201_UTAGSW_book.pdf",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-11-29",
+        "venue": "H",
+        "opp": "PHX",
+        "FT": [
+          112,
+          105
+        ],
+        "HT": [
+          53,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-11-27",
+        "venue": "H",
+        "opp": "DEN",
+        "FT": [
+          107,
+          120
+        ],
+        "HT": [
+          53,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261127/20261127_DENUTA_book.pdf",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "A",
+        "opp": "LAL",
+        "FT": [
+          94,
+          109
+        ],
+        "HT": [
+          42,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261123/20261123_UTALAL_book.pdf",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-11-22",
+        "venue": "H",
+        "opp": "DAL",
+        "FT": [
+          114,
+          116
+        ],
+        "HT": [
+          57,
+          64
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-11-20",
+        "venue": "H",
+        "opp": "PHX",
+        "FT": [
+          101,
+          111
+        ],
+        "HT": [
+          49,
+          61
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-11-18",
+        "venue": "A",
+        "opp": "LAL",
+        "FT": [
+          109,
+          97
+        ],
+        "HT": [
+          56,
+          54
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261118/20261118_UTALAL_book.pdf",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-11-17",
+        "venue": "A",
+        "opp": "LAC",
+        "FT": [
+          132,
+          107
+        ],
+        "HT": [
+          58,
+          62
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-11-15",
+        "venue": "H",
+        "opp": "SAS",
+        "FT": [
+          102,
+          110
+        ],
+        "HT": [
+          55,
+          58
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261115/20261115_SASUTA_book.pdf",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-11-13",
+        "venue": "A",
+        "opp": "HOU",
+        "FT": [
+          118,
+          125
+        ],
+        "HT": [
+          53,
+          63
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-11-11",
+        "venue": "H",
+        "opp": "ORL",
+        "FT": [
+          108,
+          123
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      }
+    ],
+    "IND": [
+      {
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "PHX",
+        "FT": [
+          111,
+          82
+        ],
+        "HT": [
+          52,
+          49
+        ],
+        "sources": [
+          "https://runtoyourbets.com/nba/teams/ind/",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "LAL",
+        "FT": [
+          108,
+          109
+        ],
+        "HT": [
+          55,
+          55
+        ],
+        "sources": [
+          "https://statsdmz.nba.com/pdfs/20261221/20261221_INDLAL_book.pdf",
+          "https://runtoyourbets.com/nba/teams/ind/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/ind/"
+      },
+      {
+        "date": "2026-12-20",
+        "venue": "A",
+        "opp": "LAC",
+        "FT": [
+          132,
+          124
+        ],
+        "HT": [
+          67,
+          67
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/ind/",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-12-17",
+        "venue": "H",
+        "opp": "POR",
+        "FT": [
+          100,
+          108
+        ],
+        "HT": [
+          47,
+          62
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/ind/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/ind/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "GSW",
+        "FT": [
+          129,
+          106
+        ],
+        "HT": [
+          63,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261216/20261216_GSWIND_book.pdf",
+          "https://runtoyourbets.com/nba/teams/ind/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/ind/"
+      },
+      {
+        "date": "2026-12-13",
+        "venue": "H",
+        "opp": "DET",
+        "FT": [
+          122,
+          108
+        ],
+        "HT": [
+          64,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/ind/",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "WSH",
+        "FT": [
+          105,
+          106
+        ],
+        "HT": [
+          54,
+          54
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/ind/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/ind/"
+      },
+      {
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "MIA",
+        "FT": [
+          138,
+          110
+        ],
+        "HT": [
+          74,
+          70
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261207/20261207_MIAIND_book.pdf",
+          "https://runtoyourbets.com/nba/teams/ind/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/ind/"
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "A",
+        "opp": "ATL",
+        "FT": [
+          127,
+          119
+        ],
+        "HT": [
+          67,
+          63
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+          "https://runtoyourbets.com/nba/teams/ind/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/ind/"
+      },
+      {
+        "date": "2026-12-01",
+        "venue": "A",
+        "opp": "CLE",
+        "FT": [
+          124,
+          107
+        ],
+        "HT": [
+          55,
+          63
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/ind/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/ind/"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "A",
+        "opp": "CHI",
+        "FT": [
+          107,
+          108
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-27",
+        "venue": "H",
+        "opp": "PHI",
+        "FT": [
+          87,
+          111
+        ],
+        "HT": [
+          44,
+          55
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261127/20261127_PHIIND_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261127/20261127_PHIIND_book.pdf"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "H",
+        "opp": "OKC",
+        "FT": [
+          125,
+          120
+        ],
+        "HT": [
+          56,
+          51
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261123/20261123_OKCIND_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261123/20261123_OKCIND_book.pdf"
+      },
+      {
+        "date": "2026-11-22",
+        "venue": "A",
+        "opp": "NYK",
+        "FT": [
+          106,
+          113
+        ],
+        "HT": [
+          51,
+          55
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261122/20261122_INDNYK_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261122/20261122_INDNYK_book.pdf"
+      },
+      {
+        "date": "2026-11-20",
+        "venue": "A",
+        "opp": "CLE",
+        "FT": [
+          119,
+          128
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-18",
+        "venue": "H",
+        "opp": "HOU",
+        "FT": [
+          104,
+          119
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-15",
+        "venue": "A",
+        "opp": "PHI",
+        "FT": [
+          124,
+          131
+        ],
+        "HT": [
+          57,
+          58
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261115/20261115_INDPHI_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261115/20261115_INDPHI_book.pdf"
+      },
+      {
+        "date": "2026-11-13",
+        "venue": "H",
+        "opp": "NYK",
+        "FT": [
+          106,
+          104
+        ],
+        "HT": [
+          58,
+          49
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261113/20261113_NYKIND_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261113/20261113_NYKIND_book.pdf"
+      },
+      {
+        "date": "2026-11-11",
+        "venue": "H",
+        "opp": "WSH",
+        "FT": [
+          114,
+          101
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-09",
+        "venue": "A",
+        "opp": "DAL",
+        "FT": [
+          122,
+          125
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      }
+    ],
+    "BKN": [
+      {
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "SAS",
+        "FT": [
+          90,
+          94
+        ],
+        "HT": [
+          36,
+          44
+        ],
+        "sources": [
+          "https://statsdmz.nba.com/pdfs/20261223/20261223_SASBKN_book.pdf",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "POR",
+        "FT": [
+          112,
+          95
+        ],
+        "HT": [
+          63,
+          49
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "WSH",
+        "FT": [
+          105,
+          102
+        ],
+        "HT": [
+          51,
+          49
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "ORL",
+        "FT": [
+          97,
+          101
+        ],
+        "HT": [
+          56,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://runtoyourbets.com/nba/teams/orl/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/orl/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "DAL",
+        "FT": [
+          118,
+          124
+        ],
+        "HT": [
+          61,
+          58
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+      },
+      {
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "DET",
+        "FT": [
+          108,
+          106
+        ],
+        "HT": [
+          52,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-12-13",
+        "venue": "H",
+        "opp": "BOS",
+        "FT": [
+          105,
+          115
+        ],
+        "HT": [
+          55,
+          47
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261213/20261213_BOSBKN_book.pdf",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "NOP",
+        "FT": [
+          121,
+          116
+        ],
+        "HT": [
+          53,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://runtoyourbets.com/nba/teams/no/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/no/"
+      },
+      {
+        "date": "2026-12-07",
+        "venue": "A",
+        "opp": "CHI",
+        "FT": [
+          118,
+          91
+        ],
+        "HT": [
+          63,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "A",
+        "opp": "OKC",
+        "FT": [
+          119,
+          111
+        ],
+        "HT": [
+          61,
+          55
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261202/20261202_BKNOKC_book.pdf",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-11-30",
+        "venue": "H",
+        "opp": "OKC",
+        "FT": [
+          101,
+          109
+        ],
+        "HT": [
+          63,
+          49
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261130/20261130_OKCBKN_book.pdf",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "A",
+        "opp": "CHA",
+        "FT": [
+          118,
+          116
+        ],
+        "HT": [
+          73,
+          50
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/cha/",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-11-27",
+        "venue": "A",
+        "opp": "TOR",
+        "FT": [
+          100,
+          124
+        ],
+        "HT": [
+          55,
+          63
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-11-25",
+        "venue": "A",
+        "opp": "MIL",
+        "FT": [
+          104,
+          97
+        ],
+        "HT": [
+          51,
+          47
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "A",
+        "opp": "MIN",
+        "FT": [
+          116,
+          142
+        ],
+        "HT": [
+          61,
+          74
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261123/20261123_BKNMIN_book.pdf",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-11-20",
+        "venue": "H",
+        "opp": "ORL",
+        "FT": [
+          111,
+          113
+        ],
+        "HT": [
+          61,
+          62
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-11-18",
+        "venue": "H",
+        "opp": "CHI",
+        "FT": [
+          107,
+          137
+        ],
+        "HT": [
+          51,
+          76
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-11-16",
+        "venue": "H",
+        "opp": "PHI",
+        "FT": [
+          123,
+          135
+        ],
+        "HT": [
+          59,
+          78
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261116/20261116_PHIBKN_book.pdf",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-11-14",
+        "venue": "A",
+        "opp": "MEM",
+        "FT": [
+          110,
+          129
+        ],
+        "HT": [
+          54,
+          71
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      },
+      {
+        "date": "2026-11-11",
+        "venue": "A",
+        "opp": "NOP",
+        "FT": [
+          145,
+          111
+        ],
+        "HT": [
+          83,
+          66
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      }
+    ],
+    "NOP": [
+      {
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "OKC",
+        "FT": [
+          98,
+          108
+        ],
+        "HT": [
+          53,
+          60
+        ],
+        "sources": [
+          "https://statsdmz.nba.com/pdfs/20261223/20261223_OKCNOP_book.pdf",
+          "https://runtoyourbets.com/nba/teams/no/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/no/"
+      },
+      {
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "MEM",
+        "FT": [
+          90,
+          102
+        ],
+        "HT": [
+          43,
+          52
+        ],
+        "sources": [
+          "https://runtoyourbets.com/nba/teams/no/",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      },
+      {
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "SAS",
+        "FT": [
+          96,
+          109
+        ],
+        "HT": [
+          47,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261220/20261220_SASNOP_book.pdf",
+          "https://runtoyourbets.com/nba/teams/no/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/no/"
+      },
+      {
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "SAC",
+        "FT": [
+          112,
+          123
+        ],
+        "HT": [
+          57,
+          59
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/no/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/no/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "NYK",
+        "FT": [
+          113,
+          114
+        ],
+        "HT": [
+          48,
+          57
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261216/20261216_NYKNOP_book.pdf",
+          "https://runtoyourbets.com/nba/teams/no/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/no/"
+      },
+      {
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "LAL",
+        "FT": [
+          103,
+          111
+        ],
+        "HT": [
+          55,
+          57
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261214/20261214_NOPLAL_book.pdf",
+          "https://runtoyourbets.com/nba/teams/no/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/no/"
+      },
+      {
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "SAC",
+        "FT": [
+          122,
+          110
+        ],
+        "HT": [
+          68,
+          54
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/no/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/no/"
+      },
+      {
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "BKN",
+        "FT": [
+          116,
+          121
+        ],
+        "HT": [
+          53,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://runtoyourbets.com/nba/teams/no/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/no/"
+      },
+      {
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "GSW",
+        "FT": [
+          119,
+          120
+        ],
+        "HT": [
+          54,
+          56
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261207/20261207_GSWNOP_book.pdf",
+          "https://runtoyourbets.com/nba/teams/no/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/no/"
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "H",
+        "opp": "LAL",
+        "FT": [
+          123,
+          129
+        ],
+        "HT": [
+          69,
+          63
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261202/20261202_LALNOP_book.pdf",
+          "https://runtoyourbets.com/nba/teams/no/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/no/"
+      },
+      {
+        "date": "2026-11-30",
+        "venue": "A",
+        "opp": "SAC",
+        "FT": [
+          113,
+          105
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-29",
+        "venue": "A",
+        "opp": "POR",
+        "FT": [
+          109,
+          112
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-27",
+        "venue": "A",
+        "opp": "LAC",
+        "FT": [
+          105,
+          104
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "H",
+        "opp": "PHX",
+        "FT": [
+          119,
+          123
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-21",
+        "venue": "A",
+        "opp": "SAS",
+        "FT": [
+          91,
+          114
+        ],
+        "HT": [
+          45,
+          61
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261121/20261121_NOPSAS_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261121/20261121_NOPSAS_book.pdf"
+      },
+      {
+        "date": "2026-11-20",
+        "venue": "A",
+        "opp": "OKC",
+        "FT": [
+          120,
+          126
+        ],
+        "HT": [
+          64,
+          56
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261120/20261120_NOPOKC_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261120/20261120_NOPOKC_book.pdf"
+      },
+      {
+        "date": "2026-11-18",
+        "venue": "H",
+        "opp": "DET",
+        "FT": [
+          109,
+          122
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-16",
+        "venue": "H",
+        "opp": "GSW",
+        "FT": [
+          115,
+          94
+        ],
+        "HT": [
+          61,
+          36
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261116/20261116_GSWNOP_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261116/20261116_GSWNOP_book.pdf"
+      },
+      {
+        "date": "2026-11-14",
+        "venue": "H",
+        "opp": "DEN",
+        "FT": [
+          108,
+          116
+        ],
+        "HT": [
+          51,
+          56
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261114/20261114_DENNOP_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261114/20261114_DENNOP_book.pdf"
+      },
+      {
+        "date": "2026-11-13",
+        "venue": "H",
+        "opp": "MEM",
+        "FT": [
+          111,
+          142
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      }
+    ],
+    "ORL": [
+      {
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "CHA",
+        "FT": [
+          114,
+          129
+        ],
+        "HT": [
+          55,
+          60
+        ],
+        "sources": [
+          "https://runtoyourbets.com/nba/teams/cha/",
+          "https://runtoyourbets.com/nba/teams/orl/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/orl/"
+      },
+      {
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "SAC",
+        "FT": [
+          136,
+          103
+        ],
+        "HT": [
+          70,
+          49
+        ],
+        "sources": [
+          "https://runtoyourbets.com/nba/teams/orl/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/orl/"
+      },
+      {
+        "date": "2026-12-19",
+        "venue": "A",
+        "opp": "ATL",
+        "FT": [
+          91,
+          99
+        ],
+        "HT": [
+          50,
+          57
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+          "https://runtoyourbets.com/nba/teams/orl/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/orl/"
+      },
+      {
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "BKN",
+        "FT": [
+          101,
+          97
+        ],
+        "HT": [
+          53,
+          56
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://runtoyourbets.com/nba/teams/orl/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/orl/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "CLE",
+        "FT": [
+          112,
+          130
+        ],
+        "HT": [
+          45,
+          63
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/orl/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/orl/"
+      },
+      {
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "PHI",
+        "FT": [
+          133,
+          101
+        ],
+        "HT": [
+          68,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261214/20261214_PHIORL_book.pdf",
+          "https://runtoyourbets.com/nba/teams/orl/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/orl/"
+      },
+      {
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "PHI",
+        "FT": [
+          118,
+          100
+        ],
+        "HT": [
+          68,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261212/20261212_ORLPHI_book.pdf",
+          "https://runtoyourbets.com/nba/teams/orl/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/orl/"
+      },
+      {
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "CHI",
+        "FT": [
+          101,
+          106
+        ],
+        "HT": [
+          53,
+          54
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/orl/",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-06",
+        "venue": "A",
+        "opp": "CLE",
+        "FT": [
+          118,
+          105
+        ],
+        "HT": [
+          47,
+          43
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/orl/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/orl/"
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "A",
+        "opp": "DAL",
+        "FT": [
+          104,
+          96
+        ],
+        "HT": [
+          49,
+          56
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/orl/",
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+      },
+      {
+        "date": "2026-11-29",
+        "venue": "A",
+        "opp": "DET",
+        "FT": [
+          108,
+          101
+        ],
+        "HT": [
+          52,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "A",
+        "opp": "WSH",
+        "FT": [
+          116,
+          91
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-24",
+        "venue": "H",
+        "opp": "DET",
+        "FT": [
+          86,
+          104
+        ],
+        "HT": [
+          36,
+          48
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-11-22",
+        "venue": "A",
+        "opp": "WSH",
+        "FT": [
+          96,
+          116
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-20",
+        "venue": "A",
+        "opp": "BKN",
+        "FT": [
+          113,
+          111
+        ],
+        "HT": [
+          62,
+          61
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/"
+      },
+      {
+        "date": "2026-11-18",
+        "venue": "H",
+        "opp": "PHI",
+        "FT": [
+          116,
+          121
+        ],
+        "HT": [
+          69,
+          64
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261118/20261118_PHIORL_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261118/20261118_PHIORL_book.pdf"
+      },
+      {
+        "date": "2026-11-16",
+        "venue": "A",
+        "opp": "BOS",
+        "FT": [
+          115,
+          105
+        ],
+        "HT": [
+          50,
+          41
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261116/20261116_ORLBOS_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261116/20261116_ORLBOS_book.pdf"
+      },
+      {
+        "date": "2026-11-13",
+        "venue": "H",
+        "opp": "MIL",
+        "FT": [
+          107,
+          99
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-11",
+        "venue": "A",
+        "opp": "UTA",
+        "FT": [
+          123,
+          108
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-10",
+        "venue": "A",
+        "opp": "SAC",
+        "FT": [
+          107,
+          100
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      }
+    ],
+    "TOR": [
+      {
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "MEM",
+        "FT": [
+          104,
+          141
+        ],
+        "HT": [
+          52,
+          75
+        ],
+        "sources": [
+          "https://runtoyourbets.com/nba/teams/tor/",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      },
+      {
+        "date": "2026-12-22",
+        "venue": "A",
+        "opp": "WSH",
+        "FT": [
+          102,
+          109
+        ],
+        "HT": [
+          56,
+          54
+        ],
+        "sources": [
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "HOU",
+        "FT": [
+          108,
+          106
+        ],
+        "HT": [
+          51,
+          59
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "GSW",
+        "FT": [
+          115,
+          112
+        ],
+        "HT": [
+          54,
+          49
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261218/20261218_GSWTOR_book.pdf",
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "SAS",
+        "FT": [
+          93,
+          106
+        ],
+        "HT": [
+          50,
+          56
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261216/20261216_SASTOR_book.pdf",
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "CHA",
+        "FT": [
+          99,
+          110
+        ],
+        "HT": [
+          49,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/cha/",
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "OKC",
+        "FT": [
+          110,
+          116
+        ],
+        "HT": [
+          54,
+          59
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261213/20261213_TOROKC_book.pdf",
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "MIL",
+        "FT": [
+          130,
+          119
+        ],
+        "HT": [
+          59,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "CHA",
+        "FT": [
+          117,
+          111
+        ],
+        "HT": [
+          61,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/cha/",
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "A",
+        "opp": "SAS",
+        "FT": [
+          109,
+          120
+        ],
+        "HT": [
+          49,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261202/20261202_TORSAS_book.pdf",
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-12-01",
+        "venue": "A",
+        "opp": "HOU",
+        "FT": [
+          114,
+          119
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-29",
+        "venue": "H",
+        "opp": "DEN",
+        "FT": [
+          118,
+          105
+        ],
+        "HT": [
+          52,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261129/20261129_DENTOR_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261129/20261129_DENTOR_book.pdf"
+      },
+      {
+        "date": "2026-11-27",
+        "venue": "H",
+        "opp": "BKN",
+        "FT": [
+          124,
+          100
+        ],
+        "HT": [
+          63,
+          55
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://runtoyourbets.com/nba/teams/tor/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/tor/"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "H",
+        "opp": "MIL",
+        "FT": [
+          111,
+          116
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-20",
+        "venue": "A",
+        "opp": "DET",
+        "FT": [
+          105,
+          102
+        ],
+        "HT": [
+          54,
+          48
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/tor/",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-11-18",
+        "venue": "H",
+        "opp": "WSH",
+        "FT": [
+          99,
+          103
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-17",
+        "venue": "H",
+        "opp": "NYK",
+        "FT": [
+          102,
+          111
+        ],
+        "HT": [
+          50,
+          54
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261117/20261117_NYKTOR_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261117/20261117_NYKTOR_book.pdf"
+      },
+      {
+        "date": "2026-11-15",
+        "venue": "H",
+        "opp": "NYK",
+        "FT": [
+          108,
+          112
+        ],
+        "HT": [
+          43,
+          47
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261115/20261115_NYKTOR_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261115/20261115_NYKTOR_book.pdf"
+      },
+      {
+        "date": "2026-11-12",
+        "venue": "A",
+        "opp": "PHI",
+        "FT": [
+          112,
+          123
+        ],
+        "HT": [
+          60,
+          60
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261112/20261112_TORPHI_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261112/20261112_TORPHI_book.pdf"
+      },
+      {
+        "date": "2026-11-11",
+        "venue": "H",
+        "opp": "BOS",
+        "FT": [
+          93,
+          98
+        ],
+        "HT": [
+          61,
+          54
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261111/20261111_BOSTOR_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261111/20261111_BOSTOR_book.pdf"
+      }
+    ],
+    "DAL": [
+      {
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "SAC",
+        "FT": [
+          117,
+          111
+        ],
+        "HT": [
+          62,
+          59
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+      },
+      {
+        "date": "2026-12-22",
+        "venue": "A",
+        "opp": "GSW",
+        "FT": [
+          128,
+          118
+        ],
+        "HT": [
+          66,
+          58
+        ],
+        "sources": [
+          "https://statsdmz.nba.com/pdfs/20261222/20261222_DALGSW_book.pdf",
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+      },
+      {
+        "date": "2026-12-19",
+        "venue": "H",
+        "opp": "CHI",
+        "FT": [
+          128,
+          107
+        ],
+        "HT": [
+          60,
+          45
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-17",
+        "venue": "A",
+        "opp": "PHI",
+        "FT": [
+          108,
+          111
+        ],
+        "HT": [
+          55,
+          59
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261217/20261217_DALPHI_book.pdf",
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "BKN",
+        "FT": [
+          124,
+          118
+        ],
+        "HT": [
+          58,
+          61
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+      },
+      {
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "MIL",
+        "FT": [
+          119,
+          104
+        ],
+        "HT": [
+          48,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+      },
+      {
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "POR",
+        "FT": [
+          129,
+          95
+        ],
+        "HT": [
+          69,
+          55
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+      },
+      {
+        "date": "2026-12-04",
+        "venue": "H",
+        "opp": "SAS",
+        "FT": [
+          122,
+          129
+        ],
+        "HT": [
+          48,
+          63
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261204/20261204_SASDAL_book.pdf",
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "H",
+        "opp": "ORL",
+        "FT": [
+          96,
+          104
+        ],
+        "HT": [
+          56,
+          49
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/orl/",
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+      },
+      {
+        "date": "2026-11-30",
+        "venue": "H",
+        "opp": "BOS",
+        "FT": [
+          101,
+          125
+        ],
+        "HT": [
+          49,
+          59
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261130/20261130_BOSDAL_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261130/20261130_BOSDAL_book.pdf"
+      },
+      {
+        "date": "2026-11-27",
+        "venue": "A",
+        "opp": "PHX",
+        "FT": [
+          113,
+          109
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-24",
+        "venue": "A",
+        "opp": "DEN",
+        "FT": [
+          120,
+          101
+        ],
+        "HT": [
+          58,
+          39
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261124/20261124_DALDEN_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261124/20261124_DALDEN_book.pdf"
+      },
+      {
+        "date": "2026-11-22",
+        "venue": "A",
+        "opp": "UTA",
+        "FT": [
+          116,
+          114
+        ],
+        "HT": [
+          64,
+          57
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/"
+        ],
+        "HT_source": "https://runtoyourbets.com/nba/teams/utah/"
+      },
+      {
+        "date": "2026-11-21",
+        "venue": "H",
+        "opp": "LAC",
+        "FT": [
+          110,
+          100
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-18",
+        "venue": "H",
+        "opp": "GSW",
+        "FT": [
+          116,
+          94
+        ],
+        "HT": [
+          62,
+          49
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261118/20261118_GSWDAL_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261118/20261118_GSWDAL_book.pdf"
+      },
+      {
+        "date": "2026-11-15",
+        "venue": "A",
+        "opp": "BOS",
+        "FT": [
+          94,
+          131
+        ],
+        "HT": [
+          37,
+          67
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261115/20261115_DALBOS_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261115/20261115_DALBOS_book.pdf"
+      },
+      {
+        "date": "2026-11-14",
+        "venue": "A",
+        "opp": "CLE",
+        "FT": [
+          117,
+          127
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-12",
+        "venue": "A",
+        "opp": "MIN",
+        "FT": [
+          94,
+          133
+        ],
+        "HT": [
+          52,
+          67
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261112/20261112_DALMIN_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261112/20261112_DALMIN_book.pdf"
+      },
+      {
+        "date": "2026-11-09",
+        "venue": "H",
+        "opp": "IND",
+        "FT": [
+          125,
+          122
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-08",
+        "venue": "H",
+        "opp": "BKN",
+        "FT": [
+          130,
+          93
+        ],
+        "HT": [
+          66,
+          46
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/"
+      }
+    ],
+    "PHX": [
+      {
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "IND",
+        "FT": [
+          82,
+          111
+        ],
+        "HT": [
+          49,
+          52
+        ],
+        "sources": [
+          "https://runtoyourbets.com/nba/teams/ind/",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "MIN",
+        "FT": [
+          119,
+          113
+        ],
+        "HT": [
+          65,
+          58
+        ],
+        "sources": [
+          "https://statsdmz.nba.com/pdfs/20261221/20261221_PHXMIN_book.pdf",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-12-20",
+        "venue": "A",
+        "opp": "MEM",
+        "FT": [
+          105,
+          96
+        ],
+        "HT": [
+          48,
+          49
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      },
+      {
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "MIL",
+        "FT": [
+          119,
+          113
+        ],
+        "HT": [
+          60,
+          45
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "DET",
+        "FT": [
+          120,
+          108
+        ],
+        "HT": [
+          64,
+          48
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "ATL",
+        "FT": [
+          124,
+          106
+        ],
+        "HT": [
+          64,
+          58
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-12-12",
+        "venue": "H",
+        "opp": "MIN",
+        "FT": [
+          119,
+          131
+        ],
+        "HT": [
+          48,
+          71
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261212/20261212_MINPHX_book.pdf",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "OKC",
+        "FT": [
+          104,
+          123
+        ],
+        "HT": [
+          57,
+          59
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261210/20261210_OKCPHX_book.pdf",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-12-06",
+        "venue": "A",
+        "opp": "HOU",
+        "FT": [
+          110,
+          121
+        ],
+        "HT": [
+          51,
+          72
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "H",
+        "opp": "SAC",
+        "FT": [
+          116,
+          101
+        ],
+        "HT": [
+          64,
+          47
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-12-01",
+        "venue": "H",
+        "opp": "LAC",
+        "FT": [
+          94,
+          104
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-29",
+        "venue": "A",
+        "opp": "UTA",
+        "FT": [
+          105,
+          112
+        ],
+        "HT": [
+          52,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-11-27",
+        "venue": "H",
+        "opp": "DAL",
+        "FT": [
+          109,
+          113
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-25",
+        "venue": "A",
+        "opp": "HOU",
+        "FT": [
+          104,
+          116
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "A",
+        "opp": "NOP",
+        "FT": [
+          123,
+          119
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-20",
+        "venue": "A",
+        "opp": "UTA",
+        "FT": [
+          111,
+          101
+        ],
+        "HT": [
+          61,
+          49
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/"
+      },
+      {
+        "date": "2026-11-18",
+        "venue": "A",
+        "opp": "SAC",
+        "FT": [
+          128,
+          107
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-16",
+        "venue": "A",
+        "opp": "DEN",
+        "FT": [
+          117,
+          105
+        ],
+        "HT": [
+          56,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261116/20261116_PHXDEN_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261116/20261116_PHXDEN_book.pdf"
+      },
+      {
+        "date": "2026-11-15",
+        "venue": "H",
+        "opp": "LAL",
+        "FT": [
+          123,
+          131
+        ],
+        "HT": [
+          54,
+          64
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261115/20261115_LALPHX_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261115/20261115_LALPHX_book.pdf"
+      },
+      {
+        "date": "2026-11-12",
+        "venue": "H",
+        "opp": "CHA",
+        "FT": [
+          101,
+          96
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      }
+    ],
+    "CHI": [
+      {
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "MIA",
+        "FT": [
+          143,
+          110
+        ],
+        "HT": [
+          64,
+          55
+        ],
+        "sources": [
+          "https://statsdmz.nba.com/pdfs/20261223/20261223_CHIMIA_book.pdf",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "MIA",
+        "FT": [
+          122,
+          128
+        ],
+        "HT": [
+          53,
+          65
+        ],
+        "sources": [
+          "https://statsdmz.nba.com/pdfs/20261221/20261221_CHIMIA_book.pdf",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-19",
+        "venue": "A",
+        "opp": "DAL",
+        "FT": [
+          107,
+          128
+        ],
+        "HT": [
+          45,
+          60
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/dallas-mavericks/YouS3mEC/results/",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "SAS",
+        "FT": [
+          111,
+          107
+        ],
+        "HT": [
+          46,
+          50
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261218/20261218_CHISAS_book.pdf",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "UTA",
+        "FT": [
+          131,
+          96
+        ],
+        "HT": [
+          72,
+          51
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "MIA",
+        "FT": [
+          120,
+          125
+        ],
+        "HT": [
+          57,
+          74
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261214/20261214_MIACHI_book.pdf",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-13",
+        "venue": "H",
+        "opp": "HOU",
+        "FT": [
+          115,
+          107
+        ],
+        "HT": [
+          55,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "ORL",
+        "FT": [
+          106,
+          101
+        ],
+        "HT": [
+          54,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/orl/",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "BKN",
+        "FT": [
+          91,
+          118
+        ],
+        "HT": [
+          53,
+          63
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-12-03",
+        "venue": "H",
+        "opp": "CLE",
+        "FT": [
+          104,
+          116
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-12-01",
+        "venue": "H",
+        "opp": "NYK",
+        "FT": [
+          123,
+          117
+        ],
+        "HT": [
+          62,
+          68
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261201/20261201_NYKCHI_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261201/20261201_NYKCHI_book.pdf"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "H",
+        "opp": "IND",
+        "FT": [
+          108,
+          107
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-25",
+        "venue": "A",
+        "opp": "CHA",
+        "FT": [
+          107,
+          105
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "H",
+        "opp": "CLE",
+        "FT": [
+          122,
+          108
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-22",
+        "venue": "H",
+        "opp": "DEN",
+        "FT": [
+          145,
+          151
+        ],
+        "HT": [
+          70,
+          72
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261122/20261122_DENCHI_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261122/20261122_DENCHI_book.pdf"
+      },
+      {
+        "date": "2026-11-20",
+        "venue": "H",
+        "opp": "WSH",
+        "FT": [
+          94,
+          98
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-18",
+        "venue": "A",
+        "opp": "BKN",
+        "FT": [
+          137,
+          107
+        ],
+        "HT": [
+          76,
+          51
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      },
+      {
+        "date": "2026-11-16",
+        "venue": "A",
+        "opp": "CLE",
+        "FT": [
+          115,
+          126
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-14",
+        "venue": "A",
+        "opp": "MIN",
+        "FT": [
+          117,
+          106
+        ],
+        "HT": [
+          58,
+          45
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261114/20261114_CHIMIN_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261114/20261114_CHIMIN_book.pdf"
+      },
+      {
+        "date": "2026-11-13",
+        "venue": "H",
+        "opp": "ATL",
+        "FT": [
+          125,
+          117
+        ],
+        "HT": [
+          60,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+          "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/chicago-bulls/bPjc49q0/results/"
+      }
+    ],
+    "DET": [
+      {
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "ATL",
+        "FT": [
+          102,
+          129
+        ],
+        "HT": [
+          65,
+          80
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-12-22",
+        "venue": "A",
+        "opp": "OKC",
+        "FT": [
+          127,
+          117
+        ],
+        "HT": [
+          69,
+          60
+        ],
+        "sources": [
+          "https://statsdmz.nba.com/pdfs/20261222/20261222_DETOKC_book.pdf",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-12-20",
+        "venue": "A",
+        "opp": "BOS",
+        "FT": [
+          115,
+          118
+        ],
+        "HT": [
+          63,
+          65
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261220/20261220_DETBOS_book.pdf",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "CLE",
+        "FT": [
+          118,
+          109
+        ],
+        "HT": [
+          60,
+          53
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "PHX",
+        "FT": [
+          108,
+          120
+        ],
+        "HT": [
+          48,
+          64
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "BKN",
+        "FT": [
+          106,
+          108
+        ],
+        "HT": [
+          52,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "IND",
+        "FT": [
+          108,
+          122
+        ],
+        "HT": [
+          53,
+          64
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/ind/",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "PHI",
+        "FT": [
+          110,
+          93
+        ],
+        "HT": [
+          65,
+          43
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261210/20261210_DETPHI_book.pdf",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-12-05",
+        "venue": "H",
+        "opp": "BOS",
+        "FT": [
+          103,
+          117
+        ],
+        "HT": [
+          59,
+          51
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261205/20261205_BOSDET_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261205/20261205_BOSDET_book.pdf"
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "H",
+        "opp": "MEM",
+        "FT": [
+          97,
+          89
+        ],
+        "HT": [
+          38,
+          44
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      },
+      {
+        "date": "2026-11-30",
+        "venue": "H",
+        "opp": "DEN",
+        "FT": [
+          112,
+          99
+        ],
+        "HT": [
+          57,
+          47
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261130/20261130_DENDET_book.pdf",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-11-29",
+        "venue": "H",
+        "opp": "ORL",
+        "FT": [
+          101,
+          108
+        ],
+        "HT": [
+          52,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-11-27",
+        "venue": "H",
+        "opp": "MIL",
+        "FT": [
+          113,
+          98
+        ],
+        "HT": [
+          48,
+          50
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-11-24",
+        "venue": "A",
+        "opp": "ORL",
+        "FT": [
+          104,
+          86
+        ],
+        "HT": [
+          48,
+          36
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-11-22",
+        "venue": "A",
+        "opp": "ATL",
+        "FT": [
+          97,
+          107
+        ],
+        "HT": [
+          52,
+          51
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/atlanta-hawks/xAO4gBas/results/",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-11-20",
+        "venue": "H",
+        "opp": "TOR",
+        "FT": [
+          102,
+          105
+        ],
+        "HT": [
+          48,
+          54
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/tor/",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/"
+      },
+      {
+        "date": "2026-11-18",
+        "venue": "A",
+        "opp": "NOP",
+        "FT": [
+          122,
+          109
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-17",
+        "venue": "A",
+        "opp": "SAS",
+        "FT": [
+          105,
+          93
+        ],
+        "HT": [
+          55,
+          54
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261117/20261117_DETSAS_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261117/20261117_DETSAS_book.pdf"
+      },
+      {
+        "date": "2026-11-14",
+        "venue": "A",
+        "opp": "MIA",
+        "FT": [
+          117,
+          137
+        ],
+        "HT": [
+          60,
+          68
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261114/20261114_DETMIA_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261114/20261114_DETMIA_book.pdf"
+      },
+      {
+        "date": "2026-11-12",
+        "venue": "A",
+        "opp": "WSH",
+        "FT": [
+          144,
+          140
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      }
+    ],
+    "LAC": [
+      {
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "GSW",
+        "FT": [
+          114,
+          109
+        ],
+        "HT": [
+          58,
+          46
+        ],
+        "sources": [
+          "https://statsdmz.nba.com/pdfs/20261223/20261223_GSWLAC_book.pdf",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "DEN",
+        "FT": [
+          88,
+          126
+        ],
+        "HT": [
+          46,
+          61
+        ],
+        "sources": [
+          "https://statsdmz.nba.com/pdfs/20261221/20261221_DENLAC_book.pdf",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "IND",
+        "FT": [
+          124,
+          132
+        ],
+        "HT": [
+          67,
+          67
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/ind/",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "MIA",
+        "FT": [
+          106,
+          117
+        ],
+        "HT": [
+          53,
+          58
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261218/20261218_LACMIA_book.pdf",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "CHA",
+        "FT": [
+          86,
+          109
+        ],
+        "HT": [
+          47,
+          48
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/cha/",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "SAS",
+        "FT": [
+          106,
+          111
+        ],
+        "HT": [
+          62,
+          44
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261213/20261213_LACSAS_book.pdf",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "HOU",
+        "FT": [
+          113,
+          127
+        ],
+        "HT": [
+          55,
+          70
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-12-06",
+        "venue": "A",
+        "opp": "MIN",
+        "FT": [
+          104,
+          105
+        ],
+        "HT": [
+          44,
+          50
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261206/20261206_LACMIN_book.pdf",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "H",
+        "opp": "MIN",
+        "FT": [
+          122,
+          124
+        ],
+        "HT": [
+          73,
+          50
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261202/20261202_MINLAC_book.pdf",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-12-01",
+        "venue": "A",
+        "opp": "PHX",
+        "FT": [
+          104,
+          94
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-29",
+        "venue": "A",
+        "opp": "GSW",
+        "FT": [
+          103,
+          105
+        ],
+        "HT": [
+          59,
+          50
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261129/20261129_LACGSW_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261129/20261129_LACGSW_book.pdf"
+      },
+      {
+        "date": "2026-11-27",
+        "venue": "H",
+        "opp": "NOP",
+        "FT": [
+          104,
+          105
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-25",
+        "venue": "A",
+        "opp": "MEM",
+        "FT": [
+          97,
+          115
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "A",
+        "opp": "HOU",
+        "FT": [
+          104,
+          116
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-21",
+        "venue": "A",
+        "opp": "DAL",
+        "FT": [
+          100,
+          110
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-19",
+        "venue": "A",
+        "opp": "SAS",
+        "FT": [
+          112,
+          124
+        ],
+        "HT": [
+          54,
+          57
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261119/20261119_LACSAS_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261119/20261119_LACSAS_book.pdf"
+      },
+      {
+        "date": "2026-11-17",
+        "venue": "H",
+        "opp": "UTA",
+        "FT": [
+          107,
+          132
+        ],
+        "HT": [
+          62,
+          58
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://runtoyourbets.com/nba/teams/utah/",
+          "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/los-angeles-clippers/vPeTYlqm/results/"
+      },
+      {
+        "date": "2026-11-15",
+        "venue": "H",
+        "opp": "CHA",
+        "FT": [
+          113,
+          105
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-13",
+        "venue": "H",
+        "opp": "OKC",
+        "FT": [
+          113,
+          112
+        ],
+        "HT": [
+          57,
+          44
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261113/20261113_OKCLAC_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261113/20261113_OKCLAC_book.pdf"
+      },
+      {
+        "date": "2026-11-10",
+        "venue": "A",
+        "opp": "PHX",
+        "FT": [
+          110,
+          133
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      }
+    ],
+    "MEM": [
+      {
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "TOR",
+        "FT": [
+          141,
+          104
+        ],
+        "HT": [
+          75,
+          52
+        ],
+        "sources": [
+          "https://runtoyourbets.com/nba/teams/tor/",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      },
+      {
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "NOP",
+        "FT": [
+          102,
+          90
+        ],
+        "HT": [
+          52,
+          43
+        ],
+        "sources": [
+          "https://runtoyourbets.com/nba/teams/no/",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      },
+      {
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "PHX",
+        "FT": [
+          96,
+          105
+        ],
+        "HT": [
+          49,
+          48
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/phoenix-suns/M1Gy2pra/results/",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      },
+      {
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "HOU",
+        "FT": [
+          104,
+          131
+        ],
+        "HT": [
+          49,
+          67
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      },
+      {
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "MIA",
+        "FT": [
+          113,
+          106
+        ],
+        "HT": [
+          57,
+          59
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261216/20261216_MIAMEM_book.pdf",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      },
+      {
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "GSW",
+        "FT": [
+          135,
+          129
+        ],
+        "HT": [
+          67,
+          63
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261214/20261214_GSWMEM_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261214/20261214_GSWMEM_book.pdf"
+      },
+      {
+        "date": "2026-12-12",
+        "venue": "H",
+        "opp": "MIL",
+        "FT": [
+          136,
+          103
+        ],
+        "HT": [
+          67,
+          43
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      },
+      {
+        "date": "2026-12-08",
+        "venue": "H",
+        "opp": "SAS",
+        "FT": [
+          91,
+          109
+        ],
+        "HT": [
+          49,
+          62
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261208/20261208_SASMEM_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261208/20261208_SASMEM_book.pdf"
+      },
+      {
+        "date": "2026-12-05",
+        "venue": "A",
+        "opp": "POR",
+        "FT": [
+          102,
+          88
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "A",
+        "opp": "DET",
+        "FT": [
+          89,
+          97
+        ],
+        "HT": [
+          44,
+          38
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/detroit-pistons/UcjMRj6J/results/",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      },
+      {
+        "date": "2026-12-01",
+        "venue": "A",
+        "opp": "PHI",
+        "FT": [
+          97,
+          103
+        ],
+        "HT": [
+          58,
+          52
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261201/20261201_MEMPHI_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261201/20261201_MEMPHI_book.pdf"
+      },
+      {
+        "date": "2026-11-29",
+        "venue": "H",
+        "opp": "LAL",
+        "FT": [
+          95,
+          103
+        ],
+        "HT": [
+          40,
+          58
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261129/20261129_LALMEM_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261129/20261129_LALMEM_book.pdf"
+      },
+      {
+        "date": "2026-11-27",
+        "venue": "A",
+        "opp": "MIN",
+        "FT": [
+          114,
+          109
+        ],
+        "HT": [
+          61,
+          50
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261127/20261127_MEMMIN_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261127/20261127_MEMMIN_book.pdf"
+      },
+      {
+        "date": "2026-11-25",
+        "venue": "H",
+        "opp": "LAC",
+        "FT": [
+          115,
+          97
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "A",
+        "opp": "CHA",
+        "FT": [
+          117,
+          111
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-21",
+        "venue": "A",
+        "opp": "MIN",
+        "FT": [
+          95,
+          104
+        ],
+        "HT": [
+          46,
+          56
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261121/20261121_MEMMIN_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261121/20261121_MEMMIN_book.pdf"
+      },
+      {
+        "date": "2026-11-19",
+        "venue": "H",
+        "opp": "GSW",
+        "FT": [
+          126,
+          98
+        ],
+        "HT": [
+          55,
+          47
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://statsdmz.nba.com/pdfs/20261119/20261119_GSWMEM_book.pdf"
+        ],
+        "HT_source": "https://statsdmz.nba.com/pdfs/20261119/20261119_GSWMEM_book.pdf"
+      },
+      {
+        "date": "2026-11-18",
+        "venue": "A",
+        "opp": "CLE",
+        "FT": [
+          124,
+          121
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-16",
+        "venue": "A",
+        "opp": "WSH",
+        "FT": [
+          136,
+          120
+        ],
+        "HT": null,
+        "sources": [
+          "B010 compact secondary"
+        ],
+        "HT_source": null
+      },
+      {
+        "date": "2026-11-14",
+        "venue": "H",
+        "opp": "BKN",
+        "FT": [
+          129,
+          110
+        ],
+        "HT": [
+          71,
+          54
+        ],
+        "sources": [
+          "B010 compact secondary",
+          "https://www.betexplorer.com/basketball/team/brooklyn-nets/bsAMUpDO/results/",
+          "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+        ],
+        "HT_source": "https://www.betexplorer.com/basketball/team/memphis-grizzlies/U1I5YSDa/"
+      }
+    ]
+  },
+  "conflicts": [],
+  "skipped": [
+    {
+      "t": "DET",
+      "l": "12-05 A BOS 103 117 59 51",
+      "reason": "calendar conflict",
+      "same": [
+        [
+          "DET",
+          "BOS",
+          [
+            103,
+            117
+          ]
+        ]
+      ]
+    }
+  ],
+  "summary": {
+    "ATL": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 20,
+      "HT7": 7,
+      "missing": [],
+      "last7": [
+        [
+          "2026-12-23",
+          "H",
+          "DET",
+          [
+            129,
+            102
+          ],
+          [
+            80,
+            65
+          ]
+        ],
+        [
+          "2026-12-20",
+          "H",
+          "OKC",
+          [
+            110,
+            120
+          ],
+          [
+            52,
+            54
+          ]
+        ],
+        [
+          "2026-12-19",
+          "H",
+          "ORL",
+          [
+            99,
+            91
+          ],
+          [
+            57,
+            50
+          ]
+        ],
+        [
+          "2026-12-17",
+          "A",
+          "DEN",
+          [
+            122,
+            115
+          ],
+          [
+            56,
+            66
+          ]
+        ],
+        [
+          "2026-12-14",
+          "A",
+          "PHX",
+          [
+            106,
+            124
+          ],
+          [
+            58,
+            64
+          ]
+        ],
+        [
+          "2026-12-12",
+          "A",
+          "POR",
+          [
+            121,
+            114
+          ],
+          [
+            62,
+            61
+          ]
+        ],
+        [
+          "2026-12-08",
+          "H",
+          "BOS",
+          [
+            97,
+            111
+          ],
+          [
+            45,
+            62
+          ]
+        ]
+      ]
+    },
+    "CHA": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 13,
+      "HT7": 7,
+      "missing": [
+        [
+          "2026-11-30",
+          "H",
+          "WSH",
+          [
+            115,
+            103
+          ]
+        ],
+        [
+          "2026-11-25",
+          "H",
+          "CHI",
+          [
+            105,
+            107
+          ]
+        ],
+        [
+          "2026-11-23",
+          "H",
+          "MEM",
+          [
+            111,
+            117
+          ]
+        ],
+        [
+          "2026-11-15",
+          "A",
+          "LAC",
+          [
+            105,
+            113
+          ]
+        ],
+        [
+          "2026-11-12",
+          "A",
+          "PHX",
+          [
+            96,
+            101
+          ]
+        ],
+        [
+          "2026-11-09",
+          "H",
+          "CLE",
+          [
+            124,
+            112
+          ]
+        ],
+        [
+          "2026-11-06",
+          "H",
+          "BOS",
+          [
+            80,
+            119
+          ]
+        ]
+      ],
+      "last7": [
+        [
+          "2026-12-23",
+          "A",
+          "ORL",
+          [
+            129,
+            114
+          ],
+          [
+            60,
+            55
+          ]
+        ],
+        [
+          "2026-12-21",
+          "H",
+          "PHI",
+          [
+            107,
+            96
+          ],
+          [
+            61,
+            55
+          ]
+        ],
+        [
+          "2026-12-19",
+          "H",
+          "POR",
+          [
+            108,
+            119
+          ],
+          [
+            56,
+            49
+          ]
+        ],
+        [
+          "2026-12-18",
+          "H",
+          "OKC",
+          [
+            121,
+            109
+          ],
+          [
+            58,
+            57
+          ]
+        ],
+        [
+          "2026-12-16",
+          "H",
+          "LAC",
+          [
+            109,
+            86
+          ],
+          [
+            48,
+            47
+          ]
+        ],
+        [
+          "2026-12-14",
+          "H",
+          "TOR",
+          [
+            110,
+            99
+          ],
+          [
+            53,
+            49
+          ]
+        ],
+        [
+          "2026-12-12",
+          "A",
+          "WSH",
+          [
+            96,
+            90
+          ],
+          [
+            43,
+            58
+          ]
+        ]
+      ]
+    },
+    "UTA": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 19,
+      "HT7": 7,
+      "missing": [
+        [
+          "2026-11-11",
+          "H",
+          "ORL",
+          [
+            108,
+            123
+          ]
+        ]
+      ],
+      "last7": [
+        [
+          "2026-12-23",
+          "A",
+          "NYK",
+          [
+            127,
+            114
+          ],
+          [
+            65,
+            59
+          ]
+        ],
+        [
+          "2026-12-20",
+          "A",
+          "CLE",
+          [
+            115,
+            119
+          ],
+          [
+            62,
+            65
+          ]
+        ],
+        [
+          "2026-12-18",
+          "A",
+          "BOS",
+          [
+            129,
+            144
+          ],
+          [
+            51,
+            71
+          ]
+        ],
+        [
+          "2026-12-16",
+          "A",
+          "CHI",
+          [
+            96,
+            131
+          ],
+          [
+            51,
+            72
+          ]
+        ],
+        [
+          "2026-12-14",
+          "H",
+          "MIN",
+          [
+            115,
+            119
+          ],
+          [
+            42,
+            61
+          ]
+        ],
+        [
+          "2026-12-12",
+          "H",
+          "DEN",
+          [
+            123,
+            137
+          ],
+          [
+            65,
+            70
+          ]
+        ],
+        [
+          "2026-12-10",
+          "A",
+          "LAL",
+          [
+            120,
+            119
+          ],
+          [
+            64,
+            62
+          ]
+        ]
+      ]
+    },
+    "IND": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 15,
+      "HT7": 7,
+      "missing": [
+        [
+          "2026-11-28",
+          "A",
+          "CHI",
+          [
+            107,
+            108
+          ]
+        ],
+        [
+          "2026-11-20",
+          "A",
+          "CLE",
+          [
+            119,
+            128
+          ]
+        ],
+        [
+          "2026-11-18",
+          "H",
+          "HOU",
+          [
+            104,
+            119
+          ]
+        ],
+        [
+          "2026-11-11",
+          "H",
+          "WSH",
+          [
+            114,
+            101
+          ]
+        ],
+        [
+          "2026-11-09",
+          "A",
+          "DAL",
+          [
+            122,
+            125
+          ]
+        ]
+      ],
+      "last7": [
+        [
+          "2026-12-23",
+          "A",
+          "PHX",
+          [
+            111,
+            82
+          ],
+          [
+            52,
+            49
+          ]
+        ],
+        [
+          "2026-12-21",
+          "A",
+          "LAL",
+          [
+            108,
+            109
+          ],
+          [
+            55,
+            55
+          ]
+        ],
+        [
+          "2026-12-20",
+          "A",
+          "LAC",
+          [
+            132,
+            124
+          ],
+          [
+            67,
+            67
+          ]
+        ],
+        [
+          "2026-12-17",
+          "H",
+          "POR",
+          [
+            100,
+            108
+          ],
+          [
+            47,
+            62
+          ]
+        ],
+        [
+          "2026-12-16",
+          "H",
+          "GSW",
+          [
+            129,
+            106
+          ],
+          [
+            63,
+            53
+          ]
+        ],
+        [
+          "2026-12-13",
+          "H",
+          "DET",
+          [
+            122,
+            108
+          ],
+          [
+            64,
+            53
+          ]
+        ],
+        [
+          "2026-12-10",
+          "A",
+          "WSH",
+          [
+            105,
+            106
+          ],
+          [
+            54,
+            54
+          ]
+        ]
+      ]
+    },
+    "BKN": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 20,
+      "HT7": 7,
+      "missing": [],
+      "last7": [
+        [
+          "2026-12-23",
+          "H",
+          "SAS",
+          [
+            90,
+            94
+          ],
+          [
+            36,
+            44
+          ]
+        ],
+        [
+          "2026-12-21",
+          "H",
+          "POR",
+          [
+            112,
+            95
+          ],
+          [
+            63,
+            49
+          ]
+        ],
+        [
+          "2026-12-20",
+          "H",
+          "WSH",
+          [
+            105,
+            102
+          ],
+          [
+            51,
+            49
+          ]
+        ],
+        [
+          "2026-12-18",
+          "H",
+          "ORL",
+          [
+            97,
+            101
+          ],
+          [
+            56,
+            53
+          ]
+        ],
+        [
+          "2026-12-16",
+          "H",
+          "DAL",
+          [
+            118,
+            124
+          ],
+          [
+            61,
+            58
+          ]
+        ],
+        [
+          "2026-12-14",
+          "A",
+          "DET",
+          [
+            108,
+            106
+          ],
+          [
+            52,
+            52
+          ]
+        ],
+        [
+          "2026-12-13",
+          "H",
+          "BOS",
+          [
+            105,
+            115
+          ],
+          [
+            55,
+            47
+          ]
+        ]
+      ]
+    },
+    "NOP": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 14,
+      "HT7": 7,
+      "missing": [
+        [
+          "2026-11-30",
+          "A",
+          "SAC",
+          [
+            113,
+            105
+          ]
+        ],
+        [
+          "2026-11-29",
+          "A",
+          "POR",
+          [
+            109,
+            112
+          ]
+        ],
+        [
+          "2026-11-27",
+          "A",
+          "LAC",
+          [
+            105,
+            104
+          ]
+        ],
+        [
+          "2026-11-23",
+          "H",
+          "PHX",
+          [
+            119,
+            123
+          ]
+        ],
+        [
+          "2026-11-18",
+          "H",
+          "DET",
+          [
+            109,
+            122
+          ]
+        ],
+        [
+          "2026-11-13",
+          "H",
+          "MEM",
+          [
+            111,
+            142
+          ]
+        ]
+      ],
+      "last7": [
+        [
+          "2026-12-23",
+          "H",
+          "OKC",
+          [
+            98,
+            108
+          ],
+          [
+            53,
+            60
+          ]
+        ],
+        [
+          "2026-12-21",
+          "H",
+          "MEM",
+          [
+            90,
+            102
+          ],
+          [
+            43,
+            52
+          ]
+        ],
+        [
+          "2026-12-20",
+          "H",
+          "SAS",
+          [
+            96,
+            109
+          ],
+          [
+            47,
+            53
+          ]
+        ],
+        [
+          "2026-12-18",
+          "H",
+          "SAC",
+          [
+            112,
+            123
+          ],
+          [
+            57,
+            59
+          ]
+        ],
+        [
+          "2026-12-16",
+          "H",
+          "NYK",
+          [
+            113,
+            114
+          ],
+          [
+            48,
+            57
+          ]
+        ],
+        [
+          "2026-12-14",
+          "A",
+          "LAL",
+          [
+            103,
+            111
+          ],
+          [
+            55,
+            57
+          ]
+        ],
+        [
+          "2026-12-13",
+          "A",
+          "SAC",
+          [
+            122,
+            110
+          ],
+          [
+            68,
+            54
+          ]
+        ]
+      ]
+    },
+    "ORL": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 15,
+      "HT7": 7,
+      "missing": [
+        [
+          "2026-11-28",
+          "A",
+          "WSH",
+          [
+            116,
+            91
+          ]
+        ],
+        [
+          "2026-11-22",
+          "A",
+          "WSH",
+          [
+            96,
+            116
+          ]
+        ],
+        [
+          "2026-11-13",
+          "H",
+          "MIL",
+          [
+            107,
+            99
+          ]
+        ],
+        [
+          "2026-11-11",
+          "A",
+          "UTA",
+          [
+            123,
+            108
+          ]
+        ],
+        [
+          "2026-11-10",
+          "A",
+          "SAC",
+          [
+            107,
+            100
+          ]
+        ]
+      ],
+      "last7": [
+        [
+          "2026-12-23",
+          "H",
+          "CHA",
+          [
+            114,
+            129
+          ],
+          [
+            55,
+            60
+          ]
+        ],
+        [
+          "2026-12-21",
+          "H",
+          "SAC",
+          [
+            136,
+            103
+          ],
+          [
+            70,
+            49
+          ]
+        ],
+        [
+          "2026-12-19",
+          "A",
+          "ATL",
+          [
+            91,
+            99
+          ],
+          [
+            50,
+            57
+          ]
+        ],
+        [
+          "2026-12-18",
+          "A",
+          "BKN",
+          [
+            101,
+            97
+          ],
+          [
+            53,
+            56
+          ]
+        ],
+        [
+          "2026-12-16",
+          "H",
+          "CLE",
+          [
+            112,
+            130
+          ],
+          [
+            45,
+            63
+          ]
+        ],
+        [
+          "2026-12-14",
+          "H",
+          "PHI",
+          [
+            133,
+            101
+          ],
+          [
+            68,
+            52
+          ]
+        ],
+        [
+          "2026-12-12",
+          "A",
+          "PHI",
+          [
+            118,
+            100
+          ],
+          [
+            68,
+            52
+          ]
+        ]
+      ]
+    },
+    "TOR": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 17,
+      "HT7": 7,
+      "missing": [
+        [
+          "2026-12-01",
+          "A",
+          "HOU",
+          [
+            114,
+            119
+          ]
+        ],
+        [
+          "2026-11-23",
+          "H",
+          "MIL",
+          [
+            111,
+            116
+          ]
+        ],
+        [
+          "2026-11-18",
+          "H",
+          "WSH",
+          [
+            99,
+            103
+          ]
+        ]
+      ],
+      "last7": [
+        [
+          "2026-12-23",
+          "A",
+          "MEM",
+          [
+            104,
+            141
+          ],
+          [
+            52,
+            75
+          ]
+        ],
+        [
+          "2026-12-22",
+          "A",
+          "WSH",
+          [
+            102,
+            109
+          ],
+          [
+            56,
+            54
+          ]
+        ],
+        [
+          "2026-12-20",
+          "H",
+          "HOU",
+          [
+            108,
+            106
+          ],
+          [
+            51,
+            59
+          ]
+        ],
+        [
+          "2026-12-18",
+          "H",
+          "GSW",
+          [
+            115,
+            112
+          ],
+          [
+            54,
+            49
+          ]
+        ],
+        [
+          "2026-12-16",
+          "H",
+          "SAS",
+          [
+            93,
+            106
+          ],
+          [
+            50,
+            56
+          ]
+        ],
+        [
+          "2026-12-14",
+          "A",
+          "CHA",
+          [
+            99,
+            110
+          ],
+          [
+            49,
+            53
+          ]
+        ],
+        [
+          "2026-12-13",
+          "A",
+          "OKC",
+          [
+            110,
+            116
+          ],
+          [
+            54,
+            59
+          ]
+        ]
+      ]
+    },
+    "DAL": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 16,
+      "HT7": 7,
+      "missing": [
+        [
+          "2026-11-27",
+          "A",
+          "PHX",
+          [
+            113,
+            109
+          ]
+        ],
+        [
+          "2026-11-21",
+          "H",
+          "LAC",
+          [
+            110,
+            100
+          ]
+        ],
+        [
+          "2026-11-14",
+          "A",
+          "CLE",
+          [
+            117,
+            127
+          ]
+        ],
+        [
+          "2026-11-09",
+          "H",
+          "IND",
+          [
+            125,
+            122
+          ]
+        ]
+      ],
+      "last7": [
+        [
+          "2026-12-23",
+          "A",
+          "SAC",
+          [
+            117,
+            111
+          ],
+          [
+            62,
+            59
+          ]
+        ],
+        [
+          "2026-12-22",
+          "A",
+          "GSW",
+          [
+            128,
+            118
+          ],
+          [
+            66,
+            58
+          ]
+        ],
+        [
+          "2026-12-19",
+          "H",
+          "CHI",
+          [
+            128,
+            107
+          ],
+          [
+            60,
+            45
+          ]
+        ],
+        [
+          "2026-12-17",
+          "A",
+          "PHI",
+          [
+            108,
+            111
+          ],
+          [
+            55,
+            59
+          ]
+        ],
+        [
+          "2026-12-16",
+          "A",
+          "BKN",
+          [
+            124,
+            118
+          ],
+          [
+            58,
+            61
+          ]
+        ],
+        [
+          "2026-12-14",
+          "H",
+          "MIL",
+          [
+            119,
+            104
+          ],
+          [
+            48,
+            52
+          ]
+        ],
+        [
+          "2026-12-10",
+          "H",
+          "POR",
+          [
+            129,
+            95
+          ],
+          [
+            69,
+            55
+          ]
+        ]
+      ]
+    },
+    "PHX": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 14,
+      "HT7": 7,
+      "missing": [
+        [
+          "2026-12-01",
+          "H",
+          "LAC",
+          [
+            94,
+            104
+          ]
+        ],
+        [
+          "2026-11-27",
+          "H",
+          "DAL",
+          [
+            109,
+            113
+          ]
+        ],
+        [
+          "2026-11-25",
+          "A",
+          "HOU",
+          [
+            104,
+            116
+          ]
+        ],
+        [
+          "2026-11-23",
+          "A",
+          "NOP",
+          [
+            123,
+            119
+          ]
+        ],
+        [
+          "2026-11-18",
+          "A",
+          "SAC",
+          [
+            128,
+            107
+          ]
+        ],
+        [
+          "2026-11-12",
+          "H",
+          "CHA",
+          [
+            101,
+            96
+          ]
+        ]
+      ],
+      "last7": [
+        [
+          "2026-12-23",
+          "H",
+          "IND",
+          [
+            82,
+            111
+          ],
+          [
+            49,
+            52
+          ]
+        ],
+        [
+          "2026-12-21",
+          "A",
+          "MIN",
+          [
+            119,
+            113
+          ],
+          [
+            65,
+            58
+          ]
+        ],
+        [
+          "2026-12-20",
+          "A",
+          "MEM",
+          [
+            105,
+            96
+          ],
+          [
+            48,
+            49
+          ]
+        ],
+        [
+          "2026-12-18",
+          "A",
+          "MIL",
+          [
+            119,
+            113
+          ],
+          [
+            60,
+            45
+          ]
+        ],
+        [
+          "2026-12-16",
+          "A",
+          "DET",
+          [
+            120,
+            108
+          ],
+          [
+            64,
+            48
+          ]
+        ],
+        [
+          "2026-12-14",
+          "H",
+          "ATL",
+          [
+            124,
+            106
+          ],
+          [
+            64,
+            58
+          ]
+        ],
+        [
+          "2026-12-12",
+          "H",
+          "MIN",
+          [
+            119,
+            131
+          ],
+          [
+            48,
+            71
+          ]
+        ]
+      ]
+    },
+    "CHI": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 14,
+      "HT7": 7,
+      "missing": [
+        [
+          "2026-12-03",
+          "H",
+          "CLE",
+          [
+            104,
+            116
+          ]
+        ],
+        [
+          "2026-11-28",
+          "H",
+          "IND",
+          [
+            108,
+            107
+          ]
+        ],
+        [
+          "2026-11-25",
+          "A",
+          "CHA",
+          [
+            107,
+            105
+          ]
+        ],
+        [
+          "2026-11-23",
+          "H",
+          "CLE",
+          [
+            122,
+            108
+          ]
+        ],
+        [
+          "2026-11-20",
+          "H",
+          "WSH",
+          [
+            94,
+            98
+          ]
+        ],
+        [
+          "2026-11-16",
+          "A",
+          "CLE",
+          [
+            115,
+            126
+          ]
+        ]
+      ],
+      "last7": [
+        [
+          "2026-12-23",
+          "A",
+          "MIA",
+          [
+            143,
+            110
+          ],
+          [
+            64,
+            55
+          ]
+        ],
+        [
+          "2026-12-21",
+          "A",
+          "MIA",
+          [
+            122,
+            128
+          ],
+          [
+            53,
+            65
+          ]
+        ],
+        [
+          "2026-12-19",
+          "A",
+          "DAL",
+          [
+            107,
+            128
+          ],
+          [
+            45,
+            60
+          ]
+        ],
+        [
+          "2026-12-18",
+          "A",
+          "SAS",
+          [
+            111,
+            107
+          ],
+          [
+            46,
+            50
+          ]
+        ],
+        [
+          "2026-12-16",
+          "H",
+          "UTA",
+          [
+            131,
+            96
+          ],
+          [
+            72,
+            51
+          ]
+        ],
+        [
+          "2026-12-14",
+          "H",
+          "MIA",
+          [
+            120,
+            125
+          ],
+          [
+            57,
+            74
+          ]
+        ],
+        [
+          "2026-12-13",
+          "H",
+          "HOU",
+          [
+            115,
+            107
+          ],
+          [
+            55,
+            53
+          ]
+        ]
+      ]
+    },
+    "DET": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 18,
+      "HT7": 7,
+      "missing": [
+        [
+          "2026-11-18",
+          "A",
+          "NOP",
+          [
+            122,
+            109
+          ]
+        ],
+        [
+          "2026-11-12",
+          "A",
+          "WSH",
+          [
+            144,
+            140
+          ]
+        ]
+      ],
+      "last7": [
+        [
+          "2026-12-23",
+          "A",
+          "ATL",
+          [
+            102,
+            129
+          ],
+          [
+            65,
+            80
+          ]
+        ],
+        [
+          "2026-12-22",
+          "A",
+          "OKC",
+          [
+            127,
+            117
+          ],
+          [
+            69,
+            60
+          ]
+        ],
+        [
+          "2026-12-20",
+          "A",
+          "BOS",
+          [
+            115,
+            118
+          ],
+          [
+            63,
+            65
+          ]
+        ],
+        [
+          "2026-12-18",
+          "H",
+          "CLE",
+          [
+            118,
+            109
+          ],
+          [
+            60,
+            53
+          ]
+        ],
+        [
+          "2026-12-16",
+          "H",
+          "PHX",
+          [
+            108,
+            120
+          ],
+          [
+            48,
+            64
+          ]
+        ],
+        [
+          "2026-12-14",
+          "H",
+          "BKN",
+          [
+            106,
+            108
+          ],
+          [
+            52,
+            52
+          ]
+        ],
+        [
+          "2026-12-13",
+          "A",
+          "IND",
+          [
+            108,
+            122
+          ],
+          [
+            53,
+            64
+          ]
+        ]
+      ]
+    },
+    "LAC": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 13,
+      "HT7": 7,
+      "missing": [
+        [
+          "2026-12-01",
+          "A",
+          "PHX",
+          [
+            104,
+            94
+          ]
+        ],
+        [
+          "2026-11-27",
+          "H",
+          "NOP",
+          [
+            104,
+            105
+          ]
+        ],
+        [
+          "2026-11-25",
+          "A",
+          "MEM",
+          [
+            97,
+            115
+          ]
+        ],
+        [
+          "2026-11-23",
+          "A",
+          "HOU",
+          [
+            104,
+            116
+          ]
+        ],
+        [
+          "2026-11-21",
+          "A",
+          "DAL",
+          [
+            100,
+            110
+          ]
+        ],
+        [
+          "2026-11-15",
+          "H",
+          "CHA",
+          [
+            113,
+            105
+          ]
+        ],
+        [
+          "2026-11-10",
+          "A",
+          "PHX",
+          [
+            110,
+            133
+          ]
+        ]
+      ],
+      "last7": [
+        [
+          "2026-12-23",
+          "H",
+          "GSW",
+          [
+            114,
+            109
+          ],
+          [
+            58,
+            46
+          ]
+        ],
+        [
+          "2026-12-21",
+          "H",
+          "DEN",
+          [
+            88,
+            126
+          ],
+          [
+            46,
+            61
+          ]
+        ],
+        [
+          "2026-12-20",
+          "H",
+          "IND",
+          [
+            124,
+            132
+          ],
+          [
+            67,
+            67
+          ]
+        ],
+        [
+          "2026-12-18",
+          "A",
+          "MIA",
+          [
+            106,
+            117
+          ],
+          [
+            53,
+            58
+          ]
+        ],
+        [
+          "2026-12-16",
+          "A",
+          "CHA",
+          [
+            86,
+            109
+          ],
+          [
+            47,
+            48
+          ]
+        ],
+        [
+          "2026-12-13",
+          "A",
+          "SAS",
+          [
+            106,
+            111
+          ],
+          [
+            62,
+            44
+          ]
+        ],
+        [
+          "2026-12-10",
+          "H",
+          "HOU",
+          [
+            113,
+            127
+          ],
+          [
+            55,
+            70
+          ]
+        ]
+      ]
+    },
+    "MEM": {
+      "n": 20,
+      "latest": "2026-12-23",
+      "HT": 15,
+      "HT7": 7,
+      "missing": [
+        [
+          "2026-12-05",
+          "A",
+          "POR",
+          [
+            102,
+            88
+          ]
+        ],
+        [
+          "2026-11-25",
+          "H",
+          "LAC",
+          [
+            115,
+            97
+          ]
+        ],
+        [
+          "2026-11-23",
+          "A",
+          "CHA",
+          [
+            117,
+            111
+          ]
+        ],
+        [
+          "2026-11-18",
+          "A",
+          "CLE",
+          [
+            124,
+            121
+          ]
+        ],
+        [
+          "2026-11-16",
+          "A",
+          "WSH",
+          [
+            136,
+            120
+          ]
+        ]
+      ],
+      "last7": [
+        [
+          "2026-12-23",
+          "H",
+          "TOR",
+          [
+            141,
+            104
+          ],
+          [
+            75,
+            52
+          ]
+        ],
+        [
+          "2026-12-21",
+          "A",
+          "NOP",
+          [
+            102,
+            90
+          ],
+          [
+            52,
+            43
+          ]
+        ],
+        [
+          "2026-12-20",
+          "H",
+          "PHX",
+          [
+            96,
+            105
+          ],
+          [
+            49,
+            48
+          ]
+        ],
+        [
+          "2026-12-18",
+          "H",
+          "HOU",
+          [
+            104,
+            131
+          ],
+          [
+            49,
+            67
+          ]
+        ],
+        [
+          "2026-12-16",
+          "H",
+          "MIA",
+          [
+            113,
+            106
+          ],
+          [
+            57,
+            59
+          ]
+        ],
+        [
+          "2026-12-14",
+          "H",
+          "GSW",
+          [
+            135,
+            129
+          ],
+          [
+            67,
+            63
+          ]
+        ],
+        [
+          "2026-12-12",
+          "H",
+          "MIL",
+          [
+            136,
+            103
+          ],
+          [
+            67,
+            43
+          ]
+        ]
+      ]
+    }
+  }
+}
