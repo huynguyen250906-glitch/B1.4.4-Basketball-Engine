@@ -11,7 +11,19 @@
       "P13",
       "P14"
     ],
-    "notes": "P13 CBA secondary; NBL R1 freeze quarantined; P14 pending; no regrading."
+    "notes": "P13 CBA FT 7/7 reconciled with archived league-provider collector; HT secondary, R2 actual starts unresolved; NBL R1 remains freeze quarantined. P14 partial: 3 NBA official FT/HT, 1 secondary FT/HT, 1 secondary completed HT with FT pending. No new primary admission.",
+    "latest_updates": [
+      {
+        "id": "P13",
+        "path": "archive/research/B013/P13-provider-FT-reconciliation-3.json",
+        "blob_sha": "12a56f0041649e039a1375f98367e5eabce92c70"
+      },
+      {
+        "id": "P14",
+        "path": "archive/research/B014/P14-partial-1.json",
+        "blob_sha": "a129e636ee498e18e93a8004df03308e877f43f8"
+      }
+    ]
   },
   "grade": "U",
   "model": {
@@ -116,6 +128,14 @@
     {
       "path": "archive/research/B014/R3-primary-boxes-02.json",
       "blob_sha": "2b6508926b42dded88f068d8efcd588736c5016b"
+    },
+    {
+      "path": "archive/research/B013/P13-provider-FT-reconciliation-3.json",
+      "blob_sha": "12a56f0041649e039a1375f98367e5eabce92c70"
+    },
+    {
+      "path": "archive/research/B014/P14-partial-1.json",
+      "blob_sha": "a129e636ee498e18e93a8004df03308e877f43f8"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
