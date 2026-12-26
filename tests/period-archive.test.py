@@ -21,6 +21,14 @@ class PeriodTests(unittest.TestCase):
         with self.assertRaises(ValueError):espn_periods(bad,f)
         bad=event();bad["competitions"][0]["competitors"][1]["linescores"][0]["value"]=24
         with self.assertRaises(ValueError):espn_periods(bad,f)
+    def test_espn_integral_numeric_types(self):
+        f=final_row("NBA",FLAT)
+        e=event()
+        e['competitions'][0]['competitors'][1]['linescores'][0]['value']=25.0
+        e['competitions'][0]['competitors'][1]['linescores'][1]['value']='25.0'
+        self.assertEqual(espn_periods(e,f)['HT'],[50,48])
+        e['competitions'][0]['competitors'][1]['linescores'][0]['value']=25.5
+        with self.assertRaises(ValueError):espn_periods(e,f)
     def test_asia(self):
         cba={"schedule_id":123,"home_team_id":2,"visiting_team_id":3,"home_team_score":104,"visiting_team_score":98,"status":4,"quarter":4}
         rows=[{"schedule_id":123,"side":s,"period":i+1,"points":x} for s,ls in [("home",[25,25,26,28,0]),("away",[24,24,24,26,0])] for i,x in enumerate(ls)]

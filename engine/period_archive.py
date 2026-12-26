@@ -1,6 +1,8 @@
 """Period-score enrichment; preserve provider identity, raw rows and uncertainty."""
 import hashlib
 import json
+import math
+import re
 import time
 from pathlib import Path
 
@@ -13,8 +15,10 @@ def require(ok,message):
         raise ValueError(message)
 
 def integer(x):
-    if isinstance(x,str) and x.isascii() and x.isdigit():
+    if type(x) is float and math.isfinite(x) and x.is_integer():
         x=int(x)
+    elif isinstance(x,str) and re.fullmatch(r"[0-9]+(?:\.0+)?",x):
+        x=int(x.split(".")[0])
     require(type(x) is int and x>=0,"Invalid nonnegative integer")
     return x
 
