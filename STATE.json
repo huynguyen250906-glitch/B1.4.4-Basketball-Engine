@@ -8,30 +8,28 @@
   "postmortems": {
     "last_completed": "P12",
     "open": [
-      "P13",
-      "P14",
-      "P15"
+      "P13"
     ],
-    "notes": "P13 CBA FT 7/7 reconciled with archived league-provider collector; HT secondary, R2 actual starts unresolved; NBL R1 remains freeze quarantined. P14 partial: 3 NBA official FT/HT, 1 secondary FT/HT, 1 secondary completed HT with FT pending. No new primary admission.",
+    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint.",
     "latest_updates": [
       {
         "id": "P13",
-        "path": "archive/research/B013/P13-provider-FT-reconciliation-3.json",
-        "blob_sha": "12a56f0041649e039a1375f98367e5eabce92c70"
+        "path": "archive/research/B013/P13-result-reconciliation-4.json",
+        "blob_sha": "ebe66aa2434450774b7099507e6a58d8aaa6441b"
       },
       {
         "id": "P14",
-        "path": "archive/research/B014/P14-partial-1.json",
-        "blob_sha": "a129e636ee498e18e93a8004df03308e877f43f8"
+        "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+        "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
       },
       {
         "id": "P15",
-        "path": "archive/research/B015-LIVE/R1-user-authorized-exception-addendum.json",
-        "blob_sha": "ff952a90c2d7a210e693d97a8ecee38e3fde6a6c"
+        "path": "archive/research/B015-LIVE/P15-paper-scoring-1.json",
+        "blob_sha": "31f1788bbd5cc1e4ed51924a8cd99b6a9825ef8f"
       }
     ],
     "batch_B015": {
-      "status": "PENDING_NORMAL_PAPER_AUDIT_AUTHORIZED_TIMING_EXCEPTION",
+      "status": "PAPER_OUTCOME_COMPLETE_AUTHORIZED_EXCEPTION",
       "fixtures": 3,
       "markets": 12,
       "original_directions_commit": "b9949f2e4127fe7c5c8c899ab19326a336dd0515",
@@ -42,7 +40,39 @@
       "late_additional_marker": 1,
       "groups": 0,
       "primary_prospective_validation": false,
-      "note": "Audit all original 12 forecasts under user-authorized exception; do not backdate selection; G01 M01 addendum marker separate from initial selection evaluation. No global timing rule changes."
+      "note": "Audit all original 12 forecasts under user-authorized exception; do not backdate selection; G01 M01 addendum marker separate from initial selection evaluation. No global timing rule changes.",
+      "paper_counts": {
+        "W": 3,
+        "L": 9,
+        "P": 0
+      },
+      "selected_counts": {
+        "W": 0,
+        "L": 3,
+        "P": 0
+      },
+      "original_highlighted_counts": {
+        "W": 0,
+        "L": 2,
+        "P": 0
+      },
+      "late_marker_counts": {
+        "W": 0,
+        "L": 1,
+        "P": 0
+      },
+      "audit_path": "archive/research/B015-LIVE/P15-paper-scoring-1.json"
+    },
+    "last_completed_paper": "P15",
+    "paper_completed": [
+      "P13",
+      "P14",
+      "P15"
+    ],
+    "strict_validation_unresolved": {
+      "P13": "Official HT/actual start for CBA; NBL late-freeze quarantine",
+      "P14": "Original quote provenance and actual bookmaker terms absent; start times reported by secondary source; not a new validated C1 cohort",
+      "P15": "Authorized timing exception, not strict pre-match; no new primary admission"
     }
   },
   "grade": "U",
@@ -164,6 +194,18 @@
     {
       "path": "archive/research/B015-LIVE/R1-user-authorized-exception-addendum.json",
       "blob_sha": "ff952a90c2d7a210e693d97a8ecee38e3fde6a6c"
+    },
+    {
+      "path": "archive/research/B013/P13-result-reconciliation-4.json",
+      "blob_sha": "ebe66aa2434450774b7099507e6a58d8aaa6441b"
+    },
+    {
+      "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+      "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+    },
+    {
+      "path": "archive/research/B015-LIVE/P15-paper-scoring-1.json",
+      "blob_sha": "31f1788bbd5cc1e4ed51924a8cd99b6a9825ef8f"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
