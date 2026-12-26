@@ -4,11 +4,12 @@
   "champion": "B1.4.4",
   "challenger": "B1.4.4-C1",
   "deployment_status": "FOUNDATION_CODE_AVAILABLE_NOT_PIPELINE_INTEGRATED",
-  "last_archived_batch": "B015",
+  "last_archived_batch": "B016",
   "postmortems": {
     "last_completed": "P12",
     "open": [
-      "P13"
+      "P13",
+      "P16"
     ],
     "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint.",
     "latest_updates": [
@@ -26,6 +27,11 @@
         "id": "P15",
         "path": "archive/research/B015-LIVE/P15-paper-scoring-1.json",
         "blob_sha": "31f1788bbd5cc1e4ed51924a8cd99b6a9825ef8f"
+      },
+      {
+        "id": "P16",
+        "path": "archive/research/B016/R1-paper-engine-analysis.json",
+        "blob_sha": "86c494118baf42c5e10e212bdeb89aaa1622c499"
       }
     ],
     "batch_B015": {
@@ -73,6 +79,17 @@
       "P13": "Official HT/actual start for CBA; NBL late-freeze quarantine",
       "P14": "Original quote provenance and actual bookmaker terms absent; start times reported by secondary source; not a new validated C1 cohort",
       "P15": "Authorized timing exception, not strict pre-match; no new primary admission"
+    },
+    "batch_B016": {
+      "status": "PENDING_PAPER_AUDIT",
+      "fixtures": 7,
+      "markets": 28,
+      "markers": 7,
+      "groups": 1,
+      "freeze_commit": "4baed29a0f794e097af59ba88e02068cfa041acb",
+      "freeze_commit_at": "2026-12-26T18:21:59Z",
+      "actual_tipoff_verification_pending": true,
+      "strict_validation_not_admitted": true
     }
   },
   "grade": "U",
@@ -206,6 +223,22 @@
     {
       "path": "archive/research/B015-LIVE/P15-paper-scoring-1.json",
       "blob_sha": "31f1788bbd5cc1e4ed51924a8cd99b6a9825ef8f"
+    },
+    {
+      "path": "archive/research/B016/2026-12-27-NBA-user-snapshot.json",
+      "blob_sha": "9bed3cfac910a5afc7d328851ff53be8de118119"
+    },
+    {
+      "path": "archive/research/B016/R1-history-assembly.json",
+      "blob_sha": "0aa86c466f817555e7e4e621fa5eddada9010ed6"
+    },
+    {
+      "path": "archive/research/B016/R1-computed-evidence.json",
+      "blob_sha": "ab935908f97e916debe7dcbc723887ac486127a5"
+    },
+    {
+      "path": "archive/research/B016/R1-paper-engine-analysis.json",
+      "blob_sha": "86c494118baf42c5e10e212bdeb89aaa1622c499"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
