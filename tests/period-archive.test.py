@@ -5,7 +5,7 @@ import unittest
 import hashlib
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"engine"))
-from period_archive import final_row,espn_periods,asian_periods,enrich_day,enrich_run,verify_run
+from period_archive import final_row,espn_periods,asian_periods,enrich_day,enrich_run,verify_run,integer,bounded_attempt
 CLOCK=lambda:"2026-12-27T00:00:00+00:00"
 FLAT={"game_id":1,"home_id":2,"away_id":3,"home_score":"104","away_score":"98",
       "status_type_completed":True,"status_type_state":"post","status_type_name":"STATUS_FINAL"}
@@ -29,6 +29,29 @@ class PeriodTests(unittest.TestCase):
         self.assertEqual(espn_periods(e,f)['HT'],[50,48])
         e['competitions'][0]['competitors'][1]['linescores'][0]['value']=25.5
         with self.assertRaises(ValueError):espn_periods(e,f)
+    def test_numeric_integrality(self):
+        self.assertEqual(integer(24.0),24)
+        for value in (True,False,24.1,-1.0,float("nan"),float("inf"),None):
+            with self.assertRaises(ValueError):
+                integer(value)
+        e=event()
+        for c in e["competitions"][0]["competitors"]:
+            for line in c["linescores"]:
+                line["value"]=float(line["value"])
+        self.assertEqual(espn_periods(e,final_row("NBA",FLAT))["HT"],[50,48])
+    def test_bounded_period_retry(self):
+        calls=[]
+        delays=[]
+        def fetch():
+            calls.append(1)
+            if len(calls)<3:
+                raise RuntimeError("source")
+            return {"events":[event()]}
+        r=bounded_attempt(fetch,CLOCK,10,lambda:0,delays.append)
+        self.assertEqual(delays,[1,3])
+        self.assertEqual([a["status"] for a in r["attempts"]],["FAILED","FAILED","RECEIVED"])
+        self.assertEqual(r["status"],"RECEIVED")
+        self.assertIsNone(bounded_attempt(fetch,CLOCK,0,lambda:1,delays.append))
     def test_asia(self):
         cba={"schedule_id":123,"home_team_id":2,"visiting_team_id":3,"home_team_score":104,"visiting_team_score":98,"status":4,"quarter":4}
         rows=[{"schedule_id":123,"side":s,"period":i+1,"points":x} for s,ls in [("home",[25,25,26,28,0]),("away",[24,24,24,26,0])] for i,x in enumerate(ls)]

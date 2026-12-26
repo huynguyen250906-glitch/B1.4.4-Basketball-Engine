@@ -4,3 +4,5 @@ SportsDataverse 0.2.0 documents ESPN NBA/NBL raw scoreboard, CBA cba_period_scor
 The optional enrichment is capped at 20 finals per day/league and stops starting requests after a 120-second soft budget; underlying provider request duration is controlled by the library. Unresolved items are recorded rather than fabricated. Base archive remains compatible. Daily health flags missing periods after saving. No new paid service or schedule change. Unit tests use synthetic fixtures and existing pinned archives remain unchanged. Live provider contract is not considered proven until a real run has been checked.
 
 Source documentation: https://py.sportsdataverse.org/docs/0.2.0/nba/reference/site ; https://py.sportsdataverse.org/docs/0.2.0/cba/reference/cba/other ; https://py.sportsdataverse.org/docs/0.2.0/kbl/reference/kbl/other.
+
+Provider probe follow-up: accept integral ESPN JSON floats, reject fractional/nonfinite/boolean scores. Retry period-source exceptions up to three times within the soft budget, preserving attempt metadata. Inspect actual per-league reconciliation rather than equating job success with source success.

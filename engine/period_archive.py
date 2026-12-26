@@ -121,6 +121,21 @@ def attempt(fetch,clock):
     except Exception as e:
         return {"started_at":start,"observed_at":None,"available_at":None,"status":"FAILED","error_type":type(e).__name__,"raw":None}
 
+def bounded_attempt(fetch,clock,deadline,monotonic,sleep=time.sleep):
+    history=[]
+    for i in range(3):
+        if monotonic()>=deadline:
+            break
+        r=attempt(fetch,clock)
+        history.append({k:v for k,v in r.items() if k!="raw"})
+        if r["status"]=="RECEIVED" or i==2:
+            return {**r,"attempts":history}
+        delay=(1,3)[i]
+        if monotonic()+delay>=deadline:
+            return {**r,"attempts":history}
+        sleep(delay)
+    return None if not history else {**r,"attempts":history}
+
 def enrich_day(league,day,flat,fetch,clock,deadline,monotonic=time.monotonic):
     eligible=[]
     for r in flat:
@@ -130,7 +145,7 @@ def enrich_day(league,day,flat,fetch,clock,deadline,monotonic=time.monotonic):
     require(len({f["fixture_id"] for _,f in eligible})==len(eligible),"Duplicate final provider id")
     shared=None
     if eligible and league in ("NBA","NBL") and monotonic()<deadline:
-        shared=attempt(lambda:fetch(day),clock)
+        shared=bounded_attempt(lambda:fetch(day),clock,deadline,monotonic)
     records=[]
     for j,(r,f) in enumerate(eligible):
         raw=None
@@ -140,7 +155,7 @@ def enrich_day(league,day,flat,fetch,clock,deadline,monotonic=time.monotonic):
         if j>=MAX_GAMES_PER_CELL or (league not in ("NBA","NBL") and monotonic()>=deadline):
             status="BUDGET_LIMIT"
         else:
-            received=shared if league in ("NBA","NBL") else attempt(lambda:fetch(f["fixture_id"]),clock)
+            received=shared if league in ("NBA","NBL") else bounded_attempt(lambda:fetch(f["fixture_id"]),clock,deadline,monotonic)
             if received is None:
                 status="BUDGET_LIMIT"
             elif received["status"]=="FAILED":
