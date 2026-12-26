@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "batch": "B016",
+  "engine": "B1.4.4",
+  "mode": "MANUAL_UPLOAD_IMMEDIATE_ANALYSIS_ALL_FIXTURES",
+  "observed_request_clock": "2026-12-27T01:16:16+07:00",
+  "timezone": "Asia/Bangkok",
+  "provider_date": "2026-12-26",
+  "bookmaker": null,
+  "quote_published_at": null,
+  "odds_format": "positive HK assumed",
+  "schedule": {
+    "path": "archive/daily/run-51976996849-1/2026-12-26/NBA.json",
+    "blob_sha": "7485dba91d40b0abddefa245c8458d7b295ade49",
+    "collector_at": "2026-12-26T16:42:37.713504+00:00",
+    "note": "All 7 scheduled pre in collector; NBA schedule corroborated. Excludes POR-WAS (not user requested). No automatic 180m filter."
+  },
+  "columns": [
+    "total",
+    "over_hk",
+    "under_hk",
+    "home_handicap",
+    "home_hk",
+    "away_hk"
+  ],
+  "entries": [
+    {
+      "fixture_code": "B016-G01",
+      "home": "ATL",
+      "away": "CHA",
+      "id": "401910188",
+      "scheduled_start": "2026-12-27T03:30:00+07:00",
+      "FT": [
+        211.5,
+        0.96,
+        0.98,
+        -5.5,
+        1,
+        0.94
+      ],
+      "HT": [
+        108.5,
+        0.95,
+        0.97,
+        -2.5,
+        0.98,
+        0.96
+      ]
+    },
+    {
+      "fixture_code": "B016-G02",
+      "home": "UTA",
+      "away": "IND",
+      "id": "401910189",
+      "scheduled_start": "2026-12-27T05:00:00+07:00",
+      "FT": [
+        232.5,
+        0.99,
+        0.95,
+        2.5,
+        1.01,
+        0.93
+      ],
+      "HT": [
+        113,
+        0.94,
+        0.98,
+        1,
+        1,
+        0.93
+      ]
+    },
+    {
+      "fixture_code": "B016-G03",
+      "home": "BKN",
+      "away": "NOP",
+      "id": "401910190",
+      "scheduled_start": "2026-12-27T06:00:00+07:00",
+      "FT": [
+        225.5,
+        0.98,
+        0.96,
+        -1.5,
+        0.98,
+        0.96
+      ],
+      "HT": [
+        115.5,
+        0.95,
+        0.97,
+        -0.5,
+        0.96,
+        0.98
+      ]
+    },
+    {
+      "fixture_code": "B016-G04",
+      "home": "ORL",
+      "away": "TOR",
+      "id": "401910191",
+      "scheduled_start": "2026-12-27T07:00:00+07:00",
+      "FT": [
+        215.5,
+        0.98,
+        0.96,
+        -3.5,
+        0.93,
+        1.01
+      ],
+      "HT": [
+        104.5,
+        0.94,
+        0.98,
+        -2,
+        0.99,
+        0.95
+      ]
+    },
+    {
+      "fixture_code": "B016-G05",
+      "home": "DAL",
+      "away": "PHX",
+      "id": "401910193",
+      "scheduled_start": "2026-12-27T08:00:00+07:00",
+      "FT": [
+        221,
+        0.97,
+        0.97,
+        -2.5,
+        0.97,
+        0.97
+      ],
+      "HT": [
+        114,
+        0.96,
+        0.96,
+        -1.5,
+        0.99,
+        0.95
+      ]
+    },
+    {
+      "fixture_code": "B016-G06",
+      "home": "CHI",
+      "away": "DET",
+      "id": "401910192",
+      "scheduled_start": "2026-12-27T08:00:00+07:00",
+      "FT": [
+        225.5,
+        0.98,
+        0.96,
+        4.5,
+        0.97,
+        0.97
+      ],
+      "HT": [
+        117,
+        0.97,
+        0.95,
+        2,
+        0.97,
+        0.97
+      ]
+    },
+    {
+      "fixture_code": "B016-G07",
+      "home": "LAC",
+      "away": "MEM",
+      "id": "401910194",
+      "scheduled_start": "2026-12-27T10:30:00+07:00",
+      "FT": [
+        222,
+        0.96,
+        0.98,
+        9,
+        0.97,
+        0.97
+      ],
+      "HT": [
+        114.5,
+        0.97,
+        0.95,
+        4.5,
+        1.01,
+        0.92
+      ]
+    }
+  ],
+  "fixture_count": 7,
+  "market_count": 28,
+  "price_count": 56,
+  "status": "ORIGINAL_QUOTES_LOCKED_ANALYSIS_PENDING",
+  "settlement_assumption": "FT includes OT, HT Q1+Q2, signed handicap relative to selected team; bookmaker terms unknown",
+  "grade": "U"
+}
