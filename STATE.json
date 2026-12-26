@@ -4,12 +4,13 @@
   "champion": "B1.4.4",
   "challenger": "B1.4.4-C1",
   "deployment_status": "FOUNDATION_CODE_AVAILABLE_NOT_PIPELINE_INTEGRATED",
-  "last_archived_batch": "B014",
+  "last_archived_batch": "B015",
   "postmortems": {
     "last_completed": "P12",
     "open": [
       "P13",
-      "P14"
+      "P14",
+      "P15"
     ],
     "notes": "P13 CBA FT 7/7 reconciled with archived league-provider collector; HT secondary, R2 actual starts unresolved; NBL R1 remains freeze quarantined. P14 partial: 3 NBA official FT/HT, 1 secondary FT/HT, 1 secondary completed HT with FT pending. No new primary admission.",
     "latest_updates": [
@@ -22,8 +23,27 @@
         "id": "P14",
         "path": "archive/research/B014/P14-partial-1.json",
         "blob_sha": "a129e636ee498e18e93a8004df03308e877f43f8"
+      },
+      {
+        "id": "P15",
+        "path": "archive/research/B015-LIVE/R1-user-authorized-exception-addendum.json",
+        "blob_sha": "ff952a90c2d7a210e693d97a8ecee38e3fde6a6c"
       }
-    ]
+    ],
+    "batch_B015": {
+      "status": "PENDING_NORMAL_PAPER_AUDIT_AUTHORIZED_TIMING_EXCEPTION",
+      "fixtures": 3,
+      "markets": 12,
+      "original_directions_commit": "b9949f2e4127fe7c5c8c899ab19326a336dd0515",
+      "original_directions_lock": "2026-12-26T11:39:09Z",
+      "addendum_commit": "7aecd69712a0c1fb80360d4536f62c790e48ef77",
+      "addendum_lock": "2026-12-26T12:27:18Z",
+      "original_highlighted_markers": 2,
+      "late_additional_marker": 1,
+      "groups": 0,
+      "primary_prospective_validation": false,
+      "note": "Audit all original 12 forecasts under user-authorized exception; do not backdate selection; G01 M01 addendum marker separate from initial selection evaluation. No global timing rule changes."
+    }
   },
   "grade": "U",
   "model": {
@@ -136,6 +156,14 @@
     {
       "path": "archive/research/B014/P14-partial-1.json",
       "blob_sha": "a129e636ee498e18e93a8004df03308e877f43f8"
+    },
+    {
+      "path": "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+      "blob_sha": "2901b2f6d9d931958a8325d7062567b19e0e3079"
+    },
+    {
+      "path": "archive/research/B015-LIVE/R1-user-authorized-exception-addendum.json",
+      "blob_sha": "ff952a90c2d7a210e693d97a8ecee38e3fde6a6c"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
