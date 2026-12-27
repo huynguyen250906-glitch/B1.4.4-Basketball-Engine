@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "batch": "B017",
+  "engine": "B1.4.4",
+  "challenger": "B1.4.4-C1",
+  "mode": "MANUAL_UPLOAD_IMMEDIATE_ANALYSIS_ALL_FIXTURES",
+  "observed_request_clock": "2026-12-27T17:44:06+07:00",
+  "clock_note": "Clock observed during analysis, not original bookmaker quote time",
+  "provider_date": "2026-12-27",
+  "timezone": "Asia/Bangkok",
+  "bookmaker": null,
+  "quote_published_at": null,
+  "odds_format": "HK assumed",
+  "columns": [
+    "total",
+    "over_hk",
+    "under_hk",
+    "home_handicap",
+    "home_hk",
+    "away_hk"
+  ],
+  "schedule": {
+    "path": "archive/daily/run-52064799309-1/2026-12-27/CBA.json",
+    "blob_sha": "08c44df4489ec8a50513e4289b379fb500ecfed7",
+    "observed_at": "2026-12-27T05:48:44.033555+00:00",
+    "web_sources": [
+      "https://cba.sports.sina.com.cn/cba/schedule/all/?dpc=1",
+      "https://www.flashscore.com/basketball/china/cba/fixtures/"
+    ],
+    "note": "Provider status1, null scores, external schedule pre; actual start not independently verified"
+  },
+  "state_at_analysis": {
+    "path": "STATE.json",
+    "blob_sha": "d5282313cb6b94e6eac1ac20a58ad5ef05eb9430"
+  },
+  "error_register": {
+    "path": "ledger/error-tracking/2026-12-27-initial.json",
+    "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+  },
+  "entries": [
+    {
+      "fixture_code": "B017-G01",
+      "id": "100110566",
+      "home": "JS",
+      "away": "GZ",
+      "home_team_id": 29118,
+      "away_team_id": 29139,
+      "scheduled_start": "2026-12-27T18:35:00+07:00",
+      "FT": [
+        177,
+        0.88,
+        1.01,
+        -2.5,
+        0.95,
+        0.95
+      ],
+      "HT": [
+        89.5,
+        0.95,
+        0.95,
+        -1,
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "fixture_code": "B017-G02",
+      "id": "100110575",
+      "home": "SH",
+      "away": "XJ",
+      "home_team_id": 29125,
+      "away_team_id": 29117,
+      "scheduled_start": "2026-12-27T18:35:00+07:00",
+      "FT": [
+        176,
+        0.92,
+        0.97,
+        -13,
+        0.91,
+        0.99
+      ],
+      "HT": [
+        90,
+        0.95,
+        0.95,
+        -7.5,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "fixture_code": "B017-G03",
+      "id": "100110568",
+      "home": "SZ",
+      "away": "NAN",
+      "home_team_id": 29131,
+      "away_team_id": 29133,
+      "scheduled_start": "2026-12-27T18:35:00+07:00",
+      "FT": [
+        173,
+        0.92,
+        0.97,
+        -11,
+        0.95,
+        0.95
+      ],
+      "HT": [
+        88.5,
+        0.91,
+        0.98,
+        -7,
+        0.9,
+        0.99
+      ]
+    },
+    {
+      "fixture_code": "B017-G04",
+      "id": "100110572",
+      "home": "ZCB",
+      "away": "NB",
+      "home_team_id": 29140,
+      "away_team_id": 100074683,
+      "scheduled_start": "2026-12-27T18:35:00+07:00",
+      "FT": [
+        161,
+        0.96,
+        0.94,
+        -21,
+        0.94,
+        0.96
+      ],
+      "HT": [
+        83,
+        0.97,
+        0.92,
+        -12,
+        0.91,
+        0.98
+      ]
+    }
+  ],
+  "fixture_count": 4,
+  "market_count": 16,
+  "price_count": 32,
+  "settlement_assumption": "FT includes OT, HT Q1+Q2; signed handicap relative to selected team. Actual bookmaker rules unknown.",
+  "status": "ORIGINAL_QUOTES_LOCKED_ANALYSIS_PENDING"
+}
