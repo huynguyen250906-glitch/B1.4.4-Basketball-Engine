@@ -4,11 +4,12 @@
   "champion": "B1.4.4",
   "challenger": "B1.4.4-C1",
   "deployment_status": "ARCHIVE_REPLAY_AND_COLLECTOR_AUDIT_CODE_NOT_LIVE_PIPELINE",
-  "last_archived_batch": "B017",
+  "last_archived_batch": "B018",
   "postmortems": {
     "last_completed": "P12",
     "open": [
-      "P13"
+      "P13",
+      "P18"
     ],
     "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed.",
     "latest_updates": [
@@ -36,6 +37,11 @@
         "id": "P17",
         "path": "archive/research/B017/P17-paper-scoring-1.json",
         "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+      },
+      {
+        "id": "P18",
+        "path": "archive/research/B018/R1-paper-engine-analysis.json",
+        "blob_sha": "e7f397e62685c643dd1a3d35bb97c8f4ba177e7c"
       }
     ],
     "batch_B015": {
@@ -146,6 +152,21 @@
       "audit_path": "archive/research/B017/P17-paper-scoring-1.json",
       "postmortem_error_tracking_path": "ledger/error-tracking/P17-postmortem.json",
       "primary_prospective_validation": false
+    },
+    "batch_B018": {
+      "status": "PENDING_PAPER_AUDIT",
+      "fixtures": 12,
+      "markets": 48,
+      "prices": 96,
+      "markers": 12,
+      "groups": 1,
+      "freeze_commit": "e8258e9ffadd697b9efd2a82c2c0a8ab6b1e41f2",
+      "freeze_commit_at": "2026-12-27T19:19:28Z",
+      "actual_tipoff_verification_pending": true,
+      "strict_validation_not_admitted": true,
+      "error_tracking_path": "ledger/error-tracking/B018-pre-analysis.json",
+      "history_HT_observations": 480,
+      "history_FT_observations": 480
     }
   },
   "grade": "U",
@@ -331,6 +352,22 @@
     {
       "path": "ledger/error-tracking/P17-postmortem.json",
       "blob_sha": "6a13f39eafb87e6bf74d6d6a5862b9abd7866d21"
+    },
+    {
+      "path": "archive/research/B018/2026-12-28-NBA-user-snapshot.json",
+      "blob_sha": "58e9a5cd4476a95f774e7766925f33292bebcfb5"
+    },
+    {
+      "path": "archive/research/B018/R1-history.json",
+      "blob_sha": "96edd60a90c050e40b9550233dc838d0c39f3567"
+    },
+    {
+      "path": "archive/research/B018/R1-paper-engine-analysis.json",
+      "blob_sha": "e7f397e62685c643dd1a3d35bb97c8f4ba177e7c"
+    },
+    {
+      "path": "ledger/error-tracking/B018-pre-analysis.json",
+      "blob_sha": "9596187b2826e9999b42fd776fc6041c224c7e21"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
@@ -462,7 +499,7 @@
       "P15",
       "P16"
     ],
-    "next_action": "Read initial register and latest append-only events before each new analysis; review recurrent CBA HT margin, calendar versus source gaps, and selection by comparable market; no automatic weight change.",
+    "next_action": "Read seed and append-only events; audit B018 frozen outcomes without hindsight; batch-specific HT completeness restored, source and calendar checks still open. Retain qualitative roster counterevidence and compare selection separately. No automatic weight change.",
     "latest_events": [
       {
         "batch": "B017",
@@ -475,6 +512,12 @@
         "stage": "AFTER_RESULT",
         "path": "ledger/error-tracking/P17-postmortem.json",
         "blob_sha": "6a13f39eafb87e6bf74d6d6a5862b9abd7866d21"
+      },
+      {
+        "batch": "B018",
+        "stage": "BEFORE_AND_DURING_ANALYSIS",
+        "path": "ledger/error-tracking/B018-pre-analysis.json",
+        "blob_sha": "9596187b2826e9999b42fd776fc6041c224c7e21"
       }
     ]
   }
