@@ -1,0 +1,300 @@
+{
+  "schema": 1,
+  "batch": "B017",
+  "postmortem": "P17",
+  "parent_register": {
+    "path": "ledger/error-tracking/2026-12-27-initial.json",
+    "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+  },
+  "pre_analysis": {
+    "path": "ledger/error-tracking/B017-pre-analysis.json",
+    "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
+  },
+  "result": {
+    "path": "archive/research/B017/P17-paper-scoring-1.json",
+    "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+  },
+  "scope": "Append-only postmatch error evidence and cumulative review; not a new strategy",
+  "events": [
+    {
+      "event_id": "P17-PROVENANCE",
+      "issue_id": "ERR-PROVENANCE-01",
+      "observed_at": "2026-12-27T21:50:00+07:00",
+      "stage": "AFTER_RESULT",
+      "module": "B00/B07",
+      "batch": "B017",
+      "fixture_id_or_process_scope": "B017_PROCESS",
+      "league": "CBA",
+      "period_or_scope": "all",
+      "model_revision": "B1.4.4/B017-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B017/P17-paper-scoring-1.json",
+        "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+      },
+      "available_before_cutoff": true,
+      "observation": "Sina/NinjaScore scores match; feed independence, actual tipoff, original quote publication and bookmaker terms not verified. Freeze Git timestamp verified.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Confirmed process limitation; causal effect unknown",
+      "counterevidence": "Result arithmetic corroborated; commit 17:46:53 before all scheduled 18:35.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 4,
+        "strict_primary_admitted": 0
+      },
+      "followup_status": "OPEN"
+    },
+    {
+      "event_id": "P17-HISTORY-CALENDAR",
+      "issue_id": "ERR-HISTORY-01",
+      "observed_at": "2026-12-27T21:50:00+07:00",
+      "stage": "AFTER_RESULT",
+      "module": "B00/B01",
+      "batch": "B017",
+      "fixture_id_or_process_scope": "B017_PROCESS",
+      "league": "CBA",
+      "period_or_scope": "FT/HT",
+      "model_revision": "B1.4.4/B017-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B017/P17-paper-scoring-1.json",
+        "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+      },
+      "available_before_cutoff": true,
+      "observation": "144/144 current-season FT team observations; only 18 played per team, 13–14 observed within 60-day calendar window. Strict 20/60 unavailable. Calendar scarcity is distinct from retrieval failure.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Confirmed coverage limitation, not proof of software defect or causal miss",
+      "counterevidence": "Recent seven complete; longer time windows may introduce stale or cross-season data. No window changed.",
+      "opportunity_denominator_if_known": {
+        "teams": 8,
+        "strict20_ready": 0,
+        "played_season_per_team": 18
+      },
+      "followup_status": "OPEN_RESEARCH"
+    },
+    {
+      "event_id": "P17-HISTORY-HT",
+      "issue_id": "ERR-HISTORY-01",
+      "observed_at": "2026-12-27T21:50:00+07:00",
+      "stage": "AFTER_RESULT",
+      "module": "B00/B04",
+      "batch": "B017",
+      "fixture_id_or_process_scope": "B017_PROCESS",
+      "league": "CBA",
+      "period_or_scope": "HT",
+      "model_revision": "B1.4.4/B017-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B017/P17-paper-scoring-1.json",
+        "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+      },
+      "available_before_cutoff": true,
+      "observation": "9 of 144 played team-game HT observations missing in frozen inputs; CBA period source adapter unresolved.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Confirmed missingness, exact cause per row not established",
+      "counterevidence": "56/56 recent seven HT; source results now publicly accessible; no evidence of all nine due to one parser failure.",
+      "opportunity_denominator_if_known": {
+        "HT_expected": 144,
+        "HT_missing": 9
+      },
+      "followup_status": "OPEN"
+    },
+    {
+      "event_id": "P17-ROSTER",
+      "issue_id": "ERR-ROSTER-01",
+      "observed_at": "2026-12-27T21:50:00+07:00",
+      "stage": "AFTER_RESULT",
+      "module": "B02/B03",
+      "batch": "B017",
+      "fixture_id_or_process_scope": "B017_PROCESS",
+      "league": "CBA",
+      "period_or_scope": "all",
+      "model_revision": "B1.4.4/B017-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B017/P17-paper-scoring-1.json",
+        "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+      },
+      "available_before_cutoff": true,
+      "observation": "No verified final lineups or fitted availability and rotation effect.",
+      "classification": "ANALYSIS_OR_MODEL",
+      "attribution_confidence": "Confirmed capability gap, not a causal diagnosis of losses",
+      "counterevidence": "Public postmatch shooting does not establish what was knowable before cutoff or magnitude of any roster effect.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 4,
+        "confirmed_lineups": 0
+      },
+      "followup_status": "OPEN_RESEARCH"
+    },
+    {
+      "event_id": "P17-M03-MARGIN",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "observed_at": "2026-12-27T21:50:00+07:00",
+      "stage": "AFTER_RESULT",
+      "module": "B01/B04",
+      "batch": "B017",
+      "fixture_id_or_process_scope": "100110568",
+      "league": "CBA",
+      "period_or_scope": "HT handicap",
+      "model_revision": "B1.4.4/B017-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B017/P17-paper-scoring-1.json",
+        "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+      },
+      "available_before_cutoff": false,
+      "observation": "Shenzhen HT margin +20 vs +0.4107 forecast (residual +19.5893); total residual +2.5139. FT margin +12 vs +2.3194. Observed Shenzhen team shooting 26/42 twos and 11/27 threes on Sina.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Score residual and postmatch shooting confirmed; attribution unknown",
+      "counterevidence": "No documented unforeseeable event or timely ignored input established; Q3 margin reversal 10–20, not proof of any causal mechanism.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 1,
+        "HT_margin_residual": 19.589285714285715
+      },
+      "followup_status": "WATCH"
+    },
+    {
+      "event_id": "P17-HT-HOME-MARGIN",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "observed_at": "2026-12-27T21:50:00+07:00",
+      "stage": "AFTER_RESULT",
+      "module": "B01/B04",
+      "batch": "B017",
+      "fixture_id_or_process_scope": "B017_PROCESS",
+      "league": "CBA",
+      "period_or_scope": "HT margin",
+      "model_revision": "B1.4.4/B017-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B017/P17-paper-scoring-1.json",
+        "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+      },
+      "available_before_cutoff": false,
+      "observation": "Signed home-margin residual (actual minus forecast) positive in P13 +3.7557 (5 fixtures), P17 +5.6452 (4 fixtures); P15 timing exception +5.6854 (3 fixtures), separately. P17 home points bias +5.6597, away +0.0145.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Repeated directional signal warrants review, not confirmed systematic causal defect",
+      "counterevidence": "Small sample, unequal opponents, P15 timing exception, secondary results and window differences. P17 Ningbo HT residual negative. No claim broad league trend or home advantage correction.",
+      "opportunity_denominator_if_known": {
+        "normal_paper_reports": 2,
+        "normal_paper_fixtures": 9,
+        "exception_reports": 1,
+        "exception_fixtures": 3
+      },
+      "followup_status": "OPEN_RESEARCH"
+    },
+    {
+      "event_id": "P17-SELECTION",
+      "issue_id": "ERR-SELECTION-EVAL-01",
+      "observed_at": "2026-12-27T21:50:00+07:00",
+      "stage": "AFTER_RESULT",
+      "module": "B08/B09",
+      "batch": "B017",
+      "fixture_id_or_process_scope": "B017_PROCESS",
+      "league": "CBA",
+      "period_or_scope": "all",
+      "model_revision": "B1.4.4/B017-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B017/P17-paper-scoring-1.json",
+        "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+      },
+      "available_before_cutoff": false,
+      "observation": "Selected 2W2L, remaining 8W3L1P. All selected handicap; handicap-only remaining 2W1L1P. Group 1W2L. Agreement group 8W5L1P; nonagreement 2W0L. M01 won despite venue disagreement.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Confirmed descriptive underperformance this batch, no validated causal lift",
+      "counterevidence": "P13 selected 5/5; different market composition; four fixtures, dependent periods; P17 two disagreements only. No posthoc selection.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 4,
+        "selected": 4,
+        "unselected": 12,
+        "groups": 1
+      },
+      "followup_status": "OPEN_RESEARCH"
+    }
+  ],
+  "comparative_CBA": {
+    "P13": {
+      "ref": {
+        "path": "archive/research/B013/P13-CBA-scoring-2.json",
+        "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+      },
+      "fixtures": 5,
+      "HT_margin_bias": 3.755714285714285,
+      "selected": {
+        "n": 5,
+        "W": 5,
+        "L": 0,
+        "P": 0
+      },
+      "cohort": "PAPER_SECONDARY"
+    },
+    "P15": {
+      "ref": {
+        "path": "archive/research/B015-LIVE/P15-paper-scoring-1.json",
+        "blob_sha": "31f1788bbd5cc1e4ed51924a8cd99b6a9825ef8f"
+      },
+      "fixtures": 3,
+      "HT_margin_bias": 5.685434173669466,
+      "selected": {
+        "n": 3,
+        "W": 0,
+        "L": 3,
+        "P": 0,
+        "paper_profit": -3,
+        "paper_roi": -1
+      },
+      "cohort": "AUTHORIZED_TIMING_EXCEPTION_SEPARATE"
+    },
+    "P17": {
+      "ref": {
+        "path": "archive/research/B017/P17-paper-scoring-1.json",
+        "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+      },
+      "fixtures": 4,
+      "HT_margin_bias": 5.645200892857144,
+      "selected": {
+        "n": 4,
+        "W": 2,
+        "L": 2,
+        "P": 0,
+        "paper_profit": -0.09000000000000008,
+        "paper_roi": -0.02250000000000002
+      },
+      "cohort": "PAPER_SECONDARY_CORROBORATED"
+    }
+  },
+  "review": {
+    "recurrence": "Provenance and roster gap mentioned P13–P17; history gap P13/P15/P16/P17. Count reports only, not independent causal events.",
+    "priority": [
+      "CBA period source recovery; distinguish calendar-limited sample from missing source fields",
+      "Preregister CBA 60/90/120-day window sensitivity using historical dates, season controls, and no leakage; preserve Champion current rule",
+      "Investigate recurring positive home HT margin residual using comparable fixtures and explicit market baseline",
+      "Keep B08 selection audit within identical periods and market types"
+    ],
+    "external_unforeseeable_confirmed": 0,
+    "external_note": "No external event independently established as unforeseeable; zero confirmed attributions does not imply zero external variation.",
+    "changes_applied": [],
+    "promotion": false
+  },
+  "notes": "Pre-analysis observations not double counted as independent postmatch defects. No automatic fix or causal assignment from W/L. No full runner or new model tested."
+}
