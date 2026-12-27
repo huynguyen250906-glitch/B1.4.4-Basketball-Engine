@@ -4,11 +4,12 @@
   "champion": "B1.4.4",
   "challenger": "B1.4.4-C1",
   "deployment_status": "ARCHIVE_REPLAY_AND_COLLECTOR_AUDIT_CODE_NOT_LIVE_PIPELINE",
-  "last_archived_batch": "B016",
+  "last_archived_batch": "B017",
   "postmortems": {
     "last_completed": "P12",
     "open": [
-      "P13"
+      "P13",
+      "P17"
     ],
     "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion.",
     "latest_updates": [
@@ -31,6 +32,11 @@
         "id": "P16",
         "path": "archive/research/B016/P16-paper-scoring-1.json",
         "blob_sha": "cbaf8ab6f2340db4d36671a3faca735f0a5bf618"
+      },
+      {
+        "id": "P17",
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
       }
     ],
     "batch_B015": {
@@ -109,6 +115,18 @@
       "actual_tipoff_reported_all_7": true,
       "audit_path": "archive/research/B016/P16-paper-scoring-1.json",
       "primary_prospective_validation": false
+    },
+    "batch_B017": {
+      "status": "PENDING_PAPER_AUDIT",
+      "fixtures": 4,
+      "markets": 16,
+      "markers": 4,
+      "groups": 1,
+      "freeze_commit": "f8c622bb1edee4ea8c0320cab39a08e67813ba9a",
+      "freeze_commit_at": "2026-12-27T10:46:53Z",
+      "actual_tipoff_verification_pending": true,
+      "strict_validation_not_admitted": true,
+      "error_tracking_path": "ledger/error-tracking/B017-pre-analysis.json"
     }
   },
   "grade": "U",
@@ -266,6 +284,26 @@
     {
       "path": "ledger/error-tracking/2026-12-27-initial.json",
       "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+    },
+    {
+      "path": "archive/research/B017/2026-12-27-CBA-user-snapshot.json",
+      "blob_sha": "22edfa128d7ce767d99e1b63a2fc3f2133cdde5a"
+    },
+    {
+      "path": "archive/research/B017/R1-history.json",
+      "blob_sha": "774eb9ec4b03de8b8c456f1ab8abf855b3697ad4"
+    },
+    {
+      "path": "archive/research/B017/R1-computed-evidence.json",
+      "blob_sha": "04a52d8ddb8c1a9e66be8f7fd58d69dfbbfb7f5c"
+    },
+    {
+      "path": "archive/research/B017/R1-paper-engine-analysis.json",
+      "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+    },
+    {
+      "path": "ledger/error-tracking/B017-pre-analysis.json",
+      "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
@@ -292,7 +330,11 @@
     "point_baseline": "engine/point-baseline.mjs",
     "retrospective_point_research": "engine/point_research.py",
     "longitudinal_error_register": "ledger/error-tracking/2026-12-27-initial.json",
-    "longitudinal_error_tracking_required": true
+    "longitudinal_error_tracking_required": true,
+    "longitudinal_error_latest": {
+      "path": "ledger/error-tracking/B017-pre-analysis.json",
+      "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
+    }
   },
   "c20_progress": {
     "scope": "basketball",
