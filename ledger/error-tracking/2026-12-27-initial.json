@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "sport": "basketball",
+  "engine": "B1.4.4",
+  "program": "C20",
+  "as_of_request_vn": "2026-12-27T17:35:00+07:00",
+  "status": "OPERATING_POLICY_AND_INITIAL_EVIDENCE_REGISTER_NOT_AUTOMATED",
+  "purpose": "Track recurring defects and uncertainty across analysis, data operations, frozen predictions and postmortems. Separate observed defects, predictive errors and causal hypotheses. No strategy, weight, selection rule, or official performance change.",
+  "source_refs": [
+    {
+      "batch": "P13",
+      "path": "archive/research/B013/P13-CBA-scoring-2.json",
+      "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+    },
+    {
+      "batch": "P14",
+      "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+      "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+    },
+    {
+      "batch": "P15",
+      "path": "archive/research/B015-LIVE/P15-paper-scoring-1.json",
+      "blob_sha": "31f1788bbd5cc1e4ed51924a8cd99b6a9825ef8f"
+    },
+    {
+      "batch": "P16",
+      "path": "archive/research/B016/P16-paper-scoring-1.json",
+      "blob_sha": "cbaf8ab6f2340db4d36671a3faca735f0a5bf618"
+    }
+  ],
+  "protocol": {
+    "stages": [
+      {
+        "stage": "BEFORE_AND_DURING_ANALYSIS",
+        "requirements": [
+          "Read current open issue register and applicable historical evidence before interpreting a new fixture.",
+          "Record source/identity/cutoff failures, unavailable fields, conflicting observations, pre-cutoff counterevidence and unquantified assumptions even if no forecast or no loss occurs.",
+          "Preserve when evidence became available, when it was observed, what the frozen model actually used, and what remained unknown. No future evidence added to frozen inputs."
+        ]
+      },
+      {
+        "stage": "DURING_DATA_AND_SOFTWARE_OPERATIONS",
+        "requirements": [
+          "Log verified source, parser, identity, duplicate, coverage, timing or arithmetic faults when detected, not just after the result.",
+          "Separate provider outage from an internal parser or quality-gate defect. Reproduce technical defects and run regression tests before declaring fixed."
+        ]
+      },
+      {
+        "stage": "AFTER_RESULT",
+        "requirements": [
+          "Compare frozen score/interval and reference baseline with verified outcome; keep successful and unsuccessful cases and counterexamples.",
+          "Record observed error separately from possible causal explanations. Check what was knowable at cutoff, whether incorporated, and whether evidence supports an alternative explanation.",
+          "Never infer cause solely from loss, win, narrow margin, overtime or surprise shooting. Use unknown or mixed if attribution is unsupported."
+        ]
+      },
+      {
+        "stage": "LONGITUDINAL_REVIEW",
+        "requirements": [
+          "Maintain append-only evidence events keyed by issue, unique fixture and provenance, with separate batch-level process incidents. Deduplicate revisions of the same fixture. Count denominators and unaffected comparable cases; use league, period, market, rule/version and quality strata; keep timing exceptions and quarantine separate.",
+          "Review recurring issue after each new batch or newly observed operational fault. Proposed internal checkpoint every 5 batches or 25 unique fixtures, not a statistical promotion threshold.",
+          "A similar issue in two or more independent observations triggers review, not automatic modification. A reproducible deterministic correctness/integrity bug may be repaired immediately after tests.",
+          "A candidate model or interpretation correction requires plausible mechanism, counterexamples, paired baseline comparison, preregistered temporal validation and an uncertainty assessment. No automatic Champion, selection rule or weight change.",
+          "After a fix, retain prior evidence and track regression/recurrence on later independent cases. Mark VERIFIED_FIXED only for the demonstrated scope; reopen on reproducible recurrence."
+        ]
+      }
+    ],
+    "taxonomy": [
+      {
+        "code": "EXTERNAL_UNFORESEEABLE",
+        "definition": "Documented external event or residual variation not reliably knowable before cutoff; classify event occurrence separately from proof of causal effect. Unexpected variation is not automatically a model defect, but repeated underestimation of uncertainty may be."
+      },
+      {
+        "code": "DATA_SOURCE_OR_TECHNICAL",
+        "definition": "Verified source outage, missing field, wrong mapping, parser, duplication, stale or invalid snapshot, arithmetic or software defect; distinguish provider limitations and internal handling."
+      },
+      {
+        "code": "ANALYSIS_OR_MODEL",
+        "definition": "Demonstrable avoidable reasoning, input handling or specification defect: ignored timely evidence, wrong interpretation, double count, unsupported extrapolation, repeated systematic bias or miscalibration supported by comparable data. A single outcome does not prove this."
+      },
+      {
+        "code": "MIXED",
+        "definition": "Evidence supports both external variation and controllable process/model contribution; separate contributions; do not claim their magnitudes without evidence."
+      },
+      {
+        "code": "UNRESOLVED",
+        "definition": "Insufficient evidence for attribution, or rival explanations not distinguishable. Retain as hypothesis, not confirmed defect."
+      }
+    ],
+    "event_required_fields": [
+      "event_id",
+      "issue_id",
+      "observed_at",
+      "stage",
+      "module",
+      "batch",
+      "fixture_id_or_process_scope",
+      "league",
+      "period_or_scope",
+      "model_revision",
+      "frozen_evidence_ref",
+      "result_or_diagnostic_ref",
+      "available_before_cutoff",
+      "observation",
+      "classification",
+      "attribution_confidence",
+      "counterevidence",
+      "opportunity_denominator_if_known",
+      "followup_status"
+    ],
+    "reporting": "Maintain register in active work turns. Do not promise background monitoring; no routine version progress notification. Escalate material integrity defects and verified recurring findings. Preserve official version promotion approval."
+  },
+  "initial_signals": [
+    {
+      "id": "ERR-PROVENANCE-01",
+      "module": "B00/B07",
+      "kind": "CONFIRMED_PROCESS_LIMITATION",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "status": "OPEN",
+      "evidence_batches": [
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "observations": [
+        "P13 actual start verification incomplete and quote metadata limitations.",
+        "P14 original quote timestamp/settlement and CLV unverified.",
+        "P15 timing exception and synchronized odds unavailable.",
+        "P16 original quote timestamp, bookmaker terms, independent actual tipoff and historical availability unverified."
+      ],
+      "counterevidence": "P14/P16 result arithmetic reconciled; this does not resolve input provenance.",
+      "denominator": "4 archived postmortem reports inspected; not a fixture-level defect frequency",
+      "action": "Continue evidence gating and provenance audit; do not treat paper records as prospectively validated."
+    },
+    {
+      "id": "ERR-HISTORY-01",
+      "module": "B00/B01/B04",
+      "kind": "CONFIRMED_COVERAGE_LIMITATION",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "status": "OPEN",
+      "evidence_batches": [
+        "P13",
+        "P15",
+        "P16"
+      ],
+      "observations": [
+        "P13 strict 20/60 unavailable.",
+        "P15 17 season games/team, strict 20/60 not met, incomplete Qingdao HT.",
+        "P16 25 missing HT team observations; only 1 of 7 fixtures had full HT windows for both teams."
+      ],
+      "counterevidence": "P16 FT coverage 280/280 in recorded sample; cannot infer completeness of independent schedule or generalize HT/FT outcomes.",
+      "denominator": "3 documented reports; comparable period-level exposure denominator not reconstructed",
+      "action": "Track completeness and missingness by period, source and fixture; do not fabricate or silently substitute missing data."
+    },
+    {
+      "id": "ERR-ROSTER-01",
+      "module": "B02/B03",
+      "kind": "CONFIRMED_MODEL_CAPABILITY_GAP_CAUSAL_EFFECT_UNRESOLVED",
+      "classification": "ANALYSIS_OR_MODEL",
+      "status": "OPEN_RESEARCH",
+      "evidence_batches": [
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "observations": [
+        "All four reports state no fitted or independently established lineup/rotation effect.",
+        "P16 ORL-TOR pregame availability warning recorded but not quantified; large total residual."
+      ],
+      "counterevidence": "Postgame performances and absences do not establish the causal size of an individual forecast miss. Some absences already enter historical samples; avoid double count.",
+      "denominator": "4 reports inspected; causal fixture-level rates unknown",
+      "action": "Investigate time-valid roster inputs and model specification on separately validated retrospective or prospective research, preserve uncertainty."
+    },
+    {
+      "id": "ERR-SCORE-VARIANCE-01",
+      "module": "B01/B04",
+      "kind": "REPEATED_RESIDUAL_SIGNAL_NOT_CAUSAL_DIAGNOSIS",
+      "classification": "UNRESOLVED",
+      "status": "WATCH",
+      "evidence_batches": [
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "observations": [
+        "P13 Ningbo overtime and large total errors; regulation and OT distinct.",
+        "P14 large BOS/LAL margin residuals.",
+        "P15 large FT total residuals and incomplete history in authorized timing exception.",
+        "P16 ORL-TOR FT total residual about -41.90; LAC-MEM HT margin residual about -19.15."
+      ],
+      "counterevidence": "P16 BKN-NOP and DAL-PHX point forecasts much closer; external events and ordinary variance are not sufficient to establish a reasoning error.",
+      "denominator": "Distinct regimes and revisions; no common rate or independent pooled cohort asserted",
+      "action": "Track signed and absolute residuals by league and period on a fixed comparison sample; distinguish systematic bias from uncertainty."
+    },
+    {
+      "id": "ERR-SELECTION-EVAL-01",
+      "module": "B08/B09",
+      "kind": "UNVALIDATED_SELECTION_EFFECT",
+      "classification": "UNRESOLVED",
+      "status": "OPEN_RESEARCH",
+      "evidence_batches": [
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "observations": [
+        "P14 R3 selected 2/5 vs 8/15 others.",
+        "P15 initial highlighted 0/2; late additional marker kept separate; timing exception not prospectively comparable.",
+        "P16 selected 4/7 vs 12/20 other resolved records, one push."
+      ],
+      "counterevidence": "P13 selected 5/5 vs 7/15 others. Small dependent markets, different leagues, paired revisions and timing exceptions; no aggregate causal or predictive conclusion.",
+      "denominator": "Four batch reports; do not count markets as independent fixtures",
+      "action": "Retain comparison in research register, no change to existing selection policy on this evidence."
+    }
+  ],
+  "limitations": [
+    "Initial register is a documented synthesis of P13-P16 only, not exhaustive B001-B016 causal adjudication.",
+    "Counts of reports mentioning a gap are not independent statistical samples or causal frequencies.",
+    "No automated integration or CI test of this register is claimed. Future entries should be appended and pinned in STATE during active work.",
+    "No model, weights, frozen forecasts, prior outcome records, research grade, or F1.5 changed."
+  ]
+}
