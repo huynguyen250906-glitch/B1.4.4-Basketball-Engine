@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "league": "NBA",
+  "day": "2026-12-27",
+  "shared_response": null,
+  "records": [],
+  "expected_finals": 0,
+  "reconciled": 0,
+  "status": "OK",
+  "independent_source_verified": false
+}

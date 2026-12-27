@@ -1,0 +1,312 @@
+{
+  "schema": 1,
+  "league": "KBL",
+  "day": "2026-12-26",
+  "shared_response": null,
+  "records": [
+    {
+      "fixture_id": "S49G01N118",
+      "home_id": "16",
+      "away_id": "70",
+      "FT": [
+        71,
+        76
+      ],
+      "status": "RECONCILED_PROVIDER_PERIODS",
+      "error": null,
+      "observed_at": "2026-12-27T05:49:03.602292+00:00",
+      "available_at": null,
+      "HT": [
+        42,
+        37
+      ],
+      "strict_as_of_verified": false,
+      "source_identity_basis": "event_id_team_ids_and_final_score",
+      "raw_response": {
+        "started_at": "2026-12-27T05:49:03.432563+00:00",
+        "observed_at": "2026-12-27T05:49:03.602292+00:00",
+        "available_at": null,
+        "status": "RECEIVED",
+        "raw": [
+          {
+            "gmkey": "S49G01N118",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 118,
+            "side": "home",
+            "team_code": "16",
+            "period": 1,
+            "period_label": "Q1",
+            "score": 23
+          },
+          {
+            "gmkey": "S49G01N118",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 118,
+            "side": "home",
+            "team_code": "16",
+            "period": 2,
+            "period_label": "Q2",
+            "score": 19
+          },
+          {
+            "gmkey": "S49G01N118",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 118,
+            "side": "home",
+            "team_code": "16",
+            "period": 3,
+            "period_label": "Q3",
+            "score": 20
+          },
+          {
+            "gmkey": "S49G01N118",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 118,
+            "side": "home",
+            "team_code": "16",
+            "period": 4,
+            "period_label": "Q4",
+            "score": 9
+          },
+          {
+            "gmkey": "S49G01N118",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 118,
+            "side": "away",
+            "team_code": "70",
+            "period": 1,
+            "period_label": "Q1",
+            "score": 14
+          },
+          {
+            "gmkey": "S49G01N118",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 118,
+            "side": "away",
+            "team_code": "70",
+            "period": 2,
+            "period_label": "Q2",
+            "score": 23
+          },
+          {
+            "gmkey": "S49G01N118",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 118,
+            "side": "away",
+            "team_code": "70",
+            "period": 3,
+            "period_label": "Q3",
+            "score": 20
+          },
+          {
+            "gmkey": "S49G01N118",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 118,
+            "side": "away",
+            "team_code": "70",
+            "period": 4,
+            "period_label": "Q4",
+            "score": 19
+          }
+        ],
+        "attempts": [
+          {
+            "started_at": "2026-12-27T05:49:03.432563+00:00",
+            "observed_at": "2026-12-27T05:49:03.602292+00:00",
+            "available_at": null,
+            "status": "RECEIVED"
+          }
+        ]
+      },
+      "quarters": [
+        [
+          23,
+          19,
+          20,
+          9
+        ],
+        [
+          14,
+          23,
+          20,
+          19
+        ]
+      ],
+      "regulation": [
+        71,
+        76
+      ],
+      "OT_periods": 0
+    },
+    {
+      "fixture_id": "S49G01N119",
+      "home_id": "06",
+      "away_id": "60",
+      "FT": [
+        87,
+        78
+      ],
+      "status": "RECONCILED_PROVIDER_PERIODS",
+      "error": null,
+      "observed_at": "2026-12-27T05:49:04.602265+00:00",
+      "available_at": null,
+      "HT": [
+        50,
+        43
+      ],
+      "strict_as_of_verified": false,
+      "source_identity_basis": "event_id_team_ids_and_final_score",
+      "raw_response": {
+        "started_at": "2026-12-27T05:49:03.602349+00:00",
+        "observed_at": "2026-12-27T05:49:04.602265+00:00",
+        "available_at": null,
+        "status": "RECEIVED",
+        "raw": [
+          {
+            "gmkey": "S49G01N119",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 119,
+            "side": "home",
+            "team_code": "06",
+            "period": 1,
+            "period_label": "Q1",
+            "score": 25
+          },
+          {
+            "gmkey": "S49G01N119",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 119,
+            "side": "home",
+            "team_code": "06",
+            "period": 2,
+            "period_label": "Q2",
+            "score": 25
+          },
+          {
+            "gmkey": "S49G01N119",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 119,
+            "side": "home",
+            "team_code": "06",
+            "period": 3,
+            "period_label": "Q3",
+            "score": 18
+          },
+          {
+            "gmkey": "S49G01N119",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 119,
+            "side": "home",
+            "team_code": "06",
+            "period": 4,
+            "period_label": "Q4",
+            "score": 19
+          },
+          {
+            "gmkey": "S49G01N119",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 119,
+            "side": "away",
+            "team_code": "60",
+            "period": 1,
+            "period_label": "Q1",
+            "score": 22
+          },
+          {
+            "gmkey": "S49G01N119",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 119,
+            "side": "away",
+            "team_code": "60",
+            "period": 2,
+            "period_label": "Q2",
+            "score": 21
+          },
+          {
+            "gmkey": "S49G01N119",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 119,
+            "side": "away",
+            "team_code": "60",
+            "period": 3,
+            "period_label": "Q3",
+            "score": 15
+          },
+          {
+            "gmkey": "S49G01N119",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 119,
+            "side": "away",
+            "team_code": "60",
+            "period": 4,
+            "period_label": "Q4",
+            "score": 20
+          }
+        ],
+        "attempts": [
+          {
+            "started_at": "2026-12-27T05:49:03.602349+00:00",
+            "observed_at": "2026-12-27T05:49:04.602265+00:00",
+            "available_at": null,
+            "status": "RECEIVED"
+          }
+        ]
+      },
+      "quarters": [
+        [
+          25,
+          25,
+          18,
+          19
+        ],
+        [
+          22,
+          21,
+          15,
+          20
+        ]
+      ],
+      "regulation": [
+        87,
+        78
+      ],
+      "OT_periods": 0
+    }
+  ],
+  "expected_finals": 2,
+  "reconciled": 2,
+  "status": "OK",
+  "independent_source_verified": false
+}
