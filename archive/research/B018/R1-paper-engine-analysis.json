@@ -1,0 +1,4101 @@
+{
+  "schema": 1,
+  "batch": "B018",
+  "revision": "R1",
+  "engine": "B1.4.4",
+  "challenger": "B1.4.4-C1",
+  "latest_postmortem": "P17",
+  "request_clock_vn": "2026-12-28T02:14:00+07:00",
+  "mode": "manual",
+  "status": "PAPER_RESEARCH_PREMATCH_PENDING_COMMIT_VERIFICATION",
+  "model": {
+    "fitted": false,
+    "calibrated": false,
+    "validated": false,
+    "weights_changed": false
+  },
+  "refs": [
+    {
+      "path": "archive/research/B018/2026-12-28-NBA-user-snapshot.json",
+      "blob_sha": "58e9a5cd4476a95f774e7766925f33292bebcfb5"
+    },
+    {
+      "path": "archive/research/B018/R1-history.json",
+      "blob_sha": "96edd60a90c050e40b9550233dc838d0c39f3567"
+    },
+    {
+      "key": "state",
+      "path": "STATE.json",
+      "blob_sha": "2d419e4e9c6f5bacc8b1b37d22ea10ac9b027138"
+    },
+    {
+      "key": "schedule",
+      "path": "archive/daily/run-52139356703-1/2026-12-27/NBA.json",
+      "blob_sha": "300da93fe85990d5378a0ecb02e7965ace61a77d"
+    },
+    {
+      "key": "base",
+      "path": "archive/research/B010/R2-FT-window-audit.json",
+      "blob_sha": "b60fef823c5059b400bdc6db17c55947373ed6df"
+    },
+    {
+      "key": "books1",
+      "path": "archive/research/B014/R3-primary-boxes-01.json",
+      "blob_sha": "d9bf514283dd46e7fa2a4948098a7b7f3864e87d"
+    },
+    {
+      "key": "books2",
+      "path": "archive/research/B014/R3-primary-boxes-02.json",
+      "blob_sha": "2b6508926b42dded88f068d8efcd588736c5016b"
+    },
+    {
+      "key": "hist",
+      "path": "archive/research/B016/R1-computed-evidence.json",
+      "blob_sha": "ab935908f97e916debe7dcbc723887ac486127a5"
+    },
+    {
+      "key": "p10",
+      "path": "archive/research/B010/P10-complete-scoring-2.json",
+      "blob_sha": "010d647d78684d5b14f1e61a0f97b1d603abfcc1"
+    },
+    {
+      "key": "p11",
+      "path": "archive/research/B011/P11-complete-scoring-2.json",
+      "blob_sha": "9bf42d2d3a5844f9e24cc7a2475fe832ef9bf0bc"
+    },
+    {
+      "key": "p14",
+      "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+      "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+    },
+    {
+      "key": "d21",
+      "path": "archive/daily/run-51115897505-1/2026-12-21/NBA.json",
+      "blob_sha": "ffdcf0393866113b76a5055f61d7db95a6acb1fa"
+    },
+    {
+      "key": "d22",
+      "path": "archive/daily/run-51387415118-1/2026-12-22/NBA.json",
+      "blob_sha": "11a6959e01c9977c626b45d73307744a2a83eed7"
+    },
+    {
+      "key": "d23",
+      "path": "archive/daily/run-51628857172-1/2026-12-23/NBA.json",
+      "blob_sha": "e24eb064baaad15fd9034a1eec33850d581d9cc5"
+    },
+    {
+      "key": "d25",
+      "path": "archive/daily/run-51976996849-1/2026-12-25/NBA.json",
+      "blob_sha": "6a2edb4d96644a4120feb537ed1ccd789c765b61"
+    },
+    {
+      "key": "d26",
+      "path": "archive/daily/run-52139356703-1/2026-12-26/NBA.json",
+      "blob_sha": "7af03d14e02251fdc486283e2091f6660c9b7c95"
+    },
+    {
+      "key": "q26",
+      "path": "archive/daily/run-52139356703-1/2026-12-26/periods-NBA.json",
+      "blob_sha": "48b75cf3007861a6a5f6ae83f8b3a6b58c0377d9"
+    },
+    {
+      "key": "errors",
+      "path": "ledger/error-tracking/P17-postmortem.json",
+      "blob_sha": "6a13f39eafb87e6bf74d6d6a5862b9abd7866d21"
+    },
+    {
+      "key": "register",
+      "path": "ledger/error-tracking/2026-12-27-initial.json",
+      "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+    }
+  ],
+  "coverage": {
+    "fixtures": 12,
+    "markets": 48,
+    "prices": 96,
+    "teams": 24,
+    "FT_team_observations": 480,
+    "HT_team_observations": 480,
+    "HT_recent7": 168,
+    "merged_games": 377,
+    "new_HT_unique": 26,
+    "strict_publication_verified": 0,
+    "full_observed_window_pairs": 24
+  },
+  "method": "Reconstructed B016/B017 cross PF/PA with 50/50 7 and 20. Venue and recent5 sensitivity separate. Pooled sample SD of each side's recent7 observed totals/margins. No trained roster adjustment, no ridge transfer, no probability/EV. Roster caution applied to research group eligibility as qualitative counterevidence, not a change to Champion.",
+  "injury_report": {
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_01_45PM.pdf",
+    "report_at_vn": "2026-12-28T01:45:00+07:00",
+    "pages_reviewed": 7,
+    "final_starting_lineups_confirmed": 0
+  },
+  "fixtures": [
+    {
+      "fixture_code": "B018-G01",
+      "id": "401910195",
+      "home": "HOU",
+      "away": "OKC",
+      "scheduled_start": "2026-12-27T20:30:00Z",
+      "FT": [
+        219.5,
+        0.99,
+        0.95,
+        -17.5,
+        1.01,
+        0.93
+      ],
+      "HT": [
+        113,
+        0.96,
+        0.96,
+        -10,
+        0.92,
+        1.01
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 114.21428571428571,
+            "away": 111.28571428571428,
+            "total": 225.5,
+            "margin": 2.9285714285714306,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 116.35,
+            "away": 112.175,
+            "total": 228.52499999999998,
+            "margin": 4.174999999999997,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 114.64393939393939,
+            "away": 110.8030303030303,
+            "total": 225.4469696969697,
+            "margin": 3.8409090909090935,
+            "n": [
+              11,
+              12
+            ]
+          },
+          "w5": {
+            "home": 115.3,
+            "away": 110.1,
+            "total": 225.39999999999998,
+            "margin": 5.200000000000003,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 115.28214285714284,
+            "away": 111.73035714285714,
+            "total": 227.0125,
+            "margin": 3.5517857142856997
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 117.71428571428571,
+              "PA": 108.71428571428571,
+              "wins": 4,
+              "losses": 3,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 113.85714285714286,
+              "PA": 110.71428571428571,
+              "wins": 5,
+              "losses": 2,
+              "ties": 0
+            }
+          ]
+        },
+        "HT": {
+          "w7": {
+            "home": 59.14285714285714,
+            "away": 53.785714285714285,
+            "total": 112.92857142857142,
+            "margin": 5.357142857142854,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 58.975,
+            "away": 53.525000000000006,
+            "total": 112.5,
+            "margin": 5.449999999999996,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 58.18560606060606,
+            "away": 52.60606060606061,
+            "total": 110.79166666666667,
+            "margin": 5.579545454545453,
+            "n": [
+              11,
+              12
+            ]
+          },
+          "w5": {
+            "home": 60.400000000000006,
+            "away": 52.8,
+            "total": 113.2,
+            "margin": 7.6000000000000085,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 59.05892857142857,
+            "away": 53.65535714285714,
+            "total": 112.71428571428571,
+            "margin": 5.403571428571425
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 62.714285714285715,
+              "PA": 50.714285714285715,
+              "wins": 6,
+              "losses": 1,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 56.857142857142854,
+              "PA": 55.57142857142857,
+              "wins": 4,
+              "losses": 3,
+              "ties": 0
+            }
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B018-G01-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 219.5,
+          "hk": 0.99,
+          "delta": 7.512499999999989,
+          "window_gaps": [
+            6,
+            9.024999999999977
+          ],
+          "agreement": true,
+          "venue_gap": 5.946969696969688,
+          "venue_support": true,
+          "recent5_gap": 5.899999999999977,
+          "recent5_support": true,
+          "pooled_sd": 10.929427292972901,
+          "diagnostic_index": 0.5489766150745806,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G01-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "OKC",
+          "line": 17.5,
+          "hk": 0.93,
+          "delta": -13.9482142857143,
+          "window_gaps": [
+            -14.57142857142857,
+            -13.325000000000003
+          ],
+          "agreement": true,
+          "venue_gap": -13.659090909090907,
+          "venue_support": true,
+          "recent5_gap": -12.299999999999997,
+          "recent5_support": true,
+          "pooled_sd": 12.559382757050413,
+          "diagnostic_index": 1.0609597826389834,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G01-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 113,
+          "hk": 0.96,
+          "delta": -0.2857142857142918,
+          "window_gaps": [
+            -0.07142857142858361,
+            -0.5
+          ],
+          "agreement": true,
+          "venue_gap": -2.2083333333333286,
+          "venue_support": true,
+          "recent5_gap": 0.20000000000000284,
+          "recent5_support": false,
+          "pooled_sd": 7.207800007795787,
+          "diagnostic_index": 0.009909899185788749,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G01-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "OKC",
+          "line": 10,
+          "hk": 1.01,
+          "delta": -4.596428571428575,
+          "window_gaps": [
+            -4.642857142857146,
+            -4.550000000000004
+          ],
+          "agreement": true,
+          "venue_gap": -4.420454545454547,
+          "venue_support": true,
+          "recent5_gap": -2.3999999999999915,
+          "recent5_support": true,
+          "pooled_sd": 8.443086774735546,
+          "diagnostic_index": 0.5389024324154857,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        }
+      ],
+      "selection": {
+        "id": "B018-M01",
+        "fixture": "B018-G01",
+        "fixture_id": "401910195",
+        "market_code": "B018-G01-FT-HDC",
+        "period": "FT",
+        "kind": "HDC",
+        "side": "OKC",
+        "line": 17.5,
+        "hk": 0.93,
+        "diagnostic_index": 1.0609597826389834,
+        "venue_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "group_eligible": false,
+        "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+      },
+      "roster_context": {
+        "note": "OKC: SGA, Holmgren, Jalen Williams, Hartenstein and other rotation absences; HOU Smith probable. Severe current roster gap; historical baseline not adjusted.",
+        "group_excluded": true
+      },
+      "rest_days": [
+        3,
+        1
+      ],
+      "H2H_observed": []
+    },
+    {
+      "fixture_code": "B018-G02",
+      "id": "401910199",
+      "home": "ORL",
+      "away": "MIL",
+      "scheduled_start": "2026-12-27T23:00:00Z",
+      "FT": [
+        222,
+        0.99,
+        0.95,
+        -8.5,
+        0.98,
+        0.96
+      ],
+      "HT": [
+        108,
+        0.97,
+        0.95,
+        -4.5,
+        0.95,
+        0.99
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 115.35714285714286,
+            "away": 105.28571428571428,
+            "total": 220.64285714285714,
+            "margin": 10.071428571428584,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 114.55,
+            "away": 107.975,
+            "total": 222.52499999999998,
+            "margin": 6.575000000000003,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 117.05,
+            "away": 109.37777777777778,
+            "total": 226.42777777777778,
+            "margin": 7.672222222222217,
+            "n": [
+              9,
+              10
+            ]
+          },
+          "w5": {
+            "home": 111.5,
+            "away": 103.6,
+            "total": 215.1,
+            "margin": 7.900000000000006,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 114.95357142857142,
+            "away": 106.63035714285714,
+            "total": 221.58392857142854,
+            "margin": 8.323214285714286
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 111.57142857142857,
+              "PA": 106.14285714285714,
+              "wins": 4,
+              "losses": 3,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 104.42857142857143,
+              "PA": 119.14285714285714,
+              "wins": 0,
+              "losses": 7,
+              "ties": 0
+            }
+          ]
+        },
+        "HT": {
+          "w7": {
+            "home": 55.42857142857143,
+            "away": 51.42857142857143,
+            "total": 106.85714285714286,
+            "margin": 4,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 56.225,
+            "away": 52.175,
+            "total": 108.4,
+            "margin": 4.050000000000004,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 56.42777777777778,
+            "away": 51.016666666666666,
+            "total": 107.44444444444444,
+            "margin": 5.411111111111111,
+            "n": [
+              9,
+              10
+            ]
+          },
+          "w5": {
+            "home": 54.8,
+            "away": 51,
+            "total": 105.8,
+            "margin": 3.799999999999997,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 55.82678571428572,
+            "away": 51.801785714285714,
+            "total": 107.62857142857143,
+            "margin": 4.025000000000006
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 54.857142857142854,
+              "PA": 55.714285714285715,
+              "wins": 2,
+              "losses": 5,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 47.142857142857146,
+              "PA": 56,
+              "wins": 2,
+              "losses": 5,
+              "ties": 0
+            }
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B018-G02-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 222,
+          "hk": 0.95,
+          "delta": -0.4160714285714562,
+          "window_gaps": [
+            -1.3571428571428612,
+            0.5249999999999773
+          ],
+          "agreement": false,
+          "venue_gap": 4.427777777777777,
+          "venue_support": false,
+          "recent5_gap": -6.900000000000006,
+          "recent5_support": true,
+          "pooled_sd": 21.766072332001123,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G02-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "MIL",
+          "line": 8.5,
+          "hk": 0.96,
+          "delta": -0.17678571428571388,
+          "window_gaps": [
+            1.5714285714285836,
+            -1.9249999999999972
+          ],
+          "agreement": false,
+          "venue_gap": -0.8277777777777828,
+          "venue_support": true,
+          "recent5_gap": -0.5999999999999943,
+          "recent5_support": true,
+          "pooled_sd": 16.086077979479796,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G02-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 108,
+          "hk": 0.95,
+          "delta": -0.37142857142856656,
+          "window_gaps": [
+            -1.1428571428571388,
+            0.4000000000000057
+          ],
+          "agreement": false,
+          "venue_gap": -0.5555555555555571,
+          "venue_support": true,
+          "recent5_gap": -2.200000000000003,
+          "recent5_support": true,
+          "pooled_sd": 7.225945316308843,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G02-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "MIL",
+          "line": 4.5,
+          "hk": 0.99,
+          "delta": -0.4749999999999943,
+          "window_gaps": [
+            -0.5,
+            -0.44999999999999574
+          ],
+          "agreement": true,
+          "venue_gap": 0.9111111111111114,
+          "venue_support": false,
+          "recent5_gap": -0.7000000000000028,
+          "recent5_support": true,
+          "pooled_sd": 13.55148911163851,
+          "diagnostic_index": 0.03320668277064248,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        }
+      ],
+      "selection": {
+        "id": "B018-M02",
+        "fixture": "B018-G02",
+        "fixture_id": "401910199",
+        "market_code": "B018-G02-HT-HDC",
+        "period": "HT",
+        "kind": "HDC",
+        "side": "MIL",
+        "line": 4.5,
+        "hk": 0.99,
+        "diagnostic_index": 0.03320668277064248,
+        "venue_support": false,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "group_eligible": false,
+        "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+      },
+      "roster_context": {
+        "note": "ORL Banchero and Franz Wagner out, Porter questionable; MIL Turner and Kuzma out. ORL prior-day game. No fitted impact.",
+        "group_excluded": true
+      },
+      "rest_days": [
+        0,
+        3
+      ],
+      "H2H_observed": [
+        {
+          "key": "2026-11-13|ORL|MIL",
+          "date": "2026-11-13",
+          "venue": "H",
+          "opp": "MIL",
+          "FT": [
+            107,
+            99
+          ],
+          "HT": [
+            52,
+            37
+          ],
+          "sources": [
+            "base",
+            "hist",
+            "https://plaintextsports.com/nba/2026-11-13/mil-orl"
+          ],
+          "HT_source": "https://plaintextsports.com/nba/2026-11-13/mil-orl"
+        }
+      ]
+    },
+    {
+      "fixture_code": "B018-G03",
+      "id": "401910196",
+      "home": "CLE",
+      "away": "WAS",
+      "scheduled_start": "2026-12-27T23:00:00Z",
+      "FT": [
+        228,
+        0.97,
+        0.97,
+        -9.5,
+        0.93,
+        1.01
+      ],
+      "HT": [
+        116.5,
+        0.97,
+        0.95,
+        -6.5,
+        1,
+        0.93
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 115.14285714285714,
+            "away": 111.5,
+            "total": 226.64285714285714,
+            "margin": 3.642857142857139,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 115.30000000000001,
+            "away": 114.15,
+            "total": 229.45000000000002,
+            "margin": 1.1500000000000057,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 114.5284090909091,
+            "away": 112.2784090909091,
+            "total": 226.8068181818182,
+            "margin": 2.25,
+            "n": [
+              11,
+              8
+            ]
+          },
+          "w5": {
+            "home": 114,
+            "away": 111.1,
+            "total": 225.1,
+            "margin": 2.9000000000000057,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 115.22142857142858,
+            "away": 112.825,
+            "total": 228.04642857142858,
+            "margin": 2.3964285714285722
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 115.57142857142857,
+              "PA": 112.85714285714286,
+              "wins": 4,
+              "losses": 3,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 110.14285714285714,
+              "PA": 114.71428571428571,
+              "wins": 3,
+              "losses": 4,
+              "ties": 0
+            }
+          ]
+        },
+        "HT": {
+          "w7": {
+            "home": 60.14285714285714,
+            "away": 56,
+            "total": 116.14285714285714,
+            "margin": 4.142857142857139,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 59.125,
+            "away": 56.125,
+            "total": 115.25,
+            "margin": 3,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 59.25,
+            "away": 54.5,
+            "total": 113.75,
+            "margin": 4.75,
+            "n": [
+              11,
+              8
+            ]
+          },
+          "w5": {
+            "home": 58.7,
+            "away": 55.9,
+            "total": 114.6,
+            "margin": 2.8000000000000043,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 59.63392857142857,
+            "away": 56.0625,
+            "total": 115.69642857142857,
+            "margin": 3.5714285714285694
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 59.857142857142854,
+              "PA": 55.857142857142854,
+              "wins": 5,
+              "losses": 2,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 56.142857142857146,
+              "PA": 60.42857142857143,
+              "wins": 2,
+              "losses": 5,
+              "ties": 0
+            }
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B018-G03-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 228,
+          "hk": 0.97,
+          "delta": 0.046428571428577925,
+          "window_gaps": [
+            -1.3571428571428612,
+            1.450000000000017
+          ],
+          "agreement": false,
+          "venue_gap": -1.193181818181813,
+          "venue_support": false,
+          "recent5_gap": -2.9000000000000057,
+          "recent5_support": false,
+          "pooled_sd": 12.683885539571554,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G03-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "WAS",
+          "line": 9.5,
+          "hk": 1.01,
+          "delta": -7.103571428571428,
+          "window_gaps": [
+            -5.857142857142861,
+            -8.349999999999994
+          ],
+          "agreement": true,
+          "venue_gap": -7.25,
+          "venue_support": true,
+          "recent5_gap": -6.599999999999994,
+          "recent5_support": true,
+          "pooled_sd": 12.513801904107245,
+          "diagnostic_index": 0.4680546249673687,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G03-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 116.5,
+          "hk": 0.95,
+          "delta": -0.8035714285714306,
+          "window_gaps": [
+            -0.3571428571428612,
+            -1.25
+          ],
+          "agreement": true,
+          "venue_gap": -2.75,
+          "venue_support": true,
+          "recent5_gap": -1.9000000000000057,
+          "recent5_support": true,
+          "pooled_sd": 11.325277248787543,
+          "diagnostic_index": 0.03153502111227308,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G03-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "WAS",
+          "line": 6.5,
+          "hk": 0.93,
+          "delta": -2.9285714285714306,
+          "window_gaps": [
+            -2.357142857142861,
+            -3.5
+          ],
+          "agreement": true,
+          "venue_gap": -1.75,
+          "venue_support": true,
+          "recent5_gap": -3.6999999999999957,
+          "recent5_support": true,
+          "pooled_sd": 9.475532401174844,
+          "diagnostic_index": 0.24876099382559294,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        }
+      ],
+      "selection": {
+        "id": "B018-M03",
+        "fixture": "B018-G03",
+        "fixture_id": "401910196",
+        "market_code": "B018-G03-FT-HDC",
+        "period": "FT",
+        "kind": "HDC",
+        "side": "WAS",
+        "line": 9.5,
+        "hk": 1.01,
+        "diagnostic_index": 0.4680546249673687,
+        "venue_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "group_eligible": true,
+        "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+      },
+      "roster_context": {
+        "note": "WAS George, Champagnie, Vukcevic out, Riley questionable; CLE Tyson and Tomlin out. WAS played prior day.",
+        "group_excluded": false
+      },
+      "rest_days": [
+        3,
+        0
+      ],
+      "H2H_observed": [
+        {
+          "key": "2026-12-23|WAS|CLE",
+          "date": "2026-12-23",
+          "venue": "A",
+          "opp": "WAS",
+          "FT": [
+            125,
+            112
+          ],
+          "HT": [
+            69,
+            61
+          ],
+          "sources": [
+            "d23",
+            "p11"
+          ],
+          "HT_source": "p11"
+        }
+      ]
+    },
+    {
+      "fixture_code": "B018-G04",
+      "id": "401910197",
+      "home": "MIA",
+      "away": "CHA",
+      "scheduled_start": "2026-12-27T23:00:00Z",
+      "FT": [
+        216,
+        0.99,
+        0.95,
+        -10.5,
+        0.98,
+        0.96
+      ],
+      "HT": [
+        111,
+        0.94,
+        0.98,
+        -6,
+        0.97,
+        0.97
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 108.57142857142858,
+            "away": 116.92857142857143,
+            "total": 225.5,
+            "margin": -8.357142857142847,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 113.07499999999999,
+            "away": 112.525,
+            "total": 225.6,
+            "margin": 0.549999999999983,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 115.95299145299145,
+            "away": 110.02991452991452,
+            "total": 225.98290598290598,
+            "margin": 5.923076923076934,
+            "n": [
+              13,
+              9
+            ]
+          },
+          "w5": {
+            "home": 110.4,
+            "away": 118.5,
+            "total": 228.9,
+            "margin": -8.099999999999994,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 110.82321428571429,
+            "away": 114.72678571428571,
+            "total": 225.55,
+            "margin": -3.903571428571425
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 112.85714285714286,
+              "PA": 120.28571428571429,
+              "wins": 4,
+              "losses": 3,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 113.57142857142857,
+              "PA": 104.28571428571429,
+              "wins": 6,
+              "losses": 1,
+              "ties": 0
+            }
+          ]
+        },
+        "HT": {
+          "w7": {
+            "home": 56.85714285714286,
+            "away": 57.07142857142857,
+            "total": 113.92857142857143,
+            "margin": -0.2142857142857082,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 57.825,
+            "away": 55.625,
+            "total": 113.45,
+            "margin": 2.200000000000003,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 59.136752136752136,
+            "away": 53.8974358974359,
+            "total": 113.03418803418803,
+            "margin": 5.2393162393162385,
+            "n": [
+              13,
+              9
+            ]
+          },
+          "w5": {
+            "home": 56.7,
+            "away": 58.4,
+            "total": 115.1,
+            "margin": -1.6999999999999957,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 57.34107142857143,
+            "away": 56.348214285714285,
+            "total": 113.68928571428572,
+            "margin": 0.9928571428571473
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 59.714285714285715,
+              "PA": 57.285714285714285,
+              "wins": 5,
+              "losses": 2,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 56.857142857142854,
+              "PA": 54,
+              "wins": 6,
+              "losses": 1,
+              "ties": 0
+            }
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B018-G04-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 216,
+          "hk": 0.99,
+          "delta": 9.550000000000011,
+          "window_gaps": [
+            9.5,
+            9.599999999999994
+          ],
+          "agreement": true,
+          "venue_gap": 9.982905982905976,
+          "venue_support": true,
+          "recent5_gap": 12.900000000000006,
+          "recent5_support": true,
+          "pooled_sd": 16.206259813505927,
+          "diagnostic_index": 0.5861932431863716,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G04-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "CHA",
+          "line": 10.5,
+          "hk": 0.96,
+          "delta": -14.403571428571425,
+          "window_gaps": [
+            -18.857142857142847,
+            -9.950000000000017
+          ],
+          "agreement": true,
+          "venue_gap": -4.576923076923066,
+          "venue_support": true,
+          "recent5_gap": -18.599999999999994,
+          "recent5_support": true,
+          "pooled_sd": 17.95165465247994,
+          "diagnostic_index": 0.554266455801358,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G04-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 111,
+          "hk": 0.94,
+          "delta": 2.6892857142857167,
+          "window_gaps": [
+            2.9285714285714306,
+            2.450000000000003
+          ],
+          "agreement": true,
+          "venue_gap": 2.034188034188034,
+          "venue_support": true,
+          "recent5_gap": 4.099999999999994,
+          "recent5_support": true,
+          "pooled_sd": 10.201540499916106,
+          "diagnostic_index": 0.2401598072389313,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G04-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "CHA",
+          "line": 6,
+          "hk": 0.97,
+          "delta": -5.007142857142853,
+          "window_gaps": [
+            -6.214285714285708,
+            -3.799999999999997
+          ],
+          "agreement": true,
+          "venue_gap": -0.7606837606837615,
+          "venue_support": true,
+          "recent5_gap": -7.699999999999996,
+          "recent5_support": true,
+          "pooled_sd": 9.267197655222013,
+          "diagnostic_index": 0.4100484462914977,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        }
+      ],
+      "selection": {
+        "id": "B018-M04",
+        "fixture": "B018-G04",
+        "fixture_id": "401910197",
+        "market_code": "B018-G04-FT-TX",
+        "period": "FT",
+        "kind": "TX",
+        "side": "OVER",
+        "line": 216,
+        "hk": 0.99,
+        "diagnostic_index": 0.5861932431863716,
+        "venue_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "group_eligible": false,
+        "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+      },
+      "roster_context": {
+        "note": "CHA Knueppel, White, Reid, Diabate out; MIA report not separately listed in 13:45 PDF; no assumption of full health. CHA played prior day.",
+        "group_excluded": true
+      },
+      "rest_days": [
+        1,
+        0
+      ],
+      "H2H_observed": []
+    },
+    {
+      "fixture_code": "B018-G05",
+      "id": "401910198",
+      "home": "NYK",
+      "away": "BKN",
+      "scheduled_start": "2026-12-27T23:00:00Z",
+      "FT": [
+        212.5,
+        0.98,
+        0.96,
+        -10.5,
+        0.96,
+        0.98
+      ],
+      "HT": [
+        109.5,
+        0.98,
+        0.94,
+        -6.5,
+        0.95,
+        0.99
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 104.78571428571428,
+            "away": 107.28571428571428,
+            "total": 212.07142857142856,
+            "margin": -2.5,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 110.525,
+            "away": 109.225,
+            "total": 219.75,
+            "margin": 1.3000000000000114,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 111.0625,
+            "away": 110.75,
+            "total": 221.8125,
+            "margin": 0.3125,
+            "n": [
+              8,
+              8
+            ]
+          },
+          "w5": {
+            "home": 102.6,
+            "away": 106.5,
+            "total": 209.1,
+            "margin": -3.9000000000000057,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 107.65535714285714,
+            "away": 108.25535714285714,
+            "total": 215.91071428571428,
+            "margin": -0.5999999999999943
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 105,
+              "PA": 108.42857142857143,
+              "wins": 2,
+              "losses": 5,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 106.14285714285714,
+              "PA": 104.57142857142857,
+              "wins": 4,
+              "losses": 3,
+              "ties": 0
+            }
+          ]
+        },
+        "HT": {
+          "w7": {
+            "home": 51.14285714285714,
+            "away": 54.42857142857143,
+            "total": 105.57142857142857,
+            "margin": -3.285714285714292,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 55.25,
+            "away": 56.099999999999994,
+            "total": 111.35,
+            "margin": -0.8499999999999943,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 55.9375,
+            "away": 58.125,
+            "total": 114.0625,
+            "margin": -2.1875,
+            "n": [
+              8,
+              8
+            ]
+          },
+          "w5": {
+            "home": 50.7,
+            "away": 53.900000000000006,
+            "total": 104.60000000000001,
+            "margin": -3.200000000000003,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 53.19642857142857,
+            "away": 55.26428571428571,
+            "total": 108.46071428571429,
+            "margin": -2.067857142857143
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 50.857142857142854,
+              "PA": 55.142857142857146,
+              "wins": 1,
+              "losses": 6,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 53.714285714285715,
+              "PA": 51.42857142857143,
+              "wins": 5,
+              "losses": 1,
+              "ties": 1
+            }
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B018-G05-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 212.5,
+          "hk": 0.98,
+          "delta": 3.4107142857142776,
+          "window_gaps": [
+            -0.4285714285714448,
+            7.25
+          ],
+          "agreement": false,
+          "venue_gap": 9.3125,
+          "venue_support": true,
+          "recent5_gap": -3.4000000000000057,
+          "recent5_support": false,
+          "pooled_sd": 18.414538769549406,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G05-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "BKN",
+          "line": 10.5,
+          "hk": 0.98,
+          "delta": -11.099999999999994,
+          "window_gaps": [
+            -13,
+            -9.199999999999989
+          ],
+          "agreement": true,
+          "venue_gap": -10.1875,
+          "venue_support": true,
+          "recent5_gap": -14.400000000000006,
+          "recent5_support": true,
+          "pooled_sd": 6.972736021035618,
+          "diagnostic_index": 1.319424680963839,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G05-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 109.5,
+          "hk": 0.94,
+          "delta": -1.039285714285711,
+          "window_gaps": [
+            -3.9285714285714306,
+            1.8499999999999943
+          ],
+          "agreement": false,
+          "venue_gap": 4.5625,
+          "venue_support": false,
+          "recent5_gap": -4.8999999999999915,
+          "recent5_support": true,
+          "pooled_sd": 11.235572759681423,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G05-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "BKN",
+          "line": 6.5,
+          "hk": 0.99,
+          "delta": -8.567857142857143,
+          "window_gaps": [
+            -9.785714285714292,
+            -7.349999999999994
+          ],
+          "agreement": true,
+          "venue_gap": -8.6875,
+          "venue_support": true,
+          "recent5_gap": -9.700000000000003,
+          "recent5_support": true,
+          "pooled_sd": 6.676183683170241,
+          "diagnostic_index": 1.1009283669843226,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        }
+      ],
+      "selection": {
+        "id": "B018-M05",
+        "fixture": "B018-G05",
+        "fixture_id": "401910198",
+        "market_code": "B018-G05-FT-HDC",
+        "period": "FT",
+        "kind": "HDC",
+        "side": "BKN",
+        "line": 10.5,
+        "hk": 0.98,
+        "diagnostic_index": 1.319424680963839,
+        "venue_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "group_eligible": true,
+        "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+      },
+      "roster_context": {
+        "note": "NYK McBride, Diawara out; Shamet questionable. BKN Traore out and assignments, prior-day game. No verified starters.",
+        "group_excluded": false
+      },
+      "rest_days": [
+        1,
+        0
+      ],
+      "H2H_observed": []
+    },
+    {
+      "fixture_code": "B018-G06",
+      "id": "401910200",
+      "home": "SAC",
+      "away": "UTA",
+      "scheduled_start": "2026-12-27T23:00:00Z",
+      "FT": [
+        235.5,
+        0.98,
+        0.96,
+        3,
+        0.93,
+        1.01
+      ],
+      "HT": [
+        115,
+        0.99,
+        0.92,
+        1,
+        0.99,
+        0.95
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 117.64285714285714,
+            "away": 117.42857142857143,
+            "total": 235.07142857142856,
+            "margin": 0.2142857142857082,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 111.30000000000001,
+            "away": 115.5,
+            "total": 226.8,
+            "margin": -4.199999999999989,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 111.35606060606061,
+            "away": 115.20075757575756,
+            "total": 226.5568181818182,
+            "margin": -3.8446969696969546,
+            "n": [
+              12,
+              11
+            ]
+          },
+          "w5": {
+            "home": 117.2,
+            "away": 117.80000000000001,
+            "total": 235,
+            "margin": -0.6000000000000085,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 114.47142857142858,
+            "away": 116.46428571428572,
+            "total": 230.9357142857143,
+            "margin": -1.9928571428571473
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 109.28571428571429,
+              "PA": 117.85714285714286,
+              "wins": 2,
+              "losses": 5,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 117,
+              "PA": 126,
+              "wins": 1,
+              "losses": 6,
+              "ties": 0
+            }
+          ]
+        },
+        "HT": {
+          "w7": {
+            "home": 59.57142857142857,
+            "away": 58.285714285714285,
+            "total": 117.85714285714286,
+            "margin": 1.2857142857142847,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 56.075,
+            "away": 57.7,
+            "total": 113.775,
+            "margin": -1.625,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 56.428030303030305,
+            "away": 57.52651515151515,
+            "total": 113.95454545454545,
+            "margin": -1.0984848484848442,
+            "n": [
+              12,
+              11
+            ]
+          },
+          "w5": {
+            "home": 59.9,
+            "away": 58.900000000000006,
+            "total": 118.80000000000001,
+            "margin": 0.9999999999999929,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 57.823214285714286,
+            "away": 57.99285714285715,
+            "total": 115.81607142857143,
+            "margin": -0.1696428571428612
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 53.57142857142857,
+              "PA": 61.57142857142857,
+              "wins": 1,
+              "losses": 6,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 55,
+              "PA": 65.57142857142857,
+              "wins": 1,
+              "losses": 6,
+              "ties": 0
+            }
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B018-G06-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 235.5,
+          "hk": 0.96,
+          "delta": -4.564285714285688,
+          "window_gaps": [
+            -0.4285714285714448,
+            -8.699999999999989
+          ],
+          "agreement": true,
+          "venue_gap": -8.943181818181813,
+          "venue_support": true,
+          "recent5_gap": -0.5,
+          "recent5_support": true,
+          "pooled_sd": 13.707835784862683,
+          "diagnostic_index": 0.031264704020215105,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G06-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "SAC",
+          "line": 3,
+          "hk": 0.93,
+          "delta": 1.0071428571428527,
+          "window_gaps": [
+            3.214285714285708,
+            -1.1999999999999886
+          ],
+          "agreement": false,
+          "venue_gap": -0.8446969696969546,
+          "venue_support": false,
+          "recent5_gap": 2.3999999999999915,
+          "recent5_support": true,
+          "pooled_sd": 14.276187299469134,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G06-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 115,
+          "hk": 0.99,
+          "delta": 0.8160714285714334,
+          "window_gaps": [
+            2.857142857142861,
+            -1.2249999999999943
+          ],
+          "agreement": false,
+          "venue_gap": -1.0454545454545467,
+          "venue_support": false,
+          "recent5_gap": 3.8000000000000114,
+          "recent5_support": true,
+          "pooled_sd": 9.868178777310046,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G06-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "SAC",
+          "line": 1,
+          "hk": 0.99,
+          "delta": 0.8303571428571388,
+          "window_gaps": [
+            2.2857142857142847,
+            -0.625
+          ],
+          "agreement": false,
+          "venue_gap": -0.09848484848484418,
+          "venue_support": false,
+          "recent5_gap": 1.999999999999993,
+          "recent5_support": true,
+          "pooled_sd": 9.136530549184984,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        }
+      ],
+      "selection": {
+        "id": "B018-M06",
+        "fixture": "B018-G06",
+        "fixture_id": "401910200",
+        "market_code": "B018-G06-FT-TX",
+        "period": "FT",
+        "kind": "TX",
+        "side": "UNDER",
+        "line": 235.5,
+        "hk": 0.96,
+        "diagnostic_index": 0.031264704020215105,
+        "venue_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "group_eligible": true,
+        "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+      },
+      "roster_context": {
+        "note": "UTA Nurkic, Peterson, Green out; SAC Keegan Murray and Simmons out. UTA prior-day game.",
+        "group_excluded": false
+      },
+      "rest_days": [
+        3,
+        0
+      ],
+      "H2H_observed": []
+    },
+    {
+      "fixture_code": "B018-G07",
+      "id": "401910201",
+      "home": "DET",
+      "away": "POR",
+      "scheduled_start": "2026-12-28T00:00:00Z",
+      "FT": [
+        218.5,
+        0.97,
+        0.97,
+        -2,
+        0.96,
+        0.98
+      ],
+      "HT": [
+        112,
+        0.94,
+        0.98,
+        -1.5,
+        1.01,
+        0.92
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 113,
+            "away": 112.21428571428572,
+            "total": 225.21428571428572,
+            "margin": 0.7857142857142776,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 109.525,
+            "away": 108.85,
+            "total": 218.375,
+            "margin": 0.6750000000000114,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 108.33333333333334,
+            "away": 107.31944444444444,
+            "total": 215.65277777777777,
+            "margin": 1.0138888888889,
+            "n": [
+              9,
+              12
+            ]
+          },
+          "w5": {
+            "home": 112.7,
+            "away": 111.8,
+            "total": 224.5,
+            "margin": 0.9000000000000057,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 111.2625,
+            "away": 110.53214285714286,
+            "total": 221.79464285714286,
+            "margin": 0.7303571428571445
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 113,
+              "PA": 115.28571428571429,
+              "wins": 3,
+              "losses": 4,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 109.14285714285714,
+              "PA": 113,
+              "wins": 2,
+              "losses": 5,
+              "ties": 0
+            }
+          ]
+        },
+        "HT": {
+          "w7": {
+            "home": 57.714285714285715,
+            "away": 57.5,
+            "total": 115.21428571428572,
+            "margin": 0.2142857142857153,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 56.25,
+            "away": 55,
+            "total": 111.25,
+            "margin": 1.25,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 54.54166666666667,
+            "away": 53.31944444444444,
+            "total": 107.86111111111111,
+            "margin": 1.2222222222222285,
+            "n": [
+              9,
+              12
+            ]
+          },
+          "w5": {
+            "home": 59,
+            "away": 58.3,
+            "total": 117.3,
+            "margin": 0.7000000000000028,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 56.98214285714286,
+            "away": 56.25,
+            "total": 113.23214285714286,
+            "margin": 0.7321428571428612
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 60,
+              "PA": 61.714285714285715,
+              "wins": 3,
+              "losses": 3,
+              "ties": 1
+            },
+            {
+              "n": 7,
+              "PF": 53.285714285714285,
+              "PA": 55.42857142857143,
+              "wins": 2,
+              "losses": 5,
+              "ties": 0
+            }
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B018-G07-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 218.5,
+          "hk": 0.97,
+          "delta": 3.294642857142861,
+          "window_gaps": [
+            6.714285714285722,
+            -0.125
+          ],
+          "agreement": false,
+          "venue_gap": -2.8472222222222285,
+          "venue_support": false,
+          "recent5_gap": 6,
+          "recent5_support": true,
+          "pooled_sd": 11.358864799081354,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G07-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "POR",
+          "line": 2,
+          "hk": 0.98,
+          "delta": -1.2696428571428555,
+          "window_gaps": [
+            -1.2142857142857224,
+            -1.3249999999999886
+          ],
+          "agreement": true,
+          "venue_gap": -0.9861111111111001,
+          "venue_support": true,
+          "recent5_gap": -1.0999999999999943,
+          "recent5_support": true,
+          "pooled_sd": 11.973184324027708,
+          "diagnostic_index": 0.10141710688015566,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G07-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 112,
+          "hk": 0.94,
+          "delta": 1.2321428571428612,
+          "window_gaps": [
+            3.2142857142857224,
+            -0.75
+          ],
+          "agreement": false,
+          "venue_gap": -4.138888888888886,
+          "venue_support": false,
+          "recent5_gap": 5.299999999999997,
+          "recent5_support": true,
+          "pooled_sd": 12.412551251512664,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G07-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "POR",
+          "line": 1.5,
+          "hk": 0.92,
+          "delta": -0.7678571428571388,
+          "window_gaps": [
+            -1.2857142857142847,
+            -0.25
+          ],
+          "agreement": true,
+          "venue_gap": -0.27777777777777146,
+          "venue_support": true,
+          "recent5_gap": -0.7999999999999972,
+          "recent5_support": true,
+          "pooled_sd": 10.662573619463371,
+          "diagnostic_index": 0.023446496964265,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        }
+      ],
+      "selection": {
+        "id": "B018-M07",
+        "fixture": "B018-G07",
+        "fixture_id": "401910201",
+        "market_code": "B018-G07-FT-HDC",
+        "period": "FT",
+        "kind": "HDC",
+        "side": "POR",
+        "line": 2,
+        "hk": 0.98,
+        "diagnostic_index": 0.10141710688015566,
+        "venue_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "group_eligible": false,
+        "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+      },
+      "roster_context": {
+        "note": "DET Cunningham, Duren, Collins out; POR Lillard, Sharpe, Robert Williams out. Both teams prior-day games; severe roster regime uncertainty.",
+        "group_excluded": true
+      },
+      "rest_days": [
+        0,
+        0
+      ],
+      "H2H_observed": []
+    },
+    {
+      "fixture_code": "B018-G08",
+      "id": "401910202",
+      "home": "SAS",
+      "away": "ATL",
+      "scheduled_start": "2026-12-28T00:00:00Z",
+      "FT": [
+        221.5,
+        0.97,
+        0.97,
+        -5,
+        0.97,
+        0.97
+      ],
+      "HT": [
+        113.5,
+        0.96,
+        0.96,
+        -2.5,
+        0.95,
+        0.99
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 108.64285714285714,
+            "away": 106.5,
+            "total": 215.14285714285714,
+            "margin": 2.142857142857139,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 110.80000000000001,
+            "away": 108.25,
+            "total": 219.05,
+            "margin": 2.5500000000000114,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 111.5,
+            "away": 108.5,
+            "total": 220,
+            "margin": 3,
+            "n": [
+              9,
+              9
+            ]
+          },
+          "w5": {
+            "home": 106,
+            "away": 105.80000000000001,
+            "total": 211.8,
+            "margin": 0.19999999999998863,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 109.72142857142858,
+            "away": 107.375,
+            "total": 217.0964285714286,
+            "margin": 2.346428571428575
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 106.28571428571429,
+              "PA": 99.57142857142857,
+              "wins": 6,
+              "losses": 1,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 113.42857142857143,
+              "PA": 111,
+              "wins": 4,
+              "losses": 3,
+              "ties": 0
+            }
+          ]
+        },
+        "HT": {
+          "w7": {
+            "home": 56.714285714285715,
+            "away": 54.14285714285714,
+            "total": 110.85714285714286,
+            "margin": 2.5714285714285765,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 56.925,
+            "away": 54.925,
+            "total": 111.85,
+            "margin": 2,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 54.44444444444444,
+            "away": 54.66666666666667,
+            "total": 109.11111111111111,
+            "margin": -0.22222222222222854,
+            "n": [
+              9,
+              9
+            ]
+          },
+          "w5": {
+            "home": 54.8,
+            "away": 52.900000000000006,
+            "total": 107.7,
+            "margin": 1.8999999999999915,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 56.81964285714285,
+            "away": 54.53392857142857,
+            "total": 111.35357142857143,
+            "margin": 2.2857142857142847
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 53.142857142857146,
+              "PA": 46.714285714285715,
+              "wins": 7,
+              "losses": 0,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 61.57142857142857,
+              "PA": 60.285714285714285,
+              "wins": 4,
+              "losses": 3,
+              "ties": 0
+            }
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B018-G08-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 221.5,
+          "hk": 0.97,
+          "delta": -4.403571428571411,
+          "window_gaps": [
+            -6.357142857142861,
+            -2.4499999999999886
+          ],
+          "agreement": true,
+          "venue_gap": -1.5,
+          "venue_support": true,
+          "recent5_gap": -9.699999999999989,
+          "recent5_support": true,
+          "pooled_sd": 17.235069452938653,
+          "diagnostic_index": 0.14215202362194446,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G08-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "ATL",
+          "line": 5,
+          "hk": 0.97,
+          "delta": -2.653571428571425,
+          "window_gaps": [
+            -2.857142857142861,
+            -2.4499999999999886
+          ],
+          "agreement": true,
+          "venue_gap": -2,
+          "venue_support": true,
+          "recent5_gap": -4.800000000000011,
+          "recent5_support": true,
+          "pooled_sd": 11.507761356083616,
+          "diagnostic_index": 0.2128997920785686,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G08-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 113.5,
+          "hk": 0.96,
+          "delta": -2.1464285714285722,
+          "window_gaps": [
+            -2.642857142857139,
+            -1.6500000000000057
+          ],
+          "agreement": true,
+          "venue_gap": -4.388888888888886,
+          "venue_support": true,
+          "recent5_gap": -5.799999999999997,
+          "recent5_support": true,
+          "pooled_sd": 13.227856609299577,
+          "diagnostic_index": 0.12473676187569244,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G08-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "ATL",
+          "line": 2.5,
+          "hk": 0.99,
+          "delta": -0.2142857142857153,
+          "window_gaps": [
+            0.0714285714285765,
+            -0.5
+          ],
+          "agreement": false,
+          "venue_gap": -2.7222222222222285,
+          "venue_support": true,
+          "recent5_gap": -0.6000000000000085,
+          "recent5_support": true,
+          "pooled_sd": 6.26593207447262,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        }
+      ],
+      "selection": {
+        "id": "B018-M08",
+        "fixture": "B018-G08",
+        "fixture_id": "401910202",
+        "market_code": "B018-G08-FT-HDC",
+        "period": "FT",
+        "kind": "HDC",
+        "side": "ATL",
+        "line": 5,
+        "hk": 0.97,
+        "diagnostic_index": 0.2128997920785686,
+        "venue_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "group_eligible": false,
+        "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+      },
+      "roster_context": {
+        "note": "SAS Wembanyama, Fox, Keldon Johnson out; ATL not yet submitted and prior-day game.",
+        "group_excluded": true
+      },
+      "rest_days": [
+        1,
+        0
+      ],
+      "H2H_observed": []
+    },
+    {
+      "fixture_code": "B018-G09",
+      "id": "401910203",
+      "home": "DEN",
+      "away": "IND",
+      "scheduled_start": "2026-12-28T01:00:00Z",
+      "FT": [
+        234,
+        0.96,
+        0.98,
+        -11,
+        0.98,
+        0.96
+      ],
+      "HT": [
+        113.5,
+        0.96,
+        0.96,
+        -6,
+        0.95,
+        0.99
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 114.5,
+            "away": 114,
+            "total": 228.5,
+            "margin": 0.5,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 114.325,
+            "away": 115.375,
+            "total": 229.7,
+            "margin": -1.0499999999999972,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 112.12337662337663,
+            "away": 115.37012987012987,
+            "total": 227.49350649350652,
+            "margin": -3.2467532467532436,
+            "n": [
+              7,
+              11
+            ]
+          },
+          "w5": {
+            "home": 113.2,
+            "away": 111.1,
+            "total": 224.3,
+            "margin": 2.1000000000000085,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 114.4125,
+            "away": 114.6875,
+            "total": 229.1,
+            "margin": -0.2750000000000057
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 121.71428571428571,
+              "PA": 110.85714285714286,
+              "wins": 5,
+              "losses": 2,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 117.14285714285714,
+              "PA": 107.28571428571429,
+              "wins": 5,
+              "losses": 2,
+              "ties": 0
+            }
+          ]
+        },
+        "HT": {
+          "w7": {
+            "home": 59.07142857142857,
+            "away": 57.07142857142857,
+            "total": 116.14285714285714,
+            "margin": 2,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 56.925,
+            "away": 56.85,
+            "total": 113.775,
+            "margin": 0.07499999999999574,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 56.05194805194805,
+            "away": 56.85714285714286,
+            "total": 112.9090909090909,
+            "margin": -0.8051948051948088,
+            "n": [
+              7,
+              11
+            ]
+          },
+          "w5": {
+            "home": 59.5,
+            "away": 56.2,
+            "total": 115.7,
+            "margin": 3.299999999999997,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 57.99821428571428,
+            "away": 56.96071428571429,
+            "total": 114.95892857142857,
+            "margin": 1.0374999999999943
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 62.714285714285715,
+              "PA": 55.714285714285715,
+              "wins": 5,
+              "losses": 2,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 58.42857142857143,
+              "PA": 55.42857142857143,
+              "wins": 4,
+              "losses": 1,
+              "ties": 2
+            }
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B018-G09-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 234,
+          "hk": 0.98,
+          "delta": -4.900000000000006,
+          "window_gaps": [
+            -5.5,
+            -4.300000000000011
+          ],
+          "agreement": true,
+          "venue_gap": -6.506493506493484,
+          "venue_support": true,
+          "recent5_gap": -9.699999999999989,
+          "recent5_support": true,
+          "pooled_sd": 18.14163850425445,
+          "diagnostic_index": 0.23702379468048632,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G09-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "IND",
+          "line": 11,
+          "hk": 0.96,
+          "delta": -11.275000000000006,
+          "window_gaps": [
+            -10.5,
+            -12.049999999999997
+          ],
+          "agreement": true,
+          "venue_gap": -14.246753246753244,
+          "venue_support": true,
+          "recent5_gap": -8.899999999999991,
+          "recent5_support": true,
+          "pooled_sd": 14.68478318337922,
+          "diagnostic_index": 0.7150258787534765,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G09-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 113.5,
+          "hk": 0.96,
+          "delta": 1.4589285714285722,
+          "window_gaps": [
+            2.642857142857139,
+            0.2750000000000057
+          ],
+          "agreement": true,
+          "venue_gap": -0.5909090909090935,
+          "venue_support": false,
+          "recent5_gap": 2.200000000000003,
+          "recent5_support": true,
+          "pooled_sd": 11.175014647907732,
+          "diagnostic_index": 0.02460846886240934,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G09-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "IND",
+          "line": 6,
+          "hk": 0.99,
+          "delta": -4.962500000000006,
+          "window_gaps": [
+            -4,
+            -5.925000000000004
+          ],
+          "agreement": true,
+          "venue_gap": -6.805194805194809,
+          "venue_support": true,
+          "recent5_gap": -2.700000000000003,
+          "recent5_support": true,
+          "pooled_sd": 8.416254115301731,
+          "diagnostic_index": 0.4752708206288037,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        }
+      ],
+      "selection": {
+        "id": "B018-M09",
+        "fixture": "B018-G09",
+        "fixture_id": "401910203",
+        "market_code": "B018-G09-FT-HDC",
+        "period": "FT",
+        "kind": "HDC",
+        "side": "IND",
+        "line": 11,
+        "hk": 0.96,
+        "diagnostic_index": 0.7150258787534765,
+        "venue_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "group_eligible": false,
+        "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+      },
+      "roster_context": {
+        "note": "IND not yet submitted, prior-day game; DEN DeRozan out, Hachimura doubtful.",
+        "group_excluded": true
+      },
+      "rest_days": [
+        1,
+        0
+      ],
+      "H2H_observed": []
+    },
+    {
+      "fixture_code": "B018-G10",
+      "id": "401910204",
+      "home": "GSW",
+      "away": "MIN",
+      "scheduled_start": "2026-12-28T01:30:00Z",
+      "FT": [
+        230.5,
+        0.99,
+        0.95,
+        1,
+        1,
+        0.94
+      ],
+      "HT": [
+        113.5,
+        0.99,
+        0.92,
+        0.5,
+        0.92,
+        1.01
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 115.21428571428572,
+            "away": 117.57142857142857,
+            "total": 232.78571428571428,
+            "margin": -2.357142857142847,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 109.65,
+            "away": 114.05,
+            "total": 223.7,
+            "margin": -4.3999999999999915,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 111.45535714285714,
+            "away": 113.23214285714286,
+            "total": 224.6875,
+            "margin": -1.7767857142857224,
+            "n": [
+              7,
+              8
+            ]
+          },
+          "w5": {
+            "home": 114.4,
+            "away": 113.19999999999999,
+            "total": 227.6,
+            "margin": 1.200000000000017,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 112.43214285714286,
+            "away": 115.81071428571428,
+            "total": 228.24285714285713,
+            "margin": -3.3785714285714192
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 114,
+              "PA": 119.71428571428571,
+              "wins": 1,
+              "losses": 6,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 115.42857142857143,
+              "PA": 116.42857142857143,
+              "wins": 3,
+              "losses": 4,
+              "ties": 0
+            }
+          ]
+        },
+        "HT": {
+          "w7": {
+            "home": 54.42857142857143,
+            "away": 59.28571428571429,
+            "total": 113.71428571428572,
+            "margin": -4.857142857142861,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 53.3,
+            "away": 56.575,
+            "total": 109.875,
+            "margin": -3.2750000000000057,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 55.04464285714286,
+            "away": 55.17857142857143,
+            "total": 110.22321428571429,
+            "margin": -0.1339285714285694,
+            "n": [
+              7,
+              8
+            ]
+          },
+          "w5": {
+            "home": 55.599999999999994,
+            "away": 56.8,
+            "total": 112.39999999999999,
+            "margin": -1.2000000000000028,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 53.864285714285714,
+            "away": 57.93035714285715,
+            "total": 111.79464285714286,
+            "margin": -4.066071428571433
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 53.57142857142857,
+              "PA": 59.42857142857143,
+              "wins": 1,
+              "losses": 6,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 59.142857142857146,
+              "PA": 55.285714285714285,
+              "wins": 4,
+              "losses": 3,
+              "ties": 0
+            }
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B018-G10-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 230.5,
+          "hk": 0.95,
+          "delta": -2.257142857142867,
+          "window_gaps": [
+            2.2857142857142776,
+            -6.800000000000011
+          ],
+          "agreement": false,
+          "venue_gap": -5.8125,
+          "venue_support": true,
+          "recent5_gap": -2.9000000000000057,
+          "recent5_support": true,
+          "pooled_sd": 16.708993871280107,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G10-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "MIN",
+          "line": -1,
+          "hk": 0.94,
+          "delta": -2.3785714285714192,
+          "window_gaps": [
+            -1.357142857142847,
+            -3.3999999999999915
+          ],
+          "agreement": true,
+          "venue_gap": -0.7767857142857224,
+          "venue_support": true,
+          "recent5_gap": 2.200000000000017,
+          "recent5_support": false,
+          "pooled_sd": 10.390013520317524,
+          "diagnostic_index": 0.13061993177284836,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G10-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 113.5,
+          "hk": 0.92,
+          "delta": -1.7053571428571388,
+          "window_gaps": [
+            0.2142857142857224,
+            -3.625
+          ],
+          "agreement": false,
+          "venue_gap": -3.276785714285708,
+          "venue_support": true,
+          "recent5_gap": -1.1000000000000085,
+          "recent5_support": true,
+          "pooled_sd": 11.297913840300659,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G10-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "MIN",
+          "line": -0.5,
+          "hk": 1.01,
+          "delta": -3.5660714285714334,
+          "window_gaps": [
+            -4.357142857142861,
+            -2.7750000000000057
+          ],
+          "agreement": true,
+          "venue_gap": 0.3660714285714306,
+          "venue_support": false,
+          "recent5_gap": -0.7000000000000028,
+          "recent5_support": true,
+          "pooled_sd": 9.847648982177953,
+          "diagnostic_index": 0.28179314728034444,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        }
+      ],
+      "selection": {
+        "id": "B018-M10",
+        "fixture": "B018-G10",
+        "fixture_id": "401910204",
+        "market_code": "B018-G10-HT-HDC",
+        "period": "HT",
+        "kind": "HDC",
+        "side": "MIN",
+        "line": -0.5,
+        "hk": 1.01,
+        "diagnostic_index": 0.28179314728034444,
+        "venue_support": false,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "group_eligible": false,
+        "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+      },
+      "roster_context": {
+        "note": "MIN Edwards, DiVincenzo out, Kuminga questionable; GSW Curry probable, Butler out. No quantified current lineup effects.",
+        "group_excluded": true
+      },
+      "rest_days": [
+        1,
+        1
+      ],
+      "H2H_observed": []
+    },
+    {
+      "fixture_code": "B018-G11",
+      "id": "401910206",
+      "home": "LAL",
+      "away": "MEM",
+      "scheduled_start": "2026-12-28T02:00:00Z",
+      "FT": [
+        220.5,
+        0.97,
+        0.97,
+        -2.5,
+        0.99,
+        0.95
+      ],
+      "HT": [
+        113.5,
+        0.98,
+        0.94,
+        -1,
+        0.92,
+        1.01
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 111.78571428571429,
+            "away": 115.85714285714286,
+            "total": 227.64285714285717,
+            "margin": -4.071428571428569,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 110.125,
+            "away": 112.225,
+            "total": 222.35,
+            "margin": -2.0999999999999943,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 106.76111111111112,
+            "away": 111.01111111111112,
+            "total": 217.77222222222224,
+            "margin": -4.25,
+            "n": [
+              9,
+              10
+            ]
+          },
+          "w5": {
+            "home": 109.8,
+            "away": 115.3,
+            "total": 225.1,
+            "margin": -5.5,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 110.95535714285714,
+            "away": 114.04107142857143,
+            "total": 224.99642857142857,
+            "margin": -3.085714285714289
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 114.28571428571429,
+              "PA": 115.57142857142857,
+              "wins": 5,
+              "losses": 2,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 116.14285714285714,
+              "PA": 109.28571428571429,
+              "wins": 5,
+              "losses": 2,
+              "ties": 0
+            }
+          ]
+        },
+        "HT": {
+          "w7": {
+            "home": 57.42857142857143,
+            "away": 59.85714285714286,
+            "total": 117.28571428571429,
+            "margin": -2.4285714285714306,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 56.525,
+            "away": 56.45,
+            "total": 112.975,
+            "margin": 0.07499999999999574,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 54.95,
+            "away": 58.266666666666666,
+            "total": 113.21666666666667,
+            "margin": -3.316666666666663,
+            "n": [
+              9,
+              10
+            ]
+          },
+          "w5": {
+            "home": 55.8,
+            "away": 60.2,
+            "total": 116,
+            "margin": -4.400000000000006,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 56.97678571428571,
+            "away": 58.15357142857143,
+            "total": 115.13035714285715,
+            "margin": -1.176785714285721
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 60.714285714285715,
+              "PA": 60.142857142857146,
+              "wins": 4,
+              "losses": 2,
+              "ties": 1
+            },
+            {
+              "n": 7,
+              "PF": 59.57142857142857,
+              "PA": 54.142857142857146,
+              "wins": 5,
+              "losses": 2,
+              "ties": 0
+            }
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B018-G11-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 220.5,
+          "hk": 0.97,
+          "delta": 4.496428571428567,
+          "window_gaps": [
+            7.142857142857167,
+            1.8499999999999943
+          ],
+          "agreement": true,
+          "venue_gap": -2.72777777777776,
+          "venue_support": false,
+          "recent5_gap": 4.599999999999994,
+          "recent5_support": true,
+          "pooled_sd": 19.934416278912018,
+          "diagnostic_index": 0.0928043226405907,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G11-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "MEM",
+          "line": 2.5,
+          "hk": 0.95,
+          "delta": -5.585714285714289,
+          "window_gaps": [
+            -6.571428571428569,
+            -4.599999999999994
+          ],
+          "agreement": true,
+          "venue_gap": -6.75,
+          "venue_support": true,
+          "recent5_gap": -8,
+          "recent5_support": true,
+          "pooled_sd": 17.986767623000233,
+          "diagnostic_index": 0.2557435608451311,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G11-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 113.5,
+          "hk": 0.98,
+          "delta": 1.6303571428571502,
+          "window_gaps": [
+            3.785714285714292,
+            -0.5250000000000057
+          ],
+          "agreement": false,
+          "venue_gap": -0.28333333333333144,
+          "venue_support": false,
+          "recent5_gap": 2.5,
+          "recent5_support": true,
+          "pooled_sd": 10.771434886950278,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G11-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "MEM",
+          "line": 1,
+          "hk": 1.01,
+          "delta": -2.176785714285721,
+          "window_gaps": [
+            -3.4285714285714306,
+            -0.9250000000000043
+          ],
+          "agreement": true,
+          "venue_gap": -4.316666666666663,
+          "venue_support": true,
+          "recent5_gap": -5.400000000000006,
+          "recent5_support": true,
+          "pooled_sd": 11.185662591864983,
+          "diagnostic_index": 0.08269514589799362,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        }
+      ],
+      "selection": {
+        "id": "B018-M11",
+        "fixture": "B018-G11",
+        "fixture_id": "401910206",
+        "market_code": "B018-G11-FT-HDC",
+        "period": "FT",
+        "kind": "HDC",
+        "side": "MEM",
+        "line": 2.5,
+        "hk": 0.95,
+        "diagnostic_index": 0.2557435608451311,
+        "venue_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "group_eligible": false,
+        "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+      },
+      "roster_context": {
+        "note": "LAL Doncic doubtful; MEM not yet submitted, prior-day game.",
+        "group_excluded": true
+      },
+      "rest_days": [
+        1,
+        0
+      ],
+      "H2H_observed": [
+        {
+          "key": "2026-11-29|MEM|LAL",
+          "date": "2026-11-29",
+          "venue": "A",
+          "opp": "MEM",
+          "FT": [
+            103,
+            95
+          ],
+          "HT": [
+            58,
+            40
+          ],
+          "sources": [
+            "base",
+            "books1",
+            "hist"
+          ],
+          "HT_source": "books1"
+        }
+      ]
+    },
+    {
+      "fixture_code": "B018-G12",
+      "id": "401910205",
+      "home": "LAC",
+      "away": "PHI",
+      "scheduled_start": "2026-12-28T02:00:00Z",
+      "FT": [
+        222,
+        0.99,
+        0.95,
+        9.5,
+        1,
+        0.94
+      ],
+      "HT": [
+        114,
+        0.98,
+        0.94,
+        5.5,
+        0.92,
+        1.01
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 109.14285714285714,
+            "away": 110.71428571428572,
+            "total": 219.85714285714286,
+            "margin": -1.5714285714285836,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 110.2,
+            "away": 112.825,
+            "total": 223.025,
+            "margin": -2.625,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 111.65,
+            "away": 114.7625,
+            "total": 226.41250000000002,
+            "margin": -3.112499999999997,
+            "n": [
+              10,
+              8
+            ]
+          },
+          "w5": {
+            "home": 110.80000000000001,
+            "away": 113.7,
+            "total": 224.5,
+            "margin": -2.8999999999999915,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 109.67142857142858,
+            "away": 111.76964285714286,
+            "total": 221.44107142857143,
+            "margin": -2.0982142857142776
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 103.42857142857143,
+              "PA": 118,
+              "wins": 1,
+              "losses": 6,
+              "ties": 0
+            },
+            {
+              "n": 7,
+              "PF": 103.42857142857143,
+              "PA": 114.85714285714286,
+              "wins": 2,
+              "losses": 5,
+              "ties": 0
+            }
+          ]
+        },
+        "HT": {
+          "w7": {
+            "home": 58.785714285714285,
+            "away": 54.5,
+            "total": 113.28571428571428,
+            "margin": 4.285714285714285,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "w20": {
+            "home": 56.6,
+            "away": 55.725,
+            "total": 112.325,
+            "margin": 0.875,
+            "n": [
+              20,
+              20
+            ]
+          },
+          "venue": {
+            "home": 57.9875,
+            "away": 58.25,
+            "total": 116.2375,
+            "margin": -0.26250000000000284,
+            "n": [
+              10,
+              8
+            ]
+          },
+          "w5": {
+            "home": 58.1,
+            "away": 57.6,
+            "total": 115.7,
+            "margin": 0.5,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 57.69285714285714,
+            "away": 55.1125,
+            "total": 112.80535714285713,
+            "margin": 2.580357142857146
+          },
+          "n": [
+            20,
+            20
+          ],
+          "strict_window": true,
+          "strict_asof": false,
+          "team_recent7": [
+            {
+              "n": 7,
+              "PF": 54.285714285714285,
+              "PA": 56,
+              "wins": 2,
+              "losses": 4,
+              "ties": 1
+            },
+            {
+              "n": 7,
+              "PF": 53,
+              "PA": 63.285714285714285,
+              "wins": 2,
+              "losses": 5,
+              "ties": 0
+            }
+          ]
+        }
+      },
+      "markets": [
+        {
+          "code": "B018-G12-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 222,
+          "hk": 0.95,
+          "delta": -0.5589285714285666,
+          "window_gaps": [
+            -2.142857142857139,
+            1.0250000000000057
+          ],
+          "agreement": false,
+          "venue_gap": 4.412500000000023,
+          "venue_support": false,
+          "recent5_gap": 2.5,
+          "recent5_support": false,
+          "pooled_sd": 15.365390919050451,
+          "diagnostic_index": null,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G12-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "LAC",
+          "line": 9.5,
+          "hk": 1,
+          "delta": 7.401785714285722,
+          "window_gaps": [
+            7.928571428571416,
+            6.875
+          ],
+          "agreement": true,
+          "venue_gap": 6.387500000000003,
+          "venue_support": true,
+          "recent5_gap": 6.6000000000000085,
+          "recent5_support": true,
+          "pooled_sd": 16.511179473891247,
+          "diagnostic_index": 0.41638454786778145,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G12-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 114,
+          "hk": 0.94,
+          "delta": -1.1946428571428669,
+          "window_gaps": [
+            -0.7142857142857224,
+            -1.6749999999999972
+          ],
+          "agreement": true,
+          "venue_gap": 2.237499999999997,
+          "venue_support": false,
+          "recent5_gap": 1.7000000000000028,
+          "recent5_support": false,
+          "pooled_sd": 9.428932172031036,
+          "diagnostic_index": 0.07575467733286938,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        },
+        {
+          "code": "B018-G12-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "LAC",
+          "line": 5.5,
+          "hk": 0.92,
+          "delta": 8.080357142857146,
+          "window_gaps": [
+            9.785714285714285,
+            6.375
+          ],
+          "agreement": true,
+          "venue_gap": 5.237499999999997,
+          "venue_support": true,
+          "recent5_gap": 6,
+          "recent5_support": true,
+          "pooled_sd": 12.161610169083776,
+          "diagnostic_index": 0.5241904576259145,
+          "full_window": true,
+          "grade": "U",
+          "p": null,
+          "EV": null,
+          "status": "PAPER_DIAGNOSTIC"
+        }
+      ],
+      "selection": {
+        "id": "B018-M12",
+        "fixture": "B018-G12",
+        "fixture_id": "401910205",
+        "market_code": "B018-G12-HT-HDC",
+        "period": "HT",
+        "kind": "HDC",
+        "side": "LAC",
+        "line": 5.5,
+        "hk": 0.92,
+        "diagnostic_index": 0.5241904576259145,
+        "venue_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "group_eligible": false,
+        "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+      },
+      "roster_context": {
+        "note": "PHI Embiid doubtful; LAC not yet submitted, prior-day game.",
+        "group_excluded": true
+      },
+      "rest_days": [
+        0,
+        1
+      ],
+      "H2H_observed": []
+    }
+  ],
+  "research_markers": [
+    {
+      "id": "B018-M01",
+      "fixture": "B018-G01",
+      "fixture_id": "401910195",
+      "market_code": "B018-G01-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "OKC",
+      "line": 17.5,
+      "hk": 0.93,
+      "diagnostic_index": 1.0609597826389834,
+      "venue_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "group_eligible": false,
+      "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+    },
+    {
+      "id": "B018-M02",
+      "fixture": "B018-G02",
+      "fixture_id": "401910199",
+      "market_code": "B018-G02-HT-HDC",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "MIL",
+      "line": 4.5,
+      "hk": 0.99,
+      "diagnostic_index": 0.03320668277064248,
+      "venue_support": false,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "group_eligible": false,
+      "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+    },
+    {
+      "id": "B018-M03",
+      "fixture": "B018-G03",
+      "fixture_id": "401910196",
+      "market_code": "B018-G03-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "WAS",
+      "line": 9.5,
+      "hk": 1.01,
+      "diagnostic_index": 0.4680546249673687,
+      "venue_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "group_eligible": true,
+      "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+    },
+    {
+      "id": "B018-M04",
+      "fixture": "B018-G04",
+      "fixture_id": "401910197",
+      "market_code": "B018-G04-FT-TX",
+      "period": "FT",
+      "kind": "TX",
+      "side": "OVER",
+      "line": 216,
+      "hk": 0.99,
+      "diagnostic_index": 0.5861932431863716,
+      "venue_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "group_eligible": false,
+      "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+    },
+    {
+      "id": "B018-M05",
+      "fixture": "B018-G05",
+      "fixture_id": "401910198",
+      "market_code": "B018-G05-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "BKN",
+      "line": 10.5,
+      "hk": 0.98,
+      "diagnostic_index": 1.319424680963839,
+      "venue_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "group_eligible": true,
+      "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+    },
+    {
+      "id": "B018-M06",
+      "fixture": "B018-G06",
+      "fixture_id": "401910200",
+      "market_code": "B018-G06-FT-TX",
+      "period": "FT",
+      "kind": "TX",
+      "side": "UNDER",
+      "line": 235.5,
+      "hk": 0.96,
+      "diagnostic_index": 0.031264704020215105,
+      "venue_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "group_eligible": true,
+      "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+    },
+    {
+      "id": "B018-M07",
+      "fixture": "B018-G07",
+      "fixture_id": "401910201",
+      "market_code": "B018-G07-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "POR",
+      "line": 2,
+      "hk": 0.98,
+      "diagnostic_index": 0.10141710688015566,
+      "venue_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "group_eligible": false,
+      "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+    },
+    {
+      "id": "B018-M08",
+      "fixture": "B018-G08",
+      "fixture_id": "401910202",
+      "market_code": "B018-G08-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "ATL",
+      "line": 5,
+      "hk": 0.97,
+      "diagnostic_index": 0.2128997920785686,
+      "venue_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "group_eligible": false,
+      "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+    },
+    {
+      "id": "B018-M09",
+      "fixture": "B018-G09",
+      "fixture_id": "401910203",
+      "market_code": "B018-G09-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "IND",
+      "line": 11,
+      "hk": 0.96,
+      "diagnostic_index": 0.7150258787534765,
+      "venue_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "group_eligible": false,
+      "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+    },
+    {
+      "id": "B018-M10",
+      "fixture": "B018-G10",
+      "fixture_id": "401910204",
+      "market_code": "B018-G10-HT-HDC",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "MIN",
+      "line": -0.5,
+      "hk": 1.01,
+      "diagnostic_index": 0.28179314728034444,
+      "venue_support": false,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "group_eligible": false,
+      "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+    },
+    {
+      "id": "B018-M11",
+      "fixture": "B018-G11",
+      "fixture_id": "401910206",
+      "market_code": "B018-G11-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "MEM",
+      "line": 2.5,
+      "hk": 0.95,
+      "diagnostic_index": 0.2557435608451311,
+      "venue_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "group_eligible": false,
+      "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+    },
+    {
+      "id": "B018-M12",
+      "fixture": "B018-G12",
+      "fixture_id": "401910205",
+      "market_code": "B018-G12-HT-HDC",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "LAC",
+      "line": 5.5,
+      "hk": 0.92,
+      "diagnostic_index": 0.5241904576259145,
+      "venue_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "group_eligible": false,
+      "selection_note": "Highest concordant descriptive index; no calibrated ranking; separate roster, venue and recent5 counterevidence"
+    }
+  ],
+  "groups": [
+    {
+      "id": "B018-R1-D1",
+      "markers": [
+        "B018-M05",
+        "B018-M03",
+        "B018-M06"
+      ],
+      "legs": [
+        {
+          "code": "B018-G05-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "BKN",
+          "line": 10.5,
+          "hk": 0.98
+        },
+        {
+          "code": "B018-G03-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "WAS",
+          "line": 9.5,
+          "hk": 1.01
+        },
+        {
+          "code": "B018-G06-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 235.5,
+          "hk": 0.96
+        }
+      ],
+      "decimal_product": 7.800407999999999,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null
+    }
+  ],
+  "group_cap": 1,
+  "group_note": "Only concordant venue/recent5 and without material unmodeled lineup counterevidence; do not force. Three distinct games per group; group criterion qualitative and unvalidated. No group if fewer than 3 eligible.",
+  "primary_eligible": false,
+  "weights_changed": false,
+  "champion_changed": false,
+  "postmortem": "P18",
+  "limitations": [
+    "Archived schedule PRE, actual start not independently verified",
+    "Date-only historical cohort, calendar completeness and publication timestamps not independently certified",
+    "No calibrated probabilities; roster notes not quantified; missing team injury submissions",
+    "No current-season pace/rotation model or full pipeline execution; direct JS replay",
+    "Original bookmaker, odds publication and financial settlement terms not verified"
+  ],
+  "longitudinal": {
+    "preanalysis": [
+      "ERR-HISTORY-01: all 37 missing HT team observations filled through 26 public secondary sources, matched FT arithmetic; source publication and schedule completeness remain unverified",
+      "ERR-PROVENANCE-01: quote time/book unknown, actual tipoffs not verified",
+      "ERR-ROSTER-01: known significant absences and missing reports; no fitted effects",
+      "ERR-SELECTION-EVAL-01: separate venue/recent5 contradictions, no claim selection advantage",
+      "ERR-SCORE-VARIANCE-01: retain period-specific signed residuals; no CBA home-margin correction transferred to NBA"
+    ]
+  }
+}
