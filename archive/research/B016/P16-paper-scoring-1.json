@@ -1,0 +1,1832 @@
+{
+  "schema": 1,
+  "batch": "B016",
+  "revision": "P16-paper-scoring-1",
+  "postmortem": "P16",
+  "engine": "B1.4.4",
+  "as_of_request_vn": "2026-12-27T15:09:00+07:00",
+  "status": "PAPER_OUTCOME_COMPLETE",
+  "source_predictions": [
+    {
+      "path": "archive/research/B016/R1-paper-engine-analysis.json",
+      "blob_sha": "86c494118baf42c5e10e212bdeb89aaa1622c499"
+    },
+    {
+      "path": "archive/research/B016/2026-12-27-NBA-user-snapshot.json",
+      "blob_sha": "9bed3cfac910a5afc7d328851ff53be8de118119"
+    },
+    {
+      "path": "archive/research/B016/R1-computed-evidence.json",
+      "blob_sha": "ab935908f97e916debe7dcbc723887ac486127a5"
+    }
+  ],
+  "source_results": [
+    {
+      "path": "archive/daily/run-52064799309-1/summary.json",
+      "blob_sha": "c5629c08eddde9835970dc3b149432fd8ffb8ce9"
+    },
+    {
+      "path": "archive/daily/run-52064799309-1/2026-12-26/NBA.json",
+      "blob_sha": "87196be21cd80e82d334f59d499dd064eaae4f0d"
+    },
+    {
+      "path": "archive/daily/run-52064799309-1/2026-12-26/periods-NBA.json",
+      "blob_sha": "6e666b91cb4e21a8a0b4a9e5f5336a5371439ee0"
+    }
+  ],
+  "freeze": {
+    "commit": "4baed29a0f794e097af59ba88e02068cfa041acb",
+    "blob_sha": "86c494118baf42c5e10e212bdeb89aaa1622c499",
+    "committer_at": "2026-12-26T18:21:59Z",
+    "all_7_before_scheduled": true,
+    "all_7_before_reported_tipoff": true,
+    "tipoff_source": "PlainTextSports (secondary, not independently certified)",
+    "quote_timestamp_verified": false,
+    "bookmaker_settlement_verified": false
+  },
+  "P1": {
+    "rows": [
+      {
+        "fixture": "B016-G01",
+        "fixture_id": "401910188",
+        "home": "ATL",
+        "away": "CHA",
+        "scheduled_start": "2026-12-27T03:30:00+07:00",
+        "actual": {
+          "HT": [
+            66,
+            62
+          ],
+          "FT": [
+            107,
+            111
+          ],
+          "quarters": [
+            [
+              37,
+              29,
+              23,
+              18
+            ],
+            [
+              36,
+              26,
+              30,
+              19
+            ]
+          ],
+          "OT_periods": 0,
+          "tipoff_reported": "2026-12-27T03:40:00+07:00",
+          "tipoff_source": "https://plaintextsports.com/nba/2026-12-26/cha-atl",
+          "tipoff_independently_verified": false,
+          "source_tier": "OFFICIAL_PERIODS_AND_PROVIDER_MATCH",
+          "collector_final_match": true,
+          "collector_observed_at": "2026-12-27T05:48:44.377159+00:00",
+          "official_url": "https://www.nba.com/game/cha-vs-atl-0022600439",
+          "nba_game_id": "0022600439",
+          "supplementary_sources": [
+            "https://plaintextsports.com/nba/2026-12-26/cha-atl"
+          ]
+        },
+        "markets": [
+          {
+            "code": "B016-G01-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 211.5,
+            "hk": 0.96,
+            "delta": 7.696428571428555,
+            "window_gaps": [
+              6.642857142857167,
+              8.75
+            ],
+            "venue_gap": 8.295454545454561,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.34812339786497426,
+            "full_window": true,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B016-M01",
+            "settlement_margin": 6.5,
+            "paper_profit": 0.96
+          },
+          {
+            "code": "B016-G01-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "CHA",
+            "line": 5.5,
+            "hk": 0.94,
+            "delta": -6.792857142857159,
+            "window_gaps": [
+              -9.785714285714292,
+              -3.8000000000000114
+            ],
+            "venue_gap": -2.4886363636363598,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.2832540115004362,
+            "full_window": true,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 9.5,
+            "paper_profit": 0.94
+          },
+          {
+            "code": "B016-G01-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 108.5,
+            "hk": 0.95,
+            "delta": 4.4820488721804566,
+            "window_gaps": [
+              4.428571428571416,
+              4.535526315789468
+            ],
+            "venue_gap": 5.4715909090909065,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.38535341857140154,
+            "full_window": false,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 19.5,
+            "paper_profit": 0.95
+          },
+          {
+            "code": "B016-G01-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "CHA",
+            "line": 2.5,
+            "hk": 0.96,
+            "delta": -3.369078947368429,
+            "window_gaps": [
+              -4.000000000000007,
+              -2.738157894736844
+            ],
+            "venue_gap": -2.176136363636367,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.29629030756075825,
+            "full_window": false,
+            "grade": "L",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -1.5,
+            "paper_profit": -1
+          }
+        ],
+        "forecasts": {
+          "FT": {
+            "home": 108.9517857142857,
+            "away": 110.24464285714286,
+            "total": 219.19642857142856,
+            "margin": -1.2928571428571587
+          },
+          "HT": {
+            "home": 56.05648496240601,
+            "away": 56.92556390977444,
+            "total": 112.98204887218046,
+            "margin": -0.8690789473684291
+          }
+        },
+        "errors": {
+          "FT": {
+            "total": -1.1964285714285552,
+            "margin": -2.7071428571428413,
+            "home": -1.9517857142857054,
+            "away": 0.755357142857136,
+            "market_total": 6.5,
+            "market_margin": -9.5
+          },
+          "HT": {
+            "total": 15.017951127819543,
+            "margin": 4.869078947368429,
+            "home": 9.94351503759399,
+            "away": 5.074436090225561,
+            "market_total": 19.5,
+            "market_margin": 1.5
+          }
+        }
+      },
+      {
+        "fixture": "B016-G02",
+        "fixture_id": "401910189",
+        "home": "UTA",
+        "away": "IND",
+        "scheduled_start": "2026-12-27T05:00:00+07:00",
+        "actual": {
+          "HT": [
+            49,
+            61
+          ],
+          "FT": [
+            114,
+            118
+          ],
+          "quarters": [
+            [
+              17,
+              32,
+              34,
+              31
+            ],
+            [
+              27,
+              34,
+              36,
+              21
+            ]
+          ],
+          "OT_periods": 0,
+          "tipoff_reported": "2026-12-27T05:11:00+07:00",
+          "tipoff_source": "https://plaintextsports.com/nba/2026-12-26/ind-uta",
+          "tipoff_independently_verified": false,
+          "source_tier": "OFFICIAL_PERIODS_AND_PROVIDER_MATCH",
+          "collector_final_match": true,
+          "collector_observed_at": "2026-12-27T05:48:44.377159+00:00",
+          "official_url": "https://www.nba.com/game/0022600440-pacers-vs-jazz-salt-lake-city-ut-12-26-2026?watch=",
+          "nba_game_id": "0022600440",
+          "supplementary_sources": [
+            "https://plaintextsports.com/nba/2026-12-26/ind-uta"
+          ]
+        },
+        "markets": [
+          {
+            "code": "B016-G02-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 232.5,
+            "hk": 0.95,
+            "delta": -1.4803571428571445,
+            "window_gaps": [
+              0.2142857142857224,
+              -3.1750000000000114
+            ],
+            "venue_gap": -2.292929292929273,
+            "agreement": false,
+            "venue_support": true,
+            "diagnostic_index": 0,
+            "full_window": true,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 0.5,
+            "paper_profit": 0.95
+          },
+          {
+            "code": "B016-G02-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "IND",
+            "line": -2.5,
+            "hk": 0.93,
+            "delta": -3.5196428571428555,
+            "window_gaps": [
+              -6.214285714285722,
+              -0.8250000000000028
+            ],
+            "venue_gap": -0.7777777777777857,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.05740753309358617,
+            "full_window": true,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 1.5,
+            "paper_profit": 0.93
+          },
+          {
+            "code": "B016-G02-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 113,
+            "hk": 0.94,
+            "delta": 3.607142857142861,
+            "window_gaps": [
+              5.214285714285722,
+              2
+            ],
+            "venue_gap": 2.6212121212121247,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.19766073824070488,
+            "full_window": true,
+            "grade": "L",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -3,
+            "paper_profit": -1
+          },
+          {
+            "code": "B016-G02-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "IND",
+            "line": -1,
+            "hk": 0.93,
+            "delta": -3.1392857142857054,
+            "window_gaps": [
+              -3.9285714285714235,
+              -2.3499999999999943
+            ],
+            "venue_gap": -2.1666666666666643,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.23449804143467723,
+            "full_window": true,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B016-M02",
+            "settlement_margin": 11,
+            "paper_profit": 0.93
+          }
+        ],
+        "forecasts": {
+          "FT": {
+            "home": 112.5,
+            "away": 118.51964285714286,
+            "total": 231.01964285714286,
+            "margin": -6.0196428571428555
+          },
+          "HT": {
+            "home": 56.23392857142858,
+            "away": 60.37321428571428,
+            "total": 116.60714285714286,
+            "margin": -4.139285714285705
+          }
+        },
+        "errors": {
+          "FT": {
+            "total": 0.9803571428571445,
+            "margin": 2.0196428571428555,
+            "home": 1.5,
+            "away": -0.5196428571428555,
+            "market_total": -0.5,
+            "market_margin": -1.5
+          },
+          "HT": {
+            "total": -6.607142857142861,
+            "margin": -7.860714285714295,
+            "home": -7.233928571428578,
+            "away": 0.6267857142857167,
+            "market_total": -3,
+            "market_margin": -11
+          }
+        }
+      },
+      {
+        "fixture": "B016-G03",
+        "fixture_id": "401910190",
+        "home": "BKN",
+        "away": "NOP",
+        "scheduled_start": "2026-12-27T06:00:00+07:00",
+        "actual": {
+          "HT": [
+            57,
+            55
+          ],
+          "FT": [
+            113,
+            110
+          ],
+          "quarters": [
+            [
+              28,
+              29,
+              24,
+              32
+            ],
+            [
+              27,
+              28,
+              22,
+              33
+            ]
+          ],
+          "OT_periods": 0,
+          "tipoff_reported": "2026-12-27T06:10:00+07:00",
+          "tipoff_source": "https://plaintextsports.com/nba/2026-12-26/nop-bkn",
+          "tipoff_independently_verified": false,
+          "source_tier": "OFFICIAL_PERIODS_AND_PROVIDER_MATCH",
+          "collector_final_match": true,
+          "collector_observed_at": "2026-12-27T05:48:44.377159+00:00",
+          "official_url": "https://www.nba.com/game/0022600441-pelicans-vs-nets-brooklyn-ny-12-26-2026?watch=",
+          "nba_game_id": "0022600441",
+          "supplementary_sources": [
+            "https://plaintextsports.com/nba/2026-12-26/nop-bkn"
+          ]
+        },
+        "markets": [
+          {
+            "code": "B016-G03-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 225.5,
+            "hk": 0.96,
+            "delta": -6.5517857142857,
+            "window_gaps": [
+              -12.428571428571416,
+              -0.6750000000000114
+            ],
+            "venue_gap": -3.625,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.03943231892829099,
+            "full_window": true,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 2.5,
+            "paper_profit": 0.96
+          },
+          {
+            "code": "B016-G03-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "BKN",
+            "line": -1.5,
+            "hk": 0.98,
+            "delta": 0.8767857142857025,
+            "window_gaps": [
+              1.4285714285714164,
+              0.32500000000000284
+            ],
+            "venue_gap": -2.318181818181813,
+            "agreement": true,
+            "venue_support": false,
+            "diagnostic_index": 0.03655984787508855,
+            "full_window": true,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 1.5,
+            "paper_profit": 0.98
+          },
+          {
+            "code": "B016-G03-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 115.5,
+            "hk": 0.97,
+            "delta": -5.6181390977443755,
+            "window_gaps": [
+              -9.142857142857139,
+              -2.0934210526315837
+            ],
+            "venue_gap": -4.441558441558442,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.1907431247062436,
+            "full_window": false,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B016-M03",
+            "settlement_margin": 3.5,
+            "paper_profit": 0.97
+          },
+          {
+            "code": "B016-G03-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "BKN",
+            "line": -0.5,
+            "hk": 0.96,
+            "delta": 1.4350563909774436,
+            "window_gaps": [
+              2.5714285714285765,
+              0.2986842105263179
+            ],
+            "venue_gap": -1.7662337662337677,
+            "agreement": true,
+            "venue_support": false,
+            "diagnostic_index": 0.04012718724220597,
+            "full_window": false,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 1.5,
+            "paper_profit": 0.96
+          }
+        ],
+        "forecasts": {
+          "FT": {
+            "home": 110.6625,
+            "away": 108.28571428571429,
+            "total": 218.9482142857143,
+            "margin": 2.3767857142857025
+          },
+          "HT": {
+            "home": 55.90845864661654,
+            "away": 53.973402255639094,
+            "total": 109.88186090225562,
+            "margin": 1.9350563909774436
+          }
+        },
+        "errors": {
+          "FT": {
+            "total": 4.0517857142857,
+            "margin": 0.6232142857142975,
+            "home": 2.3375000000000057,
+            "away": 1.7142857142857082,
+            "market_total": -2.5,
+            "market_margin": 1.5
+          },
+          "HT": {
+            "total": 2.1181390977443755,
+            "margin": 0.06494360902255636,
+            "home": 1.0915413533834624,
+            "away": 1.026597744360906,
+            "market_total": -3.5,
+            "market_margin": 1.5
+          }
+        }
+      },
+      {
+        "fixture": "B016-G04",
+        "fixture_id": "401910191",
+        "home": "ORL",
+        "away": "TOR",
+        "scheduled_start": "2026-12-27T07:00:00+07:00",
+        "actual": {
+          "HT": [
+            43,
+            53
+          ],
+          "FT": [
+            94,
+            84
+          ],
+          "quarters": [
+            [
+              25,
+              18,
+              28,
+              23
+            ],
+            [
+              22,
+              31,
+              13,
+              18
+            ]
+          ],
+          "OT_periods": 0,
+          "tipoff_reported": "2026-12-27T07:12:00+07:00",
+          "tipoff_source": "https://plaintextsports.com/nba/2026-12-26/tor-orl",
+          "tipoff_independently_verified": false,
+          "source_tier": "OFFICIAL_PERIODS_AND_PROVIDER_MATCH",
+          "collector_final_match": true,
+          "collector_observed_at": "2026-12-27T05:48:44.377159+00:00",
+          "official_url": "https://www.nba.com/game/0022600442-raptors-vs-magic-orlando-fl-12-26-2026?watch=",
+          "nba_game_id": "0022600442",
+          "supplementary_sources": [
+            "https://plaintextsports.com/nba/2026-12-26/tor-orl"
+          ]
+        },
+        "markets": [
+          {
+            "code": "B016-G04-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 215.5,
+            "hk": 0.98,
+            "delta": 4.398214285714289,
+            "window_gaps": [
+              5.571428571428555,
+              3.2249999999999943
+            ],
+            "venue_gap": 10.430555555555571,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.17130315307643865,
+            "full_window": true,
+            "grade": "L",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -37.5,
+            "paper_profit": -1
+          },
+          {
+            "code": "B016-G04-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "ORL",
+            "line": -3.5,
+            "hk": 0.93,
+            "delta": 2.594642857142844,
+            "window_gaps": [
+              4.714285714285708,
+              0.4749999999999943
+            ],
+            "venue_gap": 1.3611111111111143,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.0265513317607813,
+            "full_window": true,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 6.5,
+            "paper_profit": 0.93
+          },
+          {
+            "code": "B016-G04-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 104.5,
+            "hk": 0.94,
+            "delta": 6.27100840336135,
+            "window_gaps": [
+              7.571428571428569,
+              4.970588235294116
+            ],
+            "venue_gap": 7.142857142857139,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.6833770748087722,
+            "full_window": false,
+            "grade": "L",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B016-M04",
+            "settlement_margin": -8.5,
+            "paper_profit": -1
+          },
+          {
+            "code": "B016-G04-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "ORL",
+            "line": -2,
+            "hk": 0.99,
+            "delta": 0.9535480859010264,
+            "window_gaps": [
+              2.214285714285708,
+              -0.3071895424836555
+            ],
+            "venue_gap": -0.1964285714285765,
+            "agreement": false,
+            "venue_support": false,
+            "diagnostic_index": 0,
+            "full_window": false,
+            "grade": "L",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -12,
+            "paper_profit": -1
+          }
+        ],
+        "forecasts": {
+          "FT": {
+            "home": 112.99642857142857,
+            "away": 106.90178571428572,
+            "total": 219.8982142857143,
+            "margin": 6.094642857142844
+          },
+          "HT": {
+            "home": 56.862278244631185,
+            "away": 53.90873015873016,
+            "total": 110.77100840336135,
+            "margin": 2.9535480859010264
+          }
+        },
+        "errors": {
+          "FT": {
+            "total": -41.89821428571429,
+            "margin": 3.905357142857156,
+            "home": -18.996428571428567,
+            "away": -22.901785714285722,
+            "market_total": -37.5,
+            "market_margin": 6.5
+          },
+          "HT": {
+            "total": -14.77100840336135,
+            "margin": -12.953548085901026,
+            "home": -13.862278244631185,
+            "away": -0.9087301587301582,
+            "market_total": -8.5,
+            "market_margin": -12
+          }
+        }
+      },
+      {
+        "fixture": "B016-G05",
+        "fixture_id": "401910193",
+        "home": "DAL",
+        "away": "PHX",
+        "scheduled_start": "2026-12-27T08:00:00+07:00",
+        "actual": {
+          "HT": [
+            52,
+            55
+          ],
+          "FT": [
+            117,
+            109
+          ],
+          "quarters": [
+            [
+              29,
+              23,
+              32,
+              33
+            ],
+            [
+              29,
+              26,
+              34,
+              20
+            ]
+          ],
+          "OT_periods": 0,
+          "tipoff_reported": "2026-12-27T08:10:00+07:00",
+          "tipoff_source": "https://plaintextsports.com/nba/2026-12-26/phx-dal",
+          "tipoff_independently_verified": false,
+          "source_tier": "OFFICIAL_FT_AND_PROVIDER_PERIODS_CORROBORATED",
+          "collector_final_match": true,
+          "collector_observed_at": "2026-12-27T05:48:44.377159+00:00",
+          "official_url": "https://www.nba.com/game/phx-vs-dal-0022600444/blueprint",
+          "nba_game_id": "0022600444",
+          "supplementary_sources": [
+            "https://plaintextsports.com/nba/2026-12-26/phx-dal"
+          ]
+        },
+        "markets": [
+          {
+            "code": "B016-G05-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 221,
+            "hk": 0.97,
+            "delta": 5.341071428571411,
+            "window_gaps": [
+              6.357142857142861,
+              4.324999999999989
+            ],
+            "venue_gap": 3.8136363636363626,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.27475650269647467,
+            "full_window": true,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B016-M05",
+            "settlement_margin": 5,
+            "paper_profit": 0.97
+          },
+          {
+            "code": "B016-G05-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "DAL",
+            "line": -2.5,
+            "hk": 0.97,
+            "delta": 1.0089285714285694,
+            "window_gaps": [
+              3.142857142857139,
+              -1.125
+            ],
+            "venue_gap": 0.3772727272727252,
+            "agreement": false,
+            "venue_support": true,
+            "diagnostic_index": 0,
+            "full_window": true,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 5.5,
+            "paper_profit": 0.97
+          },
+          {
+            "code": "B016-G05-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 114,
+            "hk": 0.96,
+            "delta": -1.3293650793650897,
+            "window_gaps": [
+              -0.7142857142857224,
+              -1.9444444444444429
+            ],
+            "venue_gap": -3.333333333333343,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.07140307488254181,
+            "full_window": false,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 7,
+            "paper_profit": 0.96
+          },
+          {
+            "code": "B016-G05-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "PHX",
+            "line": 1.5,
+            "hk": 0.95,
+            "delta": -1.2936507936507908,
+            "window_gaps": [
+              -0.6428571428571388,
+              -1.9444444444444429
+            ],
+            "venue_gap": -1.6111111111111072,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.057914050687900454,
+            "full_window": false,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 4.5,
+            "paper_profit": 0.95
+          }
+        ],
+        "forecasts": {
+          "FT": {
+            "home": 114.925,
+            "away": 111.41607142857143,
+            "total": 226.3410714285714,
+            "margin": 3.5089285714285694
+          },
+          "HT": {
+            "home": 56.43849206349206,
+            "away": 56.232142857142854,
+            "total": 112.67063492063491,
+            "margin": 0.20634920634920917
+          }
+        },
+        "errors": {
+          "FT": {
+            "total": -0.3410714285714107,
+            "margin": 4.491071428571431,
+            "home": 2.075000000000003,
+            "away": -2.4160714285714278,
+            "market_total": 5,
+            "market_margin": 5.5
+          },
+          "HT": {
+            "total": -5.67063492063491,
+            "margin": -3.206349206349209,
+            "home": -4.438492063492063,
+            "away": -1.232142857142854,
+            "market_total": -7,
+            "market_margin": -4.5
+          }
+        }
+      },
+      {
+        "fixture": "B016-G06",
+        "fixture_id": "401910192",
+        "home": "CHI",
+        "away": "DET",
+        "scheduled_start": "2026-12-27T08:00:00+07:00",
+        "actual": {
+          "HT": [
+            58,
+            63
+          ],
+          "FT": [
+            106,
+            115
+          ],
+          "quarters": [
+            [
+              30,
+              28,
+              25,
+              23
+            ],
+            [
+              36,
+              27,
+              28,
+              24
+            ]
+          ],
+          "OT_periods": 0,
+          "tipoff_reported": "2026-12-27T08:10:00+07:00",
+          "tipoff_source": "https://plaintextsports.com/nba/2026-12-26/det-chi",
+          "tipoff_independently_verified": false,
+          "source_tier": "OFFICIAL_PERIODS_AND_PROVIDER_MATCH",
+          "collector_final_match": true,
+          "collector_observed_at": "2026-12-27T05:48:44.377159+00:00",
+          "official_url": "https://www.nba.com/game/0022600443-pistons-vs-bulls-chicago-il-12-26-2026?watch=",
+          "nba_game_id": "0022600443",
+          "supplementary_sources": [
+            "https://plaintextsports.com/nba/2026-12-26/det-chi"
+          ]
+        },
+        "markets": [
+          {
+            "code": "B016-G06-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 225.5,
+            "hk": 0.98,
+            "delta": 3.7714285714286007,
+            "window_gaps": [
+              7.142857142857167,
+              0.4000000000000057
+            ],
+            "venue_gap": 3.590909090909122,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.03420404120188758,
+            "full_window": true,
+            "grade": "L",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -4.5,
+            "paper_profit": -1
+          },
+          {
+            "code": "B016-G06-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "CHI",
+            "line": 4.5,
+            "hk": 0.97,
+            "delta": 8.33214285714287,
+            "window_gaps": [
+              10.714285714285708,
+              5.950000000000017
+            ],
+            "venue_gap": 5.318181818181827,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.3429251737426995,
+            "full_window": true,
+            "grade": "L",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B016-M06",
+            "settlement_margin": -4.5,
+            "paper_profit": -1
+          },
+          {
+            "code": "B016-G06-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 117,
+            "hk": 0.95,
+            "delta": -1.6691729323308238,
+            "window_gaps": [
+              0.7142857142857224,
+              -4.05263157894737
+            ],
+            "venue_gap": 2.5875000000000057,
+            "agreement": false,
+            "venue_support": false,
+            "diagnostic_index": 0,
+            "full_window": false,
+            "grade": "L",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -4,
+            "paper_profit": -1
+          },
+          {
+            "code": "B016-G06-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "CHI",
+            "line": 2,
+            "hk": 0.97,
+            "delta": 2.3150845864661704,
+            "window_gaps": [
+              2.857142857142854,
+              1.7730263157894797
+            ],
+            "venue_gap": 0.38749999999999574,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.14527519155289262,
+            "full_window": false,
+            "grade": "L",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -3,
+            "paper_profit": -1
+          }
+        ],
+        "forecasts": {
+          "FT": {
+            "home": 116.55178571428573,
+            "away": 112.71964285714286,
+            "total": 229.2714285714286,
+            "margin": 3.8321428571428697
+          },
+          "HT": {
+            "home": 57.82295582706767,
+            "away": 57.5078712406015,
+            "total": 115.33082706766918,
+            "margin": 0.31508458646617044
+          }
+        },
+        "errors": {
+          "FT": {
+            "total": -8.2714285714286,
+            "margin": -12.83214285714287,
+            "home": -10.551785714285728,
+            "away": 2.2803571428571416,
+            "market_total": -4.5,
+            "market_margin": -4.5
+          },
+          "HT": {
+            "total": 5.669172932330824,
+            "margin": -5.31508458646617,
+            "home": 0.17704417293232666,
+            "away": 5.492128759398497,
+            "market_total": 4,
+            "market_margin": -3
+          }
+        }
+      },
+      {
+        "fixture": "B016-G07",
+        "fixture_id": "401910194",
+        "home": "LAC",
+        "away": "MEM",
+        "scheduled_start": "2026-12-27T10:30:00+07:00",
+        "actual": {
+          "HT": [
+            47,
+            68
+          ],
+          "FT": [
+            100,
+            122
+          ],
+          "quarters": [
+            [
+              19,
+              28,
+              31,
+              22
+            ],
+            [
+              32,
+              36,
+              31,
+              23
+            ]
+          ],
+          "OT_periods": 0,
+          "tipoff_reported": "2026-12-27T10:40:00+07:00",
+          "tipoff_source": "https://plaintextsports.com/nba/2026-12-26/mem-lac",
+          "tipoff_independently_verified": false,
+          "source_tier": "OFFICIAL_FT_AND_CORROBORATED_HT",
+          "collector_final_match": false,
+          "collector_observed_at": "2026-12-27T05:48:41.897283+00:00",
+          "official_url": "https://www.nba.com/game/mem-vs-lac-0022600445/blueprint",
+          "nba_game_id": "0022600445",
+          "supplementary_sources": [
+            "https://plaintextsports.com/nba/2026-12-26/mem-lac",
+            "https://sports.yahoo.com/nba/articles/grizzlies-remain-comfortable-road-cruise-061251469.html",
+            "https://www.basktball.com/clippers/2026-27/30"
+          ]
+        },
+        "markets": [
+          {
+            "code": "B016-G07-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 222,
+            "hk": 0.96,
+            "delta": 1.414285714285711,
+            "window_gaps": [
+              3.9285714285714164,
+              -1.1000000000000227
+            ],
+            "venue_gap": -0.38888888888891415,
+            "agreement": false,
+            "venue_support": false,
+            "diagnostic_index": 0,
+            "full_window": true,
+            "grade": "P",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 0,
+            "paper_profit": 0
+          },
+          {
+            "code": "B016-G07-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "MEM",
+            "line": -9,
+            "hk": 0.97,
+            "delta": -0.2142857142857082,
+            "window_gaps": [
+              -1.9285714285714164,
+              1.5000000000000142
+            ],
+            "venue_gap": 3.055555555555557,
+            "agreement": false,
+            "venue_support": false,
+            "diagnostic_index": 0,
+            "full_window": true,
+            "grade": "W",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 13,
+            "paper_profit": 0.97
+          },
+          {
+            "code": "B016-G07-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 114.5,
+            "hk": 0.95,
+            "delta": -3.8401785714285666,
+            "window_gaps": [
+              -2.142857142857139,
+              -5.537499999999994
+            ],
+            "venue_gap": -7.7777777777777715,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.1597402723132841,
+            "full_window": false,
+            "grade": "L",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B016-M07",
+            "settlement_margin": -0.5,
+            "paper_profit": -1
+          },
+          {
+            "code": "B016-G07-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "LAC",
+            "line": 4.5,
+            "hk": 1.01,
+            "delta": 2.6464285714285722,
+            "window_gaps": [
+              1.1428571428571388,
+              4.149999999999999
+            ],
+            "venue_gap": 3.24444444444444,
+            "agreement": true,
+            "venue_support": true,
+            "diagnostic_index": 0.08384129192601018,
+            "full_window": false,
+            "grade": "L",
+            "p": null,
+            "EV": null,
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -16.5,
+            "paper_profit": -1
+          }
+        ],
+        "forecasts": {
+          "FT": {
+            "home": 107.1,
+            "away": 116.3142857142857,
+            "total": 223.4142857142857,
+            "margin": -9.214285714285708
+          },
+          "HT": {
+            "home": 54.403125,
+            "away": 56.25669642857143,
+            "total": 110.65982142857143,
+            "margin": -1.8535714285714278
+          }
+        },
+        "errors": {
+          "FT": {
+            "total": -1.414285714285711,
+            "margin": -12.785714285714292,
+            "home": -7.099999999999994,
+            "away": 5.6857142857142975,
+            "market_total": 0,
+            "market_margin": -13
+          },
+          "HT": {
+            "total": 4.340178571428567,
+            "margin": -19.146428571428572,
+            "home": -7.403125000000003,
+            "away": 11.74330357142857,
+            "market_total": 0.5,
+            "market_margin": -16.5
+          }
+        }
+      }
+    ],
+    "counts": {
+      "all": {
+        "n": 28,
+        "W": 16,
+        "L": 11,
+        "P": 1,
+        "paper_profit": 4.2799999999999985,
+        "paper_roi": 0.1528571428571428
+      },
+      "selected": {
+        "n": 7,
+        "W": 4,
+        "L": 3,
+        "P": 0,
+        "paper_profit": 0.8300000000000001,
+        "paper_roi": 0.11857142857142858
+      },
+      "unselected": {
+        "n": 21,
+        "W": 12,
+        "L": 8,
+        "P": 1,
+        "paper_profit": 3.4499999999999993,
+        "paper_roi": 0.16428571428571426
+      },
+      "FT": {
+        "n": 14,
+        "W": 10,
+        "L": 3,
+        "P": 1,
+        "paper_profit": 6.56,
+        "paper_roi": 0.4685714285714285
+      },
+      "HT": {
+        "n": 14,
+        "W": 6,
+        "L": 8,
+        "P": 0,
+        "paper_profit": -2.2800000000000002,
+        "paper_roi": -0.16285714285714287
+      },
+      "total": {
+        "n": 14,
+        "W": 7,
+        "L": 6,
+        "P": 1,
+        "paper_profit": 0.7199999999999998,
+        "paper_roi": 0.051428571428571414
+      },
+      "handicap": {
+        "n": 14,
+        "W": 9,
+        "L": 5,
+        "P": 0,
+        "paper_profit": 3.5599999999999996,
+        "paper_roi": 0.2542857142857143
+      },
+      "agreement": {
+        "n": 22,
+        "W": 13,
+        "L": 9,
+        "P": 0,
+        "paper_profit": 3.389999999999999,
+        "paper_roi": 0.15409090909090903
+      },
+      "disagreement": {
+        "n": 6,
+        "W": 3,
+        "L": 2,
+        "P": 1,
+        "paper_profit": 0.8899999999999999,
+        "paper_roi": 0.14833333333333332
+      },
+      "venue_support": {
+        "n": 22,
+        "W": 13,
+        "L": 9,
+        "P": 0,
+        "paper_profit": 3.369999999999999,
+        "paper_roi": 0.15318181818181814
+      },
+      "no_venue_support": {
+        "n": 6,
+        "W": 3,
+        "L": 2,
+        "P": 1,
+        "paper_profit": 0.9099999999999999,
+        "paper_roi": 0.15166666666666664
+      },
+      "full_window": {
+        "n": 16,
+        "W": 11,
+        "L": 4,
+        "P": 1,
+        "paper_profit": 6.489999999999999,
+        "paper_roi": 0.40562499999999996
+      },
+      "incomplete_window": {
+        "n": 12,
+        "W": 5,
+        "L": 7,
+        "P": 0,
+        "paper_profit": -2.21,
+        "paper_roi": -0.18416666666666667
+      },
+      "FT_total": {
+        "n": 7,
+        "W": 4,
+        "L": 2,
+        "P": 1,
+        "paper_profit": 1.8399999999999999,
+        "paper_roi": 0.26285714285714284
+      },
+      "FT_handicap": {
+        "n": 7,
+        "W": 6,
+        "L": 1,
+        "P": 0,
+        "paper_profit": 4.72,
+        "paper_roi": 0.6742857142857143
+      },
+      "HT_total": {
+        "n": 7,
+        "W": 3,
+        "L": 4,
+        "P": 0,
+        "paper_profit": -1.12,
+        "paper_roi": -0.16
+      },
+      "HT_handicap": {
+        "n": 7,
+        "W": 3,
+        "L": 4,
+        "P": 0,
+        "paper_profit": -1.1600000000000001,
+        "paper_roi": -0.16571428571428573
+      }
+    },
+    "selected": [
+      {
+        "code": "B016-G01-FT-TX",
+        "period": "FT",
+        "kind": "TX",
+        "side": "OVER",
+        "line": 211.5,
+        "hk": 0.96,
+        "delta": 7.696428571428555,
+        "window_gaps": [
+          6.642857142857167,
+          8.75
+        ],
+        "venue_gap": 8.295454545454561,
+        "agreement": true,
+        "venue_support": true,
+        "diagnostic_index": 0.34812339786497426,
+        "full_window": true,
+        "grade": "W",
+        "p": null,
+        "EV": null,
+        "forecast_grade": "U",
+        "selected": true,
+        "marker_id": "B016-M01",
+        "settlement_margin": 6.5,
+        "paper_profit": 0.96
+      },
+      {
+        "code": "B016-G02-HT-HDC",
+        "period": "HT",
+        "kind": "HDC",
+        "side": "IND",
+        "line": -1,
+        "hk": 0.93,
+        "delta": -3.1392857142857054,
+        "window_gaps": [
+          -3.9285714285714235,
+          -2.3499999999999943
+        ],
+        "venue_gap": -2.1666666666666643,
+        "agreement": true,
+        "venue_support": true,
+        "diagnostic_index": 0.23449804143467723,
+        "full_window": true,
+        "grade": "W",
+        "p": null,
+        "EV": null,
+        "forecast_grade": "U",
+        "selected": true,
+        "marker_id": "B016-M02",
+        "settlement_margin": 11,
+        "paper_profit": 0.93
+      },
+      {
+        "code": "B016-G03-HT-TX",
+        "period": "HT",
+        "kind": "TX",
+        "side": "UNDER",
+        "line": 115.5,
+        "hk": 0.97,
+        "delta": -5.6181390977443755,
+        "window_gaps": [
+          -9.142857142857139,
+          -2.0934210526315837
+        ],
+        "venue_gap": -4.441558441558442,
+        "agreement": true,
+        "venue_support": true,
+        "diagnostic_index": 0.1907431247062436,
+        "full_window": false,
+        "grade": "W",
+        "p": null,
+        "EV": null,
+        "forecast_grade": "U",
+        "selected": true,
+        "marker_id": "B016-M03",
+        "settlement_margin": 3.5,
+        "paper_profit": 0.97
+      },
+      {
+        "code": "B016-G04-HT-TX",
+        "period": "HT",
+        "kind": "TX",
+        "side": "OVER",
+        "line": 104.5,
+        "hk": 0.94,
+        "delta": 6.27100840336135,
+        "window_gaps": [
+          7.571428571428569,
+          4.970588235294116
+        ],
+        "venue_gap": 7.142857142857139,
+        "agreement": true,
+        "venue_support": true,
+        "diagnostic_index": 0.6833770748087722,
+        "full_window": false,
+        "grade": "L",
+        "p": null,
+        "EV": null,
+        "forecast_grade": "U",
+        "selected": true,
+        "marker_id": "B016-M04",
+        "settlement_margin": -8.5,
+        "paper_profit": -1
+      },
+      {
+        "code": "B016-G05-FT-TX",
+        "period": "FT",
+        "kind": "TX",
+        "side": "OVER",
+        "line": 221,
+        "hk": 0.97,
+        "delta": 5.341071428571411,
+        "window_gaps": [
+          6.357142857142861,
+          4.324999999999989
+        ],
+        "venue_gap": 3.8136363636363626,
+        "agreement": true,
+        "venue_support": true,
+        "diagnostic_index": 0.27475650269647467,
+        "full_window": true,
+        "grade": "W",
+        "p": null,
+        "EV": null,
+        "forecast_grade": "U",
+        "selected": true,
+        "marker_id": "B016-M05",
+        "settlement_margin": 5,
+        "paper_profit": 0.97
+      },
+      {
+        "code": "B016-G06-FT-HDC",
+        "period": "FT",
+        "kind": "HDC",
+        "side": "CHI",
+        "line": 4.5,
+        "hk": 0.97,
+        "delta": 8.33214285714287,
+        "window_gaps": [
+          10.714285714285708,
+          5.950000000000017
+        ],
+        "venue_gap": 5.318181818181827,
+        "agreement": true,
+        "venue_support": true,
+        "diagnostic_index": 0.3429251737426995,
+        "full_window": true,
+        "grade": "L",
+        "p": null,
+        "EV": null,
+        "forecast_grade": "U",
+        "selected": true,
+        "marker_id": "B016-M06",
+        "settlement_margin": -4.5,
+        "paper_profit": -1
+      },
+      {
+        "code": "B016-G07-HT-TX",
+        "period": "HT",
+        "kind": "TX",
+        "side": "UNDER",
+        "line": 114.5,
+        "hk": 0.95,
+        "delta": -3.8401785714285666,
+        "window_gaps": [
+          -2.142857142857139,
+          -5.537499999999994
+        ],
+        "venue_gap": -7.7777777777777715,
+        "agreement": true,
+        "venue_support": true,
+        "diagnostic_index": 0.1597402723132841,
+        "full_window": false,
+        "grade": "L",
+        "p": null,
+        "EV": null,
+        "forecast_grade": "U",
+        "selected": true,
+        "marker_id": "B016-M07",
+        "settlement_margin": -0.5,
+        "paper_profit": -1
+      }
+    ],
+    "errors": {
+      "FT": {
+        "n": 7,
+        "metrics": {
+          "total": {
+            "MAE": 8.307653061224487,
+            "RMSE": 16.234016023124624,
+            "bias": -6.869897959183675
+          },
+          "margin": {
+            "MAE": 5.623469387755106,
+            "RMSE": 7.322722882109041,
+            "bias": -2.4693877551020376
+          },
+          "home": {
+            "MAE": 6.358928571428572,
+            "RMSE": 8.77043311321854,
+            "bias": -4.669642857142855
+          },
+          "away": {
+            "MAE": 5.181887755102041,
+            "RMSE": 9.036718227884224,
+            "bias": -2.2002551020408174
+          },
+          "market_total": {
+            "MAE": 8.071428571428571,
+            "RMSE": 14.639720918495291,
+            "bias": -4.785714285714286
+          },
+          "market_margin": {
+            "MAE": 6,
+            "RMSE": 7.136425675964925,
+            "bias": -2.142857142857143
+          }
+        }
+      },
+      "HT": {
+        "n": 7,
+        "metrics": {
+          "total": {
+            "MAE": 7.74203255863749,
+            "RMSE": 9.063231586025559,
+            "bias": 0.013807935454883997
+          },
+          "margin": {
+            "MAE": 7.630878184607179,
+            "RMSE": 9.698408639702592,
+            "bias": -6.221157454209755
+          },
+          "home": {
+            "MAE": 6.307132063351658,
+            "RMSE": 7.737619149690372,
+            "bias": -3.103674759377436
+          },
+          "away": {
+            "MAE": 3.729160699367466,
+            "RMSE": 5.313181566315936,
+            "bias": 3.1174826948323195
+          },
+          "market_total": {
+            "MAE": 6.571428571428571,
+            "RMSE": 8.774964387392123,
+            "bias": 0.2857142857142857
+          },
+          "market_margin": {
+            "MAE": 7.142857142857143,
+            "RMSE": 9.031690238899282,
+            "bias": -6.285714285714286
+          }
+        }
+      }
+    },
+    "groups": [
+      {
+        "id": "B016-R1-D1",
+        "markers": [
+          "B016-M02",
+          "B016-M05",
+          "B016-M06"
+        ],
+        "legs": [
+          {
+            "code": "B016-G02-HT-HDC",
+            "side": "IND",
+            "period": "HT",
+            "kind": "HDC",
+            "line": -1,
+            "hk": 0.93,
+            "grade": "W",
+            "marker_id": "B016-M02"
+          },
+          {
+            "code": "B016-G05-FT-TX",
+            "side": "OVER",
+            "period": "FT",
+            "kind": "TX",
+            "line": 221,
+            "hk": 0.97,
+            "grade": "W",
+            "marker_id": "B016-M05"
+          },
+          {
+            "code": "B016-G06-FT-HDC",
+            "side": "CHI",
+            "period": "FT",
+            "kind": "HDC",
+            "line": 4.5,
+            "hk": 0.97,
+            "grade": "L",
+            "marker_id": "B016-M06"
+          }
+        ],
+        "decimal_product": 7.490137000000001,
+        "grade": "L",
+        "probability": null,
+        "EV": null,
+        "paper_only": true,
+        "forecast_grade": "U",
+        "paper_profit": -1
+      }
+    ],
+    "unit_convention": "Retrospective paper arithmetic at original HK; each market one nominal unit; push zero; no actual stake, ROI not verified bookmaker financial settlement."
+  },
+  "P2": {
+    "source_quality": "All 7 FT official NBA final; six collector final/period matches; MEM-LAC final after collector, NBA official final + PlainTextSports and AP quarter totals; collector LIVE snapshot already matches HT. DAL HT provider and PlainTextSports match. Exact original bookmaker and odds publication not verified.",
+    "coverage": {
+      "fixtures": 7,
+      "markets": 28,
+      "prices": 56,
+      "FT_team_observations": 280,
+      "HT_team_observations": 255,
+      "HT_recent7": 98,
+      "HT_missing": 25,
+      "full_HT_20_pairs": 1
+    },
+    "freeze_note": "Git blob read at freeze commit. Seven secondary reported tipoffs after freeze; no claim of signed or independently verified actual start.",
+    "limitations": [
+      "HT long window missing 25 team observations",
+      "Final lineups not confirmed in frozen analysis",
+      "Historical sample not independently verified as complete or available at forecast cutoff",
+      "No verified closing line"
+    ]
+  },
+  "P3": {
+    "B00": "Collector period adapter worked for 6 completed target NBA fixtures; final seventh remained LIVE in snapshot. No inferred final from partial score.",
+    "B01": "FT total MAE 8.30765 and margin 5.62347; market line 8.07143 and 6.0. HT baseline underperforms market on both metrics.",
+    "B02_B03": "ORL-TOR prior availability warning was substantial; ORL had 43 HT points versus 56.86 forecast, Toronto 31 second-half points, 13% three-point shooting. CHI-DET Cunningham absence already extended 14 games; do not double count. Postmatch details do not establish causal effects.",
+    "B04": "CHI lost both halves; DAL won second half 65-54; LAC-MEM HT 47-68, baseline margin error -19.14643. Q/HT/FT errors retained.",
+    "B05_B06": "No independent attribution to H2H, rest or travel.",
+    "B07": "Original 56 HK prices and 28 lines checked; no verified contemporaneous comparison beyond user lines; no CLV.",
+    "B08": "Selected 4W3L vs unselected 12W8L1P. Complete-window 11W4L1P, incomplete 5W7L; period confounding and small cohort. Highest descriptive index M04 lost; no validated selection lift."
+  },
+  "P4": {
+    "selection": "No retrospective selection. Original B016 D1 2W1L, grade L. Agreement group 13W9L; disagreement 3W2L1P; no evidence of a stable advantage.",
+    "note": "Seven independent fixtures; 28 markets are dependent; do not pool revisions or treat these as independent events."
+  },
+  "P5": {
+    "hypotheses": [
+      "Unmodeled roster and replacement effects",
+      "HT margin and scoring volatility",
+      "Window completeness confounded with period",
+      "Selection score uncalibrated"
+    ],
+    "note": "Postmatch explanations are hypotheses, not causal findings."
+  },
+  "P6": {
+    "proposals": [
+      "Track complete and incomplete history separately",
+      "Audit period-specific bias against reference line",
+      "Evaluate roster effects with time-valid availability and player identifiers",
+      "Maintain paired baseline and independent retrospective point research"
+    ],
+    "changes_applied": []
+  },
+  "P7": {
+    "comparison": "Frozen B016 baseline only; C20 retrospective ridge experiment not rerun on B016 or credited to it. No calibrated market probability or new C1 sample.",
+    "primary_eligible": false
+  },
+  "P8": {
+    "execution": "Read original GitHub blobs and actual freeze commit, read production collector manifest/period sidecar, verify market identity against snapshot and computed record, cross-check public NBA/PlainTextSports/AP results, deterministic independent JS arithmetic. No full live runner or shared CI execution in this turn."
+  },
+  "P9": {
+    "append_only": true,
+    "primary_ledger_increment": 0,
+    "C1_validated_increment": 0,
+    "weights_changed": false,
+    "champion_changed": false,
+    "grade": "U",
+    "paper_postmortem_complete": true,
+    "warehouse_pinned_snapshot_not_refreshed": true
+  }
+}
