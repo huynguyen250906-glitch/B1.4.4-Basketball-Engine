@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "batch": "B017",
+  "parent_register": {
+    "path": "ledger/error-tracking/2026-12-27-initial.json",
+    "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+  },
+  "scope": "Analysis-stage evidence, not result attribution",
+  "events": [
+    {
+      "event_id": "B017-PRE-ERR-PROVENANCE-01",
+      "issue_id": "ERR-PROVENANCE-01",
+      "observed_at": "2026-12-27T17:46:15+07:00",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "module": "B00/B07",
+      "batch": "B017",
+      "fixture_id_or_process_scope": "B017_PROCESS",
+      "league": "CBA",
+      "period_or_scope": "all",
+      "model_revision": "B1.4.4/B017-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "available_before_cutoff": true,
+      "observation": "Original bookmaker and quote publication time not verified; schedule identity matches four provider IDs.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "confirmed limitation; causal effect unknown",
+      "counterevidence": "Original 32 HK prices preserved; all four fixtures scheduled pre.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 4,
+        "unverified_quote_metadata": 4
+      },
+      "followup_status": "OPEN"
+    },
+    {
+      "event_id": "B017-PRE-ERR-HISTORY-01",
+      "issue_id": "ERR-HISTORY-01",
+      "observed_at": "2026-12-27T17:46:15+07:00",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "module": "B00/B01/B04",
+      "batch": "B017",
+      "fixture_id_or_process_scope": "B017_PROCESS",
+      "league": "CBA",
+      "period_or_scope": "FT/HT",
+      "model_revision": "B1.4.4/B017-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "available_before_cutoff": true,
+      "observation": "Eight teams have 18 regular season games each, 13-14 in 60-day date window; 135/144 HT team observations. CBA period provider remains unresolved.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "confirmed coverage gap",
+      "counterevidence": "Recent7 HT 56/56; no mirror conflicts.",
+      "opportunity_denominator_if_known": {
+        "teams": 8,
+        "strict20_ready": 0,
+        "HT_missing": 9,
+        "HT_expected": 144
+      },
+      "followup_status": "OPEN"
+    },
+    {
+      "event_id": "B017-PRE-ERR-ROSTER-01",
+      "issue_id": "ERR-ROSTER-01",
+      "observed_at": "2026-12-27T17:46:15+07:00",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "module": "B02/B03",
+      "batch": "B017",
+      "fixture_id_or_process_scope": "B017_PROCESS",
+      "league": "CBA",
+      "period_or_scope": "all",
+      "model_revision": "B1.4.4/B017-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "available_before_cutoff": true,
+      "observation": "No verified final lineups or injury/rotation inputs in checked previews.",
+      "classification": "ANALYSIS_OR_MODEL",
+      "attribution_confidence": "confirmed capability gap; no cause established",
+      "counterevidence": "Season leaders known; no injury data is not confirmation of availability.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 4,
+        "confirmed_lineups": 0
+      },
+      "followup_status": "OPEN_RESEARCH"
+    },
+    {
+      "event_id": "B017-PRE-ERR-SCORE-VARIANCE-01",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "observed_at": "2026-12-27T17:46:15+07:00",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "module": "B01/B04",
+      "batch": "B017",
+      "fixture_id_or_process_scope": "B017_PROCESS",
+      "league": "CBA",
+      "period_or_scope": "FT/HT",
+      "model_revision": "B1.4.4/B017-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "available_before_cutoff": true,
+      "observation": "Previous Jiangsu/Ningbo game had OT; venue-based and cross-window score differentials vary.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "hypothesis only",
+      "counterevidence": "OT is retained for FT under assumed rule; date60 and venue sensitivities recorded.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 4
+      },
+      "followup_status": "WATCH"
+    },
+    {
+      "event_id": "B017-PRE-ERR-SELECTION-EVAL-01",
+      "issue_id": "ERR-SELECTION-EVAL-01",
+      "observed_at": "2026-12-27T17:46:15+07:00",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "module": "B08/B09",
+      "batch": "B017",
+      "fixture_id_or_process_scope": "100110566",
+      "league": "CBA",
+      "period_or_scope": "FT handicap",
+      "model_revision": "B1.4.4/B017-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      "available_before_cutoff": true,
+      "observation": "G01 selected marker conflicts with venue sensitivity and is excluded from frozen group; descriptive index not a probability.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "observed disagreement; no outcome or causal evidence",
+      "counterevidence": "Other three selected markers concordant with venue, date60 and recent5 views.",
+      "opportunity_denominator_if_known": {
+        "markers": 4,
+        "venue_disagreement": 1
+      },
+      "followup_status": "OPEN_RESEARCH"
+    }
+  ],
+  "note": "No causal attribution to future outcomes. Review at P17; do not count batch-level issues as independent fixture errors or alter Champion."
+}
