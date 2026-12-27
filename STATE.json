@@ -8,10 +8,9 @@
   "postmortems": {
     "last_completed": "P12",
     "open": [
-      "P13",
-      "P17"
+      "P13"
     ],
-    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion.",
+    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed.",
     "latest_updates": [
       {
         "id": "P13",
@@ -35,8 +34,8 @@
       },
       {
         "id": "P17",
-        "path": "archive/research/B017/R1-paper-engine-analysis.json",
-        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+        "path": "archive/research/B017/P17-paper-scoring-1.json",
+        "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
       }
     ],
     "batch_B015": {
@@ -74,18 +73,20 @@
       },
       "audit_path": "archive/research/B015-LIVE/P15-paper-scoring-1.json"
     },
-    "last_completed_paper": "P16",
+    "last_completed_paper": "P17",
     "paper_completed": [
       "P13",
       "P14",
       "P15",
-      "P16"
+      "P16",
+      "P17"
     ],
     "strict_validation_unresolved": {
       "P13": "Official HT/actual start for CBA; NBL late-freeze quarantine",
       "P14": "Original quote provenance and actual bookmaker terms absent; start times reported by secondary source; not a new validated C1 cohort",
       "P15": "Authorized timing exception, not strict pre-match; no new primary admission",
-      "P16": "All results reconciled; six provider final period records and supplementary official final for seventh. Actual tipoff times secondary; original quote timestamp/bookmaker settlement and historical availability not verified; no strict primary admission."
+      "P16": "All results reconciled; six provider final period records and supplementary official final for seventh. Actual tipoff times secondary; original quote timestamp/bookmaker settlement and historical availability not verified; no strict primary admission.",
+      "P17": "All four HT/FT and quarters corroborated by public secondary sources; independence, official league source, actual tipoff, quote publication/terms and historical as-of not verified. No primary or C1 increment."
     },
     "batch_B016": {
       "status": "PAPER_OUTCOME_COMPLETE",
@@ -117,7 +118,7 @@
       "primary_prospective_validation": false
     },
     "batch_B017": {
-      "status": "PENDING_PAPER_AUDIT",
+      "status": "PAPER_OUTCOME_COMPLETE_SECONDARY_CORROBORATED",
       "fixtures": 4,
       "markets": 16,
       "markers": 4,
@@ -126,7 +127,25 @@
       "freeze_commit_at": "2026-12-27T10:46:53Z",
       "actual_tipoff_verification_pending": true,
       "strict_validation_not_admitted": true,
-      "error_tracking_path": "ledger/error-tracking/B017-pre-analysis.json"
+      "error_tracking_path": "ledger/error-tracking/B017-pre-analysis.json",
+      "paper_counts": {
+        "W": 10,
+        "L": 5,
+        "P": 1
+      },
+      "selected_counts": {
+        "W": 2,
+        "L": 2,
+        "P": 0
+      },
+      "group_counts": {
+        "W": 0,
+        "L": 1,
+        "P": 0
+      },
+      "audit_path": "archive/research/B017/P17-paper-scoring-1.json",
+      "postmortem_error_tracking_path": "ledger/error-tracking/P17-postmortem.json",
+      "primary_prospective_validation": false
     }
   },
   "grade": "U",
@@ -304,6 +323,14 @@
     {
       "path": "ledger/error-tracking/B017-pre-analysis.json",
       "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
+    },
+    {
+      "path": "archive/research/B017/P17-paper-scoring-1.json",
+      "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+    },
+    {
+      "path": "ledger/error-tracking/P17-postmortem.json",
+      "blob_sha": "6a13f39eafb87e6bf74d6d6a5862b9abd7866d21"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
@@ -435,6 +462,20 @@
       "P15",
       "P16"
     ],
-    "next_action": "Read before future B017 analysis, append evidence during active work and review across batches. No causal attribution or model change without supporting evidence."
+    "next_action": "Read initial register and latest append-only events before each new analysis; review recurrent CBA HT margin, calendar versus source gaps, and selection by comparable market; no automatic weight change.",
+    "latest_events": [
+      {
+        "batch": "B017",
+        "stage": "BEFORE_AND_DURING_ANALYSIS",
+        "path": "ledger/error-tracking/B017-pre-analysis.json",
+        "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
+      },
+      {
+        "batch": "B017",
+        "stage": "AFTER_RESULT",
+        "path": "ledger/error-tracking/P17-postmortem.json",
+        "blob_sha": "6a13f39eafb87e6bf74d6d6a5862b9abd7866d21"
+      }
+    ]
   }
 }
