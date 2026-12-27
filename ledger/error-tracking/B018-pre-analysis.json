@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "batch": "B018",
+  "stage": "BEFORE_AND_DURING_ANALYSIS",
+  "parent_register": {
+    "path": "ledger/error-tracking/2026-12-27-initial.json",
+    "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+  },
+  "prior_event_refs": [
+    {
+      "batch": "B017",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "path": "ledger/error-tracking/B017-pre-analysis.json",
+      "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
+    },
+    {
+      "batch": "B017",
+      "stage": "AFTER_RESULT",
+      "path": "ledger/error-tracking/P17-postmortem.json",
+      "blob_sha": "6a13f39eafb87e6bf74d6d6a5862b9abd7866d21"
+    }
+  ],
+  "freeze": {
+    "commit": "e8258e9ffadd697b9efd2a82c2c0a8ab6b1e41f2",
+    "committer_at": "2026-12-27T19:19:28Z",
+    "blob_sha": "e7f397e62685c643dd1a3d35bb97c8f4ba177e7c",
+    "all_before_scheduled": true
+  },
+  "events": [
+    {
+      "event_id": "B018-PRE-HISTORY",
+      "issue_id": "ERR-HISTORY-01",
+      "observed_at": "2026-12-27T19:19:28Z",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "module": "B00/B01/B04",
+      "batch": "B018",
+      "fixture_id_or_process_scope": "B018_PROCESS",
+      "league": "NBA",
+      "period_or_scope": "HT",
+      "model_revision": "B1.4.4/B018-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B018/R1-paper-engine-analysis.json",
+        "blob_sha": "e7f397e62685c643dd1a3d35bb97c8f4ba177e7c"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B018/R1-history.json",
+        "blob_sha": "96edd60a90c050e40b9550233dc838d0c39f3567"
+      },
+      "available_before_cutoff": true,
+      "observation": "Initially 443/480 observed HT team rows; filled 37 observations from 26 historical secondary box-score pages, all FT totals checked. All 24 teams now 20/20 observed HT and FT in window.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Confirmed recovery for this batch, not global collector fix",
+      "counterevidence": "Calendar completeness and publication timestamps not independently verified.",
+      "opportunity_denominator_if_known": {
+        "teams": 24,
+        "initial_HT_missing": 37,
+        "remaining_HT_missing": 0,
+        "HT_expected": 480,
+        "unique_matches_filled": 26
+      },
+      "followup_status": "RESOLVED_FOR_BATCH_ONLY"
+    },
+    {
+      "event_id": "B018-PRE-PROVENANCE",
+      "issue_id": "ERR-PROVENANCE-01",
+      "observed_at": "2026-12-27T19:19:28Z",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "module": "B00/B07",
+      "batch": "B018",
+      "fixture_id_or_process_scope": "B018_PROCESS",
+      "league": "NBA",
+      "period_or_scope": "all",
+      "model_revision": "B1.4.4/B018-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B018/R1-paper-engine-analysis.json",
+        "blob_sha": "e7f397e62685c643dd1a3d35bb97c8f4ba177e7c"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B018/R1-history.json",
+        "blob_sha": "96edd60a90c050e40b9550233dc838d0c39f3567"
+      },
+      "available_before_cutoff": true,
+      "observation": "User odds preserved, bookmaker and quote publication unknown; archived schedule PRE; no independently verified actual tipoff.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Confirmed limitation; no causal claim",
+      "counterevidence": "All 12 schedules matched provider IDs and archived freeze precedes scheduled starts.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 12,
+        "primary_admitted": 0
+      },
+      "followup_status": "OPEN"
+    },
+    {
+      "event_id": "B018-PRE-ROSTER",
+      "issue_id": "ERR-ROSTER-01",
+      "observed_at": "2026-12-27T19:19:28Z",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "module": "B02/B03",
+      "batch": "B018",
+      "fixture_id_or_process_scope": "B018_PROCESS",
+      "league": "NBA",
+      "period_or_scope": "all",
+      "model_revision": "B1.4.4/B018-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B018/R1-paper-engine-analysis.json",
+        "blob_sha": "e7f397e62685c643dd1a3d35bb97c8f4ba177e7c"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B018/R1-history.json",
+        "blob_sha": "96edd60a90c050e40b9550233dc838d0c39f3567"
+      },
+      "available_before_cutoff": true,
+      "observation": "NBA 13:45 ET injury report reviewed, key absences on OKC, ORL, SAS, DET and others; MIA not separately listed, ATL/IND/MEM/LAC not yet submitted. No fitted lineup effect.",
+      "classification": "ANALYSIS_OR_MODEL",
+      "attribution_confidence": "Confirmed model capability gap, effects not established",
+      "counterevidence": "Absences already reflected in some historical games; no double-count adjustment made.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 12,
+        "confirmed_starting_lineups": 0
+      },
+      "followup_status": "OPEN_RESEARCH"
+    },
+    {
+      "event_id": "B018-PRE-OKC-CONTRA",
+      "issue_id": "ERR-ROSTER-01",
+      "observed_at": "2026-12-27T19:19:28Z",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "module": "B02/B03",
+      "batch": "B018",
+      "fixture_id_or_process_scope": "401910195",
+      "league": "NBA",
+      "period_or_scope": "FT handicap",
+      "model_revision": "B1.4.4/B018-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B018/R1-paper-engine-analysis.json",
+        "blob_sha": "e7f397e62685c643dd1a3d35bb97c8f4ba177e7c"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B018/R1-history.json",
+        "blob_sha": "96edd60a90c050e40b9550233dc838d0c39f3567"
+      },
+      "available_before_cutoff": true,
+      "observation": "OKC extensive reported OUTs including Gilgeous-Alexander, Holmgren, Jalen Williams, Hartenstein. Baseline HOU margin +3.5518 compared to reference +17.5; marker retained diagnostic only, excluded from group.",
+      "classification": "ANALYSIS_OR_MODEL",
+      "attribution_confidence": "Known pre-cutoff regime risk; no causal effect quantified",
+      "counterevidence": "No validated estimate of replacement effects; historical baseline includes mixed availability.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 1
+      },
+      "followup_status": "OPEN_RESEARCH"
+    },
+    {
+      "event_id": "B018-PRE-SELECT",
+      "issue_id": "ERR-SELECTION-EVAL-01",
+      "observed_at": "2026-12-27T19:19:28Z",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "module": "B08/B09",
+      "batch": "B018",
+      "fixture_id_or_process_scope": "B018_PROCESS",
+      "league": "NBA",
+      "period_or_scope": "all",
+      "model_revision": "B1.4.4/B018-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B018/R1-paper-engine-analysis.json",
+        "blob_sha": "e7f397e62685c643dd1a3d35bb97c8f4ba177e7c"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B018/R1-history.json",
+        "blob_sha": "96edd60a90c050e40b9550233dc838d0c39f3567"
+      },
+      "available_before_cutoff": true,
+      "observation": "12 descriptive markers, 3 pass group counterevidence review; one group, M06 weak minimum concordant gap. Nine excluded due to venue/recent5 or material unresolved roster context. No probability or EV estimated.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Qualitative unvalidated group eligibility; future outcomes unknown",
+      "counterevidence": "All original directions retained, no postmatch substitution. Low descriptive score not evidence of probability.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 12,
+        "markers": 12,
+        "group_eligible": 3,
+        "groups": 1
+      },
+      "followup_status": "OPEN_RESEARCH"
+    },
+    {
+      "event_id": "B018-PRE-MARGIN",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "observed_at": "2026-12-27T19:19:28Z",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "module": "B01/B04",
+      "batch": "B018",
+      "fixture_id_or_process_scope": "B018_PROCESS",
+      "league": "NBA",
+      "period_or_scope": "HT/FT",
+      "model_revision": "B1.4.4/B018-R1",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B018/R1-paper-engine-analysis.json",
+        "blob_sha": "e7f397e62685c643dd1a3d35bb97c8f4ba177e7c"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B018/R1-history.json",
+        "blob_sha": "96edd60a90c050e40b9550233dc838d0c39f3567"
+      },
+      "available_before_cutoff": true,
+      "observation": "Retain signed margin and total residuals for later comparison. No transfer of CBA HT home-margin signal to NBA.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Prospective research hypothesis only",
+      "counterevidence": "P17 CBA signal not a validated NBA effect.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 12
+      },
+      "followup_status": "WATCH"
+    }
+  ],
+  "notes": "Append before scheduled earliest start. Recovery for B018 only. No source-independent strict as-of or actual tipoff proof, no model change."
+}
