@@ -1,0 +1,2506 @@
+{
+  "schema": 1,
+  "batch": "B017",
+  "revision": "R1",
+  "engine": "B1.4.4",
+  "challenger": "B1.4.4-C1",
+  "latest_postmortem": "P16",
+  "model": {
+    "fitted": false,
+    "calibrated": false,
+    "validated": false,
+    "weights_changed": false
+  },
+  "mode": "MANUAL_UPLOAD_IMMEDIATE_ANALYSIS_ALL_FIXTURES",
+  "status": "FROZEN_PAPER_DIAGNOSTIC",
+  "analysis_cutoff_vn": "2026-12-27T17:46:15+07:00",
+  "request_clock_vn": "2026-12-27T17:44:06+07:00",
+  "earliest_scheduled_tipoff_vn": "2026-12-27T18:35:00+07:00",
+  "actual_tipoffs_verified": false,
+  "source_refs": [
+    {
+      "path": "archive/research/B017/2026-12-27-CBA-user-snapshot.json",
+      "blob_sha": "22edfa128d7ce767d99e1b63a2fc3f2133cdde5a"
+    },
+    {
+      "path": "archive/research/B017/R1-history.json",
+      "blob_sha": "774eb9ec4b03de8b8c456f1ab8abf855b3697ad4"
+    },
+    {
+      "path": "archive/research/B017/R1-computed-evidence.json",
+      "blob_sha": "04a52d8ddb8c1a9e66be8f7fd58d69dfbbfb7f5c"
+    },
+    {
+      "path": "ledger/error-tracking/2026-12-27-initial.json",
+      "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+    }
+  ],
+  "state_at_analysis": {
+    "path": "STATE.json",
+    "blob_sha": "d5282313cb6b94e6eac1ac20a58ad5ef05eb9430"
+  },
+  "coverage": {
+    "fixtures": 4,
+    "markets": 16,
+    "prices": 32,
+    "FT_team_observations": 144,
+    "HT_team_observations": 135,
+    "HT_recent7": 56,
+    "HT_missing": 9,
+    "strict20_pairs": 0
+  },
+  "method": "B016 50/50 arithmetic diagnostic of recent7 and observed current regular-season rows. Season18 is not strict20/60. HT long uses actually observed HT only, report n. Date60 and recent5 are sensitivity checks, not extra weights. Cross PF/PA. Diagnostic index is min concordant gaps divided by observed recent7 pooled SD, not calibrated probability. CBA only, no NBA ridge.",
+  "fixtures": [
+    {
+      "fixture_code": "B017-G01",
+      "id": "100110566",
+      "home": "JS",
+      "away": "GZ",
+      "home_team_id": 29118,
+      "away_team_id": 29139,
+      "scheduled_start": "2026-12-27T18:35:00+07:00",
+      "FT": [
+        177,
+        0.88,
+        1.01,
+        -2.5,
+        0.95,
+        0.95
+      ],
+      "HT": [
+        89.5,
+        0.95,
+        0.95,
+        -1,
+        0.95,
+        0.95
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 89.57142857142857,
+            "away": 91.57142857142857,
+            "total": 181.14285714285714,
+            "margin": -2,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "wLong": {
+            "home": 89.55555555555554,
+            "away": 89.19444444444446,
+            "total": 178.75,
+            "margin": 0.36111111111108585,
+            "n": [
+              18,
+              18
+            ]
+          },
+          "venue": {
+            "home": 91.1875,
+            "away": 86.9125,
+            "total": 178.1,
+            "margin": 4.275000000000006,
+            "n": [
+              8,
+              10
+            ]
+          },
+          "w60": {
+            "home": 90,
+            "away": 88.73076923076923,
+            "total": 178.73076923076923,
+            "margin": 1.2692307692307736,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "w5": {
+            "home": 89.6,
+            "away": 91.6,
+            "total": 181.2,
+            "margin": -2,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 89.56349206349205,
+            "away": 90.3829365079365,
+            "total": 179.94642857142856,
+            "margin": -0.8194444444444571
+          },
+          "strict20": false
+        },
+        "HT": {
+          "w7": {
+            "home": 46.285714285714285,
+            "away": 46.14285714285714,
+            "total": 92.42857142857142,
+            "margin": 0.1428571428571459,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "wLong": {
+            "home": 45.285714285714285,
+            "away": 44.96825396825397,
+            "total": 90.25396825396825,
+            "margin": 0.31746031746031633,
+            "n": [
+              18,
+              14
+            ]
+          },
+          "venue": {
+            "home": 46.9375,
+            "away": 43.60416666666667,
+            "total": 90.54166666666667,
+            "margin": 3.3333333333333286,
+            "n": [
+              8,
+              6
+            ]
+          },
+          "w60": {
+            "home": 46.419230769230765,
+            "away": 44.56923076923077,
+            "total": 90.98846153846154,
+            "margin": 1.8499999999999943,
+            "n": [
+              13,
+              10
+            ]
+          },
+          "w5": {
+            "home": 45.1,
+            "away": 45.7,
+            "total": 90.80000000000001,
+            "margin": -0.6000000000000014,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 45.785714285714285,
+            "away": 45.55555555555556,
+            "total": 91.34126984126985,
+            "margin": 0.23015873015872756
+          },
+          "strict20": false
+        }
+      },
+      "markets": [
+        {
+          "code": "B017-G01-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 177,
+          "hk": 0.88,
+          "delta": 2.946428571428555,
+          "window_gaps": [
+            4.142857142857139,
+            1.75
+          ],
+          "venue_gap": 1.0999999999999943,
+          "date60_gap": 1.7307692307692264,
+          "recent5_gap": 4.199999999999989,
+          "agreement": true,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": 0.11139279256306951,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        },
+        {
+          "code": "B017-G01-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "GZ",
+          "line": 2.5,
+          "hk": 0.95,
+          "delta": -3.319444444444457,
+          "window_gaps": [
+            -4.5,
+            -2.138888888888914
+          ],
+          "venue_gap": 1.7750000000000057,
+          "date60_gap": -1.2307692307692264,
+          "recent5_gap": -4.5,
+          "agreement": true,
+          "venue_support": false,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": 0.2687645911538411,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        },
+        {
+          "code": "B017-G01-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 89.5,
+          "hk": 0.95,
+          "delta": 1.841269841269849,
+          "window_gaps": [
+            2.9285714285714164,
+            0.7539682539682531
+          ],
+          "venue_gap": 1.0416666666666714,
+          "date60_gap": 1.4884615384615358,
+          "recent5_gap": 1.3000000000000114,
+          "agreement": true,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": 0.06284627663822961,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        },
+        {
+          "code": "B017-G01-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "GZ",
+          "line": 1,
+          "hk": 0.95,
+          "delta": -0.7698412698412724,
+          "window_gaps": [
+            -0.8571428571428541,
+            -0.6825396825396837
+          ],
+          "venue_gap": 2.3333333333333286,
+          "date60_gap": 0.8499999999999943,
+          "recent5_gap": -1.6000000000000014,
+          "agreement": true,
+          "venue_support": false,
+          "date60_support": false,
+          "recent5_support": true,
+          "diagnostic_index": 0.08325246710356511,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        }
+      ],
+      "H2H": [],
+      "team_stats": {
+        "home": {
+          "season": {
+            "n": 18,
+            "pf": 84.27777777777777,
+            "pa": 88.22222222222223,
+            "W": 6,
+            "L": 12,
+            "D": 0,
+            "sd_total": 14.841317525150957,
+            "sd_margin": 10.65210402978857
+          },
+          "periods": {
+            "FT": {
+              "recent7": {
+                "n": 7,
+                "pf": 85.57142857142857,
+                "pa": 91.57142857142857,
+                "W": 2,
+                "L": 5,
+                "D": 0,
+                "sd_total": 14.241120876164342,
+                "sd_margin": 8.698658900466592
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 84.27777777777777,
+                "pa": 88.22222222222223,
+                "W": 6,
+                "L": 12,
+                "D": 0,
+                "sd_total": 14.841317525150957,
+                "sd_margin": 10.65210402978857
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 85.6,
+                "pa": 92.6,
+                "W": 1,
+                "L": 4,
+                "D": 0,
+                "sd_total": 17.210461934532727,
+                "sd_margin": 9
+              },
+              "date60": {
+                "n": 13,
+                "pf": 84.76923076923077,
+                "pa": 87.53846153846153,
+                "W": 5,
+                "L": 8,
+                "D": 0,
+                "sd_total": 17.39436985245808,
+                "sd_margin": 10.505187973519291
+              },
+              "home": {
+                "n": 8,
+                "pf": 86.375,
+                "pa": 84.625,
+                "W": 4,
+                "L": 4,
+                "D": 0,
+                "sd_total": 7.3484692283495345,
+                "sd_margin": 11.093756287724576
+              },
+              "away": {
+                "n": 10,
+                "pf": 82.6,
+                "pa": 91.1,
+                "W": 2,
+                "L": 8,
+                "D": 0,
+                "sd_total": 19.24722202177643,
+                "sd_margin": 8.168367169895232
+              }
+            },
+            "HT": {
+              "recent7": {
+                "n": 7,
+                "pf": 44.857142857142854,
+                "pa": 42.42857142857143,
+                "W": 4,
+                "L": 3,
+                "D": 0,
+                "sd_total": 10.562737740350679,
+                "sd_margin": 9.589180410878761
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 44.5,
+                "pa": 42.72222222222222,
+                "W": 10,
+                "L": 7,
+                "D": 1,
+                "sd_total": 8.761919985372234,
+                "sd_margin": 9.771239644129427
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 44.2,
+                "pa": 42.2,
+                "W": 2,
+                "L": 3,
+                "D": 0,
+                "sd_total": 12.680693987317888,
+                "sd_margin": 11.704699910719626
+              },
+              "date60": {
+                "n": 13,
+                "pf": 45.53846153846154,
+                "pa": 41.53846153846154,
+                "W": 8,
+                "L": 4,
+                "D": 1,
+                "sd_total": 10.250703540583109,
+                "sd_margin": 8.812869377601524
+              },
+              "home": {
+                "n": 8,
+                "pf": 46.875,
+                "pa": 40.375,
+                "W": 6,
+                "L": 2,
+                "D": 0,
+                "sd_total": 6.734771180756096,
+                "sd_margin": 11.338934190276817
+              },
+              "away": {
+                "n": 10,
+                "pf": 42.6,
+                "pa": 44.6,
+                "W": 4,
+                "L": 5,
+                "D": 1,
+                "sd_total": 10.475367933076782,
+                "sd_margin": 6.683312551921141
+              }
+            }
+          },
+          "last": "2026-12-25",
+          "OT_count": 1
+        },
+        "away": {
+          "season": {
+            "n": 18,
+            "pf": 90.16666666666667,
+            "pa": 94.83333333333333,
+            "W": 7,
+            "L": 11,
+            "D": 0,
+            "sd_total": 16.26255171353174,
+            "sd_margin": 16.316718239819153
+          },
+          "periods": {
+            "FT": {
+              "recent7": {
+                "n": 7,
+                "pf": 91.57142857142857,
+                "pa": 93.57142857142857,
+                "W": 3,
+                "L": 4,
+                "D": 0,
+                "sd_total": 17.05313823932486,
+                "sd_margin": 7.14142842854285
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 90.16666666666667,
+                "pa": 94.83333333333333,
+                "W": 7,
+                "L": 11,
+                "D": 0,
+                "sd_total": 16.26255171353174,
+                "sd_margin": 16.316718239819153
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 90.6,
+                "pa": 93.6,
+                "W": 2,
+                "L": 3,
+                "D": 0,
+                "sd_total": 14.184498581197715,
+                "sd_margin": 8.426149773176359
+              },
+              "date60": {
+                "n": 13,
+                "pf": 89.92307692307692,
+                "pa": 95.23076923076923,
+                "W": 4,
+                "L": 9,
+                "D": 0,
+                "sd_total": 18.460977555581728,
+                "sd_margin": 9.784210199641524
+              },
+              "home": {
+                "n": 8,
+                "pf": 91.375,
+                "pa": 93.375,
+                "W": 4,
+                "L": 4,
+                "D": 0,
+                "sd_total": 19.16656314671837,
+                "sd_margin": 9.768754855587861
+              },
+              "away": {
+                "n": 10,
+                "pf": 89.2,
+                "pa": 96,
+                "W": 3,
+                "L": 7,
+                "D": 0,
+                "sd_total": 14.619621518128755,
+                "sd_margin": 20.427650106874477
+              }
+            },
+            "HT": {
+              "recent7": {
+                "n": 7,
+                "pf": 49.857142857142854,
+                "pa": 47.714285714285715,
+                "W": 4,
+                "L": 2,
+                "D": 1,
+                "sd_total": 13.277263057035299,
+                "sd_margin": 6.51737604225738
+              },
+              "season_available": {
+                "n": 14,
+                "pf": 47.214285714285715,
+                "pa": 46.07142857142857,
+                "W": 9,
+                "L": 4,
+                "D": 1,
+                "sd_total": 11.51873772083203,
+                "sd_margin": 12.593387415362342
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 49.2,
+                "pa": 46,
+                "W": 3,
+                "L": 1,
+                "D": 1,
+                "sd_total": 14.788509052639485,
+                "sd_margin": 5.540758070878027
+              },
+              "date60": {
+                "n": 10,
+                "pf": 47.6,
+                "pa": 47.3,
+                "W": 6,
+                "L": 3,
+                "D": 1,
+                "sd_total": 12.077987323133678,
+                "sd_margin": 7.832269431297959
+              },
+              "home": {
+                "n": 8,
+                "pf": 47.5,
+                "pa": 45.375,
+                "W": 5,
+                "L": 2,
+                "D": 1,
+                "sd_total": 13.314197577881183,
+                "sd_margin": 10.656151811445417
+              },
+              "away": {
+                "n": 6,
+                "pf": 46.833333333333336,
+                "pa": 47,
+                "W": 4,
+                "L": 2,
+                "D": 0,
+                "sd_total": 9.806460455570434,
+                "sd_margin": 15.804007930479747
+              }
+            }
+          },
+          "last": "2026-12-25",
+          "OT_count": 1
+        }
+      },
+      "context": {
+        "source": "https://www.qiumiwu.com/game/118987459947",
+        "leaders": "K. Gray / J. Thompson IV; T. McCall / M. Brown",
+        "availability": "No injury data published on checked preview; starters unconfirmed",
+        "counterevidence": "JS home 4-4 and venue forecast home +4.275 conflicts with baseline away +0.819; GZ away 3-7. JS previous game went OT, both last played 25 Dec.",
+        "prior_h2h": "No current-season match in archive; older results not used as quantitative input."
+      },
+      "selection": {
+        "id": "B017-M01",
+        "fixture": "B017-G01",
+        "fixture_id": "100110566",
+        "market_code": "B017-G01-FT-HDC",
+        "period": "FT",
+        "kind": "HDC",
+        "side": "GZ",
+        "line": 2.5,
+        "hk": 0.95,
+        "diagnostic_index": 0.2687645911538411,
+        "venue_support": false,
+        "date60_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "selection_note": "Highest concordant descriptive index within fixture; not validated ranking; venue and date sensitivity retained."
+      }
+    },
+    {
+      "fixture_code": "B017-G02",
+      "id": "100110575",
+      "home": "SH",
+      "away": "XJ",
+      "home_team_id": 29125,
+      "away_team_id": 29117,
+      "scheduled_start": "2026-12-27T18:35:00+07:00",
+      "FT": [
+        176,
+        0.92,
+        0.97,
+        -13,
+        0.91,
+        0.99
+      ],
+      "HT": [
+        90,
+        0.95,
+        0.95,
+        -7.5,
+        0.96,
+        0.94
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 91.28571428571428,
+            "away": 82.85714285714286,
+            "total": 174.14285714285714,
+            "margin": 8.428571428571416,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "wLong": {
+            "home": 91.77777777777777,
+            "away": 86.36111111111111,
+            "total": 178.13888888888889,
+            "margin": 5.416666666666657,
+            "n": [
+              18,
+              18
+            ]
+          },
+          "venue": {
+            "home": 95.7375,
+            "away": 85.2,
+            "total": 180.9375,
+            "margin": 10.537499999999994,
+            "n": [
+              10,
+              8
+            ]
+          },
+          "w60": {
+            "home": 91.23076923076923,
+            "away": 86,
+            "total": 177.23076923076923,
+            "margin": 5.230769230769226,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "w5": {
+            "home": 90.7,
+            "away": 82.9,
+            "total": 173.60000000000002,
+            "margin": 7.799999999999997,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 91.53174603174602,
+            "away": 84.60912698412699,
+            "total": 176.140873015873,
+            "margin": 6.922619047619037
+          },
+          "strict20": false
+        },
+        "HT": {
+          "w7": {
+            "home": 46.92857142857143,
+            "away": 44.28571428571429,
+            "total": 91.21428571428572,
+            "margin": 2.642857142857139,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "wLong": {
+            "home": 47.579861111111114,
+            "away": 45.076388888888886,
+            "total": 92.65625,
+            "margin": 2.5034722222222285,
+            "n": [
+              16,
+              18
+            ]
+          },
+          "venue": {
+            "home": 49.60416666666667,
+            "away": 43.65972222222222,
+            "total": 93.26388888888889,
+            "margin": 5.94444444444445,
+            "n": [
+              9,
+              8
+            ]
+          },
+          "w60": {
+            "home": 46.8525641025641,
+            "away": 45.50961538461539,
+            "total": 92.36217948717949,
+            "margin": 1.3429487179487154,
+            "n": [
+              12,
+              13
+            ]
+          },
+          "w5": {
+            "home": 45.4,
+            "away": 44.2,
+            "total": 89.6,
+            "margin": 1.1999999999999957,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 47.25421626984127,
+            "away": 44.68105158730159,
+            "total": 91.93526785714286,
+            "margin": 2.5731646825396837
+          },
+          "strict20": false
+        }
+      },
+      "markets": [
+        {
+          "code": "B017-G02-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 176,
+          "hk": 0.92,
+          "delta": 0.14087301587301226,
+          "window_gaps": [
+            -1.8571428571428612,
+            2.1388888888888857
+          ],
+          "venue_gap": 4.9375,
+          "date60_gap": 1.2307692307692264,
+          "recent5_gap": -2.3999999999999773,
+          "agreement": false,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": false,
+          "diagnostic_index": null,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        },
+        {
+          "code": "B017-G02-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "XJ",
+          "line": 13,
+          "hk": 0.99,
+          "delta": -6.077380952380963,
+          "window_gaps": [
+            -4.571428571428584,
+            -7.583333333333343
+          ],
+          "venue_gap": -2.4625000000000057,
+          "date60_gap": -7.769230769230774,
+          "recent5_gap": -5.200000000000003,
+          "agreement": true,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": 0.5203194712516233,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        },
+        {
+          "code": "B017-G02-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 90,
+          "hk": 0.95,
+          "delta": 1.9352678571428612,
+          "window_gaps": [
+            1.2142857142857224,
+            2.65625
+          ],
+          "venue_gap": 3.2638888888888857,
+          "date60_gap": 2.362179487179489,
+          "recent5_gap": -0.4000000000000057,
+          "agreement": true,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": false,
+          "diagnostic_index": 0.12983026839849698,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        },
+        {
+          "code": "B017-G02-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "XJ",
+          "line": 7.5,
+          "hk": 0.94,
+          "delta": -4.926835317460316,
+          "window_gaps": [
+            -4.857142857142861,
+            -4.9965277777777715
+          ],
+          "venue_gap": -1.55555555555555,
+          "date60_gap": -6.157051282051285,
+          "recent5_gap": -6.300000000000004,
+          "agreement": true,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": 0.6859245370246433,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        }
+      ],
+      "H2H": [
+        {
+          "date": "2026-12-04",
+          "venue": "A",
+          "FT": [
+            87,
+            99
+          ],
+          "HT": [
+            40,
+            50
+          ],
+          "OT": false
+        }
+      ],
+      "team_stats": {
+        "home": {
+          "season": {
+            "n": 18,
+            "pf": 96.38888888888889,
+            "pa": 88.22222222222223,
+            "W": 14,
+            "L": 4,
+            "D": 0,
+            "sd_total": 17.105688386130467,
+            "sd_margin": 11.912672441810962
+          },
+          "periods": {
+            "FT": {
+              "recent7": {
+                "n": 7,
+                "pf": 94.85714285714286,
+                "pa": 84.71428571428571,
+                "W": 6,
+                "L": 1,
+                "D": 0,
+                "sd_total": 21.267009998721363,
+                "sd_margin": 10.447145885018413
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 96.38888888888889,
+                "pa": 88.22222222222223,
+                "W": 14,
+                "L": 4,
+                "D": 0,
+                "sd_total": 17.105688386130467,
+                "sd_margin": 11.912672441810962
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 97,
+                "pa": 86.6,
+                "W": 4,
+                "L": 1,
+                "D": 0,
+                "sd_total": 24.337214302380623,
+                "sd_margin": 12.381437719424994
+              },
+              "date60": {
+                "n": 13,
+                "pf": 95.61538461538461,
+                "pa": 88.38461538461539,
+                "W": 10,
+                "L": 3,
+                "D": 0,
+                "sd_total": 19.343388189938874,
+                "sd_margin": 10.48136319182645
+              },
+              "home": {
+                "n": 10,
+                "pf": 99.1,
+                "pa": 86.4,
+                "W": 9,
+                "L": 1,
+                "D": 0,
+                "sd_total": 20.051323037534345,
+                "sd_margin": 11.813833698959312
+              },
+              "away": {
+                "n": 8,
+                "pf": 93,
+                "pa": 90.5,
+                "W": 5,
+                "L": 3,
+                "D": 0,
+                "sd_total": 13.82544238506881,
+                "sd_margin": 9.957050624700928
+              }
+            },
+            "HT": {
+              "recent7": {
+                "n": 7,
+                "pf": 46.57142857142857,
+                "pa": 44.42857142857143,
+                "W": 3,
+                "L": 3,
+                "D": 1,
+                "sd_total": 9.643650760992955,
+                "sd_margin": 7.5813053279887415
+              },
+              "season_available": {
+                "n": 16,
+                "pf": 48.4375,
+                "pa": 44.375,
+                "W": 10,
+                "L": 5,
+                "D": 1,
+                "sd_total": 9.772196955308122,
+                "sd_margin": 9.305688224593242
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 46,
+                "pa": 45.6,
+                "W": 2,
+                "L": 3,
+                "D": 0,
+                "sd_total": 11.480418110852932,
+                "sd_margin": 7.197221686178633
+              },
+              "date60": {
+                "n": 12,
+                "pf": 48.166666666666664,
+                "pa": 45.25,
+                "W": 7,
+                "L": 4,
+                "D": 1,
+                "sd_total": 9.59600611365652,
+                "sd_margin": 7.6924796018086665
+              },
+              "home": {
+                "n": 9,
+                "pf": 50.333333333333336,
+                "pa": 42.44444444444444,
+                "W": 7,
+                "L": 2,
+                "D": 0,
+                "sd_total": 12.214517773716835,
+                "sd_margin": 8.207381501496753
+              },
+              "away": {
+                "n": 7,
+                "pf": 46,
+                "pa": 46.857142857142854,
+                "W": 3,
+                "L": 3,
+                "D": 1,
+                "sd_total": 6.309478885734051,
+                "sd_margin": 8.745066636463696
+              }
+            }
+          },
+          "last": "2026-12-25",
+          "OT_count": 2
+        },
+        "away": {
+          "season": {
+            "n": 18,
+            "pf": 84.5,
+            "pa": 87.16666666666667,
+            "W": 7,
+            "L": 11,
+            "D": 0,
+            "sd_total": 12.865823400183366,
+            "sd_margin": 9.92916085548611
+          },
+          "periods": {
+            "FT": {
+              "recent7": {
+                "n": 7,
+                "pf": 81,
+                "pa": 87.71428571428571,
+                "W": 1,
+                "L": 6,
+                "D": 0,
+                "sd_total": 10.291003930849598,
+                "sd_margin": 6.7259270913454925
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 84.5,
+                "pa": 87.16666666666667,
+                "W": 7,
+                "L": 11,
+                "D": 0,
+                "sd_total": 12.865823400183366,
+                "sd_margin": 9.92916085548611
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 79.2,
+                "pa": 84.4,
+                "W": 1,
+                "L": 4,
+                "D": 0,
+                "sd_total": 5.412947441089743,
+                "sd_margin": 7.52994023880668
+              },
+              "date60": {
+                "n": 13,
+                "pf": 83.61538461538461,
+                "pa": 86.84615384615384,
+                "W": 5,
+                "L": 8,
+                "D": 0,
+                "sd_total": 11.296130492454667,
+                "sd_margin": 10.191122330684406
+              },
+              "home": {
+                "n": 10,
+                "pf": 84.9,
+                "pa": 83,
+                "W": 6,
+                "L": 4,
+                "D": 0,
+                "sd_total": 14.20054772026613,
+                "sd_margin": 7.79529772790409
+              },
+              "away": {
+                "n": 8,
+                "pf": 84,
+                "pa": 92.375,
+                "W": 1,
+                "L": 7,
+                "D": 0,
+                "sd_total": 9.855201672213513,
+                "sd_margin": 9.709163565563058
+              }
+            },
+            "HT": {
+              "recent7": {
+                "n": 7,
+                "pf": 44.142857142857146,
+                "pa": 47.285714285714285,
+                "W": 2,
+                "L": 5,
+                "D": 0,
+                "sd_total": 9.0527554342521,
+                "sd_margin": 6.542898731412844
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 45.77777777777778,
+                "pa": 46.72222222222222,
+                "W": 8,
+                "L": 9,
+                "D": 1,
+                "sd_total": 8.932755322242897,
+                "sd_margin": 6.310329740822464
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 42.8,
+                "pa": 44.8,
+                "W": 2,
+                "L": 3,
+                "D": 0,
+                "sd_total": 5.856620185738529,
+                "sd_margin": 7.516648189186454
+              },
+              "date60": {
+                "n": 13,
+                "pf": 45.76923076923077,
+                "pa": 45.53846153846154,
+                "W": 7,
+                "L": 6,
+                "D": 0,
+                "sd_total": 7.878077339307006,
+                "sd_margin": 6.4181233777723286
+              },
+              "home": {
+                "n": 10,
+                "pf": 46.5,
+                "pa": 45,
+                "W": 6,
+                "L": 3,
+                "D": 1,
+                "sd_total": 8.100068586815244,
+                "sd_margin": 5.6421036266035856
+              },
+              "away": {
+                "n": 8,
+                "pf": 44.875,
+                "pa": 48.875,
+                "W": 2,
+                "L": 6,
+                "D": 0,
+                "sd_total": 10.306031521118383,
+                "sd_margin": 6.047431568147635
+              }
+            }
+          },
+          "last": "2026-12-25",
+          "OT_count": 0
+        }
+      },
+      "context": {
+        "source": "https://m.qiumiwu.com/game/118990142921",
+        "leaders": "B. Goodwin / Zhelin Wang; Z. Simpson / D. Lawson",
+        "availability": "No injury data published on checked preview; starters unconfirmed",
+        "counterevidence": "SH home 9-1, XJ away 1-7. SH won 6/7; XJ 1/7. Venue HT home +5.944, close to handicap -7.5; XJ won previous current-season H2H 99-87, HT 50-40. FT total near line and window disagreement."
+      },
+      "selection": {
+        "id": "B017-M02",
+        "fixture": "B017-G02",
+        "fixture_id": "100110575",
+        "market_code": "B017-G02-HT-HDC",
+        "period": "HT",
+        "kind": "HDC",
+        "side": "XJ",
+        "line": 7.5,
+        "hk": 0.94,
+        "diagnostic_index": 0.6859245370246433,
+        "venue_support": true,
+        "date60_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "selection_note": "Highest concordant descriptive index within fixture; not validated ranking; venue and date sensitivity retained."
+      }
+    },
+    {
+      "fixture_code": "B017-G03",
+      "id": "100110568",
+      "home": "SZ",
+      "away": "NAN",
+      "home_team_id": 29131,
+      "away_team_id": 29133,
+      "scheduled_start": "2026-12-27T18:35:00+07:00",
+      "FT": [
+        173,
+        0.92,
+        0.97,
+        -11,
+        0.95,
+        0.95
+      ],
+      "HT": [
+        88.5,
+        0.91,
+        0.98,
+        -7,
+        0.9,
+        0.99
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 88.71428571428571,
+            "away": 84.71428571428571,
+            "total": 173.42857142857142,
+            "margin": 4,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "wLong": {
+            "home": 89.11111111111111,
+            "away": 88.47222222222223,
+            "total": 177.58333333333334,
+            "margin": 0.6388888888888857,
+            "n": [
+              18,
+              18
+            ]
+          },
+          "venue": {
+            "home": 90.5,
+            "away": 87.375,
+            "total": 177.875,
+            "margin": 3.125,
+            "n": [
+              8,
+              8
+            ]
+          },
+          "w60": {
+            "home": 89.93956043956044,
+            "away": 86.52197802197801,
+            "total": 176.46153846153845,
+            "margin": 3.417582417582423,
+            "n": [
+              14,
+              13
+            ]
+          },
+          "w5": {
+            "home": 87,
+            "away": 87.6,
+            "total": 174.6,
+            "margin": -0.5999999999999943,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 88.9126984126984,
+            "away": 86.59325396825398,
+            "total": 175.50595238095238,
+            "margin": 2.3194444444444287
+          },
+          "strict20": false
+        },
+        "HT": {
+          "w7": {
+            "home": 44.785714285714285,
+            "away": 43.71428571428571,
+            "total": 88.5,
+            "margin": 1.0714285714285765,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "wLong": {
+            "home": 45.111111111111114,
+            "away": 45.361111111111114,
+            "total": 90.47222222222223,
+            "margin": -0.25,
+            "n": [
+              18,
+              18
+            ]
+          },
+          "venue": {
+            "home": 46.75,
+            "away": 45.1875,
+            "total": 91.9375,
+            "margin": 1.5625,
+            "n": [
+              8,
+              8
+            ]
+          },
+          "w60": {
+            "home": 45.96153846153846,
+            "away": 44.2967032967033,
+            "total": 90.25824175824175,
+            "margin": 1.6648351648351607,
+            "n": [
+              14,
+              13
+            ]
+          },
+          "w5": {
+            "home": 43.8,
+            "away": 44.8,
+            "total": 88.6,
+            "margin": -1,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 44.948412698412696,
+            "away": 44.53769841269841,
+            "total": 89.48611111111111,
+            "margin": 0.4107142857142847
+          },
+          "strict20": false
+        }
+      },
+      "markets": [
+        {
+          "code": "B017-G03-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 173,
+          "hk": 0.92,
+          "delta": 2.5059523809523796,
+          "window_gaps": [
+            0.4285714285714164,
+            4.583333333333343
+          ],
+          "venue_gap": 4.875,
+          "date60_gap": 3.461538461538453,
+          "recent5_gap": 1.5999999999999943,
+          "agreement": true,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": 0.022531884051272433,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        },
+        {
+          "code": "B017-G03-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "NAN",
+          "line": 11,
+          "hk": 0.95,
+          "delta": -8.680555555555571,
+          "window_gaps": [
+            -7,
+            -10.361111111111114
+          ],
+          "venue_gap": -7.875,
+          "date60_gap": -7.582417582417577,
+          "recent5_gap": -11.599999999999994,
+          "agreement": true,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": 0.5049623653894124,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        },
+        {
+          "code": "B017-G03-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 88.5,
+          "hk": 0.91,
+          "delta": 0.9861111111111143,
+          "window_gaps": [
+            0,
+            1.9722222222222285
+          ],
+          "venue_gap": 3.4375,
+          "date60_gap": 1.758241758241752,
+          "recent5_gap": 0.09999999999999432,
+          "agreement": false,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": null,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        },
+        {
+          "code": "B017-G03-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "NAN",
+          "line": 7,
+          "hk": 0.99,
+          "delta": -6.589285714285715,
+          "window_gaps": [
+            -5.9285714285714235,
+            -7.25
+          ],
+          "venue_gap": -5.4375,
+          "date60_gap": -5.335164835164839,
+          "recent5_gap": -8,
+          "agreement": true,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": 0.5484315425178433,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        }
+      ],
+      "H2H": [],
+      "team_stats": {
+        "home": {
+          "season": {
+            "n": 18,
+            "pf": 81.05555555555556,
+            "pa": 88.22222222222223,
+            "W": 8,
+            "L": 10,
+            "D": 0,
+            "sd_total": 13.424321893513042,
+            "sd_margin": 21.083168642308014
+          },
+          "periods": {
+            "FT": {
+              "recent7": {
+                "n": 7,
+                "pf": 81.71428571428571,
+                "pa": 82.71428571428571,
+                "W": 3,
+                "L": 4,
+                "D": 0,
+                "sd_total": 18.63560340546327,
+                "sd_margin": 17.61628034896508
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 81.05555555555556,
+                "pa": 88.22222222222223,
+                "W": 8,
+                "L": 10,
+                "D": 0,
+                "sd_total": 13.424321893513042,
+                "sd_margin": 21.083168642308014
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 78.4,
+                "pa": 87,
+                "W": 1,
+                "L": 4,
+                "D": 0,
+                "sd_total": 20.464603587658374,
+                "sd_margin": 13.95707705789432
+              },
+              "date60": {
+                "n": 14,
+                "pf": 83.57142857142857,
+                "pa": 84.42857142857143,
+                "W": 7,
+                "L": 7,
+                "D": 0,
+                "sd_total": 14.842765655621339,
+                "sd_margin": 14.669996292051039
+              },
+              "home": {
+                "n": 8,
+                "pf": 85.125,
+                "pa": 86,
+                "W": 4,
+                "L": 4,
+                "D": 0,
+                "sd_total": 14.277229623224729,
+                "sd_margin": 15.851430760119326
+              },
+              "away": {
+                "n": 10,
+                "pf": 77.8,
+                "pa": 90,
+                "W": 4,
+                "L": 6,
+                "D": 0,
+                "sd_total": 13.281566172707192,
+                "sd_margin": 24.10071460443537
+              }
+            },
+            "HT": {
+              "recent7": {
+                "n": 7,
+                "pf": 44.714285714285715,
+                "pa": 41.857142857142854,
+                "W": 3,
+                "L": 3,
+                "D": 1,
+                "sd_total": 13.73386499202055,
+                "sd_margin": 14.724453260122218
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 41.611111111111114,
+                "pa": 44.94444444444444,
+                "W": 7,
+                "L": 10,
+                "D": 1,
+                "sd_total": 11.877919317803999,
+                "sd_margin": 14.792684996705795
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 42.2,
+                "pa": 43,
+                "W": 1,
+                "L": 3,
+                "D": 1,
+                "sd_total": 10.61602562167217,
+                "sd_margin": 15.319921670818033
+              },
+              "date60": {
+                "n": 14,
+                "pf": 44,
+                "pa": 42.285714285714285,
+                "W": 7,
+                "L": 6,
+                "D": 1,
+                "sd_total": 13.123253415970455,
+                "sd_margin": 11.671322984982476
+              },
+              "home": {
+                "n": 8,
+                "pf": 42.875,
+                "pa": 43.25,
+                "W": 4,
+                "L": 3,
+                "D": 1,
+                "sd_total": 14.759379584328256,
+                "sd_margin": 12.117726095034733
+              },
+              "away": {
+                "n": 10,
+                "pf": 40.6,
+                "pa": 46.3,
+                "W": 3,
+                "L": 7,
+                "D": 0,
+                "sd_total": 9.837004964249365,
+                "sd_margin": 16.885562537926365
+              }
+            }
+          },
+          "last": "2026-12-25",
+          "OT_count": 1
+        },
+        "away": {
+          "season": {
+            "n": 18,
+            "pf": 88.72222222222223,
+            "pa": 97.16666666666667,
+            "W": 4,
+            "L": 14,
+            "D": 0,
+            "sd_total": 15.792361850288813,
+            "sd_margin": 11.168349302550975
+          },
+          "periods": {
+            "FT": {
+              "recent7": {
+                "n": 7,
+                "pf": 86.71428571428571,
+                "pa": 95.71428571428571,
+                "W": 1,
+                "L": 6,
+                "D": 0,
+                "sd_total": 19.3980853252509,
+                "sd_margin": 8.602325267042627
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 88.72222222222223,
+                "pa": 97.16666666666667,
+                "W": 4,
+                "L": 14,
+                "D": 0,
+                "sd_total": 15.792361850288813,
+                "sd_margin": 11.168349302550975
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 88.2,
+                "pa": 95.6,
+                "W": 1,
+                "L": 4,
+                "D": 0,
+                "sd_total": 21.06418761785035,
+                "sd_margin": 9.964938534682489
+              },
+              "date60": {
+                "n": 13,
+                "pf": 88.61538461538461,
+                "pa": 96.3076923076923,
+                "W": 2,
+                "L": 11,
+                "D": 0,
+                "sd_total": 17.341960377754003,
+                "sd_margin": 8.76911830787086
+              },
+              "home": {
+                "n": 10,
+                "pf": 88.7,
+                "pa": 98.2,
+                "W": 2,
+                "L": 8,
+                "D": 0,
+                "sd_total": 17.43846323504454,
+                "sd_margin": 11.36515141415488
+              },
+              "away": {
+                "n": 8,
+                "pf": 88.75,
+                "pa": 95.875,
+                "W": 2,
+                "L": 6,
+                "D": 0,
+                "sd_total": 14.539969542117833,
+                "sd_margin": 11.544169833420554
+              }
+            },
+            "HT": {
+              "recent7": {
+                "n": 7,
+                "pf": 45.57142857142857,
+                "pa": 44.857142857142854,
+                "W": 3,
+                "L": 3,
+                "D": 1,
+                "sd_total": 9.162553189607193,
+                "sd_margin": 4.111540089159038
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 45.77777777777778,
+                "pa": 48.611111111111114,
+                "W": 6,
+                "L": 10,
+                "D": 2,
+                "sd_total": 8.548401218865012,
+                "sd_margin": 9.40744386111339
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 46.6,
+                "pa": 45.4,
+                "W": 3,
+                "L": 2,
+                "D": 0,
+                "sd_total": 10.723805294763608,
+                "sd_margin": 4.919349550499537
+              },
+              "date60": {
+                "n": 13,
+                "pf": 46.30769230769231,
+                "pa": 47.92307692307692,
+                "W": 5,
+                "L": 7,
+                "D": 1,
+                "sd_total": 9.917609306631027,
+                "sd_margin": 6.551570569190026
+              },
+              "home": {
+                "n": 10,
+                "pf": 44.7,
+                "pa": 47,
+                "W": 3,
+                "L": 5,
+                "D": 2,
+                "sd_total": 7.958922316774076,
+                "sd_margin": 6.976946164173676
+              },
+              "away": {
+                "n": 8,
+                "pf": 47.125,
+                "pa": 50.625,
+                "W": 3,
+                "L": 5,
+                "D": 0,
+                "sd_total": 8.531454406237795,
+                "sd_margin": 12.305631695633158
+              }
+            }
+          },
+          "last": "2026-12-25",
+          "OT_count": 2
+        }
+      },
+      "context": {
+        "source": "https://www.qiumiwu.com/game/118988169818",
+        "leaders": "T. Smith / M. Johnson / I. Badji; N. Williams Jr. / H. Guo / Y. Fall",
+        "availability": "No injury data published on checked preview; starters unconfirmed",
+        "counterevidence": "SZ 3/7 wins, NAN 1/7; NAN 4-14 season. Recent HT margin volatility for SZ; Shenzhen last played Guangsha and lost by one. Previous-season regular H2H Shenzhen 111-88 and Nanjing 126-123; preseason excluded."
+      },
+      "selection": {
+        "id": "B017-M03",
+        "fixture": "B017-G03",
+        "fixture_id": "100110568",
+        "market_code": "B017-G03-HT-HDC",
+        "period": "HT",
+        "kind": "HDC",
+        "side": "NAN",
+        "line": 7,
+        "hk": 0.99,
+        "diagnostic_index": 0.5484315425178433,
+        "venue_support": true,
+        "date60_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "selection_note": "Highest concordant descriptive index within fixture; not validated ranking; venue and date sensitivity retained."
+      }
+    },
+    {
+      "fixture_code": "B017-G04",
+      "id": "100110572",
+      "home": "ZCB",
+      "away": "NB",
+      "home_team_id": 29140,
+      "away_team_id": 100074683,
+      "scheduled_start": "2026-12-27T18:35:00+07:00",
+      "FT": [
+        161,
+        0.96,
+        0.94,
+        -21,
+        0.94,
+        0.96
+      ],
+      "HT": [
+        83,
+        0.97,
+        0.92,
+        -12,
+        0.91,
+        0.98
+      ],
+      "periods": {
+        "FT": {
+          "w7": {
+            "home": 89.35714285714286,
+            "away": 78.07142857142857,
+            "total": 167.42857142857144,
+            "margin": 11.285714285714292,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "wLong": {
+            "home": 90.72222222222223,
+            "away": 78.47222222222223,
+            "total": 169.19444444444446,
+            "margin": 12.25,
+            "n": [
+              18,
+              18
+            ]
+          },
+          "venue": {
+            "home": 91.48611111111111,
+            "away": 79.51388888888889,
+            "total": 171,
+            "margin": 11.972222222222229,
+            "n": [
+              8,
+              9
+            ]
+          },
+          "w60": {
+            "home": 91.3076923076923,
+            "away": 80.11538461538461,
+            "total": 171.4230769230769,
+            "margin": 11.192307692307693,
+            "n": [
+              13,
+              13
+            ]
+          },
+          "w5": {
+            "home": 87,
+            "away": 76.80000000000001,
+            "total": 163.8,
+            "margin": 10.199999999999989,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 90.03968253968254,
+            "away": 78.27182539682539,
+            "total": 168.31150793650795,
+            "margin": 11.767857142857153
+          },
+          "strict20": false
+        },
+        "HT": {
+          "w7": {
+            "home": 44.85714285714286,
+            "away": 39.285714285714285,
+            "total": 84.14285714285714,
+            "margin": 5.5714285714285765,
+            "n": [
+              7,
+              7
+            ]
+          },
+          "wLong": {
+            "home": 45.888888888888886,
+            "away": 39.05,
+            "total": 84.93888888888888,
+            "margin": 6.838888888888889,
+            "n": [
+              18,
+              15
+            ]
+          },
+          "venue": {
+            "home": 49.60714285714286,
+            "away": 39.651785714285715,
+            "total": 89.25892857142858,
+            "margin": 9.955357142857146,
+            "n": [
+              8,
+              7
+            ]
+          },
+          "w60": {
+            "home": 45.66433566433567,
+            "away": 39.1958041958042,
+            "total": 84.86013986013987,
+            "margin": 6.4685314685314665,
+            "n": [
+              13,
+              11
+            ]
+          },
+          "w5": {
+            "home": 44.3,
+            "away": 38.9,
+            "total": 83.19999999999999,
+            "margin": 5.399999999999999,
+            "n": [
+              5,
+              5
+            ]
+          },
+          "base": {
+            "home": 45.37301587301587,
+            "away": 39.167857142857144,
+            "total": 84.54087301587302,
+            "margin": 6.205158730158729
+          },
+          "strict20": false
+        }
+      },
+      "markets": [
+        {
+          "code": "B017-G04-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 161,
+          "hk": 0.96,
+          "delta": 7.311507936507951,
+          "window_gaps": [
+            6.428571428571445,
+            8.194444444444457
+          ],
+          "venue_gap": 10,
+          "date60_gap": 10.423076923076906,
+          "recent5_gap": 2.8000000000000114,
+          "agreement": true,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": 0.27848966186486607,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        },
+        {
+          "code": "B017-G04-FT-HDC",
+          "period": "FT",
+          "kind": "HDC",
+          "side": "NB",
+          "line": 21,
+          "hk": 0.96,
+          "delta": -9.232142857142847,
+          "window_gaps": [
+            -9.714285714285708,
+            -8.75
+          ],
+          "venue_gap": -9.027777777777771,
+          "date60_gap": -9.807692307692307,
+          "recent5_gap": -10.800000000000011,
+          "agreement": true,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": 0.7434398555620276,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        },
+        {
+          "code": "B017-G04-HT-TX",
+          "period": "HT",
+          "kind": "TX",
+          "side": "OVER",
+          "line": 83,
+          "hk": 0.97,
+          "delta": 1.540873015873018,
+          "window_gaps": [
+            1.1428571428571388,
+            1.9388888888888829
+          ],
+          "venue_gap": 6.258928571428584,
+          "date60_gap": 1.860139860139867,
+          "recent5_gap": 0.19999999999998863,
+          "agreement": true,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": 0.11402808465610359,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        },
+        {
+          "code": "B017-G04-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "NB",
+          "line": 12,
+          "hk": 0.98,
+          "delta": -5.794841269841271,
+          "window_gaps": [
+            -6.4285714285714235,
+            -5.161111111111111
+          ],
+          "venue_gap": -2.044642857142854,
+          "date60_gap": -5.5314685314685335,
+          "recent5_gap": -6.600000000000001,
+          "agreement": true,
+          "venue_support": true,
+          "date60_support": true,
+          "recent5_support": true,
+          "diagnostic_index": 0.5721967209450803,
+          "full_window": false,
+          "grade": "U",
+          "p": null,
+          "EV": null
+        }
+      ],
+      "H2H": [
+        {
+          "date": "2026-12-23",
+          "venue": "A",
+          "FT": [
+            75,
+            66
+          ],
+          "HT": [
+            36,
+            35
+          ],
+          "OT": false
+        },
+        {
+          "date": "2026-12-09",
+          "venue": "H",
+          "FT": [
+            89,
+            70
+          ],
+          "HT": [
+            62,
+            30
+          ],
+          "OT": false
+        }
+      ],
+      "team_stats": {
+        "home": {
+          "season": {
+            "n": 18,
+            "pf": 86.83333333333333,
+            "pa": 76.77777777777777,
+            "W": 15,
+            "L": 3,
+            "D": 0,
+            "sd_total": 19.196013338830937,
+            "sd_margin": 11.759712992807376
+          },
+          "periods": {
+            "FT": {
+              "recent7": {
+                "n": 7,
+                "pf": 89.71428571428571,
+                "pa": 77,
+                "W": 7,
+                "L": 0,
+                "D": 0,
+                "sd_total": 25.921125783899935,
+                "sd_margin": 5.992058236095666
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 86.83333333333333,
+                "pa": 76.77777777777777,
+                "W": 15,
+                "L": 3,
+                "D": 0,
+                "sd_total": 19.196013338830937,
+                "sd_margin": 11.759712992807376
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 85.8,
+                "pa": 72.2,
+                "W": 5,
+                "L": 0,
+                "D": 0,
+                "sd_total": 24.68805379125702,
+                "sd_margin": 7.092249290598858
+              },
+              "date60": {
+                "n": 13,
+                "pf": 87.3076923076923,
+                "pa": 77.92307692307692,
+                "W": 11,
+                "L": 2,
+                "D": 0,
+                "sd_total": 21.53738550425688,
+                "sd_margin": 8.39184585911091
+              },
+              "home": {
+                "n": 8,
+                "pf": 88.75,
+                "pa": 80.25,
+                "W": 7,
+                "L": 1,
+                "D": 0,
+                "sd_total": 21.01020160371079,
+                "sd_margin": 7.708992893275452
+              },
+              "away": {
+                "n": 10,
+                "pf": 85.3,
+                "pa": 74,
+                "W": 8,
+                "L": 2,
+                "D": 0,
+                "sd_total": 17.499523803044852,
+                "sd_margin": 14.530045499661114
+              }
+            },
+            "HT": {
+              "recent7": {
+                "n": 7,
+                "pf": 42.142857142857146,
+                "pa": 39.857142857142854,
+                "W": 5,
+                "L": 2,
+                "D": 0,
+                "sd_total": 10.16530045465127,
+                "sd_margin": 3.9880774697543053
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 41.44444444444444,
+                "pa": 39.166666666666664,
+                "W": 10,
+                "L": 8,
+                "D": 0,
+                "sd_total": 9.39423408197433,
+                "sd_margin": 12.323127733014172
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 40.4,
+                "pa": 38,
+                "W": 4,
+                "L": 1,
+                "D": 0,
+                "sd_total": 9.889388252060893,
+                "sd_margin": 2.408318915758459
+              },
+              "date60": {
+                "n": 13,
+                "pf": 40.69230769230769,
+                "pa": 39.84615384615385,
+                "W": 6,
+                "L": 7,
+                "D": 0,
+                "sd_total": 10.469124323579509,
+                "sd_margin": 11.0668134065032
+              },
+              "home": {
+                "n": 8,
+                "pf": 45.5,
+                "pa": 39.875,
+                "W": 5,
+                "L": 3,
+                "D": 0,
+                "sd_total": 9.545941546018392,
+                "sd_margin": 12.512136964906171
+              },
+              "away": {
+                "n": 10,
+                "pf": 38.2,
+                "pa": 38.6,
+                "W": 5,
+                "L": 5,
+                "D": 0,
+                "sd_total": 7.714344503009385,
+                "sd_margin": 12.130768959779736
+              }
+            }
+          },
+          "last": "2026-12-25",
+          "OT_count": 1
+        },
+        "away": {
+          "season": {
+            "n": 18,
+            "pf": 80.16666666666667,
+            "pa": 94.61111111111111,
+            "W": 2,
+            "L": 16,
+            "D": 0,
+            "sd_total": 19.830326020148014,
+            "sd_margin": 12.001089275180384
+          },
+          "periods": {
+            "FT": {
+              "recent7": {
+                "n": 7,
+                "pf": 79.14285714285714,
+                "pa": 89,
+                "W": 2,
+                "L": 5,
+                "D": 0,
+                "sd_total": 19.844634635324578,
+                "sd_margin": 15.528775133372791
+              },
+              "season_available": {
+                "n": 18,
+                "pf": 80.16666666666667,
+                "pa": 94.61111111111111,
+                "W": 2,
+                "L": 16,
+                "D": 0,
+                "sd_total": 19.830326020148014,
+                "sd_margin": 12.001089275180384
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 81.4,
+                "pa": 88.2,
+                "W": 2,
+                "L": 3,
+                "D": 0,
+                "sd_total": 23.522329816580672,
+                "sd_margin": 15.155856953666461
+              },
+              "date60": {
+                "n": 13,
+                "pf": 82.3076923076923,
+                "pa": 95.3076923076923,
+                "W": 2,
+                "L": 11,
+                "D": 0,
+                "sd_total": 22.65516299337549,
+                "sd_margin": 12.935738607954837
+              },
+              "home": {
+                "n": 9,
+                "pf": 81.55555555555556,
+                "pa": 95,
+                "W": 1,
+                "L": 8,
+                "D": 0,
+                "sd_total": 24.19768124795799,
+                "sd_margin": 12.729013228753352
+              },
+              "away": {
+                "n": 9,
+                "pf": 78.77777777777777,
+                "pa": 94.22222222222223,
+                "W": 1,
+                "L": 8,
+                "D": 0,
+                "sd_total": 15.588457268119896,
+                "sd_margin": 11.907047399661169
+              }
+            },
+            "HT": {
+              "recent7": {
+                "n": 7,
+                "pf": 38.714285714285715,
+                "pa": 47.57142857142857,
+                "W": 1,
+                "L": 6,
+                "D": 0,
+                "sd_total": 9.877825093178588,
+                "sd_margin": 12.1164980010531
+              },
+              "season_available": {
+                "n": 15,
+                "pf": 38.93333333333333,
+                "pa": 50.333333333333336,
+                "W": 3,
+                "L": 12,
+                "D": 0,
+                "sd_total": 8.189424074174365,
+                "sd_margin": 12.92174247427291
+              },
+              "recent5": {
+                "n": 5,
+                "pf": 39.8,
+                "pa": 48.2,
+                "W": 1,
+                "L": 4,
+                "D": 0,
+                "sd_total": 11,
+                "sd_margin": 13.957077057894322
+              },
+              "date60": {
+                "n": 11,
+                "pf": 38.54545454545455,
+                "pa": 50.63636363636363,
+                "W": 1,
+                "L": 10,
+                "D": 0,
+                "sd_total": 9.378893131048907,
+                "sd_margin": 11.945330011804156
+              },
+              "home": {
+                "n": 8,
+                "pf": 38.5,
+                "pa": 47.375,
+                "W": 1,
+                "L": 7,
+                "D": 0,
+                "sd_total": 9.187530369240381,
+                "sd_margin": 11.837440601751714
+              },
+              "away": {
+                "n": 7,
+                "pf": 39.42857142857143,
+                "pa": 53.714285714285715,
+                "W": 2,
+                "L": 5,
+                "D": 0,
+                "sd_total": 5.0142653642240695,
+                "sd_margin": 14.418902936935318
+              }
+            }
+          },
+          "last": "2026-12-25",
+          "OT_count": 2
+        }
+      },
+      "context": {
+        "source": "https://m.qiumiwu.com/game/118989803980",
+        "leaders": "A. Zagars / D. Johnson / J. Nunnally; D. Walton Jr. / R. Smits",
+        "availability": "No injury data published on checked preview; starters unconfirmed",
+        "counterevidence": "ZCB 10 consecutive regular wins, 7/7 recent; NB only 2-16, 1-8 away, previous game OT. H2H current season ZCB won by 9 and 19 (HT by 1 and 32). Large-tail risk for handicap despite baseline smaller margin."
+      },
+      "selection": {
+        "id": "B017-M04",
+        "fixture": "B017-G04",
+        "fixture_id": "100110572",
+        "market_code": "B017-G04-FT-HDC",
+        "period": "FT",
+        "kind": "HDC",
+        "side": "NB",
+        "line": 21,
+        "hk": 0.96,
+        "diagnostic_index": 0.7434398555620276,
+        "venue_support": true,
+        "date60_support": true,
+        "recent5_support": true,
+        "grade": "U",
+        "paper_only": true,
+        "probability": null,
+        "EV": null,
+        "selection_note": "Highest concordant descriptive index within fixture; not validated ranking; venue and date sensitivity retained."
+      }
+    }
+  ],
+  "research_markers": [
+    {
+      "id": "B017-M01",
+      "fixture": "B017-G01",
+      "fixture_id": "100110566",
+      "market_code": "B017-G01-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "GZ",
+      "line": 2.5,
+      "hk": 0.95,
+      "diagnostic_index": 0.2687645911538411,
+      "venue_support": false,
+      "date60_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "selection_note": "Highest concordant descriptive index within fixture; not validated ranking; venue and date sensitivity retained."
+    },
+    {
+      "id": "B017-M02",
+      "fixture": "B017-G02",
+      "fixture_id": "100110575",
+      "market_code": "B017-G02-HT-HDC",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "XJ",
+      "line": 7.5,
+      "hk": 0.94,
+      "diagnostic_index": 0.6859245370246433,
+      "venue_support": true,
+      "date60_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "selection_note": "Highest concordant descriptive index within fixture; not validated ranking; venue and date sensitivity retained."
+    },
+    {
+      "id": "B017-M03",
+      "fixture": "B017-G03",
+      "fixture_id": "100110568",
+      "market_code": "B017-G03-HT-HDC",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "NAN",
+      "line": 7,
+      "hk": 0.99,
+      "diagnostic_index": 0.5484315425178433,
+      "venue_support": true,
+      "date60_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "selection_note": "Highest concordant descriptive index within fixture; not validated ranking; venue and date sensitivity retained."
+    },
+    {
+      "id": "B017-M04",
+      "fixture": "B017-G04",
+      "fixture_id": "100110572",
+      "market_code": "B017-G04-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "NB",
+      "line": 21,
+      "hk": 0.96,
+      "diagnostic_index": 0.7434398555620276,
+      "venue_support": true,
+      "date60_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "selection_note": "Highest concordant descriptive index within fixture; not validated ranking; venue and date sensitivity retained."
+    }
+  ],
+  "groups": [
+    {
+      "id": "B017-R1-D1",
+      "markers": [
+        "B017-M04",
+        "B017-M02",
+        "B017-M03"
+      ],
+      "legs": [
+        {
+          "code": "B017-G04-FT-HDC",
+          "side": "NB",
+          "period": "FT",
+          "kind": "HDC",
+          "line": 21,
+          "hk": 0.96
+        },
+        {
+          "code": "B017-G02-HT-HDC",
+          "side": "XJ",
+          "period": "HT",
+          "kind": "HDC",
+          "line": 7.5,
+          "hk": 0.94
+        },
+        {
+          "code": "B017-G03-HT-HDC",
+          "side": "NAN",
+          "period": "HT",
+          "kind": "HDC",
+          "line": 7,
+          "hk": 0.99
+        }
+      ],
+      "decimal_product": 7.566776,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "selection_note": "Research only; concordant selected markers with venue/date60/recent5 support; no primary admission."
+    }
+  ],
+  "group_cap": 1,
+  "group_count": 1,
+  "group_note": "One pre-result diagnostic group, excludes JS-GZ marker because venue conflicts.",
+  "preflight": {
+    "scope": "manual",
+    "all_4_accounted": true,
+    "original_quotes_verified": true,
+    "market_codes_unique": true,
+    "marker_one_per_fixture": true,
+    "group_distinct": true,
+    "shared_CI_preflight_executed": false,
+    "implementation": "Deterministic direct JS checks, not an integrated live runner"
+  },
+  "longitudinal": {
+    "register": {
+      "path": "ledger/error-tracking/2026-12-27-initial.json",
+      "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+    },
+    "known_issue_ids": [
+      "ERR-PROVENANCE-01",
+      "ERR-HISTORY-01",
+      "ERR-ROSTER-01",
+      "ERR-SCORE-VARIANCE-01",
+      "ERR-SELECTION-EVAL-01"
+    ],
+    "before_analysis_observations": [
+      "ERR-PROVENANCE-01: user HK snapshot time of publication and bookmaker terms unknown; CBA actual tipoffs not certified.",
+      "ERR-HISTORY-01: only 18 season games; strict 20/60 absent for all; HT 9 missing, provider period adapter unresolved.",
+      "ERR-ROSTER-01: no reliable confirmed roster or rotation effects; preview missing injury data not proof of health.",
+      "ERR-SCORE-VARIANCE-01: OT in recent samples and large venue swings; retain multiple windows, no unverified adjustment.",
+      "ERR-SELECTION-EVAL-01: group/markers are descriptive, not validated; G01 venue counterevidence preserved."
+    ],
+    "causal_attribution": "No outcomes at cutoff; do not classify a future miss as caused by these gaps without evidence."
+  },
+  "modules": {
+    "B00": "Fixture IDs and original quotes verified, current schedule pre; strict as-of not certified",
+    "B01": "Recent7/season18 FT and available HT; 60-day/venue/5-game sensitivity",
+    "B02": "Season leaders only; no confirmed availability",
+    "B03": "No validated rotation/coaching model",
+    "B04": "Observed HT not FT/2, OT tagged; no detailed play-by-play",
+    "B05": "Current-season H2H in archive; older H2H context only",
+    "B06": "One full calendar rest day each; JS/NB OT previous game, travel not quantified",
+    "B07": "Original user HK, no verified KU/HAR/PLAY independent blend or CLV",
+    "B08": "Research markers and group; no probability",
+    "B09_B12": "P17 pending; no change to weights or Champion"
+  },
+  "settlement": "FT includes OT, HT Q1+Q2; signed handicap relative to selected team. Actual bookmaker rules unknown.",
+  "primary_eligible": false,
+  "postmortem": {
+    "id": "P17",
+    "score_all_16": true,
+    "score_markers_4": true,
+    "score_group": true,
+    "verify_actual_tipoff": true,
+    "compare_coverage_and_counterevidence": true,
+    "append_only": true,
+    "primary_ledger_increment": 0,
+    "C1_validated_increment": 0
+  },
+  "weights_changed": false,
+  "champion_changed": false
+}
