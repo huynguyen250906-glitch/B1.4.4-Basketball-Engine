@@ -262,6 +262,10 @@
     {
       "path": "archive/research/B016/P16-paper-scoring-1.json",
       "blob_sha": "cbaf8ab6f2340db4d36671a3faca735f0a5bf618"
+    },
+    {
+      "path": "ledger/error-tracking/2026-12-27-initial.json",
+      "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
@@ -286,7 +290,9 @@
     "provider_probe": "engine/provider-period-smoke.py",
     "historical_backfill": "engine/nba_backfill.py",
     "point_baseline": "engine/point-baseline.mjs",
-    "retrospective_point_research": "engine/point_research.py"
+    "retrospective_point_research": "engine/point_research.py",
+    "longitudinal_error_register": "ledger/error-tracking/2026-12-27-initial.json",
+    "longitudinal_error_tracking_required": true
   },
   "c20_progress": {
     "scope": "basketball",
@@ -373,5 +379,20 @@
       "Recover missing originals and normalize older research groups"
     ],
     "notes": "All findings are code/data research evidence, not claims of verified odds, prospective model accuracy, or promotion. Existing official model flags unchanged."
+  },
+  "longitudinal_error_tracking": {
+    "status": "POLICY_AND_SEED_REGISTER_AVAILABLE_NOT_AUTOMATED",
+    "current_register": {
+      "path": "ledger/error-tracking/2026-12-27-initial.json",
+      "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+    },
+    "scope": "Pre-analysis, analysis, data operations, postmortem and longitudinal review",
+    "seed_batches": [
+      "P13",
+      "P14",
+      "P15",
+      "P16"
+    ],
+    "next_action": "Read before future B017 analysis, append evidence during active work and review across batches. No causal attribution or model change without supporting evidence."
   }
 }
