@@ -1,0 +1,294 @@
+{
+  "schema": 1,
+  "league": "CBA",
+  "day": "2026-12-28",
+  "shared_response": null,
+  "records": [
+    {
+      "fixture_id": "100110578",
+      "home_id": "29130",
+      "away_id": "29129",
+      "FT": [
+        96,
+        112
+      ],
+      "status": "SOURCE_FAILED",
+      "error": "AssetFetchError",
+      "observed_at": null,
+      "available_at": null,
+      "HT": null,
+      "strict_as_of_verified": false,
+      "source_identity_basis": "request_id_and_side_plus_final_score",
+      "raw_response": {
+        "started_at": "2026-12-28T16:57:54.340269+00:00",
+        "observed_at": null,
+        "available_at": null,
+        "status": "FAILED",
+        "error_type": "AssetFetchError",
+        "raw": null,
+        "attempts": [
+          {
+            "started_at": "2026-12-28T16:57:48.864066+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          },
+          {
+            "started_at": "2026-12-28T16:57:51.101963+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          },
+          {
+            "started_at": "2026-12-28T16:57:54.340269+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "100110581",
+      "home_id": "29127",
+      "away_id": "29115",
+      "FT": [
+        76,
+        109
+      ],
+      "status": "SOURCE_FAILED",
+      "error": "AssetFetchError",
+      "observed_at": null,
+      "available_at": null,
+      "HT": null,
+      "strict_as_of_verified": false,
+      "source_identity_basis": "request_id_and_side_plus_final_score",
+      "raw_response": {
+        "started_at": "2026-12-28T16:58:00.816958+00:00",
+        "observed_at": null,
+        "available_at": null,
+        "status": "FAILED",
+        "error_type": "AssetFetchError",
+        "raw": null,
+        "attempts": [
+          {
+            "started_at": "2026-12-28T16:57:54.577821+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          },
+          {
+            "started_at": "2026-12-28T16:57:57.578492+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          },
+          {
+            "started_at": "2026-12-28T16:58:00.816958+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "100110587",
+      "home_id": "29136",
+      "away_id": "29124",
+      "FT": [
+        97,
+        82
+      ],
+      "status": "SOURCE_FAILED",
+      "error": "AssetFetchError",
+      "observed_at": null,
+      "available_at": null,
+      "HT": null,
+      "strict_as_of_verified": false,
+      "source_identity_basis": "request_id_and_side_plus_final_score",
+      "raw_response": {
+        "started_at": "2026-12-28T16:58:07.293352+00:00",
+        "observed_at": null,
+        "available_at": null,
+        "status": "FAILED",
+        "error_type": "AssetFetchError",
+        "raw": null,
+        "attempts": [
+          {
+            "started_at": "2026-12-28T16:58:01.056185+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          },
+          {
+            "started_at": "2026-12-28T16:58:04.055455+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          },
+          {
+            "started_at": "2026-12-28T16:58:07.293352+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "100110592",
+      "home_id": "29138",
+      "away_id": "29137",
+      "FT": [
+        106,
+        97
+      ],
+      "status": "SOURCE_FAILED",
+      "error": "AssetFetchError",
+      "observed_at": null,
+      "available_at": null,
+      "HT": null,
+      "strict_as_of_verified": false,
+      "source_identity_basis": "request_id_and_side_plus_final_score",
+      "raw_response": {
+        "started_at": "2026-12-28T16:58:13.769784+00:00",
+        "observed_at": null,
+        "available_at": null,
+        "status": "FAILED",
+        "error_type": "AssetFetchError",
+        "raw": null,
+        "attempts": [
+          {
+            "started_at": "2026-12-28T16:58:07.530984+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          },
+          {
+            "started_at": "2026-12-28T16:58:10.531413+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          },
+          {
+            "started_at": "2026-12-28T16:58:13.769784+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "100110595",
+      "home_id": "29132",
+      "away_id": "29134",
+      "FT": [
+        99,
+        68
+      ],
+      "status": "SOURCE_FAILED",
+      "error": "AssetFetchError",
+      "observed_at": null,
+      "available_at": null,
+      "HT": null,
+      "strict_as_of_verified": false,
+      "source_identity_basis": "request_id_and_side_plus_final_score",
+      "raw_response": {
+        "started_at": "2026-12-28T16:58:20.246005+00:00",
+        "observed_at": null,
+        "available_at": null,
+        "status": "FAILED",
+        "error_type": "AssetFetchError",
+        "raw": null,
+        "attempts": [
+          {
+            "started_at": "2026-12-28T16:58:14.007561+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          },
+          {
+            "started_at": "2026-12-28T16:58:17.008043+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          },
+          {
+            "started_at": "2026-12-28T16:58:20.246005+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "100110597",
+      "home_id": "29128",
+      "away_id": "29135",
+      "FT": [
+        84,
+        100
+      ],
+      "status": "SOURCE_FAILED",
+      "error": "AssetFetchError",
+      "observed_at": null,
+      "available_at": null,
+      "HT": null,
+      "strict_as_of_verified": false,
+      "source_identity_basis": "request_id_and_side_plus_final_score",
+      "raw_response": {
+        "started_at": "2026-12-28T16:58:26.722151+00:00",
+        "observed_at": null,
+        "available_at": null,
+        "status": "FAILED",
+        "error_type": "AssetFetchError",
+        "raw": null,
+        "attempts": [
+          {
+            "started_at": "2026-12-28T16:58:20.483791+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          },
+          {
+            "started_at": "2026-12-28T16:58:23.484260+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          },
+          {
+            "started_at": "2026-12-28T16:58:26.722151+00:00",
+            "observed_at": null,
+            "available_at": null,
+            "status": "FAILED",
+            "error_type": "AssetFetchError"
+          }
+        ]
+      }
+    }
+  ],
+  "expected_finals": 6,
+  "reconciled": 0,
+  "status": "PARTIAL_UNVERIFIED",
+  "independent_source_verified": false
+}

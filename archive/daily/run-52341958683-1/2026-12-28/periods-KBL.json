@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "league": "KBL",
+  "day": "2026-12-28",
+  "shared_response": null,
+  "records": [
+    {
+      "fixture_id": "S49G01N123",
+      "home_id": "16",
+      "away_id": "06",
+      "FT": [
+        75,
+        104
+      ],
+      "status": "RECONCILED_PROVIDER_PERIODS",
+      "error": null,
+      "observed_at": "2026-12-28T16:58:27.126443+00:00",
+      "available_at": null,
+      "HT": [
+        32,
+        69
+      ],
+      "strict_as_of_verified": false,
+      "source_identity_basis": "event_id_team_ids_and_final_score",
+      "raw_response": {
+        "started_at": "2026-12-28T16:58:26.960277+00:00",
+        "observed_at": "2026-12-28T16:58:27.126443+00:00",
+        "available_at": null,
+        "status": "RECEIVED",
+        "raw": [
+          {
+            "gmkey": "S49G01N123",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 123,
+            "side": "home",
+            "team_code": "16",
+            "period": 1,
+            "period_label": "Q1",
+            "score": 17
+          },
+          {
+            "gmkey": "S49G01N123",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 123,
+            "side": "home",
+            "team_code": "16",
+            "period": 2,
+            "period_label": "Q2",
+            "score": 15
+          },
+          {
+            "gmkey": "S49G01N123",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 123,
+            "side": "home",
+            "team_code": "16",
+            "period": 3,
+            "period_label": "Q3",
+            "score": 23
+          },
+          {
+            "gmkey": "S49G01N123",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 123,
+            "side": "home",
+            "team_code": "16",
+            "period": 4,
+            "period_label": "Q4",
+            "score": 20
+          },
+          {
+            "gmkey": "S49G01N123",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 123,
+            "side": "away",
+            "team_code": "06",
+            "period": 1,
+            "period_label": "Q1",
+            "score": 35
+          },
+          {
+            "gmkey": "S49G01N123",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 123,
+            "side": "away",
+            "team_code": "06",
+            "period": 2,
+            "period_label": "Q2",
+            "score": 34
+          },
+          {
+            "gmkey": "S49G01N123",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 123,
+            "side": "away",
+            "team_code": "06",
+            "period": 3,
+            "period_label": "Q3",
+            "score": 17
+          },
+          {
+            "gmkey": "S49G01N123",
+            "season_code": 49,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 123,
+            "side": "away",
+            "team_code": "06",
+            "period": 4,
+            "period_label": "Q4",
+            "score": 18
+          }
+        ],
+        "attempts": [
+          {
+            "started_at": "2026-12-28T16:58:26.960277+00:00",
+            "observed_at": "2026-12-28T16:58:27.126443+00:00",
+            "available_at": null,
+            "status": "RECEIVED"
+          }
+        ]
+      },
+      "quarters": [
+        [
+          17,
+          15,
+          23,
+          20
+        ],
+        [
+          35,
+          34,
+          17,
+          18
+        ]
+      ],
+      "regulation": [
+        75,
+        104
+      ],
+      "OT_periods": 0
+    }
+  ],
+  "expected_finals": 1,
+  "reconciled": 1,
+  "status": "OK",
+  "independent_source_verified": false
+}

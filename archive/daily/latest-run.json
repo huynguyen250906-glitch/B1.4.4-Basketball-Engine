@@ -1,8 +1,8 @@
 {
-  "path": "archive/daily/run-52236338204-1",
+  "path": "archive/daily/run-52341958683-1",
   "schema": 2,
-  "collected_at": "2026-12-28T06:04:27.076090+00:00",
-  "collection_started_at": "2026-12-28T06:04:27.076090+00:00",
+  "collected_at": "2026-12-28T16:57:14.078911+00:00",
+  "collection_started_at": "2026-12-28T16:57:14.078911+00:00",
   "date_basis": "provider_calendar",
   "expected_days": [
     "2026-12-27",
@@ -20,13 +20,13 @@
         "status": "OK",
         "rows": 12,
         "sha256": "45bbd9e460df39890145dcfaa6b61e0b45537e335ec6ab876c0a4070752e4bc5",
-        "observed_at": "2026-12-28T06:04:27.151212+00:00",
+        "observed_at": "2026-12-28T16:57:14.340565+00:00",
         "available_at": null,
         "attempts": [
           {
             "attempt": 1,
-            "started_at": "2026-12-28T06:04:27.076165+00:00",
-            "completed_at": "2026-12-28T06:04:27.151212+00:00",
+            "started_at": "2026-12-28T16:57:14.078960+00:00",
+            "completed_at": "2026-12-28T16:57:14.340565+00:00",
             "status": "OK",
             "rows": 12
           }
@@ -36,13 +36,13 @@
         "status": "OK",
         "rows": 4,
         "sha256": "4dece8402920cf4dce8d37995cc9d35cabf9e27609499726dbb85233ced4067d",
-        "observed_at": "2026-12-28T06:04:28.082958+00:00",
+        "observed_at": "2026-12-28T16:57:15.276967+00:00",
         "available_at": null,
         "attempts": [
           {
             "attempt": 1,
-            "started_at": "2026-12-28T06:04:27.151572+00:00",
-            "completed_at": "2026-12-28T06:04:28.082958+00:00",
+            "started_at": "2026-12-28T16:57:14.340886+00:00",
+            "completed_at": "2026-12-28T16:57:15.276967+00:00",
             "status": "OK",
             "rows": 4
           }
@@ -52,13 +52,13 @@
         "status": "OK",
         "rows": 3,
         "sha256": "231daafbf10b3cebfcfd570ba75cf5ae161b1ee9365df6abf641509b278d69ce",
-        "observed_at": "2026-12-28T06:04:29.037705+00:00",
+        "observed_at": "2026-12-28T16:57:16.164292+00:00",
         "available_at": null,
         "attempts": [
           {
             "attempt": 1,
-            "started_at": "2026-12-28T06:04:28.083181+00:00",
-            "completed_at": "2026-12-28T06:04:29.037705+00:00",
+            "started_at": "2026-12-28T16:57:15.277190+00:00",
+            "completed_at": "2026-12-28T16:57:16.164292+00:00",
             "status": "OK",
             "rows": 3
           }
@@ -68,13 +68,13 @@
         "status": "OK",
         "rows": 1,
         "sha256": "186d8510345e3edb296212f07ed851c8c08f90ed03f3e951a840b38556d7e179",
-        "observed_at": "2026-12-28T06:04:29.117057+00:00",
+        "observed_at": "2026-12-28T16:57:16.377241+00:00",
         "available_at": null,
         "attempts": [
           {
             "attempt": 1,
-            "started_at": "2026-12-28T06:04:29.037890+00:00",
-            "completed_at": "2026-12-28T06:04:29.117057+00:00",
+            "started_at": "2026-12-28T16:57:16.164495+00:00",
+            "completed_at": "2026-12-28T16:57:16.377241+00:00",
             "status": "OK",
             "rows": 1
           }
@@ -86,13 +86,13 @@
         "status": "OK",
         "rows": 4,
         "sha256": "43e67d99e49f8225a8a1efbef8602e0a9d3603dc45cc12022442db66ed52feb9",
-        "observed_at": "2026-12-28T06:04:29.152873+00:00",
+        "observed_at": "2026-12-28T16:57:16.523024+00:00",
         "available_at": null,
         "attempts": [
           {
             "attempt": 1,
-            "started_at": "2026-12-28T06:04:29.117389+00:00",
-            "completed_at": "2026-12-28T06:04:29.152873+00:00",
+            "started_at": "2026-12-28T16:57:16.377497+00:00",
+            "completed_at": "2026-12-28T16:57:16.523024+00:00",
             "status": "OK",
             "rows": 4
           }
@@ -101,14 +101,14 @@
       "CBA": {
         "status": "OK",
         "rows": 6,
-        "sha256": "0b8349f54aa52016bf5f0973d78ed9ef4dd9870bbd519ab1685abc29ae49bae6",
-        "observed_at": "2026-12-28T06:04:29.428593+00:00",
+        "sha256": "880e3046f2a327207fb98b17a8c067361ff04248f2caba65074a1789100bfd20",
+        "observed_at": "2026-12-28T16:57:16.803044+00:00",
         "available_at": null,
         "attempts": [
           {
             "attempt": 1,
-            "started_at": "2026-12-28T06:04:29.153112+00:00",
-            "completed_at": "2026-12-28T06:04:29.428593+00:00",
+            "started_at": "2026-12-28T16:57:16.523261+00:00",
+            "completed_at": "2026-12-28T16:57:16.803044+00:00",
             "status": "OK",
             "rows": 6
           }
@@ -117,14 +117,14 @@
       "KBL": {
         "status": "OK",
         "rows": 1,
-        "sha256": "e2e3dc1bedafae2829cc521e27957d9f6d5c97ddec0b219e6d19f6cb1042cc68",
-        "observed_at": "2026-12-28T06:04:29.621073+00:00",
+        "sha256": "f7cf04461724a5a14ebddffb39a60a7d51d2b3fc304317ba86680cf5442495d1",
+        "observed_at": "2026-12-28T16:57:16.968911+00:00",
         "available_at": null,
         "attempts": [
           {
             "attempt": 1,
-            "started_at": "2026-12-28T06:04:29.428786+00:00",
-            "completed_at": "2026-12-28T06:04:29.621073+00:00",
+            "started_at": "2026-12-28T16:57:16.803285+00:00",
+            "completed_at": "2026-12-28T16:57:16.968911+00:00",
             "status": "OK",
             "rows": 1
           }
@@ -134,27 +134,27 @@
         "status": "EMPTY_UNVERIFIED",
         "rows": 0,
         "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "observed_at": "2026-12-28T06:04:33.743340+00:00",
+        "observed_at": "2026-12-28T16:57:21.312567+00:00",
         "available_at": null,
         "attempts": [
           {
             "attempt": 1,
-            "started_at": "2026-12-28T06:04:29.621273+00:00",
-            "completed_at": "2026-12-28T06:04:29.671951+00:00",
+            "started_at": "2026-12-28T16:57:16.969097+00:00",
+            "completed_at": "2026-12-28T16:57:17.173987+00:00",
             "status": "EMPTY_UNVERIFIED",
             "rows": 0
           },
           {
             "attempt": 2,
-            "started_at": "2026-12-28T06:04:30.672061+00:00",
-            "completed_at": "2026-12-28T06:04:30.720821+00:00",
+            "started_at": "2026-12-28T16:57:18.174135+00:00",
+            "completed_at": "2026-12-28T16:57:18.281158+00:00",
             "status": "EMPTY_UNVERIFIED",
             "rows": 0
           },
           {
             "attempt": 3,
-            "started_at": "2026-12-28T06:04:33.720936+00:00",
-            "completed_at": "2026-12-28T06:04:33.743340+00:00",
+            "started_at": "2026-12-28T16:57:21.281278+00:00",
+            "completed_at": "2026-12-28T16:57:21.312567+00:00",
             "status": "EMPTY_UNVERIFIED",
             "rows": 0
           }
@@ -169,29 +169,29 @@
         "status": "OK",
         "expected_finals": 12,
         "reconciled": 12,
-        "sha256": "4364ab44b028bd444d7d163a791cbf47ccd04e85a5482e9f1579c9244094ecc7",
-        "path": "archive/daily/run-52236338204-1/2026-12-27/periods-NBA.json"
+        "sha256": "f879d864e64c2c54d50f5981345db57739fe297b93f84753ebf4a5e576a32128",
+        "path": "archive/daily/run-52341958683-1/2026-12-27/periods-NBA.json"
       },
       "CBA": {
         "status": "PARTIAL_UNVERIFIED",
         "expected_finals": 4,
         "reconciled": 0,
-        "sha256": "fb543b6194673a7772874ee58a0d086d7ade3897ebd0c23c2de37c0171a82c98",
-        "path": "archive/daily/run-52236338204-1/2026-12-27/periods-CBA.json"
+        "sha256": "a21ad0d754e2b5d1841b773be528ba1cca5bc9d4b7bccdd792ed34aeea20a93f",
+        "path": "archive/daily/run-52341958683-1/2026-12-27/periods-CBA.json"
       },
       "KBL": {
         "status": "OK",
         "expected_finals": 3,
         "reconciled": 3,
-        "sha256": "a15719491911dee041b66d5ffcc819522d11ba8cc94cfe92e6f688fc347bca2b",
-        "path": "archive/daily/run-52236338204-1/2026-12-27/periods-KBL.json"
+        "sha256": "cb727e563b8aa6fd9df84f06314e9266ade91e56217005aabfc8c0edf35f48d2",
+        "path": "archive/daily/run-52341958683-1/2026-12-27/periods-KBL.json"
       },
       "NBL": {
         "status": "OK",
         "expected_finals": 1,
         "reconciled": 1,
-        "sha256": "e63038fa55cb2ed4a658cf5a412a61e4d3c7aefc703665f92b735eb1f4bb38a0",
-        "path": "archive/daily/run-52236338204-1/2026-12-27/periods-NBL.json"
+        "sha256": "b71ef583a35cdaaaed6ccd5d968bfb20ab18a665eef4c422ae9b910baa347b65",
+        "path": "archive/daily/run-52341958683-1/2026-12-27/periods-NBL.json"
       }
     },
     "2026-12-28": {
@@ -200,21 +200,21 @@
         "expected_finals": 0,
         "reconciled": 0,
         "sha256": "63baa4250197ada11946c5ac40740d53a783b7fa87b871f6bcf51d3cb2e87726",
-        "path": "archive/daily/run-52236338204-1/2026-12-28/periods-NBA.json"
+        "path": "archive/daily/run-52341958683-1/2026-12-28/periods-NBA.json"
       },
       "CBA": {
-        "status": "OK",
-        "expected_finals": 0,
+        "status": "PARTIAL_UNVERIFIED",
+        "expected_finals": 6,
         "reconciled": 0,
-        "sha256": "c51f551cad5600b146641c8fe04f8cdefc16d395c279754d3bdabfbb9c6fb979",
-        "path": "archive/daily/run-52236338204-1/2026-12-28/periods-CBA.json"
+        "sha256": "9fd9ca15f6c2714a7048980e6a8dabd9c2ff907cba28aa9fff88a325c9577395",
+        "path": "archive/daily/run-52341958683-1/2026-12-28/periods-CBA.json"
       },
       "KBL": {
         "status": "OK",
-        "expected_finals": 0,
-        "reconciled": 0,
-        "sha256": "9b7c669a3eec82167b3576edbcdc8bf42f50338b6aba4cd2d225b602bfe7752a",
-        "path": "archive/daily/run-52236338204-1/2026-12-28/periods-KBL.json"
+        "expected_finals": 1,
+        "reconciled": 1,
+        "sha256": "17b36d5f63c98edb6af5d57de2ffdd1b7c8e8e851758108f09a5bb5cba649fa3",
+        "path": "archive/daily/run-52341958683-1/2026-12-28/periods-KBL.json"
       },
       "NBL": {
         "status": "BASE_SOURCE_UNRESOLVED",
@@ -223,6 +223,6 @@
       }
     }
   },
-  "reconciled_period_records": 16,
-  "collection_completed_at": "2026-12-28T06:05:00.985800+00:00"
+  "reconciled_period_records": 17,
+  "collection_completed_at": "2026-12-28T16:58:27.130808+00:00"
 }
