@@ -4,11 +4,12 @@
   "champion": "B1.4.4",
   "challenger": "B1.4.4-C1",
   "deployment_status": "ARCHIVE_REPLAY_AND_COLLECTOR_AUDIT_CODE_NOT_LIVE_PIPELINE",
-  "last_archived_batch": "B018",
+  "last_archived_batch": "B019",
   "postmortems": {
     "last_completed": "P12",
     "open": [
-      "P13"
+      "P13",
+      "P19"
     ],
     "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes.",
     "latest_updates": [
@@ -41,6 +42,11 @@
         "id": "P18",
         "path": "archive/research/B018/P18-paper-scoring-1.json",
         "blob_sha": "c4fbdfd07a55ef295d1aaa44062d8c2c0b557d78"
+      },
+      {
+        "id": "P19",
+        "path": "archive/research/B019/R1-paper-engine-analysis.json",
+        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
       }
     ],
     "batch_B015": {
@@ -193,6 +199,22 @@
       "audit_path": "archive/research/B018/P18-paper-scoring-1.json",
       "postmortem_error_tracking_path": "ledger/error-tracking/P18-postmortem.json",
       "primary_prospective_validation": false
+    },
+    "batch_B019": {
+      "status": "PENDING_PAPER_AUDIT",
+      "fixtures": 7,
+      "markets": 28,
+      "prices": 56,
+      "markers": 7,
+      "groups": 0,
+      "freeze_commit": "197936415268ec4ce2d3c681d7053a26aa9e6d2f",
+      "freeze_commit_at": "2026-12-28T08:03:58Z",
+      "actual_tipoff_verification_pending": true,
+      "strict_validation_not_admitted": true,
+      "history_HT_observations": 264,
+      "history_FT_observations": 264,
+      "strict20_60_pairs": 0,
+      "error_tracking_path": "ledger/error-tracking/B019-pre-analysis.json"
     }
   },
   "grade": "U",
@@ -410,6 +432,26 @@
     {
       "path": "ledger/error-tracking/2026-12-28-CBA-period-recheck.json",
       "blob_sha": "bade32c6565a0753d09d68916d0249039a42c02b"
+    },
+    {
+      "path": "archive/research/B019/2026-12-28-user-snapshot.json",
+      "blob_sha": "c53209cc7e642ebdd1398cc0fe9573501048f82d"
+    },
+    {
+      "path": "archive/research/B019/R1-history.json",
+      "blob_sha": "b0cd95c3fb257e5ff46094da288dcb61e1f32c26"
+    },
+    {
+      "path": "archive/research/B019/R1-history-verified.json",
+      "blob_sha": "484b25aee19bf8fcc492cb172113ce7bcdcaf1a5"
+    },
+    {
+      "path": "archive/research/B019/R1-paper-engine-analysis.json",
+      "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+    },
+    {
+      "path": "ledger/error-tracking/B019-pre-analysis.json",
+      "blob_sha": "b4d31df34e5e4ebd13f7271284b66c986143db14"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
@@ -572,6 +614,12 @@
         "stage": "DATA_OPERATIONS",
         "path": "ledger/error-tracking/2026-12-28-CBA-period-recheck.json",
         "blob_sha": "bade32c6565a0753d09d68916d0249039a42c02b"
+      },
+      {
+        "batch": "B019",
+        "stage": "BEFORE_AND_DURING_ANALYSIS",
+        "path": "ledger/error-tracking/B019-pre-analysis.json",
+        "blob_sha": "b4d31df34e5e4ebd13f7271284b66c986143db14"
       }
     ]
   }
