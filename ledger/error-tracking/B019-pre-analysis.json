@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "batch": "B019",
+  "stage": "BEFORE_AND_DURING_ANALYSIS",
+  "parent_register": {
+    "path": "ledger/error-tracking/2026-12-27-initial.json",
+    "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+  },
+  "prior_events": [
+    {
+      "batch": "B017",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "path": "ledger/error-tracking/B017-pre-analysis.json",
+      "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
+    },
+    {
+      "batch": "B017",
+      "stage": "AFTER_RESULT",
+      "path": "ledger/error-tracking/P17-postmortem.json",
+      "blob_sha": "6a13f39eafb87e6bf74d6d6a5862b9abd7866d21"
+    },
+    {
+      "batch": "B018",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "path": "ledger/error-tracking/B018-pre-analysis.json",
+      "blob_sha": "9596187b2826e9999b42fd776fc6041c224c7e21"
+    },
+    {
+      "batch": "B018",
+      "stage": "AFTER_RESULT",
+      "path": "ledger/error-tracking/P18-postmortem.json",
+      "blob_sha": "1bd4cd991c7c17377cb801c34f68f80c184f2100"
+    },
+    {
+      "batch": "B017",
+      "stage": "DATA_OPERATIONS",
+      "path": "ledger/error-tracking/2026-12-28-CBA-period-recheck.json",
+      "blob_sha": "bade32c6565a0753d09d68916d0249039a42c02b"
+    }
+  ],
+  "freeze": {
+    "commit": "197936415268ec4ce2d3c681d7053a26aa9e6d2f",
+    "committer_at": "2026-12-28T08:03:58Z",
+    "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d",
+    "before_all_scheduled": true
+  },
+  "history_correction": {
+    "path": "archive/research/B019/R1-history-verified.json",
+    "blob_sha": "484b25aee19bf8fcc492cb172113ce7bcdcaf1a5"
+  },
+  "events": [
+    {
+      "event_id": "B019-PRE-ORIENTATION",
+      "issue_id": "ERR-HISTORY-01",
+      "module": "B00",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-28T08:03:58Z",
+      "batch": "B019",
+      "fixture_id_or_process_scope": "DB historical 2026-10-12",
+      "observation": "Manual transcription reversed away score orientation in initial archive; independent score display and standings cross-check revealed discrepancy. Corrected in separate history-verified record before any forecast.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Confirmed process observation; no outcome or causal attribution",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B019/R1-paper-engine-analysis.json",
+        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+      },
+      "followup_status": "RESOLVED_FOR_BATCH_ONLY"
+    },
+    {
+      "event_id": "B019-PRE-HT",
+      "issue_id": "ERR-HISTORY-01",
+      "module": "B00/B04",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-28T08:03:58Z",
+      "batch": "B019",
+      "fixture_id_or_process_scope": "CBA",
+      "observation": "Two historical fixtures yielded three missing HT team observations; verified quarter sums match FT, all 264 observed HT/FT rows now complete. Provider CBA period adapter still unresolved.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Confirmed process observation; no outcome or causal attribution",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B019/R1-paper-engine-analysis.json",
+        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+      },
+      "followup_status": "RESOLVED_FOR_BATCH_ONLY"
+    },
+    {
+      "event_id": "B019-PRE-WINDOW",
+      "issue_id": "ERR-HISTORY-01",
+      "module": "B00/B01",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-28T08:03:58Z",
+      "batch": "B019",
+      "fixture_id_or_process_scope": "all 7",
+      "observation": "CBA 18 season/13 within60 per team; KBL 24 season/15 within60 per team. Used explicitly non-strict season18 or latest20 outside60 diagnostic only. No permanent window change.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Confirmed process observation; no outcome or causal attribution",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B019/R1-paper-engine-analysis.json",
+        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+      },
+      "followup_status": "OPEN_RESEARCH"
+    },
+    {
+      "event_id": "B019-PRE-EARLY",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00/B07",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-28T08:03:58Z",
+      "batch": "B019",
+      "fixture_id_or_process_scope": "all 7",
+      "observation": "Request 14:58 VN, freeze 2026-12-28T08:03:58Z; scheduled starts 17:00/18:35. Actual tipoffs, original publication and settlement terms unverified. R1 retained for potential separately frozen prestart revision comparison; no scheduled background run.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Confirmed process observation; no outcome or causal attribution",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B019/R1-paper-engine-analysis.json",
+        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+      },
+      "followup_status": "OPEN"
+    },
+    {
+      "event_id": "B019-PRE-ROSTER",
+      "issue_id": "ERR-ROSTER-01",
+      "module": "B02/B03",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-28T08:03:58Z",
+      "batch": "B019",
+      "fixture_id_or_process_scope": "all 7",
+      "observation": "No matchday confirmed starting five; KBL dated Jumpball preview records DB recent fourth-quarter weakness and season H2H, but no fitted availability effects. CBA current roster information unverified.",
+      "classification": "ANALYSIS_OR_MODEL",
+      "attribution_confidence": "Confirmed process observation; no outcome or causal attribution",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B019/R1-paper-engine-analysis.json",
+        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+      },
+      "followup_status": "OPEN_RESEARCH"
+    },
+    {
+      "event_id": "B019-PRE-SELECTION",
+      "issue_id": "ERR-SELECTION-EVAL-01",
+      "module": "B08",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-28T08:03:58Z",
+      "batch": "B019",
+      "fixture_id_or_process_scope": "all 7",
+      "observation": "Seven descriptive markers kept for paired research; no group due to non-strict history and lineup uncertainty, prior repeated selection weakness. Batch-specific cautious judgment, not a new permanent selection threshold.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Confirmed process observation; no outcome or causal attribution",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B019/R1-paper-engine-analysis.json",
+        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+      },
+      "followup_status": "OPEN_RESEARCH"
+    }
+  ],
+  "notes": "No forecast change or model promotion. Retain all original prices and diagnostic markets; later revision only if separately executed and before actual start."
+}
