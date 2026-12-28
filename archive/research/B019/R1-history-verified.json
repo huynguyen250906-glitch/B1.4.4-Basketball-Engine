@@ -1,0 +1,5034 @@
+{
+  "schema": 1,
+  "batch": "B019",
+  "revision": "R1-history-verified",
+  "parent": {
+    "path": "archive/research/B019/R1-history.json",
+    "blob_sha": "b0cd95c3fb257e5ff46094da288dcb61e1f32c26"
+  },
+  "corrections": [
+    {
+      "team": "DB",
+      "key": "KBL|2026-10-12|DB|MOB",
+      "old": {
+        "FT": [
+          99,
+          89
+        ],
+        "HT": [
+          53,
+          46
+        ]
+      },
+      "new": {
+        "FT": [
+          89,
+          99
+        ],
+        "HT": [
+          46,
+          53
+        ]
+      },
+      "reason": "Original manual transcription reversed away-team orientation; BetExplorer and BasketballStats agree on home MOB 99, away DB 89.",
+      "sources": [
+        "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/",
+        "https://basketballstats.net/teams/db-promy"
+      ]
+    },
+    {
+      "team": "ZGL",
+      "key": "CBA|2026-12-04|ZGL|SD",
+      "old": {
+        "HT": null
+      },
+      "new": {
+        "HT": [
+          55,
+          46
+        ]
+      },
+      "FT": [
+        99,
+        78
+      ],
+      "quarters": [
+        [
+          25,
+          30,
+          17,
+          27
+        ],
+        [
+          19,
+          27,
+          11,
+          21
+        ]
+      ],
+      "source": "https://cba.sports.sina.com.cn/cba/schedule/show/22574/"
+    },
+    {
+      "team": "SD",
+      "key": "CBA|2026-12-04|ZGL|SD",
+      "old": {
+        "HT": null
+      },
+      "new": {
+        "HT": [
+          46,
+          55
+        ]
+      },
+      "FT": [
+        78,
+        99
+      ],
+      "quarters": [
+        [
+          19,
+          27,
+          11,
+          21
+        ],
+        [
+          25,
+          30,
+          17,
+          27
+        ]
+      ],
+      "source": "https://cba.sports.sina.com.cn/cba/schedule/show/22574/"
+    },
+    {
+      "team": "QD",
+      "key": "CBA|2026-12-05|QD|GZ",
+      "old": {
+        "HT": null
+      },
+      "new": {
+        "HT": [
+          51,
+          39
+        ]
+      },
+      "FT": [
+        93,
+        72
+      ],
+      "quarters": [
+        [
+          24,
+          27,
+          25,
+          17
+        ],
+        [
+          22,
+          17,
+          19,
+          14
+        ]
+      ],
+      "source": "https://cba.sports.sina.com.cn/cba/schedule/show/22580/"
+    }
+  ],
+  "coverage": {
+    "TJ": {
+      "games": 18,
+      "FT": 18,
+      "HT": 18,
+      "FT60": 13,
+      "HT60": 13,
+      "win": 5,
+      "last": "2026-12-25"
+    },
+    "JL": {
+      "games": 18,
+      "FT": 18,
+      "HT": 18,
+      "FT60": 13,
+      "HT60": 13,
+      "win": 7,
+      "last": "2026-12-26"
+    },
+    "ZGL": {
+      "games": 18,
+      "FT": 18,
+      "HT": 18,
+      "FT60": 13,
+      "HT60": 13,
+      "win": 13,
+      "last": "2026-12-25"
+    },
+    "QD": {
+      "games": 18,
+      "FT": 18,
+      "HT": 18,
+      "FT60": 13,
+      "HT60": 13,
+      "win": 9,
+      "last": "2026-12-26"
+    },
+    "DB": {
+      "games": 24,
+      "FT": 24,
+      "HT": 24,
+      "FT60": 15,
+      "HT60": 15,
+      "win": 11,
+      "last": "2026-12-26"
+    },
+    "KT": {
+      "games": 24,
+      "FT": 24,
+      "HT": 24,
+      "FT60": 15,
+      "HT60": 15,
+      "win": 10,
+      "last": "2026-12-26"
+    },
+    "BRF": {
+      "games": 18,
+      "FT": 18,
+      "HT": 18,
+      "FT60": 13,
+      "HT60": 13,
+      "win": 12,
+      "last": "2026-12-26"
+    },
+    "GD": {
+      "games": 18,
+      "FT": 18,
+      "HT": 18,
+      "FT60": 13,
+      "HT60": 13,
+      "win": 9,
+      "last": "2026-12-26"
+    },
+    "SD": {
+      "games": 18,
+      "FT": 18,
+      "HT": 18,
+      "FT60": 13,
+      "HT60": 13,
+      "win": 10,
+      "last": "2026-12-25"
+    },
+    "LN": {
+      "games": 18,
+      "FT": 18,
+      "HT": 18,
+      "FT60": 13,
+      "HT60": 13,
+      "win": 11,
+      "last": "2026-12-25"
+    },
+    "SX": {
+      "games": 18,
+      "FT": 18,
+      "HT": 18,
+      "FT60": 13,
+      "HT60": 13,
+      "win": 13,
+      "last": "2026-12-26"
+    },
+    "FJ": {
+      "games": 18,
+      "FT": 18,
+      "HT": 18,
+      "FT60": 13,
+      "HT60": 13,
+      "win": 8,
+      "last": "2026-12-25"
+    },
+    "SC": {
+      "games": 18,
+      "FT": 18,
+      "HT": 18,
+      "FT60": 13,
+      "HT60": 13,
+      "win": 3,
+      "last": "2026-12-25"
+    },
+    "BJ": {
+      "games": 18,
+      "FT": 18,
+      "HT": 18,
+      "FT60": 13,
+      "HT60": 13,
+      "win": 17,
+      "last": "2026-12-26"
+    }
+  },
+  "teams": {
+    "TJ": [
+      {
+        "key": "CBA|2026-12-25|LN|TJ",
+        "date": "2026-12-25",
+        "venue": "A",
+        "opp": "LN",
+        "FT": [
+          103,
+          109
+        ],
+        "HT": [
+          60,
+          67
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|TJ|SZ",
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          94,
+          101
+        ],
+        "HT": [
+          39,
+          63
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-20|TJ|JL",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          87,
+          93
+        ],
+        "HT": [
+          37,
+          55
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|TJ|BJ",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          88,
+          101
+        ],
+        "HT": [
+          49,
+          50
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|SX|TJ",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          113,
+          105
+        ],
+        "HT": [
+          58,
+          52
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|LN|TJ",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "LN",
+        "FT": [
+          102,
+          126
+        ],
+        "HT": [
+          50,
+          62
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-12|BJ|TJ",
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "BJ",
+        "FT": [
+          91,
+          92
+        ],
+        "HT": [
+          46,
+          37
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-10|TJ|LN",
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          106,
+          92
+        ],
+        "HT": [
+          65,
+          55
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|TJ|SH",
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "SH",
+        "FT": [
+          91,
+          89
+        ],
+        "HT": [
+          37,
+          50
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-05|ZCB|TJ",
+        "date": "2026-12-05",
+        "venue": "A",
+        "opp": "ZCB",
+        "FT": [
+          81,
+          85
+        ],
+        "HT": [
+          46,
+          41
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|TJ|ZGL",
+        "date": "2026-11-03",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          88,
+          99
+        ],
+        "HT": [
+          41,
+          48
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|TJ|NB",
+        "date": "2026-11-01",
+        "venue": "H",
+        "opp": "NB",
+        "FT": [
+          95,
+          81
+        ],
+        "HT": [
+          48,
+          45
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-30|TJ|ZGL",
+        "date": "2026-10-30",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          92,
+          95
+        ],
+        "HT": [
+          52,
+          29
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|QD|TJ",
+        "date": "2026-10-27",
+        "venue": "A",
+        "opp": "QD",
+        "FT": [
+          90,
+          94
+        ],
+        "HT": [
+          34,
+          56
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|SD|TJ",
+        "date": "2026-10-25",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          93,
+          105
+        ],
+        "HT": [
+          44,
+          53
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|TJ|GZ",
+        "date": "2026-10-23",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          102,
+          86
+        ],
+        "HT": [
+          52,
+          46
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|XJ|TJ",
+        "date": "2026-10-20",
+        "venue": "A",
+        "opp": "XJ",
+        "FT": [
+          92,
+          107
+        ],
+        "HT": [
+          54,
+          54
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|SC|TJ",
+        "date": "2026-10-17",
+        "venue": "A",
+        "opp": "SC",
+        "FT": [
+          85,
+          97
+        ],
+        "HT": [
+          48,
+          53
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      }
+    ],
+    "JL": [
+      {
+        "key": "CBA|2026-12-26|JL|BRF",
+        "date": "2026-12-26",
+        "venue": "H",
+        "opp": "BRF",
+        "FT": [
+          67,
+          89
+        ],
+        "HT": [
+          41,
+          46
+        ],
+        "sources": [
+          "https://ninjascore.com/en-us/league/cba-1367"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-22|JL|SD",
+        "date": "2026-12-22",
+        "venue": "H",
+        "opp": "SD",
+        "FT": [
+          85,
+          80
+        ],
+        "HT": [
+          48,
+          43
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-20|TJ|JL",
+        "date": "2026-12-20",
+        "venue": "A",
+        "opp": "TJ",
+        "FT": [
+          93,
+          87
+        ],
+        "HT": [
+          55,
+          37
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|SX|JL",
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          81,
+          106
+        ],
+        "HT": [
+          38,
+          55
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|NAN|JL",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "NAN",
+        "FT": [
+          95,
+          104
+        ],
+        "HT": [
+          45,
+          42
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|JL|ZGL",
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          93,
+          97
+        ],
+        "HT": [
+          40,
+          54
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-12|JL|FJ",
+        "date": "2026-12-12",
+        "venue": "H",
+        "opp": "FJ",
+        "FT": [
+          99,
+          93
+        ],
+        "HT": [
+          52,
+          46
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-10|BJ|JL",
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "BJ",
+        "FT": [
+          83,
+          95
+        ],
+        "HT": [
+          49,
+          46
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-06|SD|JL",
+        "date": "2026-12-06",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          99,
+          101
+        ],
+        "HT": [
+          49,
+          52
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-04|JL|LN",
+        "date": "2026-12-04",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          114,
+          106
+        ],
+        "HT": [
+          62,
+          64
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|SH|JL",
+        "date": "2026-11-03",
+        "venue": "A",
+        "opp": "SH",
+        "FT": [
+          109,
+          110
+        ],
+        "HT": [
+          49,
+          52
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|JL|GZ",
+        "date": "2026-11-01",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          79,
+          90
+        ],
+        "HT": [
+          45,
+          48
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-30|JL|SZ",
+        "date": "2026-10-30",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          81,
+          82
+        ],
+        "HT": [
+          44,
+          45
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-26|NB|JL",
+        "date": "2026-10-26",
+        "venue": "A",
+        "opp": "NB",
+        "FT": [
+          85,
+          76
+        ],
+        "HT": [
+          41,
+          50
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-24|ZGL|JL",
+        "date": "2026-10-24",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          82,
+          81
+        ],
+        "HT": [
+          42,
+          47
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-22|JL|XJ",
+        "date": "2026-10-22",
+        "venue": "H",
+        "opp": "XJ",
+        "FT": [
+          89,
+          83
+        ],
+        "HT": [
+          49,
+          39
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|JL|SC",
+        "date": "2026-10-20",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          88,
+          91
+        ],
+        "HT": [
+          42,
+          48
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-18|JL|BJ",
+        "date": "2026-10-18",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          82,
+          84
+        ],
+        "HT": [
+          46,
+          37
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      }
+    ],
+    "ZGL": [
+      {
+        "key": "CBA|2026-12-25|SZ|ZGL",
+        "date": "2026-12-25",
+        "venue": "A",
+        "opp": "SZ",
+        "FT": [
+          70,
+          69
+        ],
+        "HT": [
+          37,
+          37
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "https://ninjascore.com/en-us/league/cba-1367"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|GZ|ZGL",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "GZ",
+        "FT": [
+          105,
+          101
+        ],
+        "HT": [
+          57,
+          57
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-21|BRF|ZGL",
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "BRF",
+        "FT": [
+          83,
+          68
+        ],
+        "HT": [
+          43,
+          26
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-19|ZGL|SC",
+        "date": "2026-12-19",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          101,
+          79
+        ],
+        "HT": [
+          54,
+          44
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|JS|ZGL",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "JS",
+        "FT": [
+          87,
+          77
+        ],
+        "HT": [
+          42,
+          35
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|JL|ZGL",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          97,
+          93
+        ],
+        "HT": [
+          54,
+          40
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|ZGL|BRF",
+        "date": "2026-12-11",
+        "venue": "H",
+        "opp": "BRF",
+        "FT": [
+          79,
+          110
+        ],
+        "HT": [
+          48,
+          63
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-08|SD|ZGL",
+        "date": "2026-12-08",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          94,
+          101
+        ],
+        "HT": [
+          54,
+          51
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-06|ZGL|NAN",
+        "date": "2026-12-06",
+        "venue": "H",
+        "opp": "NAN",
+        "FT": [
+          95,
+          93
+        ],
+        "HT": [
+          51,
+          54
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-04|ZGL|SD",
+        "date": "2026-12-04",
+        "venue": "H",
+        "opp": "SD",
+        "FT": [
+          99,
+          78
+        ],
+        "HT": [
+          55,
+          46
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://cba.sports.sina.com.cn/cba/schedule/show/22574/"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|TJ|ZGL",
+        "date": "2026-11-03",
+        "venue": "A",
+        "opp": "TJ",
+        "FT": [
+          99,
+          88
+        ],
+        "HT": [
+          48,
+          41
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|BJ|ZGL",
+        "date": "2026-11-01",
+        "venue": "A",
+        "opp": "BJ",
+        "FT": [
+          76,
+          114
+        ],
+        "HT": [
+          45,
+          57
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-30|TJ|ZGL",
+        "date": "2026-10-30",
+        "venue": "A",
+        "opp": "TJ",
+        "FT": [
+          95,
+          92
+        ],
+        "HT": [
+          29,
+          52
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|ZGL|LN",
+        "date": "2026-10-27",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          90,
+          84
+        ],
+        "HT": [
+          52,
+          42
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-24|ZGL|JL",
+        "date": "2026-10-24",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          81,
+          82
+        ],
+        "HT": [
+          47,
+          42
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-22|GD|ZGL",
+        "date": "2026-10-22",
+        "venue": "A",
+        "opp": "GD",
+        "FT": [
+          78,
+          96
+        ],
+        "HT": [
+          44,
+          43
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|FJ|ZGL",
+        "date": "2026-10-20",
+        "venue": "A",
+        "opp": "FJ",
+        "FT": [
+          99,
+          94
+        ],
+        "HT": [
+          51,
+          46
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|ZGL|SX",
+        "date": "2026-10-17",
+        "venue": "H",
+        "opp": "SX",
+        "FT": [
+          115,
+          109
+        ],
+        "HT": [
+          47,
+          54
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      }
+    ],
+    "QD": [
+      {
+        "key": "CBA|2026-12-26|SX|QD",
+        "date": "2026-12-26",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          95,
+          105
+        ],
+        "HT": [
+          48,
+          52
+        ],
+        "sources": [
+          "https://ninjascore.com/en-us/league/cba-1367"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-24|BRF|QD",
+        "date": "2026-12-24",
+        "venue": "A",
+        "opp": "BRF",
+        "FT": [
+          109,
+          96
+        ],
+        "HT": [
+          55,
+          60
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-20|QD|NB",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "NB",
+        "FT": [
+          107,
+          76
+        ],
+        "HT": [
+          63,
+          30
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|QD|SZ",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          95,
+          76
+        ],
+        "HT": [
+          51,
+          37
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-15|QD|XJ",
+        "date": "2026-12-15",
+        "venue": "H",
+        "opp": "XJ",
+        "FT": [
+          90,
+          75
+        ],
+        "HT": [
+          46,
+          34
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-13|SX|QD",
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          83,
+          92
+        ],
+        "HT": [
+          50,
+          42
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|GZ|QD",
+        "date": "2026-12-11",
+        "venue": "A",
+        "opp": "GZ",
+        "FT": [
+          82,
+          84
+        ],
+        "HT": [
+          45,
+          52
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|QD|NAN",
+        "date": "2026-12-09",
+        "venue": "H",
+        "opp": "NAN",
+        "FT": [
+          102,
+          82
+        ],
+        "HT": [
+          60,
+          46
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|XJ|QD",
+        "date": "2026-12-07",
+        "venue": "A",
+        "opp": "XJ",
+        "FT": [
+          75,
+          81
+        ],
+        "HT": [
+          40,
+          45
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-05|QD|GZ",
+        "date": "2026-12-05",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          93,
+          72
+        ],
+        "HT": [
+          51,
+          39
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://cba.sports.sina.com.cn/cba/schedule/show/22580/"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-02|GD|QD",
+        "date": "2026-11-02",
+        "venue": "A",
+        "opp": "GD",
+        "FT": [
+          112,
+          109
+        ],
+        "HT": [
+          54,
+          56
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-31|FJ|QD",
+        "date": "2026-10-31",
+        "venue": "A",
+        "opp": "FJ",
+        "FT": [
+          86,
+          95
+        ],
+        "HT": [
+          45,
+          49
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|QD|BJ",
+        "date": "2026-10-29",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          86,
+          105
+        ],
+        "HT": [
+          49,
+          51
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|QD|TJ",
+        "date": "2026-10-27",
+        "venue": "H",
+        "opp": "TJ",
+        "FT": [
+          94,
+          90
+        ],
+        "HT": [
+          56,
+          34
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|QD|NAN",
+        "date": "2026-10-25",
+        "venue": "H",
+        "opp": "NAN",
+        "FT": [
+          101,
+          80
+        ],
+        "HT": [
+          60,
+          39
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|ZCB|QD",
+        "date": "2026-10-23",
+        "venue": "A",
+        "opp": "ZCB",
+        "FT": [
+          80,
+          88
+        ],
+        "HT": [
+          43,
+          48
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-21|QD|LN",
+        "date": "2026-10-21",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          93,
+          97
+        ],
+        "HT": [
+          48,
+          52
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|XJ|QD",
+        "date": "2026-10-17",
+        "venue": "A",
+        "opp": "XJ",
+        "FT": [
+          80,
+          82
+        ],
+        "HT": [
+          47,
+          50
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      }
+    ],
+    "DB": [
+      {
+        "key": "KBL|2026-12-26|DB|ANY",
+        "date": "2026-12-26",
+        "venue": "H",
+        "opp": "ANY",
+        "FT": [
+          71,
+          76
+        ],
+        "HT": [
+          42,
+          37
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-24|KCC|DB",
+        "date": "2026-12-24",
+        "venue": "A",
+        "opp": "KCC",
+        "FT": [
+          84,
+          101
+        ],
+        "HT": [
+          49,
+          44
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-19|SK|DB",
+        "date": "2026-12-19",
+        "venue": "A",
+        "opp": "SK",
+        "FT": [
+          83,
+          85
+        ],
+        "HT": [
+          42,
+          39
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-17|MOB|DB",
+        "date": "2026-12-17",
+        "venue": "A",
+        "opp": "MOB",
+        "FT": [
+          70,
+          67
+        ],
+        "HT": [
+          35,
+          37
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-12|SAM|DB",
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "SAM",
+        "FT": [
+          92,
+          73
+        ],
+        "HT": [
+          50,
+          33
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-10|KOG|DB",
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "KOG",
+        "FT": [
+          81,
+          86
+        ],
+        "HT": [
+          44,
+          56
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-06|DB|MOB",
+        "date": "2026-12-06",
+        "venue": "H",
+        "opp": "MOB",
+        "FT": [
+          79,
+          74
+        ],
+        "HT": [
+          34,
+          34
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-05|DB|SK",
+        "date": "2026-12-05",
+        "venue": "H",
+        "opp": "SK",
+        "FT": [
+          65,
+          82
+        ],
+        "HT": [
+          38,
+          39
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-17|DB|ANY",
+        "date": "2026-11-17",
+        "venue": "H",
+        "opp": "ANY",
+        "FT": [
+          77,
+          82
+        ],
+        "HT": [
+          48,
+          43
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-15|GOY|DB",
+        "date": "2026-11-15",
+        "venue": "A",
+        "opp": "GOY",
+        "FT": [
+          83,
+          89
+        ],
+        "HT": [
+          35,
+          51
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-13|DB|KT",
+        "date": "2026-11-13",
+        "venue": "H",
+        "opp": "KT",
+        "FT": [
+          94,
+          83
+        ],
+        "HT": [
+          51,
+          41
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/",
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-08|SK|DB",
+        "date": "2026-11-08",
+        "venue": "A",
+        "opp": "SK",
+        "FT": [
+          65,
+          81
+        ],
+        "HT": [
+          31,
+          43
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-07|DB|SAM",
+        "date": "2026-11-07",
+        "venue": "H",
+        "opp": "SAM",
+        "FT": [
+          84,
+          76
+        ],
+        "HT": [
+          42,
+          47
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-01|LG|DB",
+        "date": "2026-11-01",
+        "venue": "A",
+        "opp": "LG",
+        "FT": [
+          104,
+          98
+        ],
+        "HT": [
+          51,
+          49
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-31|KCC|DB",
+        "date": "2026-10-31",
+        "venue": "A",
+        "opp": "KCC",
+        "FT": [
+          74,
+          90
+        ],
+        "HT": [
+          35,
+          47
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-28|KOG|DB",
+        "date": "2026-10-28",
+        "venue": "A",
+        "opp": "KOG",
+        "FT": [
+          90,
+          95
+        ],
+        "HT": [
+          40,
+          38
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-25|ANY|DB",
+        "date": "2026-10-25",
+        "venue": "A",
+        "opp": "ANY",
+        "FT": [
+          95,
+          93
+        ],
+        "HT": [
+          65,
+          52
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-23|KT|DB",
+        "date": "2026-10-23",
+        "venue": "A",
+        "opp": "KT",
+        "FT": [
+          102,
+          95
+        ],
+        "HT": [
+          49,
+          48
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/",
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-19|DB|KOG",
+        "date": "2026-10-19",
+        "venue": "H",
+        "opp": "KOG",
+        "FT": [
+          104,
+          78
+        ],
+        "HT": [
+          50,
+          34
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-17|DB|SAM",
+        "date": "2026-10-17",
+        "venue": "H",
+        "opp": "SAM",
+        "FT": [
+          92,
+          95
+        ],
+        "HT": [
+          45,
+          46
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-12|DB|MOB",
+        "date": "2026-10-12",
+        "venue": "H",
+        "opp": "MOB",
+        "FT": [
+          89,
+          99
+        ],
+        "HT": [
+          46,
+          53
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/",
+          "https://basketballstats.net/teams/db-promy"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-10|KCC|DB",
+        "date": "2026-10-10",
+        "venue": "A",
+        "opp": "KCC",
+        "FT": [
+          85,
+          79
+        ],
+        "HT": [
+          46,
+          36
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-08|DB|LG",
+        "date": "2026-10-08",
+        "venue": "H",
+        "opp": "LG",
+        "FT": [
+          92,
+          96
+        ],
+        "HT": [
+          43,
+          45
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-04|DB|GOY",
+        "date": "2026-10-04",
+        "venue": "H",
+        "opp": "GOY",
+        "FT": [
+          95,
+          86
+        ],
+        "HT": [
+          45,
+          54
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/"
+        ]
+      }
+    ],
+    "KT": [
+      {
+        "key": "KBL|2026-12-26|KT|KCC",
+        "date": "2026-12-26",
+        "venue": "H",
+        "opp": "KCC",
+        "FT": [
+          87,
+          78
+        ],
+        "HT": [
+          50,
+          43
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-24|KT|ANY",
+        "date": "2026-12-24",
+        "venue": "H",
+        "opp": "ANY",
+        "FT": [
+          70,
+          85
+        ],
+        "HT": [
+          41,
+          44
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-20|SAM|KT",
+        "date": "2026-12-20",
+        "venue": "A",
+        "opp": "SAM",
+        "FT": [
+          76,
+          82
+        ],
+        "HT": [
+          34,
+          49
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-19|KT|LG",
+        "date": "2026-12-19",
+        "venue": "H",
+        "opp": "LG",
+        "FT": [
+          90,
+          101
+        ],
+        "HT": [
+          56,
+          50
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-15|SK|KT",
+        "date": "2026-12-15",
+        "venue": "A",
+        "opp": "SK",
+        "FT": [
+          92,
+          75
+        ],
+        "HT": [
+          50,
+          41
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-13|MOB|KT",
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "MOB",
+        "FT": [
+          88,
+          96
+        ],
+        "HT": [
+          46,
+          57
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-06|KT|KCC",
+        "date": "2026-12-06",
+        "venue": "H",
+        "opp": "KCC",
+        "FT": [
+          101,
+          102
+        ],
+        "HT": [
+          47,
+          45
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-04|KT|MOB",
+        "date": "2026-12-04",
+        "venue": "H",
+        "opp": "MOB",
+        "FT": [
+          85,
+          69
+        ],
+        "HT": [
+          45,
+          37
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-19|KT|SK",
+        "date": "2026-11-19",
+        "venue": "H",
+        "opp": "SK",
+        "FT": [
+          85,
+          75
+        ],
+        "HT": [
+          36,
+          39
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-15|LG|KT",
+        "date": "2026-11-15",
+        "venue": "A",
+        "opp": "LG",
+        "FT": [
+          81,
+          83
+        ],
+        "HT": [
+          40,
+          42
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-13|DB|KT",
+        "date": "2026-11-13",
+        "venue": "A",
+        "opp": "DB",
+        "FT": [
+          83,
+          94
+        ],
+        "HT": [
+          41,
+          51
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/",
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-09|SAM|KT",
+        "date": "2026-11-09",
+        "venue": "A",
+        "opp": "SAM",
+        "FT": [
+          78,
+          85
+        ],
+        "HT": [
+          46,
+          40
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-07|KT|KOG",
+        "date": "2026-11-07",
+        "venue": "H",
+        "opp": "KOG",
+        "FT": [
+          92,
+          81
+        ],
+        "HT": [
+          47,
+          47
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-01|GOY|KT",
+        "date": "2026-11-01",
+        "venue": "A",
+        "opp": "GOY",
+        "FT": [
+          103,
+          96
+        ],
+        "HT": [
+          50,
+          52
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-31|ANY|KT",
+        "date": "2026-10-31",
+        "venue": "A",
+        "opp": "ANY",
+        "FT": [
+          92,
+          90
+        ],
+        "HT": [
+          44,
+          45
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-25|SK|KT",
+        "date": "2026-10-25",
+        "venue": "A",
+        "opp": "SK",
+        "FT": [
+          79,
+          90
+        ],
+        "HT": [
+          48,
+          51
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-23|KT|DB",
+        "date": "2026-10-23",
+        "venue": "H",
+        "opp": "DB",
+        "FT": [
+          95,
+          102
+        ],
+        "HT": [
+          48,
+          49
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/wonju-db-promy/pldXEHfR/results/",
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-18|KT|MOB",
+        "date": "2026-10-18",
+        "venue": "H",
+        "opp": "MOB",
+        "FT": [
+          80,
+          96
+        ],
+        "HT": [
+          38,
+          59
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-17|ANY|KT",
+        "date": "2026-10-17",
+        "venue": "A",
+        "opp": "ANY",
+        "FT": [
+          69,
+          89
+        ],
+        "HT": [
+          23,
+          45
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-14|KOG|KT",
+        "date": "2026-10-14",
+        "venue": "A",
+        "opp": "KOG",
+        "FT": [
+          69,
+          82
+        ],
+        "HT": [
+          41,
+          36
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-11|KCC|KT",
+        "date": "2026-10-11",
+        "venue": "A",
+        "opp": "KCC",
+        "FT": [
+          87,
+          81
+        ],
+        "HT": [
+          41,
+          42
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-09|KT|GOY",
+        "date": "2026-10-09",
+        "venue": "H",
+        "opp": "GOY",
+        "FT": [
+          88,
+          79
+        ],
+        "HT": [
+          49,
+          44
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-06|KT|LG",
+        "date": "2026-10-06",
+        "venue": "H",
+        "opp": "LG",
+        "FT": [
+          97,
+          72
+        ],
+        "HT": [
+          53,
+          39
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-04|KT|SAM",
+        "date": "2026-10-04",
+        "venue": "H",
+        "opp": "SAM",
+        "FT": [
+          76,
+          81
+        ],
+        "HT": [
+          45,
+          45
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/suwon-kt/8UZZ1qjQ/results/"
+        ]
+      }
+    ],
+    "BRF": [
+      {
+        "key": "CBA|2026-12-26|JL|BRF",
+        "date": "2026-12-26",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          89,
+          67
+        ],
+        "HT": [
+          46,
+          41
+        ],
+        "sources": [
+          "https://ninjascore.com/en-us/league/cba-1367"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-24|BRF|QD",
+        "date": "2026-12-24",
+        "venue": "H",
+        "opp": "QD",
+        "FT": [
+          96,
+          109
+        ],
+        "HT": [
+          60,
+          55
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-21|BRF|ZGL",
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          68,
+          83
+        ],
+        "HT": [
+          26,
+          43
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-19|GD|BRF",
+        "date": "2026-12-19",
+        "venue": "A",
+        "opp": "GD",
+        "FT": [
+          98,
+          103
+        ],
+        "HT": [
+          51,
+          57
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-17|FJ|BRF",
+        "date": "2026-12-17",
+        "venue": "A",
+        "opp": "FJ",
+        "FT": [
+          98,
+          82
+        ],
+        "HT": [
+          64,
+          49
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|GZ|BRF",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "GZ",
+        "FT": [
+          105,
+          104
+        ],
+        "HT": [
+          59,
+          51
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|ZGL|BRF",
+        "date": "2026-12-11",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          110,
+          79
+        ],
+        "HT": [
+          63,
+          48
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|BRF|FJ",
+        "date": "2026-12-09",
+        "venue": "H",
+        "opp": "FJ",
+        "FT": [
+          98,
+          75
+        ],
+        "HT": [
+          55,
+          46
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|BRF|SC",
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          106,
+          80
+        ],
+        "HT": [
+          55,
+          32
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-05|BRF|BJ",
+        "date": "2026-12-05",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          89,
+          92
+        ],
+        "HT": [
+          36,
+          33
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-02|SD|BRF",
+        "date": "2026-11-02",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          99,
+          97
+        ],
+        "HT": [
+          42,
+          54
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-31|BRF|XJ",
+        "date": "2026-10-31",
+        "venue": "H",
+        "opp": "XJ",
+        "FT": [
+          106,
+          84
+        ],
+        "HT": [
+          48,
+          51
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|BRF|SC",
+        "date": "2026-10-29",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          115,
+          64
+        ],
+        "HT": [
+          59,
+          26
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|GZ|BRF",
+        "date": "2026-10-27",
+        "venue": "A",
+        "opp": "GZ",
+        "FT": [
+          90,
+          91
+        ],
+        "HT": [
+          36,
+          42
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|SZ|BRF",
+        "date": "2026-10-25",
+        "venue": "A",
+        "opp": "SZ",
+        "FT": [
+          103,
+          70
+        ],
+        "HT": [
+          60,
+          33
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|BRF|JS",
+        "date": "2026-10-23",
+        "venue": "H",
+        "opp": "JS",
+        "FT": [
+          93,
+          82
+        ],
+        "HT": [
+          51,
+          36
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-19|BRF|SH",
+        "date": "2026-10-19",
+        "venue": "H",
+        "opp": "SH",
+        "FT": [
+          92,
+          105
+        ],
+        "HT": [
+          50,
+          51
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|NB|BRF",
+        "date": "2026-10-17",
+        "venue": "A",
+        "opp": "NB",
+        "FT": [
+          95,
+          71
+        ],
+        "HT": [
+          59,
+          32
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      }
+    ],
+    "GD": [
+      {
+        "key": "CBA|2026-12-26|BJ|GD",
+        "date": "2026-12-26",
+        "venue": "A",
+        "opp": "BJ",
+        "FT": [
+          104,
+          128
+        ],
+        "HT": [
+          57,
+          67
+        ],
+        "sources": [
+          "https://ninjascore.com/en-us/league/cba-1367"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|XJ|GD",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "XJ",
+        "FT": [
+          79,
+          85
+        ],
+        "HT": [
+          45,
+          51
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-21|SC|GD",
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "SC",
+        "FT": [
+          86,
+          70
+        ],
+        "HT": [
+          41,
+          41
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-19|GD|BRF",
+        "date": "2026-12-19",
+        "venue": "H",
+        "opp": "BRF",
+        "FT": [
+          103,
+          98
+        ],
+        "HT": [
+          57,
+          51
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-17|GD|ZCB",
+        "date": "2026-12-17",
+        "venue": "H",
+        "opp": "ZCB",
+        "FT": [
+          55,
+          79
+        ],
+        "HT": [
+          34,
+          37
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|GD|SC",
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          99,
+          67
+        ],
+        "HT": [
+          56,
+          28
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|GD|XJ",
+        "date": "2026-12-11",
+        "venue": "H",
+        "opp": "XJ",
+        "FT": [
+          98,
+          89
+        ],
+        "HT": [
+          51,
+          43
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|SC|GD",
+        "date": "2026-12-09",
+        "venue": "A",
+        "opp": "SC",
+        "FT": [
+          82,
+          72
+        ],
+        "HT": [
+          39,
+          41
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-06|LN|GD",
+        "date": "2026-12-06",
+        "venue": "A",
+        "opp": "LN",
+        "FT": [
+          74,
+          81
+        ],
+        "HT": [
+          44,
+          37
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-04|GD|SZ",
+        "date": "2026-12-04",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          82,
+          78
+        ],
+        "HT": [
+          54,
+          47
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-02|GD|QD",
+        "date": "2026-11-02",
+        "venue": "H",
+        "opp": "QD",
+        "FT": [
+          109,
+          112
+        ],
+        "HT": [
+          56,
+          54
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-31|SD|GD",
+        "date": "2026-10-31",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          76,
+          85
+        ],
+        "HT": [
+          39,
+          40
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|GD|JS",
+        "date": "2026-10-29",
+        "venue": "H",
+        "opp": "JS",
+        "FT": [
+          82,
+          80
+        ],
+        "HT": [
+          45,
+          45
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-26|SH|GD",
+        "date": "2026-10-26",
+        "venue": "A",
+        "opp": "SH",
+        "FT": [
+          87,
+          99
+        ],
+        "HT": [
+          31,
+          55
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-24|GD|NB",
+        "date": "2026-10-24",
+        "venue": "H",
+        "opp": "NB",
+        "FT": [
+          86,
+          77
+        ],
+        "HT": [
+          46,
+          47
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-22|GD|ZGL",
+        "date": "2026-10-22",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          96,
+          78
+        ],
+        "HT": [
+          43,
+          44
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|BJ|GD",
+        "date": "2026-10-20",
+        "venue": "A",
+        "opp": "BJ",
+        "FT": [
+          78,
+          96
+        ],
+        "HT": [
+          44,
+          58
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-18|NAN|GD",
+        "date": "2026-10-18",
+        "venue": "A",
+        "opp": "NAN",
+        "FT": [
+          95,
+          96
+        ],
+        "HT": [
+          51,
+          42
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      }
+    ],
+    "SD": [
+      {
+        "key": "CBA|2026-12-25|SH|SD",
+        "date": "2026-12-25",
+        "venue": "A",
+        "opp": "SH",
+        "FT": [
+          96,
+          92
+        ],
+        "HT": [
+          50,
+          49
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "https://ninjascore.com/en-us/league/cba-1367"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-22|JL|SD",
+        "date": "2026-12-22",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          80,
+          85
+        ],
+        "HT": [
+          43,
+          48
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-20|SD|SZ",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          92,
+          65
+        ],
+        "HT": [
+          47,
+          34
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|SD|GZ",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          98,
+          92
+        ],
+        "HT": [
+          51,
+          57
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-15|SZ|SD",
+        "date": "2026-12-15",
+        "venue": "A",
+        "opp": "SZ",
+        "FT": [
+          84,
+          81
+        ],
+        "HT": [
+          41,
+          40
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-13|NB|SD",
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "NB",
+        "FT": [
+          94,
+          63
+        ],
+        "HT": [
+          47,
+          30
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|SD|SH",
+        "date": "2026-12-11",
+        "venue": "H",
+        "opp": "SH",
+        "FT": [
+          85,
+          90
+        ],
+        "HT": [
+          40,
+          53
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-08|SD|ZGL",
+        "date": "2026-12-08",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          101,
+          94
+        ],
+        "HT": [
+          51,
+          54
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-06|SD|JL",
+        "date": "2026-12-06",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          101,
+          99
+        ],
+        "HT": [
+          52,
+          49
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-04|ZGL|SD",
+        "date": "2026-12-04",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          78,
+          99
+        ],
+        "HT": [
+          46,
+          55
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://cba.sports.sina.com.cn/cba/schedule/show/22574/"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-02|SD|BRF",
+        "date": "2026-11-02",
+        "venue": "H",
+        "opp": "BRF",
+        "FT": [
+          97,
+          99
+        ],
+        "HT": [
+          54,
+          42
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-31|SD|GD",
+        "date": "2026-10-31",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          85,
+          76
+        ],
+        "HT": [
+          40,
+          39
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|FJ|SD",
+        "date": "2026-10-29",
+        "venue": "A",
+        "opp": "FJ",
+        "FT": [
+          90,
+          102
+        ],
+        "HT": [
+          55,
+          51
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|SD|BJ",
+        "date": "2026-10-27",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          92,
+          103
+        ],
+        "HT": [
+          37,
+          55
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|SD|TJ",
+        "date": "2026-10-25",
+        "venue": "H",
+        "opp": "TJ",
+        "FT": [
+          105,
+          93
+        ],
+        "HT": [
+          53,
+          44
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|NAN|SD",
+        "date": "2026-10-23",
+        "venue": "A",
+        "opp": "NAN",
+        "FT": [
+          106,
+          97
+        ],
+        "HT": [
+          48,
+          48
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-21|ZCB|SD",
+        "date": "2026-10-21",
+        "venue": "A",
+        "opp": "ZCB",
+        "FT": [
+          75,
+          89
+        ],
+        "HT": [
+          33,
+          44
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-18|SD|LN",
+        "date": "2026-10-18",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          84,
+          95
+        ],
+        "HT": [
+          44,
+          53
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      }
+    ],
+    "LN": [
+      {
+        "key": "CBA|2026-12-25|LN|TJ",
+        "date": "2026-12-25",
+        "venue": "H",
+        "opp": "TJ",
+        "FT": [
+          109,
+          103
+        ],
+        "HT": [
+          67,
+          60
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|LN|FJ",
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "FJ",
+        "FT": [
+          116,
+          103
+        ],
+        "HT": [
+          57,
+          37
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-20|BJ|LN",
+        "date": "2026-12-20",
+        "venue": "A",
+        "opp": "BJ",
+        "FT": [
+          84,
+          94
+        ],
+        "HT": [
+          38,
+          50
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|JS|LN",
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "JS",
+        "FT": [
+          87,
+          95
+        ],
+        "HT": [
+          30,
+          51
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|LN|BJ",
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          89,
+          96
+        ],
+        "HT": [
+          41,
+          51
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|LN|TJ",
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "TJ",
+        "FT": [
+          126,
+          102
+        ],
+        "HT": [
+          62,
+          50
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-12|ZCB|LN",
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "ZCB",
+        "FT": [
+          95,
+          105
+        ],
+        "HT": [
+          41,
+          49
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-10|TJ|LN",
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "TJ",
+        "FT": [
+          92,
+          106
+        ],
+        "HT": [
+          55,
+          65
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-06|LN|GD",
+        "date": "2026-12-06",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          81,
+          74
+        ],
+        "HT": [
+          37,
+          44
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-04|JL|LN",
+        "date": "2026-12-04",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          106,
+          114
+        ],
+        "HT": [
+          64,
+          62
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|LN|GZ",
+        "date": "2026-11-03",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          100,
+          93
+        ],
+        "HT": [
+          59,
+          45
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|LN|SZ",
+        "date": "2026-11-01",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          91,
+          71
+        ],
+        "HT": [
+          45,
+          34
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-30|NB|LN",
+        "date": "2026-10-30",
+        "venue": "A",
+        "opp": "NB",
+        "FT": [
+          107,
+          91
+        ],
+        "HT": [
+          57,
+          43
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|ZGL|LN",
+        "date": "2026-10-27",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          84,
+          90
+        ],
+        "HT": [
+          42,
+          52
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|LN|XJ",
+        "date": "2026-10-25",
+        "venue": "H",
+        "opp": "XJ",
+        "FT": [
+          98,
+          87
+        ],
+        "HT": [
+          55,
+          50
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|LN|SC",
+        "date": "2026-10-23",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          104,
+          93
+        ],
+        "HT": [
+          59,
+          52
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-21|QD|LN",
+        "date": "2026-10-21",
+        "venue": "A",
+        "opp": "QD",
+        "FT": [
+          97,
+          93
+        ],
+        "HT": [
+          52,
+          48
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-18|SD|LN",
+        "date": "2026-10-18",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          95,
+          84
+        ],
+        "HT": [
+          53,
+          44
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      }
+    ],
+    "SX": [
+      {
+        "key": "CBA|2026-12-26|SX|QD",
+        "date": "2026-12-26",
+        "venue": "H",
+        "opp": "QD",
+        "FT": [
+          105,
+          95
+        ],
+        "HT": [
+          52,
+          48
+        ],
+        "sources": [
+          "https://ninjascore.com/en-us/league/cba-1367"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|NAN|SX",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "NAN",
+        "FT": [
+          98,
+          86
+        ],
+        "HT": [
+          53,
+          55
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-21|ZCB|SX",
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "ZCB",
+        "FT": [
+          91,
+          103
+        ],
+        "HT": [
+          45,
+          50
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|SX|JL",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          106,
+          81
+        ],
+        "HT": [
+          55,
+          38
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|SX|TJ",
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "TJ",
+        "FT": [
+          105,
+          113
+        ],
+        "HT": [
+          52,
+          58
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-13|SX|QD",
+        "date": "2026-12-13",
+        "venue": "H",
+        "opp": "QD",
+        "FT": [
+          92,
+          83
+        ],
+        "HT": [
+          42,
+          50
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|NAN|SX",
+        "date": "2026-12-11",
+        "venue": "A",
+        "opp": "NAN",
+        "FT": [
+          103,
+          91
+        ],
+        "HT": [
+          44,
+          43
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|SH|SX",
+        "date": "2026-12-09",
+        "venue": "A",
+        "opp": "SH",
+        "FT": [
+          92,
+          105
+        ],
+        "HT": [
+          46,
+          53
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|SX|BJ",
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          91,
+          84
+        ],
+        "HT": [
+          46,
+          45
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-05|FJ|SX",
+        "date": "2026-12-05",
+        "venue": "A",
+        "opp": "FJ",
+        "FT": [
+          107,
+          102
+        ],
+        "HT": [
+          59,
+          56
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|SX|XJ",
+        "date": "2026-11-03",
+        "venue": "H",
+        "opp": "XJ",
+        "FT": [
+          87,
+          84
+        ],
+        "HT": [
+          45,
+          50
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|SX|SC",
+        "date": "2026-11-01",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          95,
+          89
+        ],
+        "HT": [
+          54,
+          44
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-30|GZ|SX",
+        "date": "2026-10-30",
+        "venue": "A",
+        "opp": "GZ",
+        "FT": [
+          113,
+          93
+        ],
+        "HT": [
+          54,
+          38
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-28|SZ|SX",
+        "date": "2026-10-28",
+        "venue": "A",
+        "opp": "SZ",
+        "FT": [
+          83,
+          95
+        ],
+        "HT": [
+          54,
+          49
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|SX|JS",
+        "date": "2026-10-25",
+        "venue": "H",
+        "opp": "JS",
+        "FT": [
+          101,
+          79
+        ],
+        "HT": [
+          50,
+          42
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-22|SX|SH",
+        "date": "2026-10-22",
+        "venue": "H",
+        "opp": "SH",
+        "FT": [
+          103,
+          92
+        ],
+        "HT": [
+          54,
+          46
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|NB|SX",
+        "date": "2026-10-20",
+        "venue": "A",
+        "opp": "NB",
+        "FT": [
+          103,
+          73
+        ],
+        "HT": [
+          52,
+          31
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|ZGL|SX",
+        "date": "2026-10-17",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          109,
+          115
+        ],
+        "HT": [
+          54,
+          47
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      }
+    ],
+    "FJ": [
+      {
+        "key": "CBA|2026-12-25|XJ|FJ",
+        "date": "2026-12-25",
+        "venue": "A",
+        "opp": "XJ",
+        "FT": [
+          81,
+          74
+        ],
+        "HT": [
+          45,
+          44
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|LN|FJ",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "LN",
+        "FT": [
+          103,
+          116
+        ],
+        "HT": [
+          37,
+          57
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-21|FJ|NAN",
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "NAN",
+        "FT": [
+          98,
+          87
+        ],
+        "HT": [
+          47,
+          44
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-19|FJ|ZCB",
+        "date": "2026-12-19",
+        "venue": "H",
+        "opp": "ZCB",
+        "FT": [
+          83,
+          89
+        ],
+        "HT": [
+          36,
+          40
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-17|FJ|BRF",
+        "date": "2026-12-17",
+        "venue": "H",
+        "opp": "BRF",
+        "FT": [
+          82,
+          98
+        ],
+        "HT": [
+          49,
+          64
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|BJ|FJ",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "BJ",
+        "FT": [
+          88,
+          95
+        ],
+        "HT": [
+          46,
+          43
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-12|JL|FJ",
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          93,
+          99
+        ],
+        "HT": [
+          46,
+          52
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|BRF|FJ",
+        "date": "2026-12-09",
+        "venue": "A",
+        "opp": "BRF",
+        "FT": [
+          75,
+          98
+        ],
+        "HT": [
+          46,
+          55
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|FJ|GZ",
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          110,
+          103
+        ],
+        "HT": [
+          46,
+          54
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-05|FJ|SX",
+        "date": "2026-12-05",
+        "venue": "H",
+        "opp": "SX",
+        "FT": [
+          102,
+          107
+        ],
+        "HT": [
+          56,
+          59
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|SC|FJ",
+        "date": "2026-11-03",
+        "venue": "A",
+        "opp": "SC",
+        "FT": [
+          82,
+          74
+        ],
+        "HT": [
+          34,
+          42
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-31|FJ|QD",
+        "date": "2026-10-31",
+        "venue": "H",
+        "opp": "QD",
+        "FT": [
+          95,
+          86
+        ],
+        "HT": [
+          49,
+          45
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|FJ|SD",
+        "date": "2026-10-29",
+        "venue": "H",
+        "opp": "SD",
+        "FT": [
+          102,
+          90
+        ],
+        "HT": [
+          51,
+          55
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|JS|FJ",
+        "date": "2026-10-27",
+        "venue": "A",
+        "opp": "JS",
+        "FT": [
+          78,
+          88
+        ],
+        "HT": [
+          42,
+          45
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-24|SH|FJ",
+        "date": "2026-10-24",
+        "venue": "A",
+        "opp": "SH",
+        "FT": [
+          89,
+          94
+        ],
+        "HT": [
+          43,
+          50
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-22|FJ|NB",
+        "date": "2026-10-22",
+        "venue": "H",
+        "opp": "NB",
+        "FT": [
+          95,
+          76
+        ],
+        "HT": [
+          48,
+          43
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|FJ|ZGL",
+        "date": "2026-10-20",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          94,
+          99
+        ],
+        "HT": [
+          46,
+          51
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|JS|FJ",
+        "date": "2026-10-17",
+        "venue": "A",
+        "opp": "JS",
+        "FT": [
+          89,
+          85
+        ],
+        "HT": [
+          47,
+          36
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      }
+    ],
+    "SC": [
+      {
+        "key": "CBA|2026-12-25|SC|GZ",
+        "date": "2026-12-25",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          97,
+          82
+        ],
+        "HT": [
+          43,
+          38
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json",
+          "https://ninjascore.com/en-us/league/cba-1367"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|SH|SC",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "SH",
+        "FT": [
+          91,
+          120
+        ],
+        "HT": [
+          46,
+          57
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-21|SC|GD",
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          70,
+          86
+        ],
+        "HT": [
+          41,
+          41
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-19|ZGL|SC",
+        "date": "2026-12-19",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          79,
+          101
+        ],
+        "HT": [
+          44,
+          54
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|GZ|SC",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "GZ",
+        "FT": [
+          85,
+          91
+        ],
+        "HT": [
+          40,
+          48
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|GD|SC",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "GD",
+        "FT": [
+          67,
+          99
+        ],
+        "HT": [
+          28,
+          56
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|SC|SZ",
+        "date": "2026-12-11",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          62,
+          86
+        ],
+        "HT": [
+          26,
+          46
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|SC|GD",
+        "date": "2026-12-09",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          72,
+          82
+        ],
+        "HT": [
+          41,
+          39
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|BRF|SC",
+        "date": "2026-12-07",
+        "venue": "A",
+        "opp": "BRF",
+        "FT": [
+          80,
+          106
+        ],
+        "HT": [
+          32,
+          55
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-04|JS|SC",
+        "date": "2026-12-04",
+        "venue": "A",
+        "opp": "JS",
+        "FT": [
+          73,
+          87
+        ],
+        "HT": [
+          38,
+          53
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|SC|FJ",
+        "date": "2026-11-03",
+        "venue": "H",
+        "opp": "FJ",
+        "FT": [
+          74,
+          82
+        ],
+        "HT": [
+          42,
+          34
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|SX|SC",
+        "date": "2026-11-01",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          89,
+          95
+        ],
+        "HT": [
+          44,
+          54
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|BRF|SC",
+        "date": "2026-10-29",
+        "venue": "A",
+        "opp": "BRF",
+        "FT": [
+          64,
+          115
+        ],
+        "HT": [
+          26,
+          59
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|SC|NAN",
+        "date": "2026-10-27",
+        "venue": "H",
+        "opp": "NAN",
+        "FT": [
+          81,
+          91
+        ],
+        "HT": [
+          36,
+          53
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|SC|ZCB",
+        "date": "2026-10-25",
+        "venue": "H",
+        "opp": "ZCB",
+        "FT": [
+          49,
+          91
+        ],
+        "HT": [
+          24,
+          49
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|LN|SC",
+        "date": "2026-10-23",
+        "venue": "A",
+        "opp": "LN",
+        "FT": [
+          93,
+          104
+        ],
+        "HT": [
+          52,
+          59
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|JL|SC",
+        "date": "2026-10-20",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          91,
+          88
+        ],
+        "HT": [
+          48,
+          42
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|SC|TJ",
+        "date": "2026-10-17",
+        "venue": "H",
+        "opp": "TJ",
+        "FT": [
+          97,
+          85
+        ],
+        "HT": [
+          53,
+          48
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      }
+    ],
+    "BJ": [
+      {
+        "key": "CBA|2026-12-26|BJ|GD",
+        "date": "2026-12-26",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          128,
+          104
+        ],
+        "HT": [
+          67,
+          57
+        ],
+        "sources": [
+          "https://ninjascore.com/en-us/league/cba-1367"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-22|BJ|JS",
+        "date": "2026-12-22",
+        "venue": "H",
+        "opp": "JS",
+        "FT": [
+          98,
+          86
+        ],
+        "HT": [
+          53,
+          46
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-20|BJ|LN",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          94,
+          84
+        ],
+        "HT": [
+          50,
+          38
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|TJ|BJ",
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "TJ",
+        "FT": [
+          101,
+          88
+        ],
+        "HT": [
+          50,
+          49
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|LN|BJ",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "LN",
+        "FT": [
+          96,
+          89
+        ],
+        "HT": [
+          51,
+          41
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/liaoning/vahV5lMO/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|BJ|FJ",
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "FJ",
+        "FT": [
+          95,
+          88
+        ],
+        "HT": [
+          43,
+          46
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/fujian/08gR6U6I/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-12|BJ|TJ",
+        "date": "2026-12-12",
+        "venue": "H",
+        "opp": "TJ",
+        "FT": [
+          92,
+          91
+        ],
+        "HT": [
+          37,
+          46
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+          "https://www.betexplorer.com/basketball/team/tianjin/O4ZYOi7t/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-10|BJ|JL",
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          95,
+          83
+        ],
+        "HT": [
+          46,
+          49
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|SX|BJ",
+        "date": "2026-12-07",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          84,
+          91
+        ],
+        "HT": [
+          45,
+          46
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-05|BRF|BJ",
+        "date": "2026-12-05",
+        "venue": "A",
+        "opp": "BRF",
+        "FT": [
+          92,
+          89
+        ],
+        "HT": [
+          33,
+          36
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|BJ|NB",
+        "date": "2026-11-03",
+        "venue": "H",
+        "opp": "NB",
+        "FT": [
+          120,
+          88
+        ],
+        "HT": [
+          59,
+          42
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|BJ|ZGL",
+        "date": "2026-11-01",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          114,
+          76
+        ],
+        "HT": [
+          57,
+          45
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|QD|BJ",
+        "date": "2026-10-29",
+        "venue": "A",
+        "opp": "QD",
+        "FT": [
+          105,
+          86
+        ],
+        "HT": [
+          51,
+          49
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|SD|BJ",
+        "date": "2026-10-27",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          103,
+          92
+        ],
+        "HT": [
+          55,
+          37
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|BJ|GZ",
+        "date": "2026-10-25",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          117,
+          73
+        ],
+        "HT": [
+          64,
+          35
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-22|BJ|SZ",
+        "date": "2026-10-22",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          120,
+          62
+        ],
+        "HT": [
+          62,
+          29
+        ],
+        "sources": [
+          "archive/research/B013/R2-CBA-paper-diagnostic.json",
+          "archive/research/B017/R1-history.json",
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|BJ|GD",
+        "date": "2026-10-20",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          96,
+          78
+        ],
+        "HT": [
+          58,
+          44
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-18|JL|BJ",
+        "date": "2026-10-18",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          84,
+          82
+        ],
+        "HT": [
+          37,
+          46
+        ],
+        "sources": [
+          "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json"
+        ]
+      }
+    ]
+  },
+  "scope": "Pre-forecast corrections and period fills. Preserve initial input file; no forecast yet generated. Date-only source availability, all rows prior to target day.",
+  "checks": {
+    "FT_team_observations": 264,
+    "HT_team_observations": 264,
+    "strict_20_60_teams": 0,
+    "standing_DB_verified_11_13": true,
+    "standing_KT_10_14": true
+  }
+}
