@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "date_vn": "2026-12-28",
+  "issue_id": "ERR-HISTORY-01",
+  "module": "B00/B04",
+  "stage": "DATA_OPERATIONS",
+  "league": "CBA",
+  "scope": "2026-12-27 provider date, four finals",
+  "source_refs": [
+    {
+      "path": "archive/research/B017/P17-provider-FT-reconciliation-2.json",
+      "blob_sha": "8bf8b41c0662029a64303782d02a3436d6bde2c4"
+    },
+    {
+      "path": "archive/daily/run-52236338204-1/2026-12-27/periods-CBA.json",
+      "blob_sha": "a54a684c64b0a922735f111c72ac70ec740b6866"
+    }
+  ],
+  "classification": "DATA_SOURCE_OR_TECHNICAL",
+  "observation": "CBA period adapter still failed 4/4 despite 3 attempts per fixture. All 4 FT final scores available and match P17. HT remains available via prior secondary sources. Root cause of AssetFetchError not established.",
+  "counts": {
+    "finals": 4,
+    "period_reconciled": 0,
+    "attempts": 12
+  },
+  "prior_issue_recurrence": true,
+  "followup_status": "OPEN",
+  "no_model_change": true
+}
