@@ -1,0 +1,3310 @@
+{
+  "schema": 1,
+  "batch": "B020",
+  "scope": "Latest 20 observed historical matches in preceding 60 provider days per target team, mixed archived primary boxes and public/provider results",
+  "refs": [
+    {
+      "key": "state",
+      "path": "STATE.json",
+      "blob_sha": "c78e404c93ea99f06065ce14f176165433a5d476"
+    },
+    {
+      "key": "schedule",
+      "path": "archive/daily/run-52341958683-1/2026-12-28/NBA.json",
+      "blob_sha": "17558e99093571affe987c7e4f7ff76793b8022d"
+    },
+    {
+      "key": "old",
+      "path": "archive/research/B018/R1-history.json",
+      "blob_sha": "96edd60a90c050e40b9550233dc838d0c39f3567"
+    },
+    {
+      "key": "b16",
+      "path": "archive/research/B016/R1-computed-evidence.json",
+      "blob_sha": "ab935908f97e916debe7dcbc723887ac486127a5"
+    },
+    {
+      "key": "base",
+      "path": "archive/research/B010/R2-FT-window-audit.json",
+      "blob_sha": "b60fef823c5059b400bdc6db17c55947373ed6df"
+    },
+    {
+      "key": "books1",
+      "path": "archive/research/B014/R3-primary-boxes-01.json",
+      "blob_sha": "d9bf514283dd46e7fa2a4948098a7b7f3864e87d"
+    },
+    {
+      "key": "books2",
+      "path": "archive/research/B014/R3-primary-boxes-02.json",
+      "blob_sha": "2b6508926b42dded88f068d8efcd588736c5016b"
+    },
+    {
+      "key": "p14",
+      "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+      "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+    },
+    {
+      "key": "p16",
+      "path": "archive/research/B016/P16-paper-scoring-1.json",
+      "blob_sha": "cbaf8ab6f2340db4d36671a3faca735f0a5bf618"
+    },
+    {
+      "key": "p18",
+      "path": "archive/research/B018/P18-paper-scoring-1.json",
+      "blob_sha": "c4fbdfd07a55ef295d1aaa44062d8c2c0b557d78"
+    }
+  ],
+  "coverage": {
+    "teams": 8,
+    "FT_team_observations": 160,
+    "HT_team_observations": 160,
+    "HT_recent7": 56,
+    "merged_games": 189,
+    "observed_20_60_teams": 8,
+    "strict_publication_verified": 0
+  },
+  "teams": {
+    "TOR": [
+      {
+        "key": "2026-12-26|ORL|TOR",
+        "date": "2026-12-26",
+        "venue": "A",
+        "opp": "ORL",
+        "FT": [
+          84,
+          94
+        ],
+        "HT": [
+          53,
+          43
+        ],
+        "sources": [
+          "old",
+          "p16"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-12-23|MEM|TOR",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "MEM",
+        "FT": [
+          104,
+          141
+        ],
+        "HT": [
+          52,
+          75
+        ],
+        "sources": [
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-22|WAS|TOR",
+        "date": "2026-12-22",
+        "venue": "A",
+        "opp": "WAS",
+        "FT": [
+          102,
+          109
+        ],
+        "HT": [
+          56,
+          54
+        ],
+        "sources": [
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-20|TOR|HOU",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "HOU",
+        "FT": [
+          108,
+          106
+        ],
+        "HT": [
+          51,
+          59
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-18|TOR|GSW",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "GSW",
+        "FT": [
+          115,
+          112
+        ],
+        "HT": [
+          54,
+          49
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-16|TOR|SAS",
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "SAS",
+        "FT": [
+          93,
+          106
+        ],
+        "HT": [
+          50,
+          56
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-14|CHA|TOR",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "CHA",
+        "FT": [
+          99,
+          110
+        ],
+        "HT": [
+          49,
+          53
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-13|OKC|TOR",
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "OKC",
+        "FT": [
+          110,
+          116
+        ],
+        "HT": [
+          54,
+          59
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-10|MIL|TOR",
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "MIL",
+        "FT": [
+          130,
+          119
+        ],
+        "HT": [
+          59,
+          53
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-07|TOR|CHA",
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "CHA",
+        "FT": [
+          117,
+          111
+        ],
+        "HT": [
+          61,
+          53
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-02|SAS|TOR",
+        "date": "2026-12-02",
+        "venue": "A",
+        "opp": "SAS",
+        "FT": [
+          109,
+          120
+        ],
+        "HT": [
+          49,
+          53
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-01|HOU|TOR",
+        "date": "2026-12-01",
+        "venue": "A",
+        "opp": "HOU",
+        "FT": [
+          114,
+          119
+        ],
+        "HT": [
+          60,
+          58
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-11-29|TOR|DEN",
+        "date": "2026-11-29",
+        "venue": "H",
+        "opp": "DEN",
+        "FT": [
+          118,
+          105
+        ],
+        "HT": [
+          52,
+          52
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-27|TOR|BKN",
+        "date": "2026-11-27",
+        "venue": "H",
+        "opp": "BKN",
+        "FT": [
+          124,
+          100
+        ],
+        "HT": [
+          63,
+          55
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-23|TOR|MIL",
+        "date": "2026-11-23",
+        "venue": "H",
+        "opp": "MIL",
+        "FT": [
+          111,
+          116
+        ],
+        "HT": [
+          53,
+          49
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-11-20|DET|TOR",
+        "date": "2026-11-20",
+        "venue": "A",
+        "opp": "DET",
+        "FT": [
+          105,
+          102
+        ],
+        "HT": [
+          54,
+          48
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-18|TOR|WAS",
+        "date": "2026-11-18",
+        "venue": "H",
+        "opp": "WAS",
+        "FT": [
+          99,
+          103
+        ],
+        "HT": [
+          47,
+          49
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-11-17|TOR|NYK",
+        "date": "2026-11-17",
+        "venue": "H",
+        "opp": "NYK",
+        "FT": [
+          102,
+          111
+        ],
+        "HT": [
+          50,
+          54
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-15|TOR|NYK",
+        "date": "2026-11-15",
+        "venue": "H",
+        "opp": "NYK",
+        "FT": [
+          108,
+          112
+        ],
+        "HT": [
+          43,
+          47
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-12|PHI|TOR",
+        "date": "2026-11-12",
+        "venue": "A",
+        "opp": "PHI",
+        "FT": [
+          112,
+          123
+        ],
+        "HT": [
+          60,
+          60
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      }
+    ],
+    "NOP": [
+      {
+        "key": "2026-12-26|BKN|NOP",
+        "date": "2026-12-26",
+        "venue": "A",
+        "opp": "BKN",
+        "FT": [
+          110,
+          113
+        ],
+        "HT": [
+          55,
+          57
+        ],
+        "sources": [
+          "old",
+          "p16"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-12-23|NOP|OKC",
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "OKC",
+        "FT": [
+          98,
+          108
+        ],
+        "HT": [
+          53,
+          60
+        ],
+        "sources": [
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-21|NOP|MEM",
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "MEM",
+        "FT": [
+          90,
+          102
+        ],
+        "HT": [
+          43,
+          52
+        ],
+        "sources": [
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-20|NOP|SAS",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "SAS",
+        "FT": [
+          96,
+          109
+        ],
+        "HT": [
+          47,
+          53
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-18|NOP|SAC",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "SAC",
+        "FT": [
+          112,
+          123
+        ],
+        "HT": [
+          57,
+          59
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-16|NOP|NYK",
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "NYK",
+        "FT": [
+          113,
+          114
+        ],
+        "HT": [
+          48,
+          57
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-14|LAL|NOP",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "LAL",
+        "FT": [
+          103,
+          111
+        ],
+        "HT": [
+          55,
+          57
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-13|SAC|NOP",
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "SAC",
+        "FT": [
+          122,
+          110
+        ],
+        "HT": [
+          68,
+          54
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-10|BKN|NOP",
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "BKN",
+        "FT": [
+          116,
+          121
+        ],
+        "HT": [
+          53,
+          53
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-07|NOP|GSW",
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "GSW",
+        "FT": [
+          119,
+          120
+        ],
+        "HT": [
+          54,
+          56
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-02|NOP|LAL",
+        "date": "2026-12-02",
+        "venue": "H",
+        "opp": "LAL",
+        "FT": [
+          123,
+          129
+        ],
+        "HT": [
+          69,
+          63
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-11-30|SAC|NOP",
+        "date": "2026-11-30",
+        "venue": "A",
+        "opp": "SAC",
+        "FT": [
+          113,
+          105
+        ],
+        "HT": [
+          52,
+          43
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-11-29|POR|NOP",
+        "date": "2026-11-29",
+        "venue": "A",
+        "opp": "POR",
+        "FT": [
+          109,
+          112
+        ],
+        "HT": [
+          54,
+          50
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-27|LAC|NOP",
+        "date": "2026-11-27",
+        "venue": "A",
+        "opp": "LAC",
+        "FT": [
+          105,
+          104
+        ],
+        "HT": [
+          54,
+          50
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-23|NOP|PHX",
+        "date": "2026-11-23",
+        "venue": "H",
+        "opp": "PHX",
+        "FT": [
+          119,
+          123
+        ],
+        "HT": [
+          54,
+          56
+        ],
+        "sources": [
+          "base",
+          "b16"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-21|SAS|NOP",
+        "date": "2026-11-21",
+        "venue": "A",
+        "opp": "SAS",
+        "FT": [
+          91,
+          114
+        ],
+        "HT": [
+          45,
+          61
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-20|OKC|NOP",
+        "date": "2026-11-20",
+        "venue": "A",
+        "opp": "OKC",
+        "FT": [
+          120,
+          126
+        ],
+        "HT": [
+          64,
+          56
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-18|NOP|DET",
+        "date": "2026-11-18",
+        "venue": "H",
+        "opp": "DET",
+        "FT": [
+          109,
+          122
+        ],
+        "HT": [
+          60,
+          67
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-16|NOP|GSW",
+        "date": "2026-11-16",
+        "venue": "H",
+        "opp": "GSW",
+        "FT": [
+          115,
+          94
+        ],
+        "HT": [
+          61,
+          36
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-14|NOP|DEN",
+        "date": "2026-11-14",
+        "venue": "H",
+        "opp": "DEN",
+        "FT": [
+          108,
+          116
+        ],
+        "HT": [
+          51,
+          56
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      }
+    ],
+    "BOS": [
+      {
+        "key": "2026-12-25|BOS|MIA",
+        "date": "2026-12-25",
+        "venue": "H",
+        "opp": "MIA",
+        "FT": [
+          131,
+          85
+        ],
+        "HT": [
+          60,
+          41
+        ],
+        "sources": [
+          "old",
+          "p14"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-12-23|BOS|POR",
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "POR",
+        "FT": [
+          107,
+          104
+        ],
+        "HT": [
+          40,
+          51
+        ],
+        "sources": [
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-20|BOS|DET",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "DET",
+        "FT": [
+          118,
+          115
+        ],
+        "HT": [
+          65,
+          63
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-18|BOS|UTA",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "UTA",
+        "FT": [
+          144,
+          129
+        ],
+        "HT": [
+          71,
+          51
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-16|BOS|WAS",
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "WAS",
+        "FT": [
+          119,
+          114
+        ],
+        "HT": [
+          68,
+          62
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-14|BOS|WAS",
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "WAS",
+        "FT": [
+          134,
+          103
+        ],
+        "HT": [
+          71,
+          47
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-13|BKN|BOS",
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "BKN",
+        "FT": [
+          115,
+          105
+        ],
+        "HT": [
+          47,
+          55
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-08|ATL|BOS",
+        "date": "2026-12-08",
+        "venue": "A",
+        "opp": "ATL",
+        "FT": [
+          111,
+          97
+        ],
+        "HT": [
+          62,
+          45
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-05|DET|BOS",
+        "date": "2026-12-05",
+        "venue": "A",
+        "opp": "DET",
+        "FT": [
+          117,
+          103
+        ],
+        "HT": [
+          51,
+          59
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-02|BOS|CHA",
+        "date": "2026-12-02",
+        "venue": "H",
+        "opp": "CHA",
+        "FT": [
+          105,
+          99
+        ],
+        "HT": [
+          51,
+          46
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-11-30|DAL|BOS",
+        "date": "2026-11-30",
+        "venue": "A",
+        "opp": "DAL",
+        "FT": [
+          125,
+          101
+        ],
+        "HT": [
+          59,
+          49
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-29|SAS|BOS",
+        "date": "2026-11-29",
+        "venue": "A",
+        "opp": "SAS",
+        "FT": [
+          105,
+          126
+        ],
+        "HT": [
+          59,
+          60
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-27|BOS|ATL",
+        "date": "2026-11-27",
+        "venue": "H",
+        "opp": "ATL",
+        "FT": [
+          86,
+          87
+        ],
+        "HT": [
+          51,
+          39
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-24|WAS|BOS",
+        "date": "2026-11-24",
+        "venue": "A",
+        "opp": "WAS",
+        "FT": [
+          131,
+          116
+        ],
+        "HT": [
+          80,
+          49
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-22|GSW|BOS",
+        "date": "2026-11-22",
+        "venue": "A",
+        "opp": "GSW",
+        "FT": [
+          87,
+          88
+        ],
+        "HT": [
+          42,
+          44
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-21|SAC|BOS",
+        "date": "2026-11-21",
+        "venue": "A",
+        "opp": "SAC",
+        "FT": [
+          96,
+          97
+        ],
+        "HT": [
+          54,
+          41
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-18|DEN|BOS",
+        "date": "2026-11-18",
+        "venue": "A",
+        "opp": "DEN",
+        "FT": [
+          101,
+          105
+        ],
+        "HT": [
+          61,
+          49
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-16|BOS|ORL",
+        "date": "2026-11-16",
+        "venue": "H",
+        "opp": "ORL",
+        "FT": [
+          105,
+          115
+        ],
+        "HT": [
+          41,
+          50
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-15|BOS|DAL",
+        "date": "2026-11-15",
+        "venue": "H",
+        "opp": "DAL",
+        "FT": [
+          131,
+          94
+        ],
+        "HT": [
+          67,
+          37
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-11|TOR|BOS",
+        "date": "2026-11-11",
+        "venue": "A",
+        "opp": "TOR",
+        "FT": [
+          98,
+          93
+        ],
+        "HT": [
+          54,
+          61
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16"
+        ],
+        "HT_source": "books1"
+      }
+    ],
+    "CLE": [
+      {
+        "key": "2026-12-27|CLE|WAS",
+        "date": "2026-12-27",
+        "venue": "H",
+        "opp": "WAS",
+        "FT": [
+          123,
+          104
+        ],
+        "HT": [
+          53,
+          52
+        ],
+        "sources": [
+          "p18"
+        ],
+        "HT_source": "p18"
+      },
+      {
+        "key": "2026-12-23|WAS|CLE",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "WAS",
+        "FT": [
+          125,
+          112
+        ],
+        "HT": [
+          69,
+          61
+        ],
+        "sources": [
+          "old"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-12-21|CLE|NYK",
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "NYK",
+        "FT": [
+          107,
+          100
+        ],
+        "HT": [
+          53,
+          47
+        ],
+        "sources": [
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-20|CLE|UTA",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "UTA",
+        "FT": [
+          119,
+          115
+        ],
+        "HT": [
+          65,
+          62
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-18|DET|CLE",
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "DET",
+        "FT": [
+          109,
+          118
+        ],
+        "HT": [
+          53,
+          60
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-16|ORL|CLE",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "ORL",
+        "FT": [
+          130,
+          112
+        ],
+        "HT": [
+          63,
+          45
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-15|CLE|SAS",
+        "date": "2026-12-15",
+        "venue": "H",
+        "opp": "SAS",
+        "FT": [
+          113,
+          117
+        ],
+        "HT": [
+          59,
+          65
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-12|CLE|GSW",
+        "date": "2026-12-12",
+        "venue": "H",
+        "opp": "GSW",
+        "FT": [
+          106,
+          116
+        ],
+        "HT": [
+          57,
+          51
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-10|MIA|CLE",
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "MIA",
+        "FT": [
+          89,
+          139
+        ],
+        "HT": [
+          42,
+          69
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-06|CLE|ORL",
+        "date": "2026-12-06",
+        "venue": "H",
+        "opp": "ORL",
+        "FT": [
+          105,
+          118
+        ],
+        "HT": [
+          43,
+          47
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-03|CHI|CLE",
+        "date": "2026-12-03",
+        "venue": "A",
+        "opp": "CHI",
+        "FT": [
+          116,
+          104
+        ],
+        "HT": [
+          58,
+          54
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-12-01|CLE|IND",
+        "date": "2026-12-01",
+        "venue": "H",
+        "opp": "IND",
+        "FT": [
+          107,
+          124
+        ],
+        "HT": [
+          63,
+          55
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-29|CLE|MIA",
+        "date": "2026-11-29",
+        "venue": "H",
+        "opp": "MIA",
+        "FT": [
+          119,
+          124
+        ],
+        "HT": [
+          58,
+          56
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-25|NYK|CLE",
+        "date": "2026-11-25",
+        "venue": "A",
+        "opp": "NYK",
+        "FT": [
+          102,
+          121
+        ],
+        "HT": [
+          61,
+          56
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-23|CHI|CLE",
+        "date": "2026-11-23",
+        "venue": "A",
+        "opp": "CHI",
+        "FT": [
+          108,
+          122
+        ],
+        "HT": [
+          50,
+          72
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-11-20|CLE|IND",
+        "date": "2026-11-20",
+        "venue": "H",
+        "opp": "IND",
+        "FT": [
+          128,
+          119
+        ],
+        "HT": [
+          62,
+          61
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-18|CLE|MEM",
+        "date": "2026-11-18",
+        "venue": "H",
+        "opp": "MEM",
+        "FT": [
+          121,
+          124
+        ],
+        "HT": [
+          72,
+          71
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-11-16|CLE|CHI",
+        "date": "2026-11-16",
+        "venue": "H",
+        "opp": "CHI",
+        "FT": [
+          126,
+          115
+        ],
+        "HT": [
+          57,
+          48
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-11-14|CLE|DAL",
+        "date": "2026-11-14",
+        "venue": "H",
+        "opp": "DAL",
+        "FT": [
+          127,
+          117
+        ],
+        "HT": [
+          71,
+          53
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-11-13|MIA|CLE",
+        "date": "2026-11-13",
+        "venue": "A",
+        "opp": "MIA",
+        "FT": [
+          121,
+          133
+        ],
+        "HT": [
+          57,
+          54
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      }
+    ],
+    "PHX": [
+      {
+        "key": "2026-12-26|DAL|PHX",
+        "date": "2026-12-26",
+        "venue": "A",
+        "opp": "DAL",
+        "FT": [
+          109,
+          117
+        ],
+        "HT": [
+          55,
+          52
+        ],
+        "sources": [
+          "p16"
+        ],
+        "HT_source": "p16"
+      },
+      {
+        "key": "2026-12-23|PHX|IND",
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "IND",
+        "FT": [
+          82,
+          111
+        ],
+        "HT": [
+          49,
+          52
+        ],
+        "sources": [
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-21|MIN|PHX",
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "MIN",
+        "FT": [
+          119,
+          113
+        ],
+        "HT": [
+          65,
+          58
+        ],
+        "sources": [
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-20|MEM|PHX",
+        "date": "2026-12-20",
+        "venue": "A",
+        "opp": "MEM",
+        "FT": [
+          105,
+          96
+        ],
+        "HT": [
+          48,
+          49
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-18|MIL|PHX",
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "MIL",
+        "FT": [
+          119,
+          113
+        ],
+        "HT": [
+          60,
+          45
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-16|DET|PHX",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "DET",
+        "FT": [
+          120,
+          108
+        ],
+        "HT": [
+          64,
+          48
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-14|PHX|ATL",
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "ATL",
+        "FT": [
+          124,
+          106
+        ],
+        "HT": [
+          64,
+          58
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-12|PHX|MIN",
+        "date": "2026-12-12",
+        "venue": "H",
+        "opp": "MIN",
+        "FT": [
+          119,
+          131
+        ],
+        "HT": [
+          48,
+          71
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-10|PHX|OKC",
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "OKC",
+        "FT": [
+          104,
+          123
+        ],
+        "HT": [
+          57,
+          59
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-06|HOU|PHX",
+        "date": "2026-12-06",
+        "venue": "A",
+        "opp": "HOU",
+        "FT": [
+          110,
+          121
+        ],
+        "HT": [
+          51,
+          72
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-02|PHX|SAC",
+        "date": "2026-12-02",
+        "venue": "H",
+        "opp": "SAC",
+        "FT": [
+          116,
+          101
+        ],
+        "HT": [
+          64,
+          47
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-12-01|PHX|LAC",
+        "date": "2026-12-01",
+        "venue": "H",
+        "opp": "LAC",
+        "FT": [
+          94,
+          104
+        ],
+        "HT": [
+          44,
+          55
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-29|UTA|PHX",
+        "date": "2026-11-29",
+        "venue": "A",
+        "opp": "UTA",
+        "FT": [
+          105,
+          112
+        ],
+        "HT": [
+          52,
+          53
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-27|PHX|DAL",
+        "date": "2026-11-27",
+        "venue": "H",
+        "opp": "DAL",
+        "FT": [
+          109,
+          113
+        ],
+        "HT": [
+          63,
+          53
+        ],
+        "sources": [
+          "base",
+          "b16"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-25|HOU|PHX",
+        "date": "2026-11-25",
+        "venue": "A",
+        "opp": "HOU",
+        "FT": [
+          104,
+          116
+        ],
+        "HT": [
+          56,
+          66
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-11-23|NOP|PHX",
+        "date": "2026-11-23",
+        "venue": "A",
+        "opp": "NOP",
+        "FT": [
+          123,
+          119
+        ],
+        "HT": [
+          56,
+          54
+        ],
+        "sources": [
+          "base",
+          "b16"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-20|UTA|PHX",
+        "date": "2026-11-20",
+        "venue": "A",
+        "opp": "UTA",
+        "FT": [
+          111,
+          101
+        ],
+        "HT": [
+          61,
+          49
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "b16"
+      },
+      {
+        "key": "2026-11-18|SAC|PHX",
+        "date": "2026-11-18",
+        "venue": "A",
+        "opp": "SAC",
+        "FT": [
+          128,
+          107
+        ],
+        "HT": [
+          65,
+          60
+        ],
+        "sources": [
+          "base",
+          "b16",
+          "old"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-11-16|DEN|PHX",
+        "date": "2026-11-16",
+        "venue": "A",
+        "opp": "DEN",
+        "FT": [
+          117,
+          105
+        ],
+        "HT": [
+          56,
+          53
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-15|PHX|LAL",
+        "date": "2026-11-15",
+        "venue": "H",
+        "opp": "LAL",
+        "FT": [
+          123,
+          131
+        ],
+        "HT": [
+          54,
+          64
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      }
+    ],
+    "GSW": [
+      {
+        "key": "2026-12-27|GSW|MIN",
+        "date": "2026-12-27",
+        "venue": "H",
+        "opp": "MIN",
+        "FT": [
+          105,
+          104
+        ],
+        "HT": [
+          55,
+          48
+        ],
+        "sources": [
+          "p18"
+        ],
+        "HT_source": "p18"
+      },
+      {
+        "key": "2026-12-25|GSW|DEN",
+        "date": "2026-12-25",
+        "venue": "H",
+        "opp": "DEN",
+        "FT": [
+          108,
+          116
+        ],
+        "HT": [
+          59,
+          55
+        ],
+        "sources": [
+          "old",
+          "p14"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-12-23|LAC|GSW",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "LAC",
+        "FT": [
+          109,
+          114
+        ],
+        "HT": [
+          46,
+          58
+        ],
+        "sources": [
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-22|GSW|DAL",
+        "date": "2026-12-22",
+        "venue": "H",
+        "opp": "DAL",
+        "FT": [
+          118,
+          128
+        ],
+        "HT": [
+          58,
+          66
+        ],
+        "sources": [
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-20|MIL|GSW",
+        "date": "2026-12-20",
+        "venue": "A",
+        "opp": "MIL",
+        "FT": [
+          116,
+          101
+        ],
+        "HT": [
+          47,
+          53
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-18|TOR|GSW",
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "TOR",
+        "FT": [
+          112,
+          115
+        ],
+        "HT": [
+          49,
+          54
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-16|IND|GSW",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "IND",
+        "FT": [
+          106,
+          129
+        ],
+        "HT": [
+          53,
+          63
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-14|MEM|GSW",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "MEM",
+        "FT": [
+          129,
+          135
+        ],
+        "HT": [
+          63,
+          67
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-12|CLE|GSW",
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "CLE",
+        "FT": [
+          116,
+          106
+        ],
+        "HT": [
+          51,
+          57
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-10|GSW|DEN",
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "DEN",
+        "FT": [
+          142,
+          117
+        ],
+        "HT": [
+          61,
+          55
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-07|NOP|GSW",
+        "date": "2026-12-07",
+        "venue": "A",
+        "opp": "NOP",
+        "FT": [
+          120,
+          119
+        ],
+        "HT": [
+          56,
+          54
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-01|GSW|UTA",
+        "date": "2026-12-01",
+        "venue": "H",
+        "opp": "UTA",
+        "FT": [
+          110,
+          114
+        ],
+        "HT": [
+          60,
+          47
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-11-29|GSW|LAC",
+        "date": "2026-11-29",
+        "venue": "H",
+        "opp": "LAC",
+        "FT": [
+          105,
+          103
+        ],
+        "HT": [
+          50,
+          59
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-27|POR|GSW",
+        "date": "2026-11-27",
+        "venue": "A",
+        "opp": "POR",
+        "FT": [
+          94,
+          116
+        ],
+        "HT": [
+          44,
+          67
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-25|GSW|SAC",
+        "date": "2026-11-25",
+        "venue": "H",
+        "opp": "SAC",
+        "FT": [
+          129,
+          110
+        ],
+        "HT": [
+          72,
+          53
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-22|GSW|BOS",
+        "date": "2026-11-22",
+        "venue": "H",
+        "opp": "BOS",
+        "FT": [
+          88,
+          87
+        ],
+        "HT": [
+          44,
+          42
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-19|MEM|GSW",
+        "date": "2026-11-19",
+        "venue": "A",
+        "opp": "MEM",
+        "FT": [
+          98,
+          126
+        ],
+        "HT": [
+          47,
+          55
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-18|DAL|GSW",
+        "date": "2026-11-18",
+        "venue": "A",
+        "opp": "DAL",
+        "FT": [
+          94,
+          116
+        ],
+        "HT": [
+          49,
+          62
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-16|NOP|GSW",
+        "date": "2026-11-16",
+        "venue": "A",
+        "opp": "NOP",
+        "FT": [
+          94,
+          115
+        ],
+        "HT": [
+          36,
+          61
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-13|SAS|GSW",
+        "date": "2026-11-13",
+        "venue": "A",
+        "opp": "SAS",
+        "FT": [
+          85,
+          123
+        ],
+        "HT": [
+          33,
+          63
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      }
+    ],
+    "DEN": [
+      {
+        "key": "2026-12-27|DEN|IND",
+        "date": "2026-12-27",
+        "venue": "H",
+        "opp": "IND",
+        "FT": [
+          125,
+          102
+        ],
+        "HT": [
+          58,
+          42
+        ],
+        "sources": [
+          "p18"
+        ],
+        "HT_source": "p18"
+      },
+      {
+        "key": "2026-12-25|GSW|DEN",
+        "date": "2026-12-25",
+        "venue": "A",
+        "opp": "GSW",
+        "FT": [
+          116,
+          108
+        ],
+        "HT": [
+          55,
+          59
+        ],
+        "sources": [
+          "old",
+          "p14"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-12-23|LAL|DEN",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "LAL",
+        "FT": [
+          132,
+          110
+        ],
+        "HT": [
+          71,
+          58
+        ],
+        "sources": [
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-21|LAC|DEN",
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "LAC",
+        "FT": [
+          126,
+          88
+        ],
+        "HT": [
+          61,
+          46
+        ],
+        "sources": [
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-19|DEN|LAL",
+        "date": "2026-12-19",
+        "venue": "H",
+        "opp": "LAL",
+        "FT": [
+          106,
+          114
+        ],
+        "HT": [
+          60,
+          61
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-17|DEN|ATL",
+        "date": "2026-12-17",
+        "venue": "H",
+        "opp": "ATL",
+        "FT": [
+          115,
+          122
+        ],
+        "HT": [
+          66,
+          56
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-15|POR|DEN",
+        "date": "2026-12-15",
+        "venue": "A",
+        "opp": "POR",
+        "FT": [
+          120,
+          111
+        ],
+        "HT": [
+          56,
+          45
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-12|UTA|DEN",
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "UTA",
+        "FT": [
+          137,
+          123
+        ],
+        "HT": [
+          70,
+          65
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-10|GSW|DEN",
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "GSW",
+        "FT": [
+          117,
+          142
+        ],
+        "HT": [
+          55,
+          61
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-06|DEN|SAC",
+        "date": "2026-12-06",
+        "venue": "H",
+        "opp": "SAC",
+        "FT": [
+          115,
+          102
+        ],
+        "HT": [
+          58,
+          38
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-02|PHI|DEN",
+        "date": "2026-12-02",
+        "venue": "A",
+        "opp": "PHI",
+        "FT": [
+          103,
+          119
+        ],
+        "HT": [
+          48,
+          70
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-11-30|DET|DEN",
+        "date": "2026-11-30",
+        "venue": "A",
+        "opp": "DET",
+        "FT": [
+          99,
+          112
+        ],
+        "HT": [
+          47,
+          57
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-29|TOR|DEN",
+        "date": "2026-11-29",
+        "venue": "A",
+        "opp": "TOR",
+        "FT": [
+          105,
+          118
+        ],
+        "HT": [
+          52,
+          52
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-27|UTA|DEN",
+        "date": "2026-11-27",
+        "venue": "A",
+        "opp": "UTA",
+        "FT": [
+          120,
+          107
+        ],
+        "HT": [
+          52,
+          53
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-24|DEN|DAL",
+        "date": "2026-11-24",
+        "venue": "H",
+        "opp": "DAL",
+        "FT": [
+          101,
+          120
+        ],
+        "HT": [
+          39,
+          58
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-22|CHI|DEN",
+        "date": "2026-11-22",
+        "venue": "A",
+        "opp": "CHI",
+        "FT": [
+          151,
+          145
+        ],
+        "HT": [
+          72,
+          70
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-20|DEN|HOU",
+        "date": "2026-11-20",
+        "venue": "H",
+        "opp": "HOU",
+        "FT": [
+          133,
+          124
+        ],
+        "HT": [
+          62,
+          60
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-18|DEN|BOS",
+        "date": "2026-11-18",
+        "venue": "H",
+        "opp": "BOS",
+        "FT": [
+          105,
+          101
+        ],
+        "HT": [
+          49,
+          61
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-16|DEN|PHX",
+        "date": "2026-11-16",
+        "venue": "H",
+        "opp": "PHX",
+        "FT": [
+          105,
+          117
+        ],
+        "HT": [
+          53,
+          56
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-14|NOP|DEN",
+        "date": "2026-11-14",
+        "venue": "A",
+        "opp": "NOP",
+        "FT": [
+          116,
+          108
+        ],
+        "HT": [
+          56,
+          51
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      }
+    ],
+    "MIN": [
+      {
+        "key": "2026-12-27|GSW|MIN",
+        "date": "2026-12-27",
+        "venue": "A",
+        "opp": "GSW",
+        "FT": [
+          104,
+          105
+        ],
+        "HT": [
+          48,
+          55
+        ],
+        "sources": [
+          "p18"
+        ],
+        "HT_source": "p18"
+      },
+      {
+        "key": "2026-12-25|MIN|OKC",
+        "date": "2026-12-25",
+        "venue": "H",
+        "opp": "OKC",
+        "FT": [
+          107,
+          114
+        ],
+        "HT": [
+          56,
+          52
+        ],
+        "sources": [
+          "old",
+          "p14"
+        ],
+        "HT_source": "old"
+      },
+      {
+        "key": "2026-12-23|MIL|MIN",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "MIL",
+        "FT": [
+          104,
+          96
+        ],
+        "HT": [
+          51,
+          47
+        ],
+        "sources": [
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-21|MIN|PHX",
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "PHX",
+        "FT": [
+          113,
+          119
+        ],
+        "HT": [
+          58,
+          65
+        ],
+        "sources": [
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-18|MIN|LAL",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "LAL",
+        "FT": [
+          116,
+          131
+        ],
+        "HT": [
+          60,
+          66
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-16|MIN|LAL",
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "LAL",
+        "FT": [
+          118,
+          121
+        ],
+        "HT": [
+          57,
+          67
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-14|UTA|MIN",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "UTA",
+        "FT": [
+          119,
+          115
+        ],
+        "HT": [
+          61,
+          42
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-12|PHX|MIN",
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "PHX",
+        "FT": [
+          131,
+          119
+        ],
+        "HT": [
+          71,
+          48
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-10|SAC|MIN",
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "SAC",
+        "FT": [
+          106,
+          109
+        ],
+        "HT": [
+          52,
+          50
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-06|MIN|LAC",
+        "date": "2026-12-06",
+        "venue": "H",
+        "opp": "LAC",
+        "FT": [
+          105,
+          104
+        ],
+        "HT": [
+          50,
+          44
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-02|LAC|MIN",
+        "date": "2026-12-02",
+        "venue": "A",
+        "opp": "LAC",
+        "FT": [
+          124,
+          122
+        ],
+        "HT": [
+          50,
+          73
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-12-01|POR|MIN",
+        "date": "2026-12-01",
+        "venue": "A",
+        "opp": "POR",
+        "FT": [
+          113,
+          104
+        ],
+        "HT": [
+          59,
+          59
+        ],
+        "sources": [
+          "base",
+          "books2",
+          "old"
+        ],
+        "HT_source": "books2"
+      },
+      {
+        "key": "2026-11-29|SAC|MIN",
+        "date": "2026-11-29",
+        "venue": "A",
+        "opp": "SAC",
+        "FT": [
+          116,
+          98
+        ],
+        "HT": [
+          61,
+          47
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-27|MIN|MEM",
+        "date": "2026-11-27",
+        "venue": "H",
+        "opp": "MEM",
+        "FT": [
+          109,
+          114
+        ],
+        "HT": [
+          50,
+          61
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-25|OKC|MIN",
+        "date": "2026-11-25",
+        "venue": "A",
+        "opp": "OKC",
+        "FT": [
+          113,
+          106
+        ],
+        "HT": [
+          47,
+          53
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-23|MIN|BKN",
+        "date": "2026-11-23",
+        "venue": "H",
+        "opp": "BKN",
+        "FT": [
+          142,
+          116
+        ],
+        "HT": [
+          74,
+          61
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-21|MIN|MEM",
+        "date": "2026-11-21",
+        "venue": "H",
+        "opp": "MEM",
+        "FT": [
+          104,
+          95
+        ],
+        "HT": [
+          56,
+          46
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "b16",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-19|MIN|NYK",
+        "date": "2026-11-19",
+        "venue": "H",
+        "opp": "NYK",
+        "FT": [
+          99,
+          102
+        ],
+        "HT": [
+          50,
+          65
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-17|MIN|POR",
+        "date": "2026-11-17",
+        "venue": "H",
+        "opp": "POR",
+        "FT": [
+          106,
+          105
+        ],
+        "HT": [
+          49,
+          48
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      },
+      {
+        "key": "2026-11-16|MIN|POR",
+        "date": "2026-11-16",
+        "venue": "H",
+        "opp": "POR",
+        "FT": [
+          106,
+          98
+        ],
+        "HT": [
+          59,
+          51
+        ],
+        "sources": [
+          "base",
+          "books1",
+          "old"
+        ],
+        "HT_source": "books1"
+      }
+    ]
+  },
+  "notes": "No conflicting scores among merged sources; no duplicate team dates in used windows; independent calendar and publication time not certified."
+}
