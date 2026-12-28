@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "batch": "B017",
+  "postmortem": "P17",
+  "revision": "P17-provider-FT-reconciliation-2",
+  "date_vn": "2026-12-28",
+  "scope": "Result provenance addendum only, no forecast or settlement change",
+  "sources": [
+    {
+      "path": "archive/research/B017/P17-paper-scoring-1.json",
+      "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+    },
+    {
+      "path": "archive/daily/run-52236338204-1/summary.json",
+      "blob_sha": "76c7df71a1d7b5cb073d697ce84a70f7367f1e81"
+    },
+    {
+      "path": "archive/daily/run-52236338204-1/2026-12-27/CBA.json",
+      "blob_sha": "2dffdf3bbf988fa7548a8cd0baad2a591f5fc442"
+    },
+    {
+      "path": "archive/daily/run-52236338204-1/2026-12-27/periods-CBA.json",
+      "blob_sha": "a54a684c64b0a922735f111c72ac70ec740b6866"
+    }
+  ],
+  "rows": [
+    {
+      "fixture_id": "100110566",
+      "home": "JS",
+      "away": "GZ",
+      "FT": [
+        81,
+        84
+      ],
+      "FT_provider_confirmed": true,
+      "HT": [
+        44,
+        43
+      ],
+      "HT_source_status": "TWO_PUBLIC_SECONDARY_SOURCES_AGREE_HT_FT_AND_QUARTERS; FEED_INDEPENDENCE_NOT_ESTABLISHED",
+      "HT_provider_confirmed": false,
+      "period_source_error": "AssetFetchError",
+      "attempts": 3,
+      "provider_observed_at": "2026-12-28T06:04:28.082958+00:00",
+      "market_grades_changed": false
+    },
+    {
+      "fixture_id": "100110575",
+      "home": "SH",
+      "away": "XJ",
+      "FT": [
+        98,
+        97
+      ],
+      "FT_provider_confirmed": true,
+      "HT": [
+        54,
+        46
+      ],
+      "HT_source_status": "TWO_PUBLIC_SECONDARY_SOURCES_AGREE_HT_FT_AND_QUARTERS; FEED_INDEPENDENCE_NOT_ESTABLISHED",
+      "HT_provider_confirmed": false,
+      "period_source_error": "AssetFetchError",
+      "attempts": 3,
+      "provider_observed_at": "2026-12-28T06:04:28.082958+00:00",
+      "market_grades_changed": false
+    },
+    {
+      "fixture_id": "100110568",
+      "home": "SZ",
+      "away": "NAN",
+      "FT": [
+        97,
+        85
+      ],
+      "FT_provider_confirmed": true,
+      "HT": [
+        56,
+        36
+      ],
+      "HT_source_status": "TWO_PUBLIC_SECONDARY_SOURCES_AGREE_HT_FT_AND_QUARTERS; FEED_INDEPENDENCE_NOT_ESTABLISHED",
+      "HT_provider_confirmed": false,
+      "period_source_error": "AssetFetchError",
+      "attempts": 3,
+      "provider_observed_at": "2026-12-28T06:04:28.082958+00:00",
+      "market_grades_changed": false
+    },
+    {
+      "fixture_id": "100110572",
+      "home": "ZCB",
+      "away": "NB",
+      "FT": [
+        98,
+        79
+      ],
+      "FT_provider_confirmed": true,
+      "HT": [
+        52,
+        49
+      ],
+      "HT_source_status": "TWO_PUBLIC_SECONDARY_SOURCES_AGREE_HT_FT_AND_QUARTERS; FEED_INDEPENDENCE_NOT_ESTABLISHED",
+      "HT_provider_confirmed": false,
+      "period_source_error": "AssetFetchError",
+      "attempts": 3,
+      "provider_observed_at": "2026-12-28T06:04:28.082958+00:00",
+      "market_grades_changed": false
+    }
+  ],
+  "coverage": {
+    "FT": 4,
+    "HT_provider": 0,
+    "HT_prior_secondary": 4
+  },
+  "period_fetch": {
+    "status": "SOURCE_FAILED",
+    "error": "AssetFetchError",
+    "fixtures": 4,
+    "total_attempts": 12,
+    "note": "Repeated provider error; no evidence of its root cause or of missing HT in the games themselves."
+  },
+  "paper_counts": {
+    "n": 16,
+    "W": 10,
+    "L": 5,
+    "P": 1,
+    "paper_profit": 4.51,
+    "paper_roi": 0.281875
+  },
+  "selected_counts": {
+    "n": 4,
+    "W": 2,
+    "L": 2,
+    "P": 0,
+    "paper_profit": -0.09000000000000008,
+    "paper_roi": -0.02250000000000002
+  },
+  "strict_primary_admitted": 0,
+  "C1_increment": 0,
+  "weights_changed": false,
+  "grade": "U",
+  "note": "FT now matches archived league-provider schedule status 4 for all four. Prior secondary HT/quarter corroboration unchanged; independence, actual tipoffs, original quote publication and bookmaker terms remain uncertified. Not a new independent sample."
+}
