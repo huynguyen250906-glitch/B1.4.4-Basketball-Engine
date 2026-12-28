@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "batch": "B020",
+  "stage": "BEFORE_AND_DURING_ANALYSIS",
+  "parent_register": {
+    "path": "ledger/error-tracking/2026-12-27-initial.json",
+    "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+  },
+  "prior_events": [
+    {
+      "batch": "B017",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "path": "ledger/error-tracking/B017-pre-analysis.json",
+      "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
+    },
+    {
+      "batch": "B017",
+      "stage": "AFTER_RESULT",
+      "path": "ledger/error-tracking/P17-postmortem.json",
+      "blob_sha": "6a13f39eafb87e6bf74d6d6a5862b9abd7866d21"
+    },
+    {
+      "batch": "B018",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "path": "ledger/error-tracking/B018-pre-analysis.json",
+      "blob_sha": "9596187b2826e9999b42fd776fc6041c224c7e21"
+    },
+    {
+      "batch": "B018",
+      "stage": "AFTER_RESULT",
+      "path": "ledger/error-tracking/P18-postmortem.json",
+      "blob_sha": "1bd4cd991c7c17377cb801c34f68f80c184f2100"
+    },
+    {
+      "batch": "B017",
+      "stage": "DATA_OPERATIONS",
+      "path": "ledger/error-tracking/2026-12-28-CBA-period-recheck.json",
+      "blob_sha": "bade32c6565a0753d09d68916d0249039a42c02b"
+    },
+    {
+      "batch": "B019",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "path": "ledger/error-tracking/B019-pre-analysis.json",
+      "blob_sha": "b4d31df34e5e4ebd13f7271284b66c986143db14"
+    },
+    {
+      "batch": "B019",
+      "stage": "AFTER_RESULT_PARTIAL",
+      "path": "ledger/error-tracking/P19-partial-1.json",
+      "blob_sha": "a30968be61c80d77d35bf588b33501e664f8b627"
+    },
+    {
+      "batch": "B019",
+      "stage": "AFTER_RESULT_RECONCILIATION",
+      "path": "ledger/error-tracking/P19-final-reconciliation-2.json",
+      "blob_sha": "befcbc65e5c4983f38b0f2cf6b1675741a9a91a8"
+    }
+  ],
+  "freeze": {
+    "commit": "3faba72aaa48dcdb1fb2038a56e7999248023701",
+    "committer_at": "2026-12-28T19:49:20Z",
+    "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a",
+    "before_all_scheduled": true
+  },
+  "events": [
+    {
+      "event_id": "B020-PRE-HISTORY",
+      "issue_id": "ERR-HISTORY-01",
+      "module": "B00/B01/B04",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-28T19:49:20Z",
+      "batch": "B020",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "B020_PROCESS",
+      "observation": "Eight teams have 20 observed matches within 60 provider-calendar days; 160 FT and 160 HT team observations; merged 189 unique historical fixture keys, no score conflict or duplicate team dates in used windows.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Confirmed process/context observation; no outcome attribution",
+      "counterevidence": "Calendar completeness and source publication timestamps unverified; recovery only for this batch, not global collector repair.",
+      "opportunity_denominator_if_known": {
+        "teams": 8,
+        "FT_observations": 160,
+        "HT_observations": 160,
+        "missing_HT": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B020/R1-paper-engine-analysis.json",
+        "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+      },
+      "followup_status": "RESOLVED_FOR_BATCH_ONLY"
+    },
+    {
+      "event_id": "B020-PRE-SOURCE",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00/B07",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-28T19:49:20Z",
+      "batch": "B020",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "B020_PROCESS",
+      "observation": "Four fixture IDs matched archived PRE schedule and public NBA schedule. Original 32 HK quotes preserved; exact quote publication and bookmaker terms unknown.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Confirmed process/context observation; no outcome attribution",
+      "counterevidence": "Freeze precedes scheduled starts; actual tipoff not independently verified.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 4,
+        "markets": 16,
+        "prices": 32
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B020/R1-paper-engine-analysis.json",
+        "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+      },
+      "followup_status": "OPEN"
+    },
+    {
+      "event_id": "B020-PRE-ROSTER",
+      "issue_id": "ERR-ROSTER-01",
+      "module": "B02/B03",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-28T19:49:20Z",
+      "batch": "B020",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "B020_PROCESS",
+      "observation": "Latest report retrievable in this turn was NBA 08:15 ET Dec28 (20:15 VN); TOR and PHX material absences listed; CLE/GSW/MIN/DEN NOT YET SUBMITTED in that report. Later attempted reports inaccessible.",
+      "classification": "ANALYSIS_OR_MODEL",
+      "attribution_confidence": "Confirmed process/context observation; no outcome attribution",
+      "counterevidence": "No assumption of full health, no use of prior-day injury statuses as current. No fitted player or rotation coefficient.",
+      "opportunity_denominator_if_known": {
+        "teams": 8,
+        "missing_reports_in_retrieved_snapshot": 4,
+        "confirmed_starting_lineups": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B020/R1-paper-engine-analysis.json",
+        "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+      },
+      "followup_status": "OPEN_RESEARCH"
+    },
+    {
+      "event_id": "B020-PRE-MARGIN",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "module": "B01/B04",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-28T19:49:20Z",
+      "batch": "B020",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "B020_PROCESS",
+      "observation": "BOS FT venue sample margin +10.5625 versus pooled +5.3589. DEN FT recent7 margin +7.5 and recent20 -0.2; HT +4.5 and +0.05. All retained as counterevidence rather than adjusted weights.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Confirmed process/context observation; no outcome attribution",
+      "counterevidence": "Small historical windows and changing opponents; descriptive disagreements not proof of future miss.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 4
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B020/R1-paper-engine-analysis.json",
+        "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+      },
+      "followup_status": "WATCH"
+    },
+    {
+      "event_id": "B020-PRE-SELECTION",
+      "issue_id": "ERR-SELECTION-EVAL-01",
+      "module": "B08/B09",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-28T19:49:20Z",
+      "batch": "B020",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "B020_PROCESS",
+      "observation": "Four descriptive markers frozen for research. M02 venue contradicts direction; no grouping due unresolved availability in all four. No retrospective replacement and no forced group.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Confirmed process/context observation; no outcome attribution",
+      "counterevidence": "Prior NBA selection deficit motivates caution, not a validated new eligibility threshold.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 4,
+        "markers": 4,
+        "groups": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B020/R1-paper-engine-analysis.json",
+        "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+      },
+      "followup_status": "OPEN_RESEARCH"
+    },
+    {
+      "event_id": "B020-PRE-ERROR-REFERENCE",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "module": "B09/B10",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-28T19:49:20Z",
+      "batch": "B020",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "B020_PROCESS",
+      "observation": "P20 to track signed/absolute errors, MAE, RMSE and tails by period; approximate historical 80% residual bands from 24 NBA fixtures attached to R1, not probability intervals.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Confirmed process/context observation; no outcome attribution",
+      "counterevidence": "No formal threshold or version promotion approved; preserve original forecasts.",
+      "opportunity_denominator_if_known": {
+        "prior_NBA_fixtures": 24
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B020/R1-paper-engine-analysis.json",
+        "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+      },
+      "followup_status": "WATCH"
+    }
+  ],
+  "notes": "No model change. No group; all original markets retained. Later review only if separately executed before actual start."
+}
