@@ -4,11 +4,12 @@
   "champion": "B1.4.4",
   "challenger": "B1.4.4-C1",
   "deployment_status": "ARCHIVE_REPLAY_AND_COLLECTOR_AUDIT_CODE_NOT_LIVE_PIPELINE",
-  "last_archived_batch": "B019",
+  "last_archived_batch": "B020",
   "postmortems": {
     "last_completed": "P12",
     "open": [
-      "P13"
+      "P13",
+      "P20"
     ],
     "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes. P19 partial audit: HT 7/7, FT 6/7, 11W15L2pending, selected 4W2L1pending. Tianjin-Jilin FT not finalized in public sources; CBA cumulative and KBL tail errors logged. No model change. P19 paper completed 11W17L; selected 4W3L; no group. Sina final score 106-97 added; independent provider reconciliation pending. CBA cumulative updated in place conceptually (new append-only version; not duplicate sample).",
     "latest_updates": [
@@ -46,6 +47,11 @@
         "id": "P19",
         "path": "archive/research/B019/P19-final-paper-scoring-2.json",
         "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+      },
+      {
+        "id": "P20",
+        "path": "archive/research/B020/R1-paper-engine-analysis.json",
+        "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
       }
     ],
     "batch_B015": {
@@ -235,6 +241,21 @@
       "primary_prospective_validation": false,
       "audit_path": "archive/research/B019/P19-final-paper-scoring-2.json",
       "provider_final_reconciliation_pending": true
+    },
+    "batch_B020": {
+      "status": "PENDING_PAPER_AUDIT",
+      "fixtures": 4,
+      "markets": 16,
+      "prices": 32,
+      "markers": 4,
+      "groups": 0,
+      "freeze_commit": "3faba72aaa48dcdb1fb2038a56e7999248023701",
+      "freeze_commit_at": "2026-12-28T19:49:20Z",
+      "actual_tipoff_verification_pending": true,
+      "strict_validation_not_admitted": true,
+      "history_HT_observations": 160,
+      "history_FT_observations": 160,
+      "error_tracking_path": "ledger/error-tracking/B020-pre-analysis.json"
     }
   },
   "grade": "U",
@@ -488,6 +509,22 @@
     {
       "path": "ledger/error-tracking/P19-final-reconciliation-2.json",
       "blob_sha": "befcbc65e5c4983f38b0f2cf6b1675741a9a91a8"
+    },
+    {
+      "path": "archive/research/B020/2026-12-29-NBA-user-snapshot.json",
+      "blob_sha": "09f4647490feff35d7012bfd20f33c7102d8526d"
+    },
+    {
+      "path": "archive/research/B020/R1-history.json",
+      "blob_sha": "71b80230af847b0d02018607f96db52fba3785ad"
+    },
+    {
+      "path": "archive/research/B020/R1-paper-engine-analysis.json",
+      "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+    },
+    {
+      "path": "ledger/error-tracking/B020-pre-analysis.json",
+      "blob_sha": "25805722f06fdd36286ee40dcc0f27df620e7546"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
@@ -619,7 +656,7 @@
       "P15",
       "P16"
     ],
-    "next_action": "Read seed and append-only events; monitor separate league score/margin residuals and tails, time-valid roster effects, B08 matched-market evidence, and CBA period-source reliability. P19 paper finalized but provider reconciliation pending. No automatic model change.",
+    "next_action": "Audit B020 frozen outputs, track separate HT/FT absolute/signed/tail errors and compare B08 on comparable markets, preserve provenance and roster limitations. No automatic model change.",
     "latest_events": [
       {
         "batch": "B017",
@@ -668,6 +705,12 @@
         "stage": "AFTER_RESULT_RECONCILIATION",
         "path": "ledger/error-tracking/P19-final-reconciliation-2.json",
         "blob_sha": "befcbc65e5c4983f38b0f2cf6b1675741a9a91a8"
+      },
+      {
+        "batch": "B020",
+        "stage": "BEFORE_AND_DURING_ANALYSIS",
+        "path": "ledger/error-tracking/B020-pre-analysis.json",
+        "blob_sha": "25805722f06fdd36286ee40dcc0f27df620e7546"
       }
     ]
   }
