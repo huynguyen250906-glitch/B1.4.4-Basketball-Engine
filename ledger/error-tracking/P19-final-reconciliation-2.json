@@ -1,0 +1,531 @@
+{
+  "schema": 1,
+  "batch": "B019",
+  "postmortem": "P19",
+  "stage": "AFTER_RESULT_RECONCILIATION",
+  "status": "PAPER_COMPLETE_SECONDARY",
+  "parent_error_record": {
+    "path": "ledger/error-tracking/P19-partial-1.json",
+    "blob_sha": "a30968be61c80d77d35bf588b33501e664f8b627"
+  },
+  "supersedes_partial_result": {
+    "path": "archive/research/B019/P19-partial-1.json",
+    "blob_sha": "a1de137c5b34e65533ceb8b0255121f4bbccddde"
+  },
+  "result": {
+    "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+    "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+  },
+  "events": [
+    {
+      "event_id": "P19-FINAL-SOURCE",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00",
+      "league": "CBA",
+      "fixture_id_or_process_scope": "100110592",
+      "observed_at": "2026-12-28T21:12:46+07:00",
+      "observation": "Sina round lists FINAL 106–97 and its individual match box agrees on all four quarters. NinjaScore snapshots remain Q4 with differing scores. Latest archived collector precedes game. Two previously pending FT outcomes settled L in paper ledger.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Confirmed source freshness difference; independent provider final not certified.",
+      "counterevidence": "Both Sina pages are same provider; no claim of independent verification. Prior 26 grades unchanged.",
+      "followup_status": "PAPER_RESOLVED_PROVIDER_CONFIRMATION_PENDING",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B019/R1-paper-engine-analysis.json",
+        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+        "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+      },
+      "opportunity_denominator_if_known": {
+        "fixtures": 1,
+        "added_settled_markets": 2,
+        "additional_independent_fixture": 0
+      }
+    },
+    {
+      "event_id": "P19-FINAL-MARGIN",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "module": "B01/B04",
+      "league": "CBA",
+      "fixture_id_or_process_scope": "B019_PROCESS",
+      "observed_at": "2026-12-28T21:12:46+07:00",
+      "observation": "CBA P19 all six finals: FT margin MAE 16.043650793650794, HT margin MAE 13.421626984126982; total MAE FT 11.099206349206355, HT 8.864087301587297. CBA 15 distinct fixtures P13/P17/P19: FT margin bias 1.799377528789293, HT margin bias 3.112979497354497. P19 FT margin bias -0.4775132275132303 despite large MAE. Tianjin added FT margin residual 9.39484126984128.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Descriptive evidence of persistent large absolute error; causal contribution unverified.",
+      "counterevidence": "Small heterogeneous samples, differing fallback windows; near-zero P19 signed bias hides large errors of opposite sign. No universal home correction.",
+      "followup_status": "PRIORITY_RESEARCH",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B019/R1-paper-engine-analysis.json",
+        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+        "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+      },
+      "opportunity_denominator_if_known": {
+        "P19_fixtures": 6,
+        "cumulative_CBA_fixtures": 15
+      }
+    },
+    {
+      "event_id": "P19-FINAL-SELECTION",
+      "issue_id": "ERR-SELECTION-EVAL-01",
+      "module": "B08/B09",
+      "league": "CBA/KBL",
+      "fixture_id_or_process_scope": "B019_PROCESS",
+      "observed_at": "2026-12-28T21:12:46+07:00",
+      "observation": "Final paper tally selected 4W3L, unselected 7W14L; no group was frozen.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Batch-level descriptive comparison only.",
+      "counterevidence": "Seven distinct fixtures; dependent outcomes and different market mix. No proof of stable selection advantage; NBA selection deficit unchanged.",
+      "followup_status": "OPEN_RESEARCH",
+      "frozen_evidence_ref": {
+        "path": "archive/research/B019/R1-paper-engine-analysis.json",
+        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+      },
+      "result_or_diagnostic_ref": {
+        "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+        "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+      },
+      "opportunity_denominator_if_known": {
+        "fixtures": 7,
+        "selected": 7,
+        "unselected": 21
+      }
+    }
+  ],
+  "review": {
+    "scope": "Addendum only; replace partial statistics rather than add new fixture. CBA 15-game descriptive cohort; KBL one P19 fixture separate; NBA unchanged.",
+    "cumulative_CBA": {
+      "scope": "CBA P13/P17/P19 only; paper diagnostics, different fallback windows, no timing exception P15; not prospective validation",
+      "sources": [
+        {
+          "path": "archive/research/B013/P13-CBA-scoring-2.json",
+          "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+        },
+        {
+          "path": "archive/research/B017/P17-paper-scoring-1.json",
+          "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+        }
+      ],
+      "per_batch": [
+        {
+          "id": "P13",
+          "errors": {
+            "HT": {
+              "fixtures": 5,
+              "metrics": {
+                "team": {
+                  "n": 10,
+                  "MAE": 6.563571428571429,
+                  "RMSE": 7.371122986467711,
+                  "bias": -1.3907142857142858,
+                  "p80": 9.028571428571425,
+                  "p90": 10.17857142857143,
+                  "max": 12.5,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "total": {
+                  "n": 5,
+                  "MAE": 13.127142857142857,
+                  "RMSE": 13.582802376835321,
+                  "bias": -2.7814285714285716,
+                  "p80": 16.478571428571428,
+                  "p90": 17.564285714285717,
+                  "max": 17.564285714285717,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "margin": {
+                  "n": 5,
+                  "MAE": 4.087142857142856,
+                  "RMSE": 5.730732581299476,
+                  "bias": 3.755714285714285,
+                  "p80": 3.30714285714285,
+                  "p90": 11.92857142857143,
+                  "max": 11.92857142857143,
+                  "over20": 0,
+                  "over30": 0
+                }
+              }
+            },
+            "FT": {
+              "fixtures": 5,
+              "metrics": {
+                "team": {
+                  "n": 10,
+                  "MAE": 12.940756302521006,
+                  "RMSE": 14.23890920607535,
+                  "bias": -2.429411764705884,
+                  "p80": 18.331932773109244,
+                  "p90": 19.705882352941174,
+                  "max": 21.199579831932766,
+                  "over20": 1,
+                  "over30": 0
+                },
+                "total": {
+                  "n": 5,
+                  "MAE": 21.56638655462184,
+                  "RMSE": 25.78840268717414,
+                  "bias": -4.858823529411768,
+                  "p80": 31.907563025210095,
+                  "p90": 38.03781512605042,
+                  "max": 38.03781512605042,
+                  "over20": 3,
+                  "over30": 2
+                },
+                "margin": {
+                  "n": 5,
+                  "MAE": 9.691596638655458,
+                  "RMSE": 12.080746183890255,
+                  "bias": 4.209243697478987,
+                  "p80": 10.491596638655452,
+                  "p90": 22.88655462184873,
+                  "max": 22.88655462184873,
+                  "over20": 1,
+                  "over30": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "P17",
+          "errors": {
+            "HT": {
+              "fixtures": 4,
+              "metrics": {
+                "team": {
+                  "n": 8,
+                  "MAE": 6.05680183531746,
+                  "RMSE": 7.005200662815916,
+                  "bias": 2.8370597718253965,
+                  "p80": 9.832142857142856,
+                  "p90": 11.051587301587304,
+                  "max": 11.051587301587304,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "total": {
+                  "n": 4,
+                  "MAE": 7.844754464285714,
+                  "RMSE": 9.50143445480797,
+                  "bias": 5.674119543650789,
+                  "p80": 16.459126984126982,
+                  "p90": 16.459126984126982,
+                  "max": 16.459126984126982,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "margin": {
+                  "n": 4,
+                  "MAE": 7.247780257936508,
+                  "RMSE": 10.296314321457661,
+                  "bias": 5.645200892857144,
+                  "p80": 19.589285714285715,
+                  "p90": 19.589285714285715,
+                  "max": 19.589285714285715,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "market_total": {
+                  "n": 4,
+                  "MAE": 8.5,
+                  "RMSE": 10.517841983981315,
+                  "bias": 7.25,
+                  "p80": 18,
+                  "p90": 18,
+                  "max": 18,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "market_margin": {
+                  "n": 4,
+                  "MAE": 5.625,
+                  "RMSE": 7.9096460097781875,
+                  "bias": 1.125,
+                  "p80": 13,
+                  "p90": 13,
+                  "max": 13,
+                  "over20": 0,
+                  "over30": 0
+                }
+              }
+            },
+            "FT": {
+              "fixtures": 4,
+              "metrics": {
+                "team": {
+                  "n": 8,
+                  "MAE": 6.521825396825397,
+                  "RMSE": 7.427037731931173,
+                  "bias": 2.3869047619047645,
+                  "p80": 8.563492063492049,
+                  "p90": 12.390873015873012,
+                  "max": 12.390873015873012,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "total": {
+                  "n": 4,
+                  "MAE": 12.247023809523803,
+                  "RMSE": 13.197773926500494,
+                  "bias": 4.7738095238095255,
+                  "p80": 18.859126984126988,
+                  "p90": 18.859126984126988,
+                  "max": 18.859126984126988,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "margin": {
+                  "n": 4,
+                  "MAE": 6.2539682539682495,
+                  "RMSE": 6.816327550162259,
+                  "bias": 2.2023809523809597,
+                  "p80": 9.680555555555571,
+                  "p90": 9.680555555555571,
+                  "max": 9.680555555555571,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "market_total": {
+                  "n": 4,
+                  "MAE": 14,
+                  "RMSE": 14.508618128546908,
+                  "bias": 8,
+                  "p80": 19,
+                  "p90": 19,
+                  "max": 19,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "market_margin": {
+                  "n": 4,
+                  "MAE": 5.125,
+                  "RMSE": 6.694213919497942,
+                  "bias": -4.625,
+                  "p80": 12,
+                  "p90": 12,
+                  "max": 12,
+                  "over20": 0,
+                  "over30": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "P19",
+          "errors": {
+            "HT": {
+              "fixtures": 6,
+              "metrics": {
+                "team": {
+                  "n": 12,
+                  "MAE": 6.994212962962962,
+                  "RMSE": 8.655324423477168,
+                  "bias": 0.018022486772485042,
+                  "p80": 10.279761904761905,
+                  "p90": 10.462301587301582,
+                  "max": 19.15674603174603,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "total": {
+                  "n": 6,
+                  "MAE": 8.864087301587297,
+                  "RMSE": 10.408351777147388,
+                  "bias": 0.03604497354496772,
+                  "p80": 11.765873015873012,
+                  "p90": 19.55357142857143,
+                  "max": 19.55357142857143,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "margin": {
+                  "n": 6,
+                  "MAE": 13.421626984126982,
+                  "RMSE": 13.832019982118094,
+                  "bias": 0.8892195767195759,
+                  "p80": 17.011904761904766,
+                  "p90": 18.759920634920633,
+                  "max": 18.759920634920633,
+                  "over20": 0,
+                  "over30": 0
+                },
+                "market_total": {
+                  "n": 6,
+                  "MAE": 9.833333333333334,
+                  "RMSE": 12.523311596112801,
+                  "bias": 0.3333333333333333,
+                  "p80": 11.5,
+                  "p90": 26,
+                  "max": 26,
+                  "over20": 1,
+                  "over30": 0
+                },
+                "market_margin": {
+                  "n": 6,
+                  "MAE": 11.583333333333334,
+                  "RMSE": 11.89712850509175,
+                  "bias": -0.75,
+                  "p80": 14.5,
+                  "p90": 15,
+                  "max": 15,
+                  "over20": 0,
+                  "over30": 0
+                }
+              }
+            },
+            "FT": {
+              "fixtures": 6,
+              "metrics": {
+                "team": {
+                  "n": 12,
+                  "MAE": 8.808862433862434,
+                  "RMSE": 10.97085528407449,
+                  "bias": 1.9553571428571423,
+                  "p80": 11.857142857142861,
+                  "p90": 19.625,
+                  "max": 23.575396825396822,
+                  "over20": 1,
+                  "over30": 0
+                },
+                "total": {
+                  "n": 6,
+                  "MAE": 11.099206349206355,
+                  "RMSE": 13.902292285397104,
+                  "bias": 3.910714285714287,
+                  "p80": 20.88095238095238,
+                  "p90": 21.884920634920633,
+                  "max": 21.884920634920633,
+                  "over20": 2,
+                  "over30": 0
+                },
+                "margin": {
+                  "n": 6,
+                  "MAE": 16.043650793650794,
+                  "RMSE": 16.975421404719498,
+                  "bias": -0.4775132275132303,
+                  "p80": 18.21626984126985,
+                  "p90": 26.269841269841265,
+                  "max": 26.269841269841265,
+                  "over20": 1,
+                  "over30": 0
+                },
+                "market_total": {
+                  "n": 6,
+                  "MAE": 13.75,
+                  "RMSE": 17.159788265981994,
+                  "bias": 2.0833333333333335,
+                  "p80": 19,
+                  "p90": 33.5,
+                  "max": 33.5,
+                  "over20": 1,
+                  "over30": 1
+                },
+                "market_margin": {
+                  "n": 6,
+                  "MAE": 13.333333333333334,
+                  "RMSE": 14.407752542757436,
+                  "bias": -3,
+                  "p80": 17.5,
+                  "p90": 20,
+                  "max": 20,
+                  "over20": 0,
+                  "over30": 0
+                }
+              }
+            }
+          }
+        }
+      ],
+      "all": {
+        "HT": {
+          "fixtures": 15,
+          "metrics": {
+            "team": {
+              "n": 30,
+              "MAE": 6.600689484126983,
+              "RMSE": 7.8206839469331655,
+              "bias": 0.3001868386243378,
+              "p80": 9.832142857142856,
+              "p90": 10.462301587301582,
+              "max": 19.15674603174603,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 15,
+              "MAE": 10.013283730158728,
+              "RMSE": 11.353631868666366,
+              "bias": 0.6003736772486737,
+              "p80": 16.459126984126982,
+              "p90": 17.564285714285717,
+              "max": 19.55357142857143,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 15,
+              "MAE": 8.663773148148149,
+              "RMSE": 10.758598095573417,
+              "bias": 3.112979497354497,
+              "p80": 12.119047619047613,
+              "p90": 18.759920634920633,
+              "max": 19.589285714285715,
+              "over20": 0,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 15,
+          "metrics": {
+            "team": {
+              "n": 30,
+              "MAE": 9.57628384687208,
+              "RMSE": 11.420841267218556,
+              "bias": 0.6088468720821661,
+              "p80": 12.390873015873012,
+              "p90": 19.625,
+              "max": 23.575396825396822,
+              "over20": 2,
+              "over30": 0
+            },
+            "total": {
+              "n": 15,
+              "MAE": 14.894351073762836,
+              "RMSE": 18.585973020840186,
+              "bias": 1.2176937441643323,
+              "p80": 21.884920634920633,
+              "p90": 31.907563025210095,
+              "max": 38.03781512605042,
+              "over20": 5,
+              "over30": 2
+            },
+            "margin": {
+              "n": 15,
+              "MAE": 11.315717398070337,
+              "RMSE": 13.277954205095384,
+              "bias": 1.799377528789293,
+              "p80": 17.365079365079367,
+              "p90": 22.88655462184873,
+              "max": 26.269841269841265,
+              "over20": 2,
+              "over30": 0
+            }
+          }
+        }
+      }
+    },
+    "prior_events_preserved": true,
+    "changes_applied": [],
+    "promotion": false,
+    "primary_ledger_increment": 0,
+    "C1_increment": 0,
+    "roadmap_status": "G0 proposed baseline tracking; no formal targets approved"
+  }
+}
