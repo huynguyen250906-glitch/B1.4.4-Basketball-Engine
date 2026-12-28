@@ -11,7 +11,7 @@
       "P13",
       "P19"
     ],
-    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes.",
+    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes. P19 partial audit: HT 7/7, FT 6/7, 11W15L2pending, selected 4W2L1pending. Tianjin-Jilin FT not finalized in public sources; CBA cumulative and KBL tail errors logged. No model change.",
     "latest_updates": [
       {
         "id": "P13",
@@ -45,8 +45,8 @@
       },
       {
         "id": "P19",
-        "path": "archive/research/B019/R1-paper-engine-analysis.json",
-        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+        "path": "archive/research/B019/P19-partial-1.json",
+        "blob_sha": "a1de137c5b34e65533ceb8b0255121f4bbccddde"
       }
     ],
     "batch_B015": {
@@ -201,7 +201,7 @@
       "primary_prospective_validation": false
     },
     "batch_B019": {
-      "status": "PENDING_PAPER_AUDIT",
+      "status": "PARTIAL_FT_PENDING_ONE_FIXTURE",
       "fixtures": 7,
       "markets": 28,
       "prices": 56,
@@ -214,7 +214,24 @@
       "history_HT_observations": 264,
       "history_FT_observations": 264,
       "strict20_60_pairs": 0,
-      "error_tracking_path": "ledger/error-tracking/B019-pre-analysis.json"
+      "error_tracking_path": "ledger/error-tracking/B019-pre-analysis.json",
+      "paper_counts": {
+        "W": 11,
+        "L": 15,
+        "P": 0,
+        "pending": 2
+      },
+      "selected_counts": {
+        "W": 4,
+        "L": 2,
+        "P": 0,
+        "pending": 1
+      },
+      "HT_verified_public": 7,
+      "FT_verified_public": 6,
+      "partial_audit_path": "archive/research/B019/P19-partial-1.json",
+      "postmortem_error_tracking_path": "ledger/error-tracking/P19-partial-1.json",
+      "primary_prospective_validation": false
     }
   },
   "grade": "U",
@@ -452,6 +469,14 @@
     {
       "path": "ledger/error-tracking/B019-pre-analysis.json",
       "blob_sha": "b4d31df34e5e4ebd13f7271284b66c986143db14"
+    },
+    {
+      "path": "archive/research/B019/P19-partial-1.json",
+      "blob_sha": "a1de137c5b34e65533ceb8b0255121f4bbccddde"
+    },
+    {
+      "path": "ledger/error-tracking/P19-partial-1.json",
+      "blob_sha": "a30968be61c80d77d35bf588b33501e664f8b627"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
@@ -620,6 +645,12 @@
         "stage": "BEFORE_AND_DURING_ANALYSIS",
         "path": "ledger/error-tracking/B019-pre-analysis.json",
         "blob_sha": "b4d31df34e5e4ebd13f7271284b66c986143db14"
+      },
+      {
+        "batch": "B019",
+        "stage": "AFTER_RESULT_PARTIAL",
+        "path": "ledger/error-tracking/P19-partial-1.json",
+        "blob_sha": "a30968be61c80d77d35bf588b33501e664f8b627"
       }
     ]
   }
