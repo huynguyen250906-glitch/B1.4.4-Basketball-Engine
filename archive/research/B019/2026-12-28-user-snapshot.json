@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "batch": "B019",
+  "engine": "B1.4.4",
+  "mode": "manual",
+  "request_clock_vn": "2026-12-28T14:58:00+07:00",
+  "bookmaker": null,
+  "quote_published_at": null,
+  "entries": [
+    {
+      "fixture_code": "B019-G01",
+      "league": "CBA",
+      "home": "TJ",
+      "away": "JL",
+      "id": "100110592",
+      "scheduled_start": "2026-12-28T18:35:00+07:00",
+      "FT": [
+        191,
+        0.97,
+        0.92,
+        -5,
+        0.96,
+        0.94
+      ],
+      "HT": [
+        97.5,
+        0.97,
+        0.92,
+        -3,
+        0.96,
+        0.94
+      ]
+    },
+    {
+      "fixture_code": "B019-G02",
+      "league": "CBA",
+      "home": "ZGL",
+      "away": "QD",
+      "id": "100110597",
+      "scheduled_start": "2026-12-28T18:35:00+07:00",
+      "FT": [
+        176.5,
+        0.94,
+        0.96,
+        -4,
+        0.96,
+        0.94
+      ],
+      "HT": [
+        89.5,
+        0.96,
+        0.93,
+        -2,
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "fixture_code": "B019-G03",
+      "league": "KBL",
+      "home": "DB",
+      "away": "KT",
+      "id": "S49G01N123",
+      "scheduled_start": "2026-12-28T17:00:00+07:00",
+      "FT": [
+        172,
+        0.96,
+        0.91,
+        -2.5,
+        0.95,
+        0.95
+      ],
+      "HT": [
+        88,
+        0.95,
+        0.95,
+        -1,
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "fixture_code": "B019-G04",
+      "league": "CBA",
+      "home": "BRF",
+      "away": "GD",
+      "id": "100110587",
+      "scheduled_start": "2026-12-28T18:35:00+07:00",
+      "FT": [
+        180.5,
+        0.95,
+        0.95,
+        -5.5,
+        0.94,
+        0.96
+      ],
+      "HT": [
+        92,
+        0.99,
+        0.9,
+        -3,
+        0.9,
+        0.99
+      ]
+    },
+    {
+      "fixture_code": "B019-G05",
+      "league": "CBA",
+      "home": "SD",
+      "away": "LN",
+      "id": "100110578",
+      "scheduled_start": "2026-12-28T18:35:00+07:00",
+      "FT": [
+        189,
+        0.94,
+        0.96,
+        -1,
+        0.97,
+        0.93
+      ],
+      "HT": [
+        95.5,
+        0.93,
+        0.96,
+        -1,
+        1.07,
+        0.83
+      ]
+    },
+    {
+      "fixture_code": "B019-G06",
+      "league": "CBA",
+      "home": "SX",
+      "away": "FJ",
+      "id": "100110595",
+      "scheduled_start": "2026-12-28T18:35:00+07:00",
+      "FT": [
+        200.5,
+        0.96,
+        0.94,
+        -13.5,
+        0.92,
+        0.98
+      ],
+      "HT": [
+        102,
+        0.96,
+        0.93,
+        -7.5,
+        0.92,
+        0.97
+      ]
+    },
+    {
+      "fixture_code": "B019-G07",
+      "league": "CBA",
+      "home": "SC",
+      "away": "BJ",
+      "id": "100110581",
+      "scheduled_start": "2026-12-28T18:35:00+07:00",
+      "FT": [
+        176,
+        0.92,
+        0.97,
+        21,
+        0.97,
+        0.93
+      ],
+      "HT": [
+        90.5,
+        0.98,
+        0.91,
+        13,
+        0.98,
+        0.91
+      ]
+    }
+  ],
+  "columns": [
+    "total",
+    "over_hk",
+    "under_hk",
+    "home_handicap",
+    "home_hk",
+    "away_hk"
+  ],
+  "schedule_refs": [
+    {
+      "key": "cba",
+      "path": "archive/daily/run-52236338204-1/2026-12-28/CBA.json",
+      "blob_sha": "5ff3ec108d4507ac05629c16082b679d0772a8f0"
+    },
+    {
+      "key": "kbl",
+      "path": "archive/daily/run-52236338204-1/2026-12-28/KBL.json",
+      "blob_sha": "6e07b4f44aa23a45ecb031a4ef659d7af3037c27"
+    }
+  ],
+  "settlement_assumption": "FT includes OT; HT Q1+Q2; paper only",
+  "note": "Zhejiang Lions = Zhejiang Guangsha (ZGL), not Zhejiang Chouzhou (ZCB)."
+}
