@@ -8,10 +8,9 @@
   "postmortems": {
     "last_completed": "P12",
     "open": [
-      "P13",
-      "P18"
+      "P13"
     ],
-    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed.",
+    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending.",
     "latest_updates": [
       {
         "id": "P13",
@@ -40,8 +39,8 @@
       },
       {
         "id": "P18",
-        "path": "archive/research/B018/R1-paper-engine-analysis.json",
-        "blob_sha": "e7f397e62685c643dd1a3d35bb97c8f4ba177e7c"
+        "path": "archive/research/B018/P18-paper-scoring-1.json",
+        "blob_sha": "c4fbdfd07a55ef295d1aaa44062d8c2c0b557d78"
       }
     ],
     "batch_B015": {
@@ -79,20 +78,22 @@
       },
       "audit_path": "archive/research/B015-LIVE/P15-paper-scoring-1.json"
     },
-    "last_completed_paper": "P17",
+    "last_completed_paper": "P18",
     "paper_completed": [
       "P13",
       "P14",
       "P15",
       "P16",
-      "P17"
+      "P17",
+      "P18"
     ],
     "strict_validation_unresolved": {
       "P13": "Official HT/actual start for CBA; NBL late-freeze quarantine",
       "P14": "Original quote provenance and actual bookmaker terms absent; start times reported by secondary source; not a new validated C1 cohort",
       "P15": "Authorized timing exception, not strict pre-match; no new primary admission",
       "P16": "All results reconciled; six provider final period records and supplementary official final for seventh. Actual tipoff times secondary; original quote timestamp/bookmaker settlement and historical availability not verified; no strict primary admission.",
-      "P17": "All four HT/FT and quarters corroborated by public secondary sources; independence, official league source, actual tipoff, quote publication/terms and historical as-of not verified. No primary or C1 increment."
+      "P17": "All four HT/FT and quarters corroborated by public secondary sources; independence, official league source, actual tipoff, quote publication/terms and historical as-of not verified. No primary or C1 increment.",
+      "P18": "12/12 provider final/period records and public quarters corroborated; tipoffs reported by secondary source after freeze, independent start and quote provenance not certified; no primary or C1 increment."
     },
     "batch_B016": {
       "status": "PAPER_OUTCOME_COMPLETE",
@@ -154,7 +155,7 @@
       "primary_prospective_validation": false
     },
     "batch_B018": {
-      "status": "PENDING_PAPER_AUDIT",
+      "status": "PAPER_OUTCOME_COMPLETE_PROVIDER_AND_PUBLIC_PERIODS_CORROBORATED",
       "fixtures": 12,
       "markets": 48,
       "prices": 96,
@@ -166,7 +167,26 @@
       "strict_validation_not_admitted": true,
       "error_tracking_path": "ledger/error-tracking/B018-pre-analysis.json",
       "history_HT_observations": 480,
-      "history_FT_observations": 480
+      "history_FT_observations": 480,
+      "paper_counts": {
+        "W": 22,
+        "L": 26,
+        "P": 0
+      },
+      "selected_counts": {
+        "W": 4,
+        "L": 8,
+        "P": 0
+      },
+      "group_counts": {
+        "W": 0,
+        "L": 1,
+        "P": 0
+      },
+      "actual_tipoff_reported_all_12": true,
+      "audit_path": "archive/research/B018/P18-paper-scoring-1.json",
+      "postmortem_error_tracking_path": "ledger/error-tracking/P18-postmortem.json",
+      "primary_prospective_validation": false
     }
   },
   "grade": "U",
@@ -368,6 +388,14 @@
     {
       "path": "ledger/error-tracking/B018-pre-analysis.json",
       "blob_sha": "9596187b2826e9999b42fd776fc6041c224c7e21"
+    },
+    {
+      "path": "archive/research/B018/P18-paper-scoring-1.json",
+      "blob_sha": "c4fbdfd07a55ef295d1aaa44062d8c2c0b557d78"
+    },
+    {
+      "path": "ledger/error-tracking/P18-postmortem.json",
+      "blob_sha": "1bd4cd991c7c17377cb801c34f68f80c184f2100"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
@@ -499,7 +527,7 @@
       "P15",
       "P16"
     ],
-    "next_action": "Read seed and append-only events; audit B018 frozen outcomes without hindsight; batch-specific HT completeness restored, source and calendar checks still open. Retain qualitative roster counterevidence and compare selection separately. No automatic weight change.",
+    "next_action": "Read seed and append-only events, prioritize comparable-market B08 and low-information group eligibility research plus time-valid player replacement; keep CBA and NBA margin evidence distinct. No automatic weights or promotion.",
     "latest_events": [
       {
         "batch": "B017",
@@ -518,6 +546,12 @@
         "stage": "BEFORE_AND_DURING_ANALYSIS",
         "path": "ledger/error-tracking/B018-pre-analysis.json",
         "blob_sha": "9596187b2826e9999b42fd776fc6041c224c7e21"
+      },
+      {
+        "batch": "B018",
+        "stage": "AFTER_RESULT",
+        "path": "ledger/error-tracking/P18-postmortem.json",
+        "blob_sha": "1bd4cd991c7c17377cb801c34f68f80c184f2100"
       }
     ]
   }
