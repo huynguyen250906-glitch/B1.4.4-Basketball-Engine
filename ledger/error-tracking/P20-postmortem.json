@@ -1,0 +1,579 @@
+{
+  "schema": 1,
+  "batch": "B020",
+  "postmortem": "P20",
+  "parent_register": {
+    "path": "ledger/error-tracking/P19-final-reconciliation-2.json",
+    "blob_sha": "befcbc65e5c4983f38b0f2cf6b1675741a9a91a8"
+  },
+  "pre_analysis": {
+    "path": "ledger/error-tracking/B020-pre-analysis.json",
+    "blob_sha": "25805722f06fdd36286ee40dcc0f27df620e7546"
+  },
+  "result": {
+    "path": "archive/research/B020/P20-paper-scoring-1.json",
+    "blob_sha": "3168c373adcc67283df3aa49842a0b6369688069"
+  },
+  "events": [
+    {
+      "event_id": "P20-E01",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00/B07",
+      "stage": "AFTER_RESULT",
+      "observed_at": "2026-12-29T14:56+07:00",
+      "batch": "B020",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "4 frozen fixtures",
+      "observation": "4/4 provider and public period scores agree; actual tipoff, quote published_at and bookmaker terms unverified",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Observation verified; causal effect unresolved.",
+      "counterevidence": "Freeze precedes scheduled starts; original quotes unchanged.",
+      "opportunity_denominator_if_known": {
+        "score_reconciled": 4,
+        "opportunities": 4,
+        "strict_admitted": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B020/P20-paper-scoring-1.json",
+        "blob_sha": "3168c373adcc67283df3aa49842a0b6369688069"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "P20-E02",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "module": "B01/B04",
+      "stage": "AFTER_RESULT",
+      "observed_at": "2026-12-29T14:56+07:00",
+      "batch": "B020",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "401910208",
+      "observation": "FT total residual +26.2875; HT +3.1679; Q4 total 66",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Observation verified; causal effect unresolved.",
+      "counterevidence": "Other fixtures negative residuals; no causal proof.",
+      "opportunity_denominator_if_known": {
+        "FT_total_over20": 1,
+        "opportunities": 4,
+        "cumulative_over20": 5,
+        "cumulative_opportunities": 28
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B020/P20-paper-scoring-1.json",
+        "blob_sha": "3168c373adcc67283df3aa49842a0b6369688069"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "P20-E03",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "module": "B01/B04",
+      "stage": "AFTER_RESULT",
+      "observed_at": "2026-12-29T14:56+07:00",
+      "batch": "B020",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "401910210",
+      "observation": "HT margin residual -21.275; FT margin -15.65; HT total +4.6321",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Observation verified; causal effect unresolved.",
+      "counterevidence": "PHX FT margin residual -0.0411.",
+      "opportunity_denominator_if_known": {
+        "HT_margin_over20": 1,
+        "opportunities": 4,
+        "cumulative_over20": 3,
+        "cumulative_opportunities": 28
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B020/P20-paper-scoring-1.json",
+        "blob_sha": "3168c373adcc67283df3aa49842a0b6369688069"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "P20-E04",
+      "issue_id": "ERR-ROSTER-01",
+      "module": "B02/B03",
+      "stage": "AFTER_RESULT",
+      "observed_at": "2026-12-29T14:56+07:00",
+      "batch": "B020",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "B020 injury report",
+      "observation": "No fitted lineup/rotation correction; four teams not yet submitted at report snapshot",
+      "classification": "ANALYSIS_OR_MODEL",
+      "attribution_confidence": "Observation verified; causal effect unresolved.",
+      "counterevidence": "Causal share of score errors not quantified.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 4,
+        "confirmed_lineups": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B020/P20-paper-scoring-1.json",
+        "blob_sha": "3168c373adcc67283df3aa49842a0b6369688069"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "P20-E05",
+      "issue_id": "ERR-SELECTION-EVAL-01",
+      "module": "B08/B09",
+      "stage": "AFTER_RESULT",
+      "observed_at": "2026-12-29T14:56+07:00",
+      "batch": "B020",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "28 distinct NBA fixtures",
+      "observation": "P20 selected 3W1L vs unselected 6W6L; cumulative selected 13W15L vs unselected 44W39L1P; selected FT handicap 4W9L vs unselected 10W5L",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Observation verified; causal effect unresolved.",
+      "counterevidence": "P20 improved, correlated markets and heterogeneous samples; no validated edge.",
+      "opportunity_denominator_if_known": {
+        "selected_markets": 28,
+        "unselected_markets": 84,
+        "fixtures": 28
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B020/P20-paper-scoring-1.json",
+        "blob_sha": "3168c373adcc67283df3aa49842a0b6369688069"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    }
+  ],
+  "review": {
+    "cumulative_NBA": {
+      "scope": "28 distinct fixtures P14-R3/P16/P18/P20; no duplicate revision",
+      "fixture_ids": [
+        "401909097",
+        "401909098",
+        "401909099",
+        "401909100",
+        "401909101",
+        "401910188",
+        "401910189",
+        "401910190",
+        "401910191",
+        "401910193",
+        "401910192",
+        "401910194",
+        "401910195",
+        "401910199",
+        "401910196",
+        "401910197",
+        "401910198",
+        "401910200",
+        "401910201",
+        "401910202",
+        "401910203",
+        "401910204",
+        "401910206",
+        "401910205",
+        "401910207",
+        "401910208",
+        "401910209",
+        "401910210"
+      ],
+      "prior_sources": [
+        {
+          "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+          "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+        },
+        {
+          "path": "archive/research/B016/P16-paper-scoring-1.json",
+          "blob_sha": "cbaf8ab6f2340db4d36671a3faca735f0a5bf618"
+        },
+        {
+          "path": "archive/research/B018/P18-paper-scoring-1.json",
+          "blob_sha": "c4fbdfd07a55ef295d1aaa44062d8c2c0b557d78"
+        }
+      ],
+      "prior_metrics": {
+        "HT": {
+          "fixtures": 24,
+          "metrics": {
+            "team": {
+              "n": 48,
+              "MAE": 5.6900769207536825,
+              "RMSE": 7.443306621627929,
+              "bias_actual_minus_forecast": -0.6226515213175913,
+              "p80": 9.930357142857147,
+              "p90": 13.862278244631185,
+              "max": 17.007142857142853,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 24,
+              "MAE": 8.696411281983554,
+              "RMSE": 9.94765893582661,
+              "bias_actual_minus_forecast": -1.2453030426351834,
+              "p80": 14.77100840336135,
+              "p90": 15.017951127819543,
+              "max": 19.183928571428567,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 24,
+              "MAE": 8.73973530384376,
+              "RMSE": 11.074986932306047,
+              "bias_actual_minus_forecast": 0.6927130044269173,
+              "p80": 14.962500000000006,
+              "p90": 19.146428571428572,
+              "max": 24.26785714285714,
+              "over20": 2,
+              "over30": 0
+            },
+            "market_total": {
+              "n": 24,
+              "MAE": 8.729166666666666,
+              "RMSE": 10.438809798056482,
+              "bias_actual_minus_forecast": -1.3541666666666667,
+              "p80": 13.5,
+              "p90": 19.5,
+              "max": 21,
+              "over20": 1,
+              "over30": 0
+            },
+            "market_margin": {
+              "n": 24,
+              "MAE": 8.333333333333334,
+              "RMSE": 10.394309340531802,
+              "bias_actual_minus_forecast": -0.5,
+              "p80": 14,
+              "p90": 16.5,
+              "max": 23.5,
+              "over20": 2,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 24,
+          "metrics": {
+            "team": {
+              "n": 48,
+              "MAE": 8.850892857142854,
+              "RMSE": 11.023224054875602,
+              "bias_actual_minus_forecast": -2.472172619047619,
+              "p80": 14.630357142857136,
+              "p90": 17.46607142857144,
+              "max": 27.39821428571429,
+              "over20": 3,
+              "over30": 0
+            },
+            "total": {
+              "n": 24,
+              "MAE": 11.24508928571428,
+              "RMSE": 15.397968238081582,
+              "bias_actual_minus_forecast": -4.944345238095241,
+              "p80": 19.242857142857133,
+              "p90": 26.44999999999999,
+              "max": 41.89821428571429,
+              "over20": 4,
+              "over30": 2
+            },
+            "margin": {
+              "n": 24,
+              "MAE": 11.323809523809523,
+              "RMSE": 15.778100278391658,
+              "bias_actual_minus_forecast": 3.4931547619047625,
+              "p80": 20.5517857142857,
+              "p90": 28.34285714285714,
+              "max": 42.34464285714285,
+              "over20": 5,
+              "over30": 2
+            },
+            "market_total": {
+              "n": 24,
+              "MAE": 11.145833333333334,
+              "RMSE": 15.32053360689503,
+              "bias_actual_minus_forecast": -3.5208333333333335,
+              "p80": 17.5,
+              "p90": 30,
+              "max": 37.5,
+              "over20": 4,
+              "over30": 2
+            },
+            "market_margin": {
+              "n": 24,
+              "MAE": 11.0625,
+              "RMSE": 15.263996309398577,
+              "bias_actual_minus_forecast": 1.0208333333333333,
+              "p80": 16.5,
+              "p90": 31,
+              "max": 39.5,
+              "over20": 4,
+              "over30": 3
+            }
+          }
+        }
+      },
+      "metrics": {
+        "HT": {
+          "fixtures": 28,
+          "metrics": {
+            "team": {
+              "n": 56,
+              "MAE": 5.520002156564381,
+              "RMSE": 7.258453881391917,
+              "bias_actual_minus_forecast": -0.46673701827222097,
+              "p80": 9.853571428571428,
+              "p90": 13.533928571428568,
+              "max": 17.007142857142853,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 28,
+              "MAE": 7.8772810988430475,
+              "RMSE": 9.289702143093702,
+              "bias_actual_minus_forecast": -0.9334740365444425,
+              "p80": 12.892857142857139,
+              "p90": 15.017951127819543,
+              "max": 19.183928571428567,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 28,
+              "MAE": 8.712375158396693,
+              "RMSE": 11.155359478106199,
+              "bias_actual_minus_forecast": 0.2952846160393986,
+              "p80": 14.962500000000006,
+              "p90": 21.275,
+              "max": 24.26785714285714,
+              "over20": 3,
+              "over30": 0
+            },
+            "market_total": {
+              "n": 28,
+              "MAE": 8.178571428571429,
+              "RMSE": 9.887762999933662,
+              "bias_actual_minus_forecast": -1.0357142857142858,
+              "p80": 12.5,
+              "p90": 19.5,
+              "max": 21,
+              "over20": 1,
+              "over30": 0
+            },
+            "market_margin": {
+              "n": 28,
+              "MAE": 8.267857142857142,
+              "RMSE": 10.548781243076649,
+              "bias_actual_minus_forecast": -0.9821428571428571,
+              "p80": 14,
+              "p90": 21.5,
+              "max": 23.5,
+              "over20": 3,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 28,
+          "metrics": {
+            "team": {
+              "n": 56,
+              "MAE": 8.71001275510204,
+              "RMSE": 10.887441998335895,
+              "bias_actual_minus_forecast": -2.2575255102040814,
+              "p80": 14.357142857142861,
+              "p90": 17.464285714285722,
+              "max": 27.39821428571429,
+              "over20": 3,
+              "over30": 0
+            },
+            "total": {
+              "n": 28,
+              "MAE": 11.793367346938771,
+              "RMSE": 15.587554898423619,
+              "bias_actual_minus_forecast": -4.515051020408165,
+              "p80": 19.242857142857133,
+              "p90": 26.44999999999999,
+              "max": 41.89821428571429,
+              "over20": 5,
+              "over30": 2
+            },
+            "margin": {
+              "n": 28,
+              "MAE": 11.052295918367347,
+              "RMSE": 15.204397566399756,
+              "bias_actual_minus_forecast": 3.21951530612245,
+              "p80": 16.603571428571428,
+              "p90": 28.34285714285714,
+              "max": 42.34464285714285,
+              "over20": 5,
+              "over30": 2
+            },
+            "market_total": {
+              "n": 28,
+              "MAE": 12.089285714285714,
+              "RMSE": 16.154112700574338,
+              "bias_actual_minus_forecast": -3.3035714285714284,
+              "p80": 20,
+              "p90": 31.5,
+              "max": 37.5,
+              "over20": 5,
+              "over30": 3
+            },
+            "market_margin": {
+              "n": 28,
+              "MAE": 10.803571428571429,
+              "RMSE": 14.697849696955188,
+              "bias_actual_minus_forecast": 0.48214285714285715,
+              "p80": 16.5,
+              "p90": 31,
+              "max": 39.5,
+              "over20": 4,
+              "over30": 3
+            }
+          }
+        }
+      },
+      "counts": {
+        "all": {
+          "n": 112,
+          "W": 57,
+          "L": 54,
+          "P": 1,
+          "pending": 0,
+          "paper_profit": 0.8000000000000008
+        },
+        "selected": {
+          "n": 28,
+          "W": 13,
+          "L": 15,
+          "P": 0,
+          "pending": 0,
+          "paper_profit": -2.4699999999999998
+        },
+        "unselected": {
+          "n": 84,
+          "W": 44,
+          "L": 39,
+          "P": 1,
+          "pending": 0,
+          "paper_profit": 3.2700000000000005
+        },
+        "strata": {
+          "HT_TX": {
+            "all": {
+              "n": 28,
+              "W": 16,
+              "L": 12,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": 3.33
+            },
+            "selected": {
+              "n": 4,
+              "W": 2,
+              "L": 2,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": -0.050000000000000044
+            },
+            "unselected": {
+              "n": 24,
+              "W": 14,
+              "L": 10,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": 3.380000000000001
+            }
+          },
+          "HT_HDC": {
+            "all": {
+              "n": 28,
+              "W": 12,
+              "L": 16,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": -4.449999999999999
+            },
+            "selected": {
+              "n": 6,
+              "W": 3,
+              "L": 3,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": -0.20000000000000007
+            },
+            "unselected": {
+              "n": 22,
+              "W": 9,
+              "L": 13,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": -4.25
+            }
+          },
+          "FT_TX": {
+            "all": {
+              "n": 28,
+              "W": 15,
+              "L": 12,
+              "P": 1,
+              "pending": 0,
+              "paper_profit": 2.4899999999999993
+            },
+            "selected": {
+              "n": 5,
+              "W": 4,
+              "L": 1,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": 2.8899999999999997
+            },
+            "unselected": {
+              "n": 23,
+              "W": 11,
+              "L": 11,
+              "P": 1,
+              "pending": 0,
+              "paper_profit": -0.40000000000000036
+            }
+          },
+          "FT_HDC": {
+            "all": {
+              "n": 28,
+              "W": 14,
+              "L": 14,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": -0.5700000000000002
+            },
+            "selected": {
+              "n": 13,
+              "W": 4,
+              "L": 9,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": -5.109999999999999
+            },
+            "unselected": {
+              "n": 15,
+              "W": 10,
+              "L": 5,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": 4.54
+            }
+          }
+        }
+      },
+      "G0": {
+        "current": 28,
+        "first_review": 50
+      },
+      "quantile_method": "nearest rank; actual minus forecast residual"
+    },
+    "stage": "G0",
+    "next_review": 50,
+    "changes_applied": [],
+    "P19_reconciliation": {
+      "path": "archive/research/B019/P19-provider-reconciliation-3.json",
+      "blob_sha": "61b021510c522c726e901002fc97fcdf2e9e5757"
+    },
+    "primary_increment": 0,
+    "champion_changed": false
+  }
+}
