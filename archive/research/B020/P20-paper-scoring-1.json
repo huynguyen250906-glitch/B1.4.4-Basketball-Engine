@@ -1,0 +1,1755 @@
+{
+  "schema": 1,
+  "batch": "B020",
+  "postmortem": "P20",
+  "revision": "R1",
+  "engine": "B1.4.4",
+  "as_of_request_vn": "2026-12-29T14:56+07:00",
+  "status": "PAPER_OUTCOME_COMPLETE_PROVIDER_AND_PUBLIC_PERIODS_CORROBORATED",
+  "source_predictions": [
+    {
+      "path": "archive/research/B020/R1-paper-engine-analysis.json",
+      "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+    },
+    {
+      "path": "archive/research/B020/2026-12-29-NBA-user-snapshot.json",
+      "blob_sha": "09f4647490feff35d7012bfd20f33c7102d8526d"
+    }
+  ],
+  "source_results": [
+    {
+      "path": "archive/daily/run-52464939111-1/2026-12-28/periods-NBA.json",
+      "blob_sha": "b9063b46ce40eb7222e4ba355f1c32f7d01d873e"
+    },
+    {
+      "url": "https://www.flashscore.com/basketball/usa/nba/results/"
+    },
+    {
+      "url": "https://www.rotowire.com/basketball/scoreboard.php?gsid=b8c9eea2-8363-4dfb-a55e-7a43721888ab"
+    },
+    {
+      "url": "https://www.nba.com/schedule/2026",
+      "role": "scheduled time corroboration only"
+    }
+  ],
+  "freeze": {
+    "commit": "3faba72aaa48dcdb1fb2038a56e7999248023701",
+    "commit_at": "2026-12-28T19:49:20Z",
+    "prediction_and_snapshot_blob_verified_at_freeze": true,
+    "before_all_scheduled_starts": true,
+    "actual_tipoff_verified": false
+  },
+  "P1": {
+    "rows": [
+      {
+        "fixture": "B020-G01",
+        "fixture_id": "401910207",
+        "home": "TOR",
+        "away": "NOP",
+        "scheduled_start": "2026-12-29T00:30:00Z",
+        "actual": {
+          "HT": [
+            55,
+            52
+          ],
+          "FT": [
+            108,
+            95
+          ],
+          "quarters": [
+            [
+              27,
+              28,
+              31,
+              22
+            ],
+            [
+              26,
+              26,
+              17,
+              26
+            ]
+          ],
+          "OT_periods": 0,
+          "source_tier": "PROVIDER_FINAL_AND_PUBLIC_PERIODS_CORROBORATED",
+          "collector_observed_at": "2026-12-29T06:31:47.826478+00:00",
+          "source_urls": [
+            "https://www.flashscore.com/basketball/usa/nba/results/",
+            "https://www.rotowire.com/basketball/scoreboard.php?gsid=b8c9eea2-8363-4dfb-a55e-7a43721888ab"
+          ],
+          "tipoff_independently_verified": false
+        },
+        "forecasts": {
+          "HT": {
+            "home": 54.21785714285714,
+            "away": 53.87857142857143,
+            "total": 108.09642857142858,
+            "margin": 0.3392857142857082
+          },
+          "FT": {
+            "home": 108.53571428571428,
+            "away": 108.89642857142857,
+            "total": 217.43214285714285,
+            "margin": -0.36071428571429465
+          }
+        },
+        "errors": {
+          "HT": {
+            "home": 0.7821428571428584,
+            "away": -1.8785714285714334,
+            "total": -1.096428571428575,
+            "margin": 2.660714285714292,
+            "market_total": -7,
+            "market_margin": 0.5
+          },
+          "FT": {
+            "home": -0.5357142857142776,
+            "away": -13.896428571428572,
+            "total": -14.43214285714285,
+            "margin": 13.360714285714295,
+            "market_total": -20,
+            "market_margin": 9
+          }
+        },
+        "window_errors": {
+          "HT": {
+            "w7": {
+              "total": -0.642857142857153,
+              "margin": 2.0714285714285694
+            },
+            "w20": {
+              "total": -1.5500000000000114,
+              "margin": 3.250000000000007
+            },
+            "w5": {
+              "total": -1.2000000000000028,
+              "margin": 1.7999999999999972
+            },
+            "venue": {
+              "total": 0.15000000000000568,
+              "margin": 4.00555555555556
+            }
+          },
+          "FT": {
+            "w7": {
+              "total": -10.214285714285722,
+              "margin": 14.07142857142857
+            },
+            "w20": {
+              "total": -18.650000000000006,
+              "margin": 12.650000000000006
+            },
+            "w5": {
+              "total": -10.600000000000023,
+              "margin": 13.000000000000014
+            },
+            "venue": {
+              "total": -17.23888888888888,
+              "margin": 10.850000000000009
+            }
+          }
+        },
+        "markets": [
+          {
+            "code": "B020-G01-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 223,
+            "hk": 0.97,
+            "delta": -5.56785714285715,
+            "window_gaps": [
+              -9.785714285714278,
+              -1.3499999999999943
+            ],
+            "agreement": true,
+            "venue_gap": -2.76111111111112,
+            "venue_support": true,
+            "recent5_gap": -9.399999999999977,
+            "recent5_support": true,
+            "pooled_sd": 18.190133379965975,
+            "diagnostic_index": 0.07421605833230671,
+            "full_window": true,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "settlement_margin": 20,
+            "paper_profit": 0.97
+          },
+          {
+            "code": "B020-G01-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "NOP",
+            "line": 4,
+            "hk": 0.95,
+            "delta": -4.360714285714295,
+            "window_gaps": [
+              -5.071428571428569,
+              -3.6500000000000057
+            ],
+            "agreement": true,
+            "venue_gap": -1.8500000000000085,
+            "venue_support": true,
+            "recent5_gap": -4.000000000000014,
+            "recent5_support": true,
+            "pooled_sd": 9.946284302621327,
+            "diagnostic_index": 0.366971211454116,
+            "full_window": true,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "settlement_margin": -9,
+            "paper_profit": -1
+          },
+          {
+            "code": "B020-G01-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 114,
+            "hk": 0.98,
+            "delta": -5.903571428571425,
+            "window_gaps": [
+              -6.357142857142847,
+              -5.449999999999989
+            ],
+            "agreement": true,
+            "venue_gap": -7.150000000000006,
+            "venue_support": true,
+            "recent5_gap": -5.799999999999997,
+            "recent5_support": true,
+            "pooled_sd": 8.846575877813109,
+            "diagnostic_index": 0.6160575656925512,
+            "full_window": true,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": true,
+            "settlement_margin": 7,
+            "paper_profit": 0.98
+          },
+          {
+            "code": "B020-G01-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "NOP",
+            "line": 2.5,
+            "hk": 0.92,
+            "delta": -2.160714285714292,
+            "window_gaps": [
+              -1.5714285714285694,
+              -2.750000000000007
+            ],
+            "agreement": true,
+            "venue_gap": -3.50555555555556,
+            "venue_support": true,
+            "recent5_gap": -1.2999999999999972,
+            "recent5_support": true,
+            "pooled_sd": 7.932753080020292,
+            "diagnostic_index": 0.19809372049993892,
+            "full_window": true,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "settlement_margin": -0.5,
+            "paper_profit": -1
+          }
+        ],
+        "roster_context": {
+          "note": "08:15 ET report: TOR Scottie Barnes, Kawhi Leonard, Trayce Jackson-Davis OUT; Jamison Battle Q. NOP report lists G-League assignments/two-way OUTs, not a guarantee of availability at tipoff.",
+          "group_excluded": true
+        },
+        "rest_days": [
+          1,
+          1
+        ],
+        "group_eligible": false
+      },
+      {
+        "fixture": "B020-G02",
+        "fixture_id": "401910208",
+        "home": "BOS",
+        "away": "CLE",
+        "scheduled_start": "2026-12-29T01:00:00Z",
+        "actual": {
+          "HT": [
+            60,
+            56
+          ],
+          "FT": [
+            134,
+            120
+          ],
+          "quarters": [
+            [
+              31,
+              29,
+              35,
+              39
+            ],
+            [
+              26,
+              30,
+              37,
+              27
+            ]
+          ],
+          "OT_periods": 0,
+          "source_tier": "PROVIDER_FINAL_AND_PUBLIC_PERIODS_CORROBORATED",
+          "collector_observed_at": "2026-12-29T06:31:47.826478+00:00",
+          "source_urls": [
+            "https://www.flashscore.com/basketball/usa/nba/results/",
+            "https://www.rotowire.com/basketball/scoreboard.php?gsid=b8c9eea2-8363-4dfb-a55e-7a43721888ab"
+          ],
+          "tipoff_independently_verified": false
+        },
+        "forecasts": {
+          "HT": {
+            "home": 57.73392857142857,
+            "away": 55.098214285714285,
+            "total": 112.83214285714286,
+            "margin": 2.635714285714286
+          },
+          "FT": {
+            "home": 116.53571428571428,
+            "away": 111.17678571428571,
+            "total": 227.71249999999998,
+            "margin": 5.358928571428564
+          }
+        },
+        "errors": {
+          "HT": {
+            "home": 2.266071428571429,
+            "away": 0.9017857142857153,
+            "total": 3.1678571428571445,
+            "margin": 1.3642857142857139,
+            "market_total": 7.5,
+            "market_margin": -2
+          },
+          "FT": {
+            "home": 17.464285714285722,
+            "away": 8.823214285714286,
+            "total": 26.287500000000023,
+            "margin": 8.641071428571436,
+            "market_total": 31.5,
+            "market_margin": 4
+          }
+        },
+        "window_errors": {
+          "HT": {
+            "w7": {
+              "total": 1.7857142857142918,
+              "margin": 1.9285714285714306
+            },
+            "w20": {
+              "total": 4.549999999999997,
+              "margin": 0.7999999999999972
+            },
+            "w5": {
+              "total": 1.3000000000000114,
+              "margin": 1.500000000000007
+            },
+            "venue": {
+              "total": 4.650000000000006,
+              "margin": -2.0249999999999986
+            }
+          },
+          "FT": {
+            "w7": {
+              "total": 23.5,
+              "margin": 9.357142857142861
+            },
+            "w20": {
+              "total": 29.07499999999999,
+              "margin": 7.924999999999997
+            },
+            "w5": {
+              "total": 24.19999999999999,
+              "margin": 10.200000000000003
+            },
+            "venue": {
+              "total": 26.4375,
+              "margin": 3.4375
+            }
+          }
+        },
+        "markets": [
+          {
+            "code": "B020-G02-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 222.5,
+            "hk": 0.96,
+            "delta": 5.212499999999977,
+            "window_gaps": [
+              8,
+              2.4250000000000114
+            ],
+            "agreement": true,
+            "venue_gap": 5.0625,
+            "venue_support": true,
+            "recent5_gap": 7.300000000000011,
+            "recent5_support": true,
+            "pooled_sd": 16.582406052083954,
+            "diagnostic_index": 0.14623933296430497,
+            "full_window": true,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "settlement_margin": 31.5,
+            "paper_profit": 0.96
+          },
+          {
+            "code": "B020-G02-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "CLE",
+            "line": 10,
+            "hk": 0.95,
+            "delta": -4.641071428571436,
+            "window_gaps": [
+              -5.357142857142861,
+              -3.924999999999997
+            ],
+            "agreement": true,
+            "venue_gap": 0.5625,
+            "venue_support": false,
+            "recent5_gap": -6.200000000000003,
+            "recent5_support": true,
+            "pooled_sd": 13.867570941211147,
+            "diagnostic_index": 0.2830344273441446,
+            "full_window": true,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": true,
+            "settlement_margin": -4,
+            "paper_profit": -1
+          },
+          {
+            "code": "B020-G02-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 108.5,
+            "hk": 0.98,
+            "delta": 4.3321428571428555,
+            "window_gaps": [
+              5.714285714285708,
+              2.950000000000003
+            ],
+            "agreement": true,
+            "venue_gap": 2.8499999999999943,
+            "venue_support": true,
+            "recent5_gap": 6.199999999999989,
+            "recent5_support": true,
+            "pooled_sd": 13.528629255168816,
+            "diagnostic_index": 0.21805609011518376,
+            "full_window": true,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "settlement_margin": 7.5,
+            "paper_profit": 0.98
+          },
+          {
+            "code": "B020-G02-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "CLE",
+            "line": 6,
+            "hk": 0.95,
+            "delta": -3.364285714285714,
+            "window_gaps": [
+              -3.9285714285714306,
+              -2.799999999999997
+            ],
+            "agreement": true,
+            "venue_gap": 0.02499999999999858,
+            "venue_support": false,
+            "recent5_gap": -3.500000000000007,
+            "recent5_support": true,
+            "pooled_sd": 11.615875835621326,
+            "diagnostic_index": 0.24104940855286155,
+            "full_window": true,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "settlement_margin": 2,
+            "paper_profit": 0.95
+          }
+        ],
+        "roster_context": {
+          "note": "CLE NOT YET SUBMITTED in retrieved report; BOS three G League/two-way Q. CLE played Dec27; BOS last played Dec25. No fitted adjustment.",
+          "group_excluded": true
+        },
+        "rest_days": [
+          2,
+          0
+        ],
+        "group_eligible": false
+      },
+      {
+        "fixture": "B020-G03",
+        "fixture_id": "401910209",
+        "home": "PHX",
+        "away": "GSW",
+        "scheduled_start": "2026-12-29T02:00:00Z",
+        "actual": {
+          "HT": [
+            60,
+            47
+          ],
+          "FT": [
+            110,
+            107
+          ],
+          "quarters": [
+            [
+              21,
+              39,
+              31,
+              19
+            ],
+            [
+              26,
+              21,
+              33,
+              27
+            ]
+          ],
+          "OT_periods": 0,
+          "source_tier": "PROVIDER_FINAL_AND_PUBLIC_PERIODS_CORROBORATED",
+          "collector_observed_at": "2026-12-29T06:31:47.826478+00:00",
+          "source_urls": [
+            "https://www.flashscore.com/basketball/usa/nba/results/",
+            "https://www.rotowire.com/basketball/scoreboard.php?gsid=b8c9eea2-8363-4dfb-a55e-7a43721888ab"
+          ],
+          "tipoff_independently_verified": false
+        },
+        "forecasts": {
+          "HT": {
+            "home": 57.03035714285714,
+            "away": 52.92321428571428,
+            "total": 109.95357142857142,
+            "margin": 4.107142857142861
+          },
+          "FT": {
+            "home": 113.29464285714286,
+            "away": 110.25357142857143,
+            "total": 223.5482142857143,
+            "margin": 3.0410714285714278
+          }
+        },
+        "errors": {
+          "HT": {
+            "home": 2.9696428571428584,
+            "away": -5.92321428571428,
+            "total": -2.953571428571422,
+            "margin": 8.892857142857139,
+            "market_total": -1,
+            "market_margin": 7.5
+          },
+          "FT": {
+            "home": -3.294642857142861,
+            "away": -3.2535714285714334,
+            "total": -6.548214285714295,
+            "margin": -0.04107142857142776,
+            "market_total": -3,
+            "market_margin": -6
+          }
+        },
+        "window_errors": {
+          "HT": {
+            "w7": {
+              "total": -2.357142857142861,
+              "margin": 7.785714285714285
+            },
+            "w20": {
+              "total": -3.5500000000000114,
+              "margin": 9.999999999999993
+            },
+            "w5": {
+              "total": -0.8000000000000114,
+              "margin": 9.399999999999999
+            },
+            "venue": {
+              "total": -3.0416666666666714,
+              "margin": 8.166666666666671
+            }
+          },
+          "FT": {
+            "w7": {
+              "total": -6.071428571428584,
+              "margin": -0.3571428571428612
+            },
+            "w20": {
+              "total": -7.025000000000006,
+              "margin": 0.2750000000000057
+            },
+            "w5": {
+              "total": -3.299999999999983,
+              "margin": 3.9000000000000057
+            },
+            "venue": {
+              "total": -6.9375,
+              "margin": 0.14583333333331439
+            }
+          }
+        },
+        "markets": [
+          {
+            "code": "B020-G03-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 220,
+            "hk": 0.98,
+            "delta": 3.5482142857142946,
+            "window_gaps": [
+              3.0714285714285836,
+              4.025000000000006
+            ],
+            "agreement": true,
+            "venue_gap": 3.9375,
+            "venue_support": true,
+            "recent5_gap": 0.29999999999998295,
+            "recent5_support": true,
+            "pooled_sd": 14.266177116656358,
+            "diagnostic_index": 0.2152944370669955,
+            "full_window": true,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "settlement_margin": -3,
+            "paper_profit": -1
+          },
+          {
+            "code": "B020-G03-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "GSW",
+            "line": 9,
+            "hk": 0.99,
+            "delta": -5.958928571428572,
+            "window_gaps": [
+              -5.642857142857139,
+              -6.275000000000006
+            ],
+            "agreement": true,
+            "venue_gap": -6.145833333333314,
+            "venue_support": true,
+            "recent5_gap": -9.900000000000006,
+            "recent5_support": true,
+            "pooled_sd": 13.830607878387497,
+            "diagnostic_index": 0.40799776788372344,
+            "full_window": true,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": true,
+            "settlement_margin": 6,
+            "paper_profit": 0.99
+          },
+          {
+            "code": "B020-G03-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 108,
+            "hk": 0.99,
+            "delta": 1.953571428571422,
+            "window_gaps": [
+              1.3571428571428612,
+              2.5500000000000114
+            ],
+            "agreement": true,
+            "venue_gap": 2.0416666666666714,
+            "venue_support": true,
+            "recent5_gap": -0.19999999999998863,
+            "recent5_support": false,
+            "pooled_sd": 9.471762545286158,
+            "diagnostic_index": 0.14328303213410631,
+            "full_window": true,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "settlement_margin": -1,
+            "paper_profit": -1
+          },
+          {
+            "code": "B020-G03-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "GSW",
+            "line": 5.5,
+            "hk": 0.95,
+            "delta": -1.3928571428571388,
+            "window_gaps": [
+              -0.2857142857142847,
+              -2.499999999999993
+            ],
+            "agreement": true,
+            "venue_gap": -0.6666666666666714,
+            "venue_support": true,
+            "recent5_gap": -1.8999999999999986,
+            "recent5_support": true,
+            "pooled_sd": 7.224297626100145,
+            "diagnostic_index": 0.03954907459543861,
+            "full_window": true,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "settlement_margin": -7.5,
+            "paper_profit": -1
+          }
+        ],
+        "roster_context": {
+          "note": "GSW NOT YET SUBMITTED in retrieved report; PHX Dillon Brooks, Koa Peat and Mark Williams OUT. GSW played Dec27; PHX last played Dec26.",
+          "group_excluded": true
+        },
+        "rest_days": [
+          1,
+          0
+        ],
+        "group_eligible": false
+      },
+      {
+        "fixture": "B020-G04",
+        "fixture_id": "401910210",
+        "home": "DEN",
+        "away": "MIN",
+        "scheduled_start": "2026-12-29T03:30:00Z",
+        "actual": {
+          "HT": [
+            49,
+            68
+          ],
+          "FT": [
+            101,
+            113
+          ],
+          "quarters": [
+            [
+              22,
+              27,
+              24,
+              28
+            ],
+            [
+              31,
+              37,
+              18,
+              27
+            ]
+          ],
+          "OT_periods": 0,
+          "source_tier": "PROVIDER_FINAL_AND_PUBLIC_PERIODS_CORROBORATED",
+          "collector_observed_at": "2026-12-29T06:31:47.826478+00:00",
+          "source_urls": [
+            "https://www.flashscore.com/basketball/usa/nba/results/",
+            "https://www.rotowire.com/basketball/scoreboard.php?gsid=b8c9eea2-8363-4dfb-a55e-7a43721888ab"
+          ],
+          "tipoff_independently_verified": false
+        },
+        "forecasts": {
+          "HT": {
+            "home": 57.32142857142857,
+            "away": 55.04642857142857,
+            "total": 112.36785714285713,
+            "margin": 2.2749999999999986
+          },
+          "FT": {
+            "home": 115.35714285714286,
+            "away": 111.70714285714286,
+            "total": 227.06428571428572,
+            "margin": 3.6500000000000057
+          }
+        },
+        "errors": {
+          "HT": {
+            "home": -8.32142857142857,
+            "away": 12.95357142857143,
+            "total": 4.632142857142867,
+            "margin": -21.275,
+            "market_total": 4,
+            "market_margin": -21.5
+          },
+          "FT": {
+            "home": -14.357142857142861,
+            "away": 1.2928571428571445,
+            "total": -13.064285714285717,
+            "margin": -15.650000000000006,
+            "market_total": -16.5,
+            "market_margin": -18
+          }
+        },
+        "window_errors": {
+          "HT": {
+            "w7": {
+              "total": 4.214285714285722,
+              "margin": -23.5
+            },
+            "w20": {
+              "total": 5.049999999999997,
+              "margin": -19.049999999999997
+            },
+            "w5": {
+              "total": 4.099999999999994,
+              "margin": -24.099999999999994
+            },
+            "venue": {
+              "total": 8.076388888888886,
+              "margin": -18.36805555555555
+            }
+          },
+          "FT": {
+            "w7": {
+              "total": -12.928571428571445,
+              "margin": -19.5
+            },
+            "w20": {
+              "total": -13.199999999999989,
+              "margin": -11.799999999999997
+            },
+            "w5": {
+              "total": -9.599999999999994,
+              "margin": -22.400000000000006
+            },
+            "venue": {
+              "total": -10.270833333333343,
+              "margin": -9.076388888888886
+            }
+          }
+        },
+        "markets": [
+          {
+            "code": "B020-G04-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 230.5,
+            "hk": 0.97,
+            "delta": -3.4357142857142833,
+            "window_gaps": [
+              -3.571428571428555,
+              -3.3000000000000114
+            ],
+            "agreement": true,
+            "venue_gap": -6.229166666666657,
+            "venue_support": true,
+            "recent5_gap": -6.900000000000006,
+            "recent5_support": true,
+            "pooled_sd": 13.732131246511903,
+            "diagnostic_index": 0.24031229681395916,
+            "full_window": true,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": true,
+            "settlement_margin": 16.5,
+            "paper_profit": 0.97
+          },
+          {
+            "code": "B020-G04-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "MIN",
+            "line": 6,
+            "hk": 0.93,
+            "delta": -2.3499999999999943,
+            "window_gaps": [
+              1.5,
+              -6.200000000000003
+            ],
+            "agreement": false,
+            "venue_gap": -8.923611111111114,
+            "venue_support": true,
+            "recent5_gap": 4.400000000000006,
+            "recent5_support": false,
+            "pooled_sd": 12.992671927264377,
+            "diagnostic_index": null,
+            "full_window": true,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "settlement_margin": 18,
+            "paper_profit": 0.93
+          },
+          {
+            "code": "B020-G04-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 113,
+            "hk": 0.94,
+            "delta": -0.6321428571428669,
+            "window_gaps": [
+              -0.2142857142857224,
+              -1.0499999999999972
+            ],
+            "agreement": true,
+            "venue_gap": -4.076388888888886,
+            "venue_support": true,
+            "recent5_gap": -0.09999999999999432,
+            "recent5_support": true,
+            "pooled_sd": 11.491197459256325,
+            "diagnostic_index": 0.018647814124289733,
+            "full_window": true,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "settlement_margin": -4,
+            "paper_profit": -1
+          },
+          {
+            "code": "B020-G04-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "MIN",
+            "line": 2.5,
+            "hk": 0.98,
+            "delta": -0.22500000000000142,
+            "window_gaps": [
+              2,
+              -2.450000000000003
+            ],
+            "agreement": false,
+            "venue_gap": -3.13194444444445,
+            "venue_support": true,
+            "recent5_gap": 2.5999999999999943,
+            "recent5_support": false,
+            "pooled_sd": 9.126100716391107,
+            "diagnostic_index": null,
+            "full_window": true,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "settlement_margin": 21.5,
+            "paper_profit": 0.98
+          }
+        ],
+        "roster_context": {
+          "note": "Both MIN and DEN NOT YET SUBMITTED in retrieved report, both played Dec27; MIN travelled from GSW. No current lineup confirmation or fitted fatigue/travel coefficient.",
+          "group_excluded": true
+        },
+        "rest_days": [
+          0,
+          0
+        ],
+        "group_eligible": false
+      }
+    ],
+    "counts": {
+      "all": {
+        "n": 16,
+        "W": 9,
+        "L": 7,
+        "P": 0,
+        "pending": 0,
+        "paper_profit": 1.71
+      },
+      "selected": {
+        "n": 4,
+        "W": 3,
+        "L": 1,
+        "P": 0,
+        "pending": 0,
+        "paper_profit": 1.94
+      },
+      "unselected": {
+        "n": 12,
+        "W": 6,
+        "L": 6,
+        "P": 0,
+        "pending": 0,
+        "paper_profit": -0.22999999999999998
+      },
+      "strata": {
+        "HT_TX": {
+          "all": {
+            "n": 4,
+            "W": 2,
+            "L": 2,
+            "P": 0,
+            "pending": 0,
+            "paper_profit": -0.040000000000000036
+          },
+          "selected": {
+            "n": 1,
+            "W": 1,
+            "L": 0,
+            "P": 0,
+            "pending": 0,
+            "paper_profit": 0.98
+          },
+          "unselected": {
+            "n": 3,
+            "W": 1,
+            "L": 2,
+            "P": 0,
+            "pending": 0,
+            "paper_profit": -1.02
+          }
+        },
+        "HT_HDC": {
+          "all": {
+            "n": 4,
+            "W": 2,
+            "L": 2,
+            "P": 0,
+            "pending": 0,
+            "paper_profit": -0.07000000000000006
+          },
+          "selected": {
+            "n": 0,
+            "W": 0,
+            "L": 0,
+            "P": 0,
+            "pending": 0,
+            "paper_profit": 0
+          },
+          "unselected": {
+            "n": 4,
+            "W": 2,
+            "L": 2,
+            "P": 0,
+            "pending": 0,
+            "paper_profit": -0.07000000000000006
+          }
+        },
+        "FT_TX": {
+          "all": {
+            "n": 4,
+            "W": 3,
+            "L": 1,
+            "P": 0,
+            "pending": 0,
+            "paper_profit": 1.9
+          },
+          "selected": {
+            "n": 1,
+            "W": 1,
+            "L": 0,
+            "P": 0,
+            "pending": 0,
+            "paper_profit": 0.97
+          },
+          "unselected": {
+            "n": 3,
+            "W": 2,
+            "L": 1,
+            "P": 0,
+            "pending": 0,
+            "paper_profit": 0.9299999999999999
+          }
+        },
+        "FT_HDC": {
+          "all": {
+            "n": 4,
+            "W": 2,
+            "L": 2,
+            "P": 0,
+            "pending": 0,
+            "paper_profit": -0.07999999999999996
+          },
+          "selected": {
+            "n": 2,
+            "W": 1,
+            "L": 1,
+            "P": 0,
+            "pending": 0,
+            "paper_profit": -0.010000000000000009
+          },
+          "unselected": {
+            "n": 2,
+            "W": 1,
+            "L": 1,
+            "P": 0,
+            "pending": 0,
+            "paper_profit": -0.06999999999999995
+          }
+        }
+      }
+    },
+    "selected": {
+      "n": 4,
+      "W": 3,
+      "L": 1,
+      "P": 0,
+      "pending": 0,
+      "paper_profit": 1.94
+    },
+    "errors": {
+      "HT": {
+        "fixtures": 4,
+        "metrics": {
+          "team": {
+            "n": 8,
+            "MAE": 4.499553571428572,
+            "RMSE": 6.031516265138697,
+            "bias_actual_minus_forecast": 0.4687500000000009,
+            "p80": 8.32142857142857,
+            "p90": 12.95357142857143,
+            "max": 12.95357142857143,
+            "over20": 0,
+            "over30": 0
+          },
+          "total": {
+            "n": 4,
+            "MAE": 2.962500000000002,
+            "RMSE": 3.21783335967111,
+            "bias_actual_minus_forecast": 0.9375000000000036,
+            "p80": 4.632142857142867,
+            "p90": 4.632142857142867,
+            "max": 4.632142857142867,
+            "over20": 0,
+            "over30": 0
+          },
+          "margin": {
+            "n": 4,
+            "MAE": 8.548214285714286,
+            "RMSE": 11.625932319427907,
+            "bias_actual_minus_forecast": -2.0892857142857135,
+            "p80": 21.275,
+            "p90": 21.275,
+            "max": 21.275,
+            "over20": 1,
+            "over30": 0
+          },
+          "market_total": {
+            "n": 4,
+            "MAE": 4.875,
+            "RMSE": 5.528336096873995,
+            "bias_actual_minus_forecast": 0.875,
+            "p80": 7.5,
+            "p90": 7.5,
+            "max": 7.5,
+            "over20": 0,
+            "over30": 0
+          },
+          "market_margin": {
+            "n": 4,
+            "MAE": 7.875,
+            "RMSE": 11.431863365173676,
+            "bias_actual_minus_forecast": -3.875,
+            "p80": 21.5,
+            "p90": 21.5,
+            "max": 21.5,
+            "over20": 1,
+            "over30": 0
+          }
+        }
+      },
+      "FT": {
+        "fixtures": 4,
+        "metrics": {
+          "team": {
+            "n": 8,
+            "MAE": 7.864732142857145,
+            "RMSE": 10.034238460688956,
+            "bias_actual_minus_forecast": -0.9696428571428566,
+            "p80": 14.357142857142861,
+            "p90": 17.464285714285722,
+            "max": 17.464285714285722,
+            "over20": 0,
+            "over30": 0
+          },
+          "total": {
+            "n": 4,
+            "MAE": 15.083035714285721,
+            "RMSE": 16.67988365708154,
+            "bias_actual_minus_forecast": -1.9392857142857096,
+            "p80": 26.287500000000023,
+            "p90": 26.287500000000023,
+            "max": 26.287500000000023,
+            "over20": 1,
+            "over30": 0
+          },
+          "margin": {
+            "n": 4,
+            "MAE": 9.423214285714291,
+            "RMSE": 11.159088095812407,
+            "bias_actual_minus_forecast": 1.5776785714285744,
+            "p80": 15.650000000000006,
+            "p90": 15.650000000000006,
+            "max": 15.650000000000006,
+            "over20": 0,
+            "over30": 0
+          },
+          "market_total": {
+            "n": 4,
+            "MAE": 17.75,
+            "RMSE": 20.45421716908276,
+            "bias_actual_minus_forecast": -2,
+            "p80": 31.5,
+            "p90": 31.5,
+            "max": 31.5,
+            "over20": 1,
+            "over30": 1
+          },
+          "market_margin": {
+            "n": 4,
+            "MAE": 9.25,
+            "RMSE": 10.688779163215974,
+            "bias_actual_minus_forecast": -2.75,
+            "p80": 18,
+            "p90": 18,
+            "max": 18,
+            "over20": 0,
+            "over30": 0
+          }
+        }
+      }
+    },
+    "groups": [],
+    "unit_convention": "HK paper; HT Q1+Q2, FT includes OT"
+  },
+  "P2": {
+    "coverage": {
+      "fixtures": 4,
+      "markets": 16,
+      "prices": 32,
+      "teams": 8,
+      "FT_team_observations": 160,
+      "HT_team_observations": 160,
+      "HT_recent7": 56,
+      "merged_games": 189,
+      "observed_20_60_teams": 8,
+      "strict_publication_verified": 0,
+      "full_observed_window_pairs": 8
+    },
+    "source_quality": "4/4 provider and public quarter scores match; no OT",
+    "checks": {
+      "fixtures": 4,
+      "markets": 16,
+      "original_prices": 32,
+      "score_and_original_quote_consistent": true
+    },
+    "limits": [
+      "Actual start, quote publication, book terms and upstream source independence unverified; no strict admission",
+      "Roster model not fitted; confirmed starting lineups 0"
+    ]
+  },
+  "P3": {
+    "B00": "Source provenance incomplete",
+    "B01_B04": "BOS-CLE FT total +26.2875, DEN-MIN HT margin -21.275",
+    "B02_B03": "Unquantified roster rotation, causal effect not established",
+    "B05_B06": "No causal attribution to H2H/rest",
+    "B07": "O1 unchanged",
+    "B08": "Selected 3W1L vs unselected 6W6L; cumulative FT HDC selected 4W9L vs unselected 10W5L"
+  },
+  "P4": {
+    "cumulative_NBA": {
+      "scope": "28 distinct fixtures P14-R3/P16/P18/P20; no duplicate revision",
+      "fixture_ids": [
+        "401909097",
+        "401909098",
+        "401909099",
+        "401909100",
+        "401909101",
+        "401910188",
+        "401910189",
+        "401910190",
+        "401910191",
+        "401910193",
+        "401910192",
+        "401910194",
+        "401910195",
+        "401910199",
+        "401910196",
+        "401910197",
+        "401910198",
+        "401910200",
+        "401910201",
+        "401910202",
+        "401910203",
+        "401910204",
+        "401910206",
+        "401910205",
+        "401910207",
+        "401910208",
+        "401910209",
+        "401910210"
+      ],
+      "prior_sources": [
+        {
+          "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+          "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+        },
+        {
+          "path": "archive/research/B016/P16-paper-scoring-1.json",
+          "blob_sha": "cbaf8ab6f2340db4d36671a3faca735f0a5bf618"
+        },
+        {
+          "path": "archive/research/B018/P18-paper-scoring-1.json",
+          "blob_sha": "c4fbdfd07a55ef295d1aaa44062d8c2c0b557d78"
+        }
+      ],
+      "prior_metrics": {
+        "HT": {
+          "fixtures": 24,
+          "metrics": {
+            "team": {
+              "n": 48,
+              "MAE": 5.6900769207536825,
+              "RMSE": 7.443306621627929,
+              "bias_actual_minus_forecast": -0.6226515213175913,
+              "p80": 9.930357142857147,
+              "p90": 13.862278244631185,
+              "max": 17.007142857142853,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 24,
+              "MAE": 8.696411281983554,
+              "RMSE": 9.94765893582661,
+              "bias_actual_minus_forecast": -1.2453030426351834,
+              "p80": 14.77100840336135,
+              "p90": 15.017951127819543,
+              "max": 19.183928571428567,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 24,
+              "MAE": 8.73973530384376,
+              "RMSE": 11.074986932306047,
+              "bias_actual_minus_forecast": 0.6927130044269173,
+              "p80": 14.962500000000006,
+              "p90": 19.146428571428572,
+              "max": 24.26785714285714,
+              "over20": 2,
+              "over30": 0
+            },
+            "market_total": {
+              "n": 24,
+              "MAE": 8.729166666666666,
+              "RMSE": 10.438809798056482,
+              "bias_actual_minus_forecast": -1.3541666666666667,
+              "p80": 13.5,
+              "p90": 19.5,
+              "max": 21,
+              "over20": 1,
+              "over30": 0
+            },
+            "market_margin": {
+              "n": 24,
+              "MAE": 8.333333333333334,
+              "RMSE": 10.394309340531802,
+              "bias_actual_minus_forecast": -0.5,
+              "p80": 14,
+              "p90": 16.5,
+              "max": 23.5,
+              "over20": 2,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 24,
+          "metrics": {
+            "team": {
+              "n": 48,
+              "MAE": 8.850892857142854,
+              "RMSE": 11.023224054875602,
+              "bias_actual_minus_forecast": -2.472172619047619,
+              "p80": 14.630357142857136,
+              "p90": 17.46607142857144,
+              "max": 27.39821428571429,
+              "over20": 3,
+              "over30": 0
+            },
+            "total": {
+              "n": 24,
+              "MAE": 11.24508928571428,
+              "RMSE": 15.397968238081582,
+              "bias_actual_minus_forecast": -4.944345238095241,
+              "p80": 19.242857142857133,
+              "p90": 26.44999999999999,
+              "max": 41.89821428571429,
+              "over20": 4,
+              "over30": 2
+            },
+            "margin": {
+              "n": 24,
+              "MAE": 11.323809523809523,
+              "RMSE": 15.778100278391658,
+              "bias_actual_minus_forecast": 3.4931547619047625,
+              "p80": 20.5517857142857,
+              "p90": 28.34285714285714,
+              "max": 42.34464285714285,
+              "over20": 5,
+              "over30": 2
+            },
+            "market_total": {
+              "n": 24,
+              "MAE": 11.145833333333334,
+              "RMSE": 15.32053360689503,
+              "bias_actual_minus_forecast": -3.5208333333333335,
+              "p80": 17.5,
+              "p90": 30,
+              "max": 37.5,
+              "over20": 4,
+              "over30": 2
+            },
+            "market_margin": {
+              "n": 24,
+              "MAE": 11.0625,
+              "RMSE": 15.263996309398577,
+              "bias_actual_minus_forecast": 1.0208333333333333,
+              "p80": 16.5,
+              "p90": 31,
+              "max": 39.5,
+              "over20": 4,
+              "over30": 3
+            }
+          }
+        }
+      },
+      "metrics": {
+        "HT": {
+          "fixtures": 28,
+          "metrics": {
+            "team": {
+              "n": 56,
+              "MAE": 5.520002156564381,
+              "RMSE": 7.258453881391917,
+              "bias_actual_minus_forecast": -0.46673701827222097,
+              "p80": 9.853571428571428,
+              "p90": 13.533928571428568,
+              "max": 17.007142857142853,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 28,
+              "MAE": 7.8772810988430475,
+              "RMSE": 9.289702143093702,
+              "bias_actual_minus_forecast": -0.9334740365444425,
+              "p80": 12.892857142857139,
+              "p90": 15.017951127819543,
+              "max": 19.183928571428567,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 28,
+              "MAE": 8.712375158396693,
+              "RMSE": 11.155359478106199,
+              "bias_actual_minus_forecast": 0.2952846160393986,
+              "p80": 14.962500000000006,
+              "p90": 21.275,
+              "max": 24.26785714285714,
+              "over20": 3,
+              "over30": 0
+            },
+            "market_total": {
+              "n": 28,
+              "MAE": 8.178571428571429,
+              "RMSE": 9.887762999933662,
+              "bias_actual_minus_forecast": -1.0357142857142858,
+              "p80": 12.5,
+              "p90": 19.5,
+              "max": 21,
+              "over20": 1,
+              "over30": 0
+            },
+            "market_margin": {
+              "n": 28,
+              "MAE": 8.267857142857142,
+              "RMSE": 10.548781243076649,
+              "bias_actual_minus_forecast": -0.9821428571428571,
+              "p80": 14,
+              "p90": 21.5,
+              "max": 23.5,
+              "over20": 3,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 28,
+          "metrics": {
+            "team": {
+              "n": 56,
+              "MAE": 8.71001275510204,
+              "RMSE": 10.887441998335895,
+              "bias_actual_minus_forecast": -2.2575255102040814,
+              "p80": 14.357142857142861,
+              "p90": 17.464285714285722,
+              "max": 27.39821428571429,
+              "over20": 3,
+              "over30": 0
+            },
+            "total": {
+              "n": 28,
+              "MAE": 11.793367346938771,
+              "RMSE": 15.587554898423619,
+              "bias_actual_minus_forecast": -4.515051020408165,
+              "p80": 19.242857142857133,
+              "p90": 26.44999999999999,
+              "max": 41.89821428571429,
+              "over20": 5,
+              "over30": 2
+            },
+            "margin": {
+              "n": 28,
+              "MAE": 11.052295918367347,
+              "RMSE": 15.204397566399756,
+              "bias_actual_minus_forecast": 3.21951530612245,
+              "p80": 16.603571428571428,
+              "p90": 28.34285714285714,
+              "max": 42.34464285714285,
+              "over20": 5,
+              "over30": 2
+            },
+            "market_total": {
+              "n": 28,
+              "MAE": 12.089285714285714,
+              "RMSE": 16.154112700574338,
+              "bias_actual_minus_forecast": -3.3035714285714284,
+              "p80": 20,
+              "p90": 31.5,
+              "max": 37.5,
+              "over20": 5,
+              "over30": 3
+            },
+            "market_margin": {
+              "n": 28,
+              "MAE": 10.803571428571429,
+              "RMSE": 14.697849696955188,
+              "bias_actual_minus_forecast": 0.48214285714285715,
+              "p80": 16.5,
+              "p90": 31,
+              "max": 39.5,
+              "over20": 4,
+              "over30": 3
+            }
+          }
+        }
+      },
+      "counts": {
+        "all": {
+          "n": 112,
+          "W": 57,
+          "L": 54,
+          "P": 1,
+          "pending": 0,
+          "paper_profit": 0.8000000000000008
+        },
+        "selected": {
+          "n": 28,
+          "W": 13,
+          "L": 15,
+          "P": 0,
+          "pending": 0,
+          "paper_profit": -2.4699999999999998
+        },
+        "unselected": {
+          "n": 84,
+          "W": 44,
+          "L": 39,
+          "P": 1,
+          "pending": 0,
+          "paper_profit": 3.2700000000000005
+        },
+        "strata": {
+          "HT_TX": {
+            "all": {
+              "n": 28,
+              "W": 16,
+              "L": 12,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": 3.33
+            },
+            "selected": {
+              "n": 4,
+              "W": 2,
+              "L": 2,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": -0.050000000000000044
+            },
+            "unselected": {
+              "n": 24,
+              "W": 14,
+              "L": 10,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": 3.380000000000001
+            }
+          },
+          "HT_HDC": {
+            "all": {
+              "n": 28,
+              "W": 12,
+              "L": 16,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": -4.449999999999999
+            },
+            "selected": {
+              "n": 6,
+              "W": 3,
+              "L": 3,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": -0.20000000000000007
+            },
+            "unselected": {
+              "n": 22,
+              "W": 9,
+              "L": 13,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": -4.25
+            }
+          },
+          "FT_TX": {
+            "all": {
+              "n": 28,
+              "W": 15,
+              "L": 12,
+              "P": 1,
+              "pending": 0,
+              "paper_profit": 2.4899999999999993
+            },
+            "selected": {
+              "n": 5,
+              "W": 4,
+              "L": 1,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": 2.8899999999999997
+            },
+            "unselected": {
+              "n": 23,
+              "W": 11,
+              "L": 11,
+              "P": 1,
+              "pending": 0,
+              "paper_profit": -0.40000000000000036
+            }
+          },
+          "FT_HDC": {
+            "all": {
+              "n": 28,
+              "W": 14,
+              "L": 14,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": -0.5700000000000002
+            },
+            "selected": {
+              "n": 13,
+              "W": 4,
+              "L": 9,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": -5.109999999999999
+            },
+            "unselected": {
+              "n": 15,
+              "W": 10,
+              "L": 5,
+              "P": 0,
+              "pending": 0,
+              "paper_profit": 4.54
+            }
+          }
+        }
+      },
+      "G0": {
+        "current": 28,
+        "first_review": 50
+      },
+      "quantile_method": "nearest rank; actual minus forecast residual"
+    },
+    "selection_note": "Descriptive only, correlated markets, no evidence of causal edge"
+  },
+  "P5": {
+    "observations": [
+      "BOS Q4 total 66; FT total residual +26.2875, HT +3.1679",
+      "DEN HT margin -21.275, FT -15.65; HT total +4.6321",
+      "PHX FT margin -0.0411 counterexample"
+    ],
+    "external_causal_misses_confirmed": 0
+  },
+  "P6": {
+    "proposals": [
+      "Continue G0 to 50",
+      "G1 source repair and timestamp-safe tests",
+      "G2 separate total and margin, pace/opponent/rest",
+      "G3 timestamp-safe lineup and rotation",
+      "B08 paired chronological selection evaluation"
+    ],
+    "changes_applied": []
+  },
+  "P7": {
+    "primary_eligible": false,
+    "C1_increment": 0
+  },
+  "P8": {
+    "execution": "16 frozen markets graded, no new group or forecast"
+  },
+  "P9": {
+    "append_only": true,
+    "paper_postmortem_complete": true,
+    "strict_validation_complete": false,
+    "primary_ledger_increment": 0,
+    "C1_validated_increment": 0,
+    "weights_changed": false,
+    "champion_changed": false,
+    "grade": "U",
+    "warehouse_refresh_pending": true
+  }
+}
