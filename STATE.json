@@ -8,10 +8,9 @@
   "postmortems": {
     "last_completed": "P12",
     "open": [
-      "P13",
-      "P20"
+      "P13"
     ],
-    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes. P19 partial audit: HT 7/7, FT 6/7, 11W15L2pending, selected 4W2L1pending. Tianjin-Jilin FT not finalized in public sources; CBA cumulative and KBL tail errors logged. No model change. P19 paper completed 11W17L; selected 4W3L; no group. Sina final score 106-97 added; independent provider reconciliation pending. CBA cumulative updated in place conceptually (new append-only version; not duplicate sample).",
+    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes. P19 partial audit: HT 7/7, FT 6/7, 11W15L2pending, selected 4W2L1pending. Tianjin-Jilin FT not finalized in public sources; CBA cumulative and KBL tail errors logged. No model change. P19 paper completed 11W17L; selected 4W3L; no group. Sina final score 106-97 added; independent provider reconciliation pending. CBA cumulative updated in place conceptually (new append-only version; not duplicate sample). P20 paper outcome complete: 9W7L, selected 3W1L, no group; 4/4 provider and public quarters match. P19 CBA FT 6/6 and KBL HT/FT match; CBA provider HT 0/6, no grading or sample changes. NBA G0 28 distinct fixtures; no strict primary or C1 admission, no model change. Warehouse remains pinned historical.",
     "latest_updates": [
       {
         "id": "P13",
@@ -45,13 +44,13 @@
       },
       {
         "id": "P19",
-        "path": "archive/research/B019/P19-final-paper-scoring-2.json",
-        "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+        "path": "archive/research/B019/P19-provider-reconciliation-3.json",
+        "blob_sha": "61b021510c522c726e901002fc97fcdf2e9e5757"
       },
       {
         "id": "P20",
-        "path": "archive/research/B020/R1-paper-engine-analysis.json",
-        "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+        "path": "archive/research/B020/P20-paper-scoring-1.json",
+        "blob_sha": "3168c373adcc67283df3aa49842a0b6369688069"
       }
     ],
     "batch_B015": {
@@ -89,7 +88,7 @@
       },
       "audit_path": "archive/research/B015-LIVE/P15-paper-scoring-1.json"
     },
-    "last_completed_paper": "P19",
+    "last_completed_paper": "P20",
     "paper_completed": [
       "P13",
       "P14",
@@ -97,7 +96,8 @@
       "P16",
       "P17",
       "P18",
-      "P19"
+      "P19",
+      "P20"
     ],
     "strict_validation_unresolved": {
       "P13": "Official HT/actual start for CBA; NBL late-freeze quarantine",
@@ -106,7 +106,8 @@
       "P16": "All results reconciled; six provider final period records and supplementary official final for seventh. Actual tipoff times secondary; original quote timestamp/bookmaker settlement and historical availability not verified; no strict primary admission.",
       "P17": "FT now matches archived CBA provider for all four; HT and quarters remain corroborated secondary results, provider period fetch fails (AssetFetchError). Actual tipoff, quote provenance and source independence unverified. No primary or C1 admission.",
       "P18": "12/12 provider final/period records and public quarters corroborated; tipoffs reported by secondary source after freeze, independent start and quote provenance not certified; no primary or C1 increment.",
-      "P19": "Paper outcome complete. Tianjin final Sina-only, other public results as archived; independent official provider, actual tipoffs, original quote publication and historical as-of provenance not certified. No primary or C1 increment."
+      "P19": "CBA FT provider confirmed 6/6 and KBL provider HT/FT 1/1; CBA provider HT 0/6 AssetFetchError; actual tipoff, original quote publication and historical as-of provenance not certified. No primary or C1 increment.",
+      "P20": "4/4 provider/public HT and FT match; freeze before all scheduled tipoffs. Actual starts, original quote publication/bookmaker terms, historical as-of and independent upstream lineage not certified; no primary or C1 increment."
     },
     "batch_B016": {
       "status": "PAPER_OUTCOME_COMPLETE",
@@ -208,7 +209,7 @@
       "primary_prospective_validation": false
     },
     "batch_B019": {
-      "status": "PAPER_OUTCOME_COMPLETE_SECONDARY_FINAL_RECONCILIATION_PENDING",
+      "status": "PAPER_COMPLETE_PROVIDER_FT_RECONCILED_CBA_HT_UNRESOLVED",
       "fixtures": 7,
       "markets": 28,
       "prices": 56,
@@ -240,10 +241,20 @@
       "postmortem_error_tracking_path": "ledger/error-tracking/P19-final-reconciliation-2.json",
       "primary_prospective_validation": false,
       "audit_path": "archive/research/B019/P19-final-paper-scoring-2.json",
-      "provider_final_reconciliation_pending": true
+      "provider_final_reconciliation_pending": false,
+      "provider_FT_confirmed": 7,
+      "provider_HT_confirmed": 1,
+      "provider_reconciliation": {
+        "path": "archive/research/B019/P19-provider-reconciliation-3.json",
+        "blob_sha": "61b021510c522c726e901002fc97fcdf2e9e5757"
+      },
+      "provider_reconciliation_error_tracking": {
+        "path": "ledger/error-tracking/P19-provider-reconciliation-3.json",
+        "blob_sha": "88e8a8f197595138b224dbfad800b97b3050cca9"
+      }
     },
     "batch_B020": {
-      "status": "PENDING_PAPER_AUDIT",
+      "status": "PAPER_OUTCOME_COMPLETE_PROVIDER_AND_PUBLIC_PERIODS_CORROBORATED",
       "fixtures": 4,
       "markets": 16,
       "prices": 32,
@@ -255,7 +266,30 @@
       "strict_validation_not_admitted": true,
       "history_HT_observations": 160,
       "history_FT_observations": 160,
-      "error_tracking_path": "ledger/error-tracking/B020-pre-analysis.json"
+      "error_tracking_path": "ledger/error-tracking/B020-pre-analysis.json",
+      "paper_counts": {
+        "W": 9,
+        "L": 7,
+        "P": 0,
+        "pending": 0
+      },
+      "selected_counts": {
+        "W": 3,
+        "L": 1,
+        "P": 0,
+        "pending": 0
+      },
+      "group_counts": {
+        "W": 0,
+        "L": 0,
+        "P": 0
+      },
+      "provider_HT_confirmed": 4,
+      "provider_FT_confirmed": 4,
+      "public_period_corroborated": 4,
+      "audit_path": "archive/research/B020/P20-paper-scoring-1.json",
+      "postmortem_error_tracking_path": "ledger/error-tracking/P20-postmortem.json",
+      "primary_prospective_validation": false
     }
   },
   "grade": "U",
@@ -525,6 +559,30 @@
     {
       "path": "ledger/error-tracking/B020-pre-analysis.json",
       "blob_sha": "25805722f06fdd36286ee40dcc0f27df620e7546"
+    },
+    {
+      "path": "archive/research/B020/P20-paper-scoring-1.json",
+      "blob_sha": "3168c373adcc67283df3aa49842a0b6369688069"
+    },
+    {
+      "path": "archive/research/B019/P19-provider-reconciliation-3.json",
+      "blob_sha": "61b021510c522c726e901002fc97fcdf2e9e5757"
+    },
+    {
+      "path": "ledger/error-tracking/P20-postmortem.json",
+      "blob_sha": "5d57881f4f6ea99c2e61aa5176508ea493be93f3"
+    },
+    {
+      "path": "ledger/error-tracking/P19-provider-reconciliation-3.json",
+      "blob_sha": "88e8a8f197595138b224dbfad800b97b3050cca9"
+    },
+    {
+      "path": "archive/daily/run-52464939111-1/2026-12-28/periods-NBA.json",
+      "blob_sha": "b9063b46ce40eb7222e4ba355f1c32f7d01d873e"
+    },
+    {
+      "path": "archive/daily/run-52464939111-1/2026-12-28/periods-CBA.json",
+      "blob_sha": "6ac99ffbb208278631f07ac9f1aedd6cf0436482"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
@@ -553,8 +611,8 @@
     "longitudinal_error_register": "ledger/error-tracking/2026-12-27-initial.json",
     "longitudinal_error_tracking_required": true,
     "longitudinal_error_latest": {
-      "path": "ledger/error-tracking/B017-pre-analysis.json",
-      "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
+      "path": "ledger/error-tracking/P20-postmortem.json",
+      "blob_sha": "5d57881f4f6ea99c2e61aa5176508ea493be93f3"
     }
   },
   "c20_progress": {
@@ -656,7 +714,7 @@
       "P15",
       "P16"
     ],
-    "next_action": "Audit B020 frozen outputs, track separate HT/FT absolute/signed/tail errors and compare B08 on comparable markets, preserve provenance and roster limitations. No automatic model change.",
+    "next_action": "G0: NBA 28/50 distinct fixtures; CBA 15/50 and KBL P19 single fixture unchanged. Next B021/P21; preserve open strict P13, P19 CBA HT source issue and P20 provenance limitations. Repair CBA period adapter; separate HT/FT total and margin tail research; no automatic model change.",
     "latest_events": [
       {
         "batch": "B017",
@@ -711,6 +769,18 @@
         "stage": "BEFORE_AND_DURING_ANALYSIS",
         "path": "ledger/error-tracking/B020-pre-analysis.json",
         "blob_sha": "25805722f06fdd36286ee40dcc0f27df620e7546"
+      },
+      {
+        "batch": "B019",
+        "stage": "DATA_OPERATIONS_RECONCILIATION",
+        "path": "ledger/error-tracking/P19-provider-reconciliation-3.json",
+        "blob_sha": "88e8a8f197595138b224dbfad800b97b3050cca9"
+      },
+      {
+        "batch": "B020",
+        "stage": "AFTER_RESULT",
+        "path": "ledger/error-tracking/P20-postmortem.json",
+        "blob_sha": "5d57881f4f6ea99c2e61aa5176508ea493be93f3"
       }
     ]
   }
