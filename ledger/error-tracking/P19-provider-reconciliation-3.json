@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "batch": "B019",
+  "postmortem": "P19",
+  "stage": "DATA_OPERATIONS_RECONCILIATION",
+  "parent_error_record": {
+    "path": "ledger/error-tracking/P19-final-reconciliation-2.json",
+    "blob_sha": "befcbc65e5c4983f38b0f2cf6b1675741a9a91a8"
+  },
+  "result": {
+    "path": "archive/research/B019/P19-provider-reconciliation-3.json",
+    "blob_sha": "61b021510c522c726e901002fc97fcdf2e9e5757"
+  },
+  "events": [
+    {
+      "event_id": "P19-REC3-E01",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00",
+      "stage": "DATA_OPERATIONS_RECONCILIATION",
+      "observed_at": "2026-12-29T14:56+07:00",
+      "batch": "B019",
+      "league": "CBA",
+      "fixture_id_or_process_scope": "6 distinct P19 CBA fixtures",
+      "observation": "FT confirmed 6/6; HT unavailable 6/6 (AssetFetchError).",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Observed source failure; root cause not established.",
+      "counterevidence": "All six FT scores match prior paper; no grade changes.",
+      "opportunity_denominator_if_known": {
+        "FT_matches": 6,
+        "HT_failures": 6,
+        "opportunities": 6,
+        "new_fixtures": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B019/P19-provider-reconciliation-3.json",
+        "blob_sha": "61b021510c522c726e901002fc97fcdf2e9e5757"
+      },
+      "followup_status": "OPEN_SOURCE_REPAIR"
+    },
+    {
+      "event_id": "P19-REC3-E02",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00",
+      "stage": "DATA_OPERATIONS_RECONCILIATION",
+      "observed_at": "2026-12-29T14:56+07:00",
+      "batch": "B019",
+      "league": "KBL",
+      "fixture_id_or_process_scope": "S49G01N123",
+      "observation": "Provider HT, FT and four quarters match P19.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Score match verified; no causal attribution.",
+      "counterevidence": "Confirms residual, not causal explanation.",
+      "opportunity_denominator_if_known": {
+        "matches": 1,
+        "opportunities": 1,
+        "new_fixtures": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B019/P19-provider-reconciliation-3.json",
+        "blob_sha": "61b021510c522c726e901002fc97fcdf2e9e5757"
+      },
+      "followup_status": "NO_GRADE_CHANGE"
+    }
+  ],
+  "review": {
+    "new_samples": 0,
+    "grade_changes": 0,
+    "primary_increment": 0,
+    "champion_changed": false
+  }
+}
