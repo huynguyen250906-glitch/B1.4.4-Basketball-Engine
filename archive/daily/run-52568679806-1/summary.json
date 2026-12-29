@@ -1,0 +1,227 @@
+{
+  "schema": 2,
+  "collected_at": "2026-12-29T16:55:09.360235+00:00",
+  "collection_started_at": "2026-12-29T16:55:09.360235+00:00",
+  "date_basis": "provider_calendar",
+  "expected_days": [
+    "2026-12-28",
+    "2026-12-29"
+  ],
+  "expected_leagues": [
+    "NBA",
+    "CBA",
+    "KBL",
+    "NBL"
+  ],
+  "results": {
+    "2026-12-28": {
+      "NBA": {
+        "status": "OK",
+        "rows": 4,
+        "sha256": "c47f9c27368548731f47e8e40a018447d835841a780389d3ae0d0f746a1391ea",
+        "observed_at": "2026-12-29T16:55:09.510315+00:00",
+        "available_at": null,
+        "attempts": [
+          {
+            "attempt": 1,
+            "started_at": "2026-12-29T16:55:09.360291+00:00",
+            "completed_at": "2026-12-29T16:55:09.510315+00:00",
+            "status": "OK",
+            "rows": 4
+          }
+        ]
+      },
+      "CBA": {
+        "status": "OK",
+        "rows": 6,
+        "sha256": "880e3046f2a327207fb98b17a8c067361ff04248f2caba65074a1789100bfd20",
+        "observed_at": "2026-12-29T16:55:10.433520+00:00",
+        "available_at": null,
+        "attempts": [
+          {
+            "attempt": 1,
+            "started_at": "2026-12-29T16:55:09.510599+00:00",
+            "completed_at": "2026-12-29T16:55:10.433520+00:00",
+            "status": "OK",
+            "rows": 6
+          }
+        ]
+      },
+      "KBL": {
+        "status": "OK",
+        "rows": 1,
+        "sha256": "f7cf04461724a5a14ebddffb39a60a7d51d2b3fc304317ba86680cf5442495d1",
+        "observed_at": "2026-12-29T16:55:11.091693+00:00",
+        "available_at": null,
+        "attempts": [
+          {
+            "attempt": 1,
+            "started_at": "2026-12-29T16:55:10.433739+00:00",
+            "completed_at": "2026-12-29T16:55:11.091693+00:00",
+            "status": "OK",
+            "rows": 1
+          }
+        ]
+      },
+      "NBL": {
+        "status": "EMPTY_UNVERIFIED",
+        "rows": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "observed_at": "2026-12-29T16:55:15.186207+00:00",
+        "available_at": null,
+        "attempts": [
+          {
+            "attempt": 1,
+            "started_at": "2026-12-29T16:55:11.091888+00:00",
+            "completed_at": "2026-12-29T16:55:11.144256+00:00",
+            "status": "EMPTY_UNVERIFIED",
+            "rows": 0
+          },
+          {
+            "attempt": 2,
+            "started_at": "2026-12-29T16:55:12.144403+00:00",
+            "completed_at": "2026-12-29T16:55:12.163572+00:00",
+            "status": "EMPTY_UNVERIFIED",
+            "rows": 0
+          },
+          {
+            "attempt": 3,
+            "started_at": "2026-12-29T16:55:15.163707+00:00",
+            "completed_at": "2026-12-29T16:55:15.186207+00:00",
+            "status": "EMPTY_UNVERIFIED",
+            "rows": 0
+          }
+        ]
+      }
+    },
+    "2026-12-29": {
+      "NBA": {
+        "status": "OK",
+        "rows": 9,
+        "sha256": "a91f8fd12397c8a4c350b182e2a292f9aef5f8b10eddf46e0027dbf8b3a99303",
+        "observed_at": "2026-12-29T16:55:15.236335+00:00",
+        "available_at": null,
+        "attempts": [
+          {
+            "attempt": 1,
+            "started_at": "2026-12-29T16:55:15.186446+00:00",
+            "completed_at": "2026-12-29T16:55:15.236335+00:00",
+            "status": "OK",
+            "rows": 9
+          }
+        ]
+      },
+      "CBA": {
+        "status": "OK",
+        "rows": 2,
+        "sha256": "9933df02c91ea2ea82f1f4b54483ec3533e3989ad44fad234d3cb800275b46a6",
+        "observed_at": "2026-12-29T16:55:15.453783+00:00",
+        "available_at": null,
+        "attempts": [
+          {
+            "attempt": 1,
+            "started_at": "2026-12-29T16:55:15.236582+00:00",
+            "completed_at": "2026-12-29T16:55:15.453783+00:00",
+            "status": "OK",
+            "rows": 2
+          }
+        ]
+      },
+      "KBL": {
+        "status": "OK",
+        "rows": 2,
+        "sha256": "3734f434eec622df9af2a3f264f59843f64dcf05d9e30ccbbd2c295cd36a4737",
+        "observed_at": "2026-12-29T16:55:15.584009+00:00",
+        "available_at": null,
+        "attempts": [
+          {
+            "attempt": 1,
+            "started_at": "2026-12-29T16:55:15.453997+00:00",
+            "completed_at": "2026-12-29T16:55:15.584009+00:00",
+            "status": "OK",
+            "rows": 2
+          }
+        ]
+      },
+      "NBL": {
+        "status": "OK",
+        "rows": 1,
+        "sha256": "4b6c886490642995ae6e1e3fffe3f5cfe487181f9b0ee4a32affa683d65f7da9",
+        "observed_at": "2026-12-29T16:55:15.621354+00:00",
+        "available_at": null,
+        "attempts": [
+          {
+            "attempt": 1,
+            "started_at": "2026-12-29T16:55:15.584229+00:00",
+            "completed_at": "2026-12-29T16:55:15.621354+00:00",
+            "status": "OK",
+            "rows": 1
+          }
+        ]
+      }
+    }
+  },
+  "timestamp_note": "observed_at is response receipt, not publication time. No strict as-of claim.",
+  "period_results": {
+    "2026-12-28": {
+      "NBA": {
+        "status": "OK",
+        "expected_finals": 4,
+        "reconciled": 4,
+        "sha256": "2539baed64d36d1572ff50dabb647ce8201a86a7b23685ec05e3aa647ba3d3d4",
+        "path": "archive/daily/run-52568679806-1/2026-12-28/periods-NBA.json"
+      },
+      "CBA": {
+        "status": "PARTIAL_UNVERIFIED",
+        "expected_finals": 6,
+        "reconciled": 0,
+        "sha256": "0a5efb27d5cc569f57a21b457f6eeac0cd3511f8c33331f2b4ff0de775554f14",
+        "path": "archive/daily/run-52568679806-1/2026-12-28/periods-CBA.json"
+      },
+      "KBL": {
+        "status": "OK",
+        "expected_finals": 1,
+        "reconciled": 1,
+        "sha256": "d1ae6d3304e22172ebae9aa1d9e59cae51120cc2d34f9fdf435c79cd6d0429c7",
+        "path": "archive/daily/run-52568679806-1/2026-12-28/periods-KBL.json"
+      },
+      "NBL": {
+        "status": "BASE_SOURCE_UNRESOLVED",
+        "expected_finals": null,
+        "reconciled": 0
+      }
+    },
+    "2026-12-29": {
+      "NBA": {
+        "status": "OK",
+        "expected_finals": 0,
+        "reconciled": 0,
+        "sha256": "fd007e7f42c22f48926820f05c513bec4fa76b9190c25762675d9597e8a0225f",
+        "path": "archive/daily/run-52568679806-1/2026-12-29/periods-NBA.json"
+      },
+      "CBA": {
+        "status": "PARTIAL_UNVERIFIED",
+        "expected_finals": 2,
+        "reconciled": 0,
+        "sha256": "f87bcf15c5f90fd28efd610bb20be2c4641a22a04d1f09b6076eb738d147c368",
+        "path": "archive/daily/run-52568679806-1/2026-12-29/periods-CBA.json"
+      },
+      "KBL": {
+        "status": "PARTIAL_UNVERIFIED",
+        "expected_finals": 2,
+        "reconciled": 1,
+        "sha256": "f9276c7644b61d131880e26cf06d214f187b6e692aa83061c736528507c80aa4",
+        "path": "archive/daily/run-52568679806-1/2026-12-29/periods-KBL.json"
+      },
+      "NBL": {
+        "status": "OK",
+        "expected_finals": 1,
+        "reconciled": 1,
+        "sha256": "f4e774b2150ba03a58bdbfeaa29c423a3aa8405ace8d10c8035fc4300baaea23",
+        "path": "archive/daily/run-52568679806-1/2026-12-29/periods-NBL.json"
+      }
+    }
+  },
+  "reconciled_period_records": 7,
+  "collection_completed_at": "2026-12-29T16:56:12.079300+00:00"
+}
