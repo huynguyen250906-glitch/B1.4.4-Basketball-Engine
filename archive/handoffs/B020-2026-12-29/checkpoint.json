@@ -1,0 +1,2608 @@
+{
+  "schema": "B1.4.4-handoff-checkpoint-2",
+  "checkpoint_id": "B1.4.4-B020-2026-12-29",
+  "date_vn": "2026-12-29",
+  "request_time_vn": "09:44 (provided local time)",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "repository": "titnguyendinh3105-pixel/B1.4.4-Basketball-Engine",
+  "source_commit": "4ac7dfcd31b55d36cb1102ce161399e98e272017",
+  "source_tree": "4df3e496c9ff2d2a25018e2bd443d0384b2f87fa",
+  "source_manifest": "archive/handoffs/B020-2026-12-29/manifest.json",
+  "detail_bundle": "archive/handoffs/B020-2026-12-29/B020-detail.json",
+  "previous_checkpoint": {
+    "path": "archive/handoffs/P12-2026-12-25/checkpoint.json",
+    "blob_sha": "32896418253acdd43e819182bc84d246cc65d266"
+  },
+  "state_ref": {
+    "path": "STATE.json",
+    "blob_sha": "e9d604e0266778685242269184f72b0d6262c917"
+  },
+  "current_state": {
+    "schema": 1,
+    "sport": "basketball",
+    "champion": "B1.4.4",
+    "challenger": "B1.4.4-C1",
+    "deployment_status": "ARCHIVE_REPLAY_AND_COLLECTOR_AUDIT_CODE_NOT_LIVE_PIPELINE",
+    "last_archived_batch": "B020",
+    "postmortems": {
+      "last_completed": "P12",
+      "open": [
+        "P13",
+        "P20"
+      ],
+      "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes. P19 partial audit: HT 7/7, FT 6/7, 11W15L2pending, selected 4W2L1pending. Tianjin-Jilin FT not finalized in public sources; CBA cumulative and KBL tail errors logged. No model change. P19 paper completed 11W17L; selected 4W3L; no group. Sina final score 106-97 added; independent provider reconciliation pending. CBA cumulative updated in place conceptually (new append-only version; not duplicate sample).",
+      "latest_updates": [
+        {
+          "id": "P13",
+          "path": "archive/research/B013/P13-result-reconciliation-4.json",
+          "blob_sha": "ebe66aa2434450774b7099507e6a58d8aaa6441b"
+        },
+        {
+          "id": "P14",
+          "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+          "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+        },
+        {
+          "id": "P15",
+          "path": "archive/research/B015-LIVE/P15-paper-scoring-1.json",
+          "blob_sha": "31f1788bbd5cc1e4ed51924a8cd99b6a9825ef8f"
+        },
+        {
+          "id": "P16",
+          "path": "archive/research/B016/P16-paper-scoring-1.json",
+          "blob_sha": "cbaf8ab6f2340db4d36671a3faca735f0a5bf618"
+        },
+        {
+          "id": "P17",
+          "path": "archive/research/B017/P17-provider-FT-reconciliation-2.json",
+          "blob_sha": "8bf8b41c0662029a64303782d02a3436d6bde2c4"
+        },
+        {
+          "id": "P18",
+          "path": "archive/research/B018/P18-paper-scoring-1.json",
+          "blob_sha": "c4fbdfd07a55ef295d1aaa44062d8c2c0b557d78"
+        },
+        {
+          "id": "P19",
+          "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+          "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+        },
+        {
+          "id": "P20",
+          "path": "archive/research/B020/R1-paper-engine-analysis.json",
+          "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+        }
+      ],
+      "batch_B015": {
+        "status": "PAPER_OUTCOME_COMPLETE_AUTHORIZED_EXCEPTION",
+        "fixtures": 3,
+        "markets": 12,
+        "original_directions_commit": "b9949f2e4127fe7c5c8c899ab19326a336dd0515",
+        "original_directions_lock": "2026-12-26T11:39:09Z",
+        "addendum_commit": "7aecd69712a0c1fb80360d4536f62c790e48ef77",
+        "addendum_lock": "2026-12-26T12:27:18Z",
+        "original_highlighted_markers": 2,
+        "late_additional_marker": 1,
+        "groups": 0,
+        "primary_prospective_validation": false,
+        "note": "Audit all original 12 forecasts under user-authorized exception; do not backdate selection; G01 M01 addendum marker separate from initial selection evaluation. No global timing rule changes.",
+        "paper_counts": {
+          "W": 3,
+          "L": 9,
+          "P": 0
+        },
+        "selected_counts": {
+          "W": 0,
+          "L": 3,
+          "P": 0
+        },
+        "original_highlighted_counts": {
+          "W": 0,
+          "L": 2,
+          "P": 0
+        },
+        "late_marker_counts": {
+          "W": 0,
+          "L": 1,
+          "P": 0
+        },
+        "audit_path": "archive/research/B015-LIVE/P15-paper-scoring-1.json"
+      },
+      "last_completed_paper": "P19",
+      "paper_completed": [
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19"
+      ],
+      "strict_validation_unresolved": {
+        "P13": "Official HT/actual start for CBA; NBL late-freeze quarantine",
+        "P14": "Original quote provenance and actual bookmaker terms absent; start times reported by secondary source; not a new validated C1 cohort",
+        "P15": "Authorized timing exception, not strict pre-match; no new primary admission",
+        "P16": "All results reconciled; six provider final period records and supplementary official final for seventh. Actual tipoff times secondary; original quote timestamp/bookmaker settlement and historical availability not verified; no strict primary admission.",
+        "P17": "FT now matches archived CBA provider for all four; HT and quarters remain corroborated secondary results, provider period fetch fails (AssetFetchError). Actual tipoff, quote provenance and source independence unverified. No primary or C1 admission.",
+        "P18": "12/12 provider final/period records and public quarters corroborated; tipoffs reported by secondary source after freeze, independent start and quote provenance not certified; no primary or C1 increment.",
+        "P19": "Paper outcome complete. Tianjin final Sina-only, other public results as archived; independent official provider, actual tipoffs, original quote publication and historical as-of provenance not certified. No primary or C1 increment."
+      },
+      "batch_B016": {
+        "status": "PAPER_OUTCOME_COMPLETE",
+        "fixtures": 7,
+        "markets": 28,
+        "markers": 7,
+        "groups": 1,
+        "freeze_commit": "4baed29a0f794e097af59ba88e02068cfa041acb",
+        "freeze_commit_at": "2026-12-26T18:21:59Z",
+        "actual_tipoff_verification_pending": true,
+        "strict_validation_not_admitted": true,
+        "paper_counts": {
+          "W": 16,
+          "L": 11,
+          "P": 1
+        },
+        "selected_counts": {
+          "W": 4,
+          "L": 3,
+          "P": 0
+        },
+        "group_counts": {
+          "W": 0,
+          "L": 1,
+          "P": 0
+        },
+        "actual_tipoff_reported_all_7": true,
+        "audit_path": "archive/research/B016/P16-paper-scoring-1.json",
+        "primary_prospective_validation": false
+      },
+      "batch_B017": {
+        "status": "PAPER_OUTCOME_COMPLETE_SECONDARY_CORROBORATED",
+        "fixtures": 4,
+        "markets": 16,
+        "markers": 4,
+        "groups": 1,
+        "freeze_commit": "f8c622bb1edee4ea8c0320cab39a08e67813ba9a",
+        "freeze_commit_at": "2026-12-27T10:46:53Z",
+        "actual_tipoff_verification_pending": true,
+        "strict_validation_not_admitted": true,
+        "error_tracking_path": "ledger/error-tracking/B017-pre-analysis.json",
+        "paper_counts": {
+          "W": 10,
+          "L": 5,
+          "P": 1
+        },
+        "selected_counts": {
+          "W": 2,
+          "L": 2,
+          "P": 0
+        },
+        "group_counts": {
+          "W": 0,
+          "L": 1,
+          "P": 0
+        },
+        "audit_path": "archive/research/B017/P17-paper-scoring-1.json",
+        "postmortem_error_tracking_path": "ledger/error-tracking/P17-postmortem.json",
+        "primary_prospective_validation": false,
+        "provider_FT_reconciliation": {
+          "path": "archive/research/B017/P17-provider-FT-reconciliation-2.json",
+          "blob_sha": "8bf8b41c0662029a64303782d02a3436d6bde2c4"
+        },
+        "provider_FT_confirmed": 4,
+        "provider_HT_confirmed": 0
+      },
+      "batch_B018": {
+        "status": "PAPER_OUTCOME_COMPLETE_PROVIDER_AND_PUBLIC_PERIODS_CORROBORATED",
+        "fixtures": 12,
+        "markets": 48,
+        "prices": 96,
+        "markers": 12,
+        "groups": 1,
+        "freeze_commit": "e8258e9ffadd697b9efd2a82c2c0a8ab6b1e41f2",
+        "freeze_commit_at": "2026-12-27T19:19:28Z",
+        "actual_tipoff_verification_pending": true,
+        "strict_validation_not_admitted": true,
+        "error_tracking_path": "ledger/error-tracking/B018-pre-analysis.json",
+        "history_HT_observations": 480,
+        "history_FT_observations": 480,
+        "paper_counts": {
+          "W": 22,
+          "L": 26,
+          "P": 0
+        },
+        "selected_counts": {
+          "W": 4,
+          "L": 8,
+          "P": 0
+        },
+        "group_counts": {
+          "W": 0,
+          "L": 1,
+          "P": 0
+        },
+        "actual_tipoff_reported_all_12": true,
+        "audit_path": "archive/research/B018/P18-paper-scoring-1.json",
+        "postmortem_error_tracking_path": "ledger/error-tracking/P18-postmortem.json",
+        "primary_prospective_validation": false
+      },
+      "batch_B019": {
+        "status": "PAPER_OUTCOME_COMPLETE_SECONDARY_FINAL_RECONCILIATION_PENDING",
+        "fixtures": 7,
+        "markets": 28,
+        "prices": 56,
+        "markers": 7,
+        "groups": 0,
+        "freeze_commit": "197936415268ec4ce2d3c681d7053a26aa9e6d2f",
+        "freeze_commit_at": "2026-12-28T08:03:58Z",
+        "actual_tipoff_verification_pending": true,
+        "strict_validation_not_admitted": true,
+        "history_HT_observations": 264,
+        "history_FT_observations": 264,
+        "strict20_60_pairs": 0,
+        "error_tracking_path": "ledger/error-tracking/B019-pre-analysis.json",
+        "paper_counts": {
+          "W": 11,
+          "L": 17,
+          "P": 0,
+          "pending": 0
+        },
+        "selected_counts": {
+          "W": 4,
+          "L": 3,
+          "P": 0,
+          "pending": 0
+        },
+        "HT_verified_public": 7,
+        "FT_verified_public": 7,
+        "partial_audit_path": "archive/research/B019/P19-partial-1.json",
+        "postmortem_error_tracking_path": "ledger/error-tracking/P19-final-reconciliation-2.json",
+        "primary_prospective_validation": false,
+        "audit_path": "archive/research/B019/P19-final-paper-scoring-2.json",
+        "provider_final_reconciliation_pending": true
+      },
+      "batch_B020": {
+        "status": "PENDING_PAPER_AUDIT",
+        "fixtures": 4,
+        "markets": 16,
+        "prices": 32,
+        "markers": 4,
+        "groups": 0,
+        "freeze_commit": "3faba72aaa48dcdb1fb2038a56e7999248023701",
+        "freeze_commit_at": "2026-12-28T19:49:20Z",
+        "actual_tipoff_verification_pending": true,
+        "strict_validation_not_admitted": true,
+        "history_HT_observations": 160,
+        "history_FT_observations": 160,
+        "error_tracking_path": "ledger/error-tracking/B020-pre-analysis.json"
+      }
+    },
+    "grade": "U",
+    "model": {
+      "fitted": false,
+      "calibrated": false,
+      "validated": false,
+      "weights_changed": false
+    },
+    "rules": {
+      "automatic_base_minutes": 180,
+      "automatic_extension_minutes": 30,
+      "manual_scope": "all supplied not-started fixtures",
+      "defer_only_explicit": true,
+      "leagues": [
+        "NBA",
+        "CBA",
+        "KBL",
+        "NBL"
+      ],
+      "periods": [
+        "HT",
+        "FT"
+      ],
+      "markets": [
+        "total",
+        "handicap"
+      ],
+      "group_legs": 3,
+      "group_limit": "min(ceil(N/5),floor(N/3),floor(eligible/3)); do not force",
+      "output": [
+        "research markers first",
+        "all markets",
+        "group or explicit no group",
+        "limits",
+        "verified storage"
+      ],
+      "postmortem": "P.1-P.9; selected and unselected; preserve old revisions",
+      "no_paid_odds_api": true,
+      "keep_odds_original": true
+    },
+    "references": [
+      {
+        "path": "archive/handoffs/P12-2026-12-25/checkpoint.json",
+        "blob_sha": "32896418253acdd43e819182bc84d246cc65d266"
+      },
+      {
+        "path": "B1.4.4_C1_SPEC.json",
+        "blob_sha": "13cb19d1739b73a35de6c5c28661460e7cfd4e79"
+      },
+      {
+        "path": "archive/research/B014/manual-upload-scope-addendum.json",
+        "blob_sha": "b231d360f9cb4cc4cd39ea7a2e374586f74181a7"
+      },
+      {
+        "path": "archive/research/B013/P13-freeze-audit-addendum.json",
+        "blob_sha": "38b8c40c4ad95a6b7efa48741c2e8acf6abe06b2"
+      },
+      {
+        "path": "archive/research/B013/P13-CBA-scoring-2.json",
+        "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+      },
+      {
+        "path": "archive/research/B014/R3-engine-reanalysis.json",
+        "blob_sha": "8a591bdb388969356fb6e4c27ea3aaf4bc78347c"
+      },
+      {
+        "path": "archive/research/B013/R1-NBL-paper-diagnostic.json",
+        "blob_sha": "85f5894db96281c6f1d0377555e20d8991edfc73"
+      },
+      {
+        "path": "archive/research/B013/R2-CBA-paper-diagnostic.json",
+        "blob_sha": "99a6957131847f3bf2b6938d7820fc7f5765f7a0"
+      },
+      {
+        "path": "archive/research/B014/R1-NYK-SAS-paper-diagnostic.json",
+        "blob_sha": "168259718bc4a027f49af7b48d344d7e461d3fab"
+      },
+      {
+        "path": "archive/research/B014/R2-remaining-NBA-paper-diagnostic.json",
+        "blob_sha": "5bdbede34e1fc2f9461ae2ab8a087277e8d285ad"
+      },
+      {
+        "path": "archive/daily/run-51817017790-1/2026-12-25/CBA.json",
+        "blob_sha": "7a2a8342d64d2ae5e3a7067eed42a657e6be4c54"
+      },
+      {
+        "path": "archive/daily/run-51817017790-1/2026-12-25/NBL.json",
+        "blob_sha": "caea0abf6fd8f9f5040bb568f47364049a17d85e"
+      },
+      {
+        "path": "archive/research/B014/2026-12-25-NBA-user-snapshot.json",
+        "blob_sha": "e4b171a1a4889175e6e430a9a29446f115b43554"
+      },
+      {
+        "path": "archive/research/B014/R3-primary-evidence.json",
+        "blob_sha": "e9940e7c4b0d6f6ec67865ada0ac70f5d21e9c98"
+      },
+      {
+        "path": "archive/research/B014/R3-primary-boxes-01.json",
+        "blob_sha": "d9bf514283dd46e7fa2a4948098a7b7f3864e87d"
+      },
+      {
+        "path": "archive/research/B014/R3-primary-boxes-02.json",
+        "blob_sha": "2b6508926b42dded88f068d8efcd588736c5016b"
+      },
+      {
+        "path": "archive/research/B013/P13-provider-FT-reconciliation-3.json",
+        "blob_sha": "12a56f0041649e039a1375f98367e5eabce92c70"
+      },
+      {
+        "path": "archive/research/B014/P14-partial-1.json",
+        "blob_sha": "a129e636ee498e18e93a8004df03308e877f43f8"
+      },
+      {
+        "path": "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+        "blob_sha": "2901b2f6d9d931958a8325d7062567b19e0e3079"
+      },
+      {
+        "path": "archive/research/B015-LIVE/R1-user-authorized-exception-addendum.json",
+        "blob_sha": "ff952a90c2d7a210e693d97a8ecee38e3fde6a6c"
+      },
+      {
+        "path": "archive/research/B013/P13-result-reconciliation-4.json",
+        "blob_sha": "ebe66aa2434450774b7099507e6a58d8aaa6441b"
+      },
+      {
+        "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+        "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+      },
+      {
+        "path": "archive/research/B015-LIVE/P15-paper-scoring-1.json",
+        "blob_sha": "31f1788bbd5cc1e4ed51924a8cd99b6a9825ef8f"
+      },
+      {
+        "path": "archive/research/B016/2026-12-27-NBA-user-snapshot.json",
+        "blob_sha": "9bed3cfac910a5afc7d328851ff53be8de118119"
+      },
+      {
+        "path": "archive/research/B016/R1-history-assembly.json",
+        "blob_sha": "0aa86c466f817555e7e4e621fa5eddada9010ed6"
+      },
+      {
+        "path": "archive/research/B016/R1-computed-evidence.json",
+        "blob_sha": "ab935908f97e916debe7dcbc723887ac486127a5"
+      },
+      {
+        "path": "archive/research/B016/R1-paper-engine-analysis.json",
+        "blob_sha": "86c494118baf42c5e10e212bdeb89aaa1622c499"
+      },
+      {
+        "path": "archive/research/B016/P16-paper-scoring-1.json",
+        "blob_sha": "cbaf8ab6f2340db4d36671a3faca735f0a5bf618"
+      },
+      {
+        "path": "ledger/error-tracking/2026-12-27-initial.json",
+        "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+      },
+      {
+        "path": "archive/research/B017/2026-12-27-CBA-user-snapshot.json",
+        "blob_sha": "22edfa128d7ce767d99e1b63a2fc3f2133cdde5a"
+      },
+      {
+        "path": "archive/research/B017/R1-history.json",
+        "blob_sha": "774eb9ec4b03de8b8c456f1ab8abf855b3697ad4"
+      },
+      {
+        "path": "archive/research/B017/R1-computed-evidence.json",
+        "blob_sha": "04a52d8ddb8c1a9e66be8f7fd58d69dfbbfb7f5c"
+      },
+      {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      {
+        "path": "ledger/error-tracking/B017-pre-analysis.json",
+        "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
+      },
+      {
+        "path": "archive/research/B017/P17-paper-scoring-1.json",
+        "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+      },
+      {
+        "path": "ledger/error-tracking/P17-postmortem.json",
+        "blob_sha": "6a13f39eafb87e6bf74d6d6a5862b9abd7866d21"
+      },
+      {
+        "path": "archive/research/B018/2026-12-28-NBA-user-snapshot.json",
+        "blob_sha": "58e9a5cd4476a95f774e7766925f33292bebcfb5"
+      },
+      {
+        "path": "archive/research/B018/R1-history.json",
+        "blob_sha": "96edd60a90c050e40b9550233dc838d0c39f3567"
+      },
+      {
+        "path": "archive/research/B018/R1-paper-engine-analysis.json",
+        "blob_sha": "e7f397e62685c643dd1a3d35bb97c8f4ba177e7c"
+      },
+      {
+        "path": "ledger/error-tracking/B018-pre-analysis.json",
+        "blob_sha": "9596187b2826e9999b42fd776fc6041c224c7e21"
+      },
+      {
+        "path": "archive/research/B018/P18-paper-scoring-1.json",
+        "blob_sha": "c4fbdfd07a55ef295d1aaa44062d8c2c0b557d78"
+      },
+      {
+        "path": "ledger/error-tracking/P18-postmortem.json",
+        "blob_sha": "1bd4cd991c7c17377cb801c34f68f80c184f2100"
+      },
+      {
+        "path": "archive/research/B017/P17-provider-FT-reconciliation-2.json",
+        "blob_sha": "8bf8b41c0662029a64303782d02a3436d6bde2c4"
+      },
+      {
+        "path": "ledger/error-tracking/2026-12-28-CBA-period-recheck.json",
+        "blob_sha": "bade32c6565a0753d09d68916d0249039a42c02b"
+      },
+      {
+        "path": "archive/research/B019/2026-12-28-user-snapshot.json",
+        "blob_sha": "c53209cc7e642ebdd1398cc0fe9573501048f82d"
+      },
+      {
+        "path": "archive/research/B019/R1-history.json",
+        "blob_sha": "b0cd95c3fb257e5ff46094da288dcb61e1f32c26"
+      },
+      {
+        "path": "archive/research/B019/R1-history-verified.json",
+        "blob_sha": "484b25aee19bf8fcc492cb172113ce7bcdcaf1a5"
+      },
+      {
+        "path": "archive/research/B019/R1-paper-engine-analysis.json",
+        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+      },
+      {
+        "path": "ledger/error-tracking/B019-pre-analysis.json",
+        "blob_sha": "b4d31df34e5e4ebd13f7271284b66c986143db14"
+      },
+      {
+        "path": "archive/research/B019/P19-partial-1.json",
+        "blob_sha": "a1de137c5b34e65533ceb8b0255121f4bbccddde"
+      },
+      {
+        "path": "ledger/error-tracking/P19-partial-1.json",
+        "blob_sha": "a30968be61c80d77d35bf588b33501e664f8b627"
+      },
+      {
+        "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+        "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+      },
+      {
+        "path": "ledger/error-tracking/P19-final-reconciliation-2.json",
+        "blob_sha": "befcbc65e5c4983f38b0f2cf6b1675741a9a91a8"
+      },
+      {
+        "path": "archive/research/B020/2026-12-29-NBA-user-snapshot.json",
+        "blob_sha": "09f4647490feff35d7012bfd20f33c7102d8526d"
+      },
+      {
+        "path": "archive/research/B020/R1-history.json",
+        "blob_sha": "71b80230af847b0d02018607f96db52fba3785ad"
+      },
+      {
+        "path": "archive/research/B020/R1-paper-engine-analysis.json",
+        "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+      },
+      {
+        "path": "ledger/error-tracking/B020-pre-analysis.json",
+        "blob_sha": "25805722f06fdd36286ee40dcc0f27df620e7546"
+      }
+    ],
+    "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
+    "common_core_test_count": 38,
+    "status_note": "Technical archive and provider adapters plus retrospective NBA FT point research; CBA period source unresolved, live collector and full operational pipeline not certified, no model promotion, no primary cohort increment.",
+    "controls": {
+      "run_contract": "engine/run-contract.mjs",
+      "core": "engine/c20-core.mjs",
+      "legacy_audit": "ledger/legacy-audit.json",
+      "preflight_required_for_future_reports": true,
+      "automatic_pipeline_integration": false,
+      "strict_identity": "engine/strict-evidence.mjs",
+      "archive_replay": "tests/archive-replay.test.mjs",
+      "registered_manual_replay": "engine/audit-registered-runs.mjs",
+      "collector_inventory": "engine/collector-inventory.mjs",
+      "recent_ledger_replay": "engine/export-ledger.mjs",
+      "recent_warehouse": "engine/materialize-research-db.py",
+      "collector_retry": "engine/collect-daily.py",
+      "historical_replay": "engine/export-historical.mjs",
+      "score_archive": "engine/export-score-archive.mjs",
+      "period_archive": "engine/period_archive.py",
+      "provider_probe": "engine/provider-period-smoke.py",
+      "historical_backfill": "engine/nba_backfill.py",
+      "point_baseline": "engine/point-baseline.mjs",
+      "retrospective_point_research": "engine/point_research.py",
+      "longitudinal_error_register": "ledger/error-tracking/2026-12-27-initial.json",
+      "longitudinal_error_tracking_required": true,
+      "longitudinal_error_latest": {
+        "path": "ledger/error-tracking/B017-pre-analysis.json",
+        "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
+      }
+    },
+    "c20_progress": {
+      "scope": "basketball",
+      "C20_1": "REGISTERED_ARCHIVE_REPLAY_ADAPTER",
+      "C20_2": "PERIOD_ADAPTERS_PROBED_3_OF_4_NBA_THREE_SEASON_RETROSPECTIVE_BACKFILL_CBA_UNRESOLVED",
+      "C20_3": "HISTORICAL_AND_RECENT_DUCKDB_PLUS_PINNED_SCORE_ARCHIVE",
+      "C20_4": "RECONSTRUCTED_BASELINE_AND_RETROSPECTIVE_NBA_FT_RIDGE_EXPERIMENT",
+      "C20_5": "RETROSPECTIVE_POINT_INTERVALS_MEASURED_NO_MARKET_PROBABILITY_CALIBRATION",
+      "C20_6": "PAIRED_RETROSPECTIVE_POINT_COMPARISON_ONLY",
+      "C20_7": "NOT_ELIGIBLE",
+      "model_change": false
+    },
+    "c20_foundation_evidence": {
+      "scope": "basketball",
+      "tested_commit": "972c57d6dcd2a1485752bb2b3114fee71a798d0b",
+      "workflows": {
+        "integrity": 52003126889,
+        "warehouse": 52003126906,
+        "provider_probe": 52003126997,
+        "historical_point_research": 52003126983
+      },
+      "provider_probe": {
+        "NBA": "RECONCILED_ONE_FIXTURE",
+        "NBL": "RECONCILED_ONE_FIXTURE",
+        "KBL": "RECONCILED_ONE_FIXTURE",
+        "CBA": "SOURCE_FAILED_ASSET_FETCH_ERROR"
+      },
+      "archive": {
+        "recent_rows": 104,
+        "older_diagnostics": 179,
+        "older_published_decisions": 50,
+        "counterfactual_quotes": 416,
+        "score_games": 302,
+        "score_HT": 280,
+        "team_period_boxes": 2172,
+        "player_period_boxes": 9402,
+        "missing_player_ids": 9402
+      },
+      "backfill": {
+        "season_starts": [
+          2022,
+          2023,
+          2024
+        ],
+        "games": 3690,
+        "expected_count_match": true,
+        "independent_calendar_verified": false,
+        "as_of_verified": false
+      },
+      "point_research": {
+        "test_season_start": 2024,
+        "n": 765,
+        "MAE": {
+          "league_average": 15.567587445712384,
+          "A1_reconstructed": 14.431498599439777,
+          "opponent_adjusted": 14.219628544637159,
+          "ridge": 14.208793379422914
+        },
+        "paired_ridge_minus_A1": -0.22270522001686185,
+        "day_cluster_bootstrap_95pct": [
+          -0.4483559679851681,
+          -0.004812947670258962
+        ],
+        "interval_coverage": {
+          "80": 0.8209150326797385,
+          "90": 0.9084967320261438
+        },
+        "interval_mean_width": {
+          "80": 47.74076367261195,
+          "90": 59.93383857070767
+        },
+        "market_comparison": null,
+        "primary_eligible": 0,
+        "promotion_eligible": false
+      },
+      "remaining": [
+        "Actual scheduled collector execution after merge",
+        "CBA HT source repair and source independence",
+        "Verified actual start and publication timestamps",
+        "Complete current-season calendar and historical price provenance",
+        "Normalize player IDs and quantify lineup/rotation effects",
+        "Integrate preflight/postmortem into routine runner and append future ledger records",
+        "Prospective paired comparison, market probability calibration and ablation",
+        "Recover missing originals and normalize older research groups"
+      ],
+      "notes": "All findings are code/data research evidence, not claims of verified odds, prospective model accuracy, or promotion. Existing official model flags unchanged."
+    },
+    "longitudinal_error_tracking": {
+      "status": "POLICY_AND_SEED_REGISTER_AVAILABLE_NOT_AUTOMATED",
+      "current_register": {
+        "path": "ledger/error-tracking/2026-12-27-initial.json",
+        "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+      },
+      "scope": "Pre-analysis, analysis, data operations, postmortem and longitudinal review",
+      "seed_batches": [
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "next_action": "Audit B020 frozen outputs, track separate HT/FT absolute/signed/tail errors and compare B08 on comparable markets, preserve provenance and roster limitations. No automatic model change.",
+      "latest_events": [
+        {
+          "batch": "B017",
+          "stage": "BEFORE_AND_DURING_ANALYSIS",
+          "path": "ledger/error-tracking/B017-pre-analysis.json",
+          "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
+        },
+        {
+          "batch": "B017",
+          "stage": "AFTER_RESULT",
+          "path": "ledger/error-tracking/P17-postmortem.json",
+          "blob_sha": "6a13f39eafb87e6bf74d6d6a5862b9abd7866d21"
+        },
+        {
+          "batch": "B018",
+          "stage": "BEFORE_AND_DURING_ANALYSIS",
+          "path": "ledger/error-tracking/B018-pre-analysis.json",
+          "blob_sha": "9596187b2826e9999b42fd776fc6041c224c7e21"
+        },
+        {
+          "batch": "B018",
+          "stage": "AFTER_RESULT",
+          "path": "ledger/error-tracking/P18-postmortem.json",
+          "blob_sha": "1bd4cd991c7c17377cb801c34f68f80c184f2100"
+        },
+        {
+          "batch": "B017",
+          "stage": "DATA_OPERATIONS",
+          "path": "ledger/error-tracking/2026-12-28-CBA-period-recheck.json",
+          "blob_sha": "bade32c6565a0753d09d68916d0249039a42c02b"
+        },
+        {
+          "batch": "B019",
+          "stage": "BEFORE_AND_DURING_ANALYSIS",
+          "path": "ledger/error-tracking/B019-pre-analysis.json",
+          "blob_sha": "b4d31df34e5e4ebd13f7271284b66c986143db14"
+        },
+        {
+          "batch": "B019",
+          "stage": "AFTER_RESULT_PARTIAL",
+          "path": "ledger/error-tracking/P19-partial-1.json",
+          "blob_sha": "a30968be61c80d77d35bf588b33501e664f8b627"
+        },
+        {
+          "batch": "B019",
+          "stage": "AFTER_RESULT_RECONCILIATION",
+          "path": "ledger/error-tracking/P19-final-reconciliation-2.json",
+          "blob_sha": "befcbc65e5c4983f38b0f2cf6b1675741a9a91a8"
+        },
+        {
+          "batch": "B020",
+          "stage": "BEFORE_AND_DURING_ANALYSIS",
+          "path": "ledger/error-tracking/B020-pre-analysis.json",
+          "blob_sha": "25805722f06fdd36286ee40dcc0f27df620e7546"
+        }
+      ]
+    }
+  },
+  "precedence": [
+    "For current operations re-read STATE.json on main and pinned original records; this checkpoint describes state at source commit, not current scoreboard.",
+    "Older MASTER, P12 checkpoint and 2026-12-23 protocol are historical. Latest STATE manual/automatic scope overrides old +120 minute rule.",
+    "last_completed P12 is historical pointer; last_completed_paper P19; P13 strict audit and P20 research audit remain open. Do not replay P19 as new.",
+    "controls.longitudinal_error_latest remains a stale B017 convenience pointer; use longitudinal_error_tracking.latest_events, latest B020. Export does not change STATE."
+  ],
+  "read_order": [
+    "archive/handoffs/B020-2026-12-29/checkpoint.json",
+    "STATE.json",
+    "archive/handoffs/B020-2026-12-29/B020-detail.json",
+    "ledger/error-tracking/2026-12-27-initial.json",
+    "ledger/error-tracking/P18-postmortem.json",
+    "ledger/error-tracking/P19-final-reconciliation-2.json",
+    "ledger/error-tracking/B020-pre-analysis.json",
+    "B1.4.4_C1_SPEC.json",
+    "docs/C20-foundation-checkpoint.md",
+    "archive/handoffs/B020-2026-12-29/manifest.json"
+  ],
+  "rules": {
+    "current": {
+      "automatic_base_minutes": 180,
+      "automatic_extension_minutes": 30,
+      "manual_scope": "all supplied not-started fixtures",
+      "defer_only_explicit": true,
+      "leagues": [
+        "NBA",
+        "CBA",
+        "KBL",
+        "NBL"
+      ],
+      "periods": [
+        "HT",
+        "FT"
+      ],
+      "markets": [
+        "total",
+        "handicap"
+      ],
+      "group_legs": 3,
+      "group_limit": "min(ceil(N/5),floor(N/3),floor(eligible/3)); do not force",
+      "output": [
+        "research markers first",
+        "all markets",
+        "group or explicit no group",
+        "limits",
+        "verified storage"
+      ],
+      "postmortem": "P.1-P.9; selected and unselected; preserve old revisions",
+      "no_paid_odds_api": true,
+      "keep_odds_original": true
+    },
+    "legacy_P12_rule_reference": {
+      "path": "archive/handoffs/P12-2026-12-25/checkpoint.json",
+      "blob_sha": "32896418253acdd43e819182bc84d246cc65d266"
+    },
+    "workflow": [
+      "Direct odds upload: all supplied not-started fixtures in current turn unless explicit defer; standalone [phân tích]: +180 min, up to +30 min extension as defined in latest STATE. No new pregame forecast after start. P15 authorized timing exception is separate, no general waiver.",
+      "Use latest approved Champion after each audit; Challenger only separately evaluated. Alert prominently when version genuinely advances to B1.5/B1.6; no automatic promotion.",
+      "Use 7 and 20 within 60 days; label non-strict fallback separately; never infer HT from FT/2. Confirm actual availability as-of; no future data.",
+      "Keep original quote prices/line, timestamp and bookmaker if known; unknown remains unknown. No paid odds API, no invented HAR/PLAY/KU execution; no incompatible source mixing.",
+      "R1 early input, R2 only in a separately executed pre-start turn if information changes; preserve R1, same fixture paired. No background work.",
+      "Postmortem P1–P9; preserve forecast and original price; separate paper from strict primary, W/L/P/PENDING, selected and unselected, no duplicate fixtures or retroactive grouping.",
+      "Read accumulated error events before every analysis; count recurrence over opportunities by league, period, version; classify verified technical/data defects, model/analysis gaps, objective events, natural variance, mixed and unresolved. Correct reproducible technical faults with tests, do not infer cause from final outcome.",
+      "Keep F1.5 separate; no cross-engine updates. Do not invent exact context utilization; checkpoint before loss of continuity."
+    ],
+    "historical_module_definitions": {
+      "B00": {
+        "name": "Data Quality Control / Kiem soat chat luong du lieu",
+        "subsystems": {
+          "01": "Xac minh danh sach cau thu hien tai va active roster theo ngay",
+          "02": "Chuyen nhuong, ky hop dong, waivers, trade pending, debut",
+          "03": "Bao cao chan thuong va trang thai tung cau thu",
+          "04": "Phat bieu HLV, beat reporters, gioi han phut",
+          "05": "Lich thi dau, OT, Cup, di chuyen, tai van dong",
+          "06": "Do day du nguon, ID, don vi, thoi diem va xung dot",
+          "07": "Tinh dai dien cua mau sau thay doi nhan su/HLV",
+          "08": "Chong ro ri du lieu hau tran, kiem soat as-of",
+          "09": "Final/live/pregame status; game ID, date, score/minutes/player identity consistency; quarantine conflicts before ingestion (P7 design patch)."
+        },
+        "hard_gate": true
+      },
+      "B01": {
+        "name": "Team / Doi bong",
+        "subsystems": {
+          "10": "Chat luong doi thu va tinh dai dien cua mau",
+          "01": "Phong do 7 tran",
+          "02": "Nen 20 tran trong 60 ngay",
+          "03": "Tan cong ORtg",
+          "04": "Phong ngu DRtg",
+          "05": "Pace/possessions",
+          "06": "Shot profile 2P/3P/FT, eFG, TS",
+          "07": "Turnover",
+          "08": "ORB/DRB",
+          "09": "Phan phoi, do on dinh, san nha/khach, HT/FT"
+        }
+      },
+      "B02": {
+        "name": "Player / Ca nhan",
+        "subsystems": {
+          "10": "Hieu suat theo game state va Q",
+          "01": "Nang luc 20 tran trong 60 ngay",
+          "02": "Phong do 7 tran",
+          "03": "Workload 5 tran cua doi va 5 lan ra san cua tung cau thu",
+          "04": "Hoi phuc, rest, tai tich luy",
+          "05": "Chan thuong, minute limit, fouls",
+          "06": "Hieu suat per minute/per36/per100, TS, eFG, AST/TOV",
+          "07": "Vai tro, usage, shot profile",
+          "08": "Lineup, on/off (khong suy nhan qua), tuong tac",
+          "09": "Chat luong thay the"
+        }
+      },
+      "B03": {
+        "name": "Coach and tactics / HLV va loi choi",
+        "subsystems": {
+          "01": "Triet ly tan cong",
+          "02": "Triet ly phong ngu",
+          "03": "Rotation va bench",
+          "04": "Dieu chinh sau timeout/HT",
+          "05": "Quan ly tai van dong",
+          "06": "Phu thuoc tru cot",
+          "07": "Thich ung/khac che doi thu",
+          "08": "Phuong an thieu nguoi; tach che do HLV"
+        }
+      },
+      "B04": {
+        "name": "Game state and behavioral analysis / Dien bien",
+        "subsystems": {
+          "10": "Tan suat lap lai, tinh dai dien va phan bo theo trang thai",
+          "01": "MOT danh gia tong hop Q1-Q4, HT, OT cho moi tran, khong tach thanh cac buoc lon doc lap",
+          "02": "Nhap cuoc",
+          "03": "Phan ung khi dan",
+          "04": "Phan ung khi bi dan",
+          "05": "Duy tri cach biet",
+          "06": "Loi nguoc dong",
+          "07": "Ket thuc tran",
+          "08": "Clutch va garbage time",
+          "09": "Nguyen nhan thong so bat thuong"
+        }
+      },
+      "B05": {
+        "name": "Matchup and H2H / Tuong quan",
+        "subsystems": {
+          "01": "5 H2H chinh thuc gan nhat, ngay va ID tran",
+          "02": "Khac che vi tri, loi choi, doi hinh",
+          "03": "Tuong dong HLV, nhan su, san, regular/playoff",
+          "04": "Phan phoi margin/total HT/FT va OT; kiem tra do nhay",
+          "05": "Chat luong doi thu, doi hinh dang gap; khong cong trung bang chung"
+        }
+      },
+      "B06": {
+        "name": "Context / Ngoai canh",
+        "subsystems": {
+          "01": "San nha/khach",
+          "02": "Ngay nghi tron va khoang hoi phuc",
+          "03": "Back-to-back, 3-in-4, 4-in-6, travel/time zones",
+          "04": "Cup/playoff/OT; lich sap toi",
+          "05": "Trong tai va boi canh co chung cu; khong gan diem tam ly vo can cu"
+        }
+      },
+      "B07": {
+        "name": "Market / Thi truong",
+        "subsystems": {
+          "01": "O1 bat bien, O2+ snapshot co timestamp",
+          "02": "FT total",
+          "03": "FT handicap",
+          "04": "HT total",
+          "05": "HT handicap",
+          "06": "Gia mo/dong cung book, luat OT/push, chenh lech nguon",
+          "07": "Xac suat thi truong va EV chi khi dung gia/phan phoi; khong tu goi bay/dong tien"
+        }
+      },
+      "B08": {
+        "name": "Uncertainty and scenarios / Bien dong va kich ban",
+        "subsystems": {
+          "01": "Phan phoi, trung vi, do lech chuan, outliers",
+          "02": "Kich ban theo trang thai va doi hinh",
+          "03": "Phan chung va do nhay",
+          "04": "Muc do day du/tin cay nguon",
+          "05": "Khong du du lieu thi PASS/NOT_READY",
+          "06": "Phan biet du bao va giai thich hau tran; khong gan xac suat tuy y"
+        }
+      }
+    },
+    "extensions": {
+      "B09": "Historical backtest and chronological matched evaluation",
+      "B10": "Controlled adaptation; no daily retuning",
+      "B11": "Compare baseline/Champion/Challenger",
+      "B12": "Reproducible versions, tests, source hashes, audit and archival"
+    },
+    "model_status": "U; no fitted/calibrated/validated official model, no new C1 admission",
+    "original_A1_unavailable": true,
+    "C1_legacy_proxy_count": 10
+  },
+  "completed_audits": [
+    {
+      "id": "P13",
+      "scope": "CBA",
+      "fixtures": 5,
+      "all": {
+        "n": 20,
+        "W": 12,
+        "L": 8,
+        "P": 0
+      },
+      "selected": {
+        "n": 5,
+        "W": 5,
+        "L": 0,
+        "P": 0
+      },
+      "groups": null,
+      "note": "7 CBA scores reconciled but only 5 frozen analysed fixtures; separate NBL late-freeze quarantine excluded."
+    },
+    {
+      "id": "P14-R1/R2",
+      "scope": "NBA",
+      "fixtures": 5,
+      "all": {
+        "n": 20,
+        "W": 9,
+        "L": 11,
+        "P": 0,
+        "paper_profit": -2.42,
+        "paper_roi": -0.121
+      },
+      "selected": {
+        "n": 5,
+        "W": 2,
+        "L": 3,
+        "P": 0,
+        "paper_profit": -1.03,
+        "paper_roi": -0.20600000000000002
+      },
+      "groups": {
+        "L": 1
+      },
+      "note": "Paired with R3, not additional fixtures."
+    },
+    {
+      "id": "P14-R3",
+      "scope": "NBA",
+      "fixtures": 5,
+      "all": {
+        "n": 20,
+        "W": 10,
+        "L": 10,
+        "P": 0,
+        "paper_profit": -0.4400000000000003,
+        "paper_roi": -0.022000000000000013
+      },
+      "selected": {
+        "n": 5,
+        "W": 2,
+        "L": 3,
+        "P": 0,
+        "paper_profit": -1.06,
+        "paper_roi": -0.21200000000000002
+      },
+      "groups": {
+        "L": 1
+      },
+      "note": "Use one revision in cumulative cohort."
+    },
+    {
+      "id": "P15",
+      "scope": "CBA timing exception",
+      "fixtures": 3,
+      "all": {
+        "n": 12,
+        "W": 3,
+        "L": 9,
+        "P": 0,
+        "paper_profit": -6.4275362318840585,
+        "paper_roi": -0.5356280193236715
+      },
+      "selected": {
+        "n": 3,
+        "W": 0,
+        "L": 3,
+        "P": 0,
+        "paper_profit": -3,
+        "paper_roi": -1
+      },
+      "groups": {
+        "n": 0
+      },
+      "note": "2 original highlighted, 1 later marker. Exclude strict validation and normal CBA cohort."
+    },
+    {
+      "id": "P16",
+      "scope": "NBA",
+      "fixtures": 7,
+      "all": {
+        "n": 28,
+        "W": 16,
+        "L": 11,
+        "P": 1,
+        "paper_profit": 4.2799999999999985,
+        "paper_roi": 0.1528571428571428
+      },
+      "selected": {
+        "n": 7,
+        "W": 4,
+        "L": 3,
+        "P": 0,
+        "paper_profit": 0.8300000000000001,
+        "paper_roi": 0.11857142857142858
+      },
+      "groups": {
+        "L": 1
+      },
+      "note": "Paper complete; provenance unresolved."
+    },
+    {
+      "id": "P17",
+      "scope": "CBA",
+      "fixtures": 4,
+      "all": {
+        "n": 16,
+        "W": 10,
+        "L": 5,
+        "P": 1,
+        "paper_profit": 4.51,
+        "paper_roi": 0.281875
+      },
+      "selected": {
+        "n": 4,
+        "W": 2,
+        "L": 2,
+        "P": 0,
+        "paper_profit": -0.09000000000000008,
+        "paper_roi": -0.02250000000000002
+      },
+      "groups": {
+        "L": 1
+      },
+      "note": "FT provider confirmation 4/4, HT secondary."
+    },
+    {
+      "id": "P18",
+      "scope": "NBA",
+      "fixtures": 12,
+      "all": {
+        "n": 48,
+        "W": 22,
+        "L": 26,
+        "P": 0,
+        "paper_profit": -4.750000000000001,
+        "paper_roi": -0.09895833333333336
+      },
+      "selected": {
+        "n": 12,
+        "W": 4,
+        "L": 8,
+        "P": 0,
+        "paper_profit": -4.18,
+        "paper_roi": -0.34833333333333333
+      },
+      "groups": {
+        "L": 1
+      },
+      "note": "12/12 provider period reconciliation."
+    },
+    {
+      "id": "P19",
+      "scope": "CBA 6 + KBL 1",
+      "fixtures": 7,
+      "all": {
+        "n": 28,
+        "settled": 28,
+        "W": 11,
+        "L": 17,
+        "P": 0,
+        "pending": 0
+      },
+      "selected": {
+        "n": 7,
+        "settled": 7,
+        "W": 4,
+        "L": 3,
+        "P": 0,
+        "pending": 0
+      },
+      "groups": {
+        "n": 0
+      },
+      "note": "Paper complete; P19 collector later archived provider evidence not reconciled in this export."
+    }
+  ],
+  "error_baselines": {
+    "NBA": {
+      "scope": "P14-R3/P16/P18, one revision each, 24 fixtures",
+      "sources": [
+        {
+          "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+          "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+        },
+        {
+          "path": "archive/research/B016/P16-paper-scoring-1.json",
+          "blob_sha": "cbaf8ab6f2340db4d36671a3faca735f0a5bf618"
+        },
+        {
+          "path": "archive/research/B018/P18-paper-scoring-1.json",
+          "blob_sha": "c4fbdfd07a55ef295d1aaa44062d8c2c0b557d78"
+        }
+      ],
+      "metrics": {
+        "HT": {
+          "fixtures": 24,
+          "metrics": {
+            "team": {
+              "n": 48,
+              "MAE": 5.6900769207536825,
+              "RMSE": 7.443306621627929,
+              "bias_actual_minus_forecast": -0.6226515213175913,
+              "p80": 9.930357142857147,
+              "p90": 13.862278244631185,
+              "max": 17.007142857142853,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 24,
+              "MAE": 8.696411281983554,
+              "RMSE": 9.94765893582661,
+              "bias_actual_minus_forecast": -1.2453030426351832,
+              "p80": 14.771008403361343,
+              "p90": 15.017951127819543,
+              "max": 19.183928571428567,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 24,
+              "MAE": 8.73973530384376,
+              "RMSE": 11.074986932306047,
+              "bias_actual_minus_forecast": 0.6927130044269166,
+              "p80": 14.962500000000006,
+              "p90": 19.146428571428572,
+              "max": 24.26785714285714,
+              "over20": 2,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 24,
+          "metrics": {
+            "team": {
+              "n": 48,
+              "MAE": 8.850892857142854,
+              "RMSE": 11.023224054875602,
+              "bias_actual_minus_forecast": -2.472172619047619,
+              "p80": 14.630357142857136,
+              "p90": 17.46607142857144,
+              "max": 27.39821428571429,
+              "over20": 3,
+              "over30": 0
+            },
+            "total": {
+              "n": 24,
+              "MAE": 11.245089285714284,
+              "RMSE": 15.397968238081587,
+              "bias_actual_minus_forecast": -4.944345238095238,
+              "p80": 19.242857142857147,
+              "p90": 26.44999999999999,
+              "max": 41.89821428571429,
+              "over20": 4,
+              "over30": 2
+            },
+            "margin": {
+              "n": 24,
+              "MAE": 11.323809523809523,
+              "RMSE": 15.77810027839166,
+              "bias_actual_minus_forecast": 3.4931547619047634,
+              "p80": 20.5517857142857,
+              "p90": 28.34285714285714,
+              "max": 42.34464285714286,
+              "over20": 5,
+              "over30": 2
+            }
+          }
+        }
+      },
+      "matched_comparison": {
+        "scope": "Descriptive NBA P14-R3/P16/P18 only; one revision per fixture; 24 distinct fixtures, correlated markets; no primary admission; no CBA pooling",
+        "batches": [
+          {
+            "id": "P14-R3",
+            "ref": {
+              "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+              "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+            },
+            "n": 5,
+            "selected": {
+              "n": 5,
+              "W": 2,
+              "L": 3,
+              "P": 0,
+              "paper_profit": -1.06,
+              "paper_roi": -0.21200000000000002
+            },
+            "unselected": {
+              "n": 15,
+              "W": 8,
+              "L": 7,
+              "P": 0,
+              "paper_profit": 0.6200000000000001,
+              "paper_roi": 0.04133333333333334
+            },
+            "all": {
+              "n": 20,
+              "W": 10,
+              "L": 10,
+              "P": 0,
+              "paper_profit": -0.4400000000000003,
+              "paper_roi": -0.022000000000000013
+            },
+            "errors": {
+              "FT": {
+                "home": {
+                  "MAE": 10.751428571428571,
+                  "RMSE": 11.403569023757072,
+                  "bias": -4.772857142857143
+                },
+                "away": {
+                  "MAE": 12.785000000000005,
+                  "RMSE": 16.4017264366298,
+                  "bias": -5.8000000000000025
+                },
+                "total": {
+                  "MAE": 12.77714285714286,
+                  "RMSE": 16.222723693344843,
+                  "bias": -10.572857142857151
+                },
+                "margin": {
+                  "MAE": 17.02214285714286,
+                  "RMSE": 23.12875416300353,
+                  "bias": 1.02714285714286
+                },
+                "market_total": {
+                  "MAE": 12.9,
+                  "RMSE": 15.800316452527145,
+                  "bias": -8.9
+                },
+                "market_margin": {
+                  "MAE": 16,
+                  "RMSE": 21.163648078722154,
+                  "bias": 1
+                }
+              },
+              "HT": {
+                "home": {
+                  "MAE": 3.8317857142857124,
+                  "RMSE": 5.1010473739443425,
+                  "bias": -0.5382142857142866
+                },
+                "away": {
+                  "MAE": 6.146071428571427,
+                  "RMSE": 8.011621302386748,
+                  "bias": -3.602499999999999
+                },
+                "total": {
+                  "MAE": 7.242142857142855,
+                  "RMSE": 8.382982717069972,
+                  "bias": -4.140714285714287
+                },
+                "margin": {
+                  "MAE": 9.040714285714284,
+                  "RMSE": 10.494718727696773,
+                  "bias": 3.0642857142857123
+                },
+                "market_total": {
+                  "MAE": 8.7,
+                  "RMSE": 10.23474474522936,
+                  "bias": -5.1
+                },
+                "market_margin": {
+                  "MAE": 7.1,
+                  "RMSE": 8.73212459828649,
+                  "bias": 2.3
+                }
+              }
+            }
+          },
+          {
+            "id": "P16",
+            "ref": {
+              "path": "archive/research/B016/P16-paper-scoring-1.json",
+              "blob_sha": "cbaf8ab6f2340db4d36671a3faca735f0a5bf618"
+            },
+            "n": 7,
+            "selected": {
+              "n": 7,
+              "W": 4,
+              "L": 3,
+              "P": 0,
+              "paper_profit": 0.8300000000000001,
+              "paper_roi": 0.11857142857142858
+            },
+            "unselected": {
+              "n": 21,
+              "W": 12,
+              "L": 8,
+              "P": 1,
+              "paper_profit": 3.4499999999999993,
+              "paper_roi": 0.16428571428571426
+            },
+            "all": {
+              "n": 28,
+              "W": 16,
+              "L": 11,
+              "P": 1,
+              "paper_profit": 4.2799999999999985,
+              "paper_roi": 0.1528571428571428
+            },
+            "errors": {
+              "FT": {
+                "total": {
+                  "MAE": 8.307653061224487,
+                  "RMSE": 16.234016023124624,
+                  "bias": -6.869897959183675
+                },
+                "margin": {
+                  "MAE": 5.623469387755106,
+                  "RMSE": 7.322722882109041,
+                  "bias": -2.4693877551020376
+                },
+                "home": {
+                  "MAE": 6.358928571428572,
+                  "RMSE": 8.77043311321854,
+                  "bias": -4.669642857142855
+                },
+                "away": {
+                  "MAE": 5.181887755102041,
+                  "RMSE": 9.036718227884224,
+                  "bias": -2.2002551020408174
+                },
+                "market_total": {
+                  "MAE": 8.071428571428571,
+                  "RMSE": 14.639720918495291,
+                  "bias": -4.785714285714286
+                },
+                "market_margin": {
+                  "MAE": 6,
+                  "RMSE": 7.136425675964925,
+                  "bias": -2.142857142857143
+                }
+              },
+              "HT": {
+                "total": {
+                  "MAE": 7.74203255863749,
+                  "RMSE": 9.063231586025559,
+                  "bias": 0.013807935454883997
+                },
+                "margin": {
+                  "MAE": 7.630878184607179,
+                  "RMSE": 9.698408639702592,
+                  "bias": -6.221157454209755
+                },
+                "home": {
+                  "MAE": 6.307132063351658,
+                  "RMSE": 7.737619149690372,
+                  "bias": -3.103674759377436
+                },
+                "away": {
+                  "MAE": 3.729160699367466,
+                  "RMSE": 5.313181566315936,
+                  "bias": 3.1174826948323195
+                },
+                "market_total": {
+                  "MAE": 6.571428571428571,
+                  "RMSE": 8.774964387392123,
+                  "bias": 0.2857142857142857
+                },
+                "market_margin": {
+                  "MAE": 7.142857142857143,
+                  "RMSE": 9.031690238899282,
+                  "bias": -6.285714285714286
+                }
+              }
+            }
+          },
+          {
+            "id": "P18",
+            "ref": null,
+            "n": 12,
+            "selected": {
+              "n": 12,
+              "W": 4,
+              "L": 8,
+              "P": 0,
+              "paper_profit": -4.18,
+              "paper_roi": -0.34833333333333333
+            },
+            "unselected": {
+              "n": 36,
+              "W": 18,
+              "L": 18,
+              "P": 0,
+              "paper_profit": -0.5700000000000005,
+              "paper_roi": -0.01583333333333335
+            },
+            "all": {
+              "n": 48,
+              "W": 22,
+              "L": 26,
+              "P": 0,
+              "paper_profit": -4.750000000000001,
+              "paper_roi": -0.09895833333333336
+            },
+            "errors": {
+              "FT": {
+                "home": {
+                  "MAE": 8.409077380952379,
+                  "RMSE": 10.084562118549032,
+                  "bias": 3.2614583333333336
+                },
+                "away": {
+                  "MAE": 10.455505952380951,
+                  "RMSE": 11.205654366670833,
+                  "bias": -4.73735119047619
+                },
+                "total": {
+                  "MAE": 12.320238095238087,
+                  "RMSE": 14.519100829702264,
+                  "bias": -1.4758928571428573
+                },
+                "margin": {
+                  "MAE": 12.274702380952377,
+                  "RMSE": 15.611722419812148,
+                  "bias": 7.998809523809523
+                },
+                "market_total": {
+                  "MAE": 12.208333333333334,
+                  "RMSE": 15.504703587406414,
+                  "bias": -0.5416666666666666
+                },
+                "market_margin": {
+                  "MAE": 11.958333333333334,
+                  "RMSE": 15.800184598077749,
+                  "bias": 2.875
+                }
+              },
+              "HT": {
+                "home": {
+                  "MAE": 4.221726190476191,
+                  "RMSE": 5.5577311783082965,
+                  "bias": 1.4821428571428577
+                },
+                "away": {
+                  "MAE": 8.526636904761904,
+                  "RMSE": 10.08685694270361,
+                  "bias": -2.2555059523809526
+                },
+                "total": {
+                  "MAE": 9.859077380952384,
+                  "RMSE": 10.987018383975379,
+                  "bias": -0.7733630952380963
+                },
+                "margin": {
+                  "MAE": 9.261160714285714,
+                  "RMSE": 12.022959065721025,
+                  "bias": 3.7376488095238103
+                },
+                "market_total": {
+                  "MAE": 10,
+                  "RMSE": 11.374313166077325,
+                  "bias": -0.75
+                },
+                "market_margin": {
+                  "MAE": 9.541666666666666,
+                  "RMSE": 11.693124760587594,
+                  "bias": 1.7083333333333333
+                }
+              }
+            }
+          }
+        ],
+        "counts": {
+          "all": {
+            "n": 96,
+            "W": 48,
+            "L": 47,
+            "P": 1,
+            "paper_profit": -0.9099999999999989,
+            "paper_roi": -0.009479166666666655
+          },
+          "selected": {
+            "n": 24,
+            "W": 10,
+            "L": 14,
+            "P": 0,
+            "paper_profit": -4.41,
+            "paper_roi": -0.18375
+          },
+          "unselected": {
+            "n": 72,
+            "W": 38,
+            "L": 33,
+            "P": 1,
+            "paper_profit": 3.500000000000001,
+            "paper_roi": 0.048611111111111126
+          },
+          "agreement": {
+            "n": 69,
+            "W": 35,
+            "L": 34,
+            "P": 0,
+            "paper_profit": -0.31999999999999995,
+            "paper_roi": -0.004637681159420289
+          },
+          "disagreement": {
+            "n": 27,
+            "W": 13,
+            "L": 13,
+            "P": 1,
+            "paper_profit": -0.5900000000000007,
+            "paper_roi": -0.02185185185185188
+          }
+        },
+        "period_strata": {
+          "FT_TX": {
+            "all": {
+              "n": 24,
+              "W": 12,
+              "L": 11,
+              "P": 1,
+              "paper_profit": 0.5899999999999999,
+              "paper_roi": 0.02458333333333333
+            },
+            "selected": {
+              "n": 4,
+              "W": 3,
+              "L": 1,
+              "P": 0,
+              "paper_profit": 1.92,
+              "paper_roi": 0.48
+            },
+            "unselected": {
+              "n": 20,
+              "W": 9,
+              "L": 10,
+              "P": 1,
+              "paper_profit": -1.3300000000000003,
+              "paper_roi": -0.06650000000000002
+            }
+          },
+          "FT_HDC": {
+            "all": {
+              "n": 24,
+              "W": 12,
+              "L": 12,
+              "P": 0,
+              "paper_profit": -0.4900000000000002,
+              "paper_roi": -0.020416666666666677
+            },
+            "selected": {
+              "n": 11,
+              "W": 3,
+              "L": 8,
+              "P": 0,
+              "paper_profit": -5.1,
+              "paper_roi": -0.4636363636363636
+            },
+            "unselected": {
+              "n": 13,
+              "W": 9,
+              "L": 4,
+              "P": 0,
+              "paper_profit": 4.61,
+              "paper_roi": 0.35461538461538467
+            }
+          },
+          "HT_TX": {
+            "all": {
+              "n": 24,
+              "W": 14,
+              "L": 10,
+              "P": 0,
+              "paper_profit": 3.37,
+              "paper_roi": 0.14041666666666666
+            },
+            "selected": {
+              "n": 3,
+              "W": 1,
+              "L": 2,
+              "P": 0,
+              "paper_profit": -1.03,
+              "paper_roi": -0.3433333333333333
+            },
+            "unselected": {
+              "n": 21,
+              "W": 13,
+              "L": 8,
+              "P": 0,
+              "paper_profit": 4.400000000000001,
+              "paper_roi": 0.20952380952380958
+            }
+          },
+          "HT_HDC": {
+            "all": {
+              "n": 24,
+              "W": 10,
+              "L": 14,
+              "P": 0,
+              "paper_profit": -4.38,
+              "paper_roi": -0.1825
+            },
+            "selected": {
+              "n": 6,
+              "W": 3,
+              "L": 3,
+              "P": 0,
+              "paper_profit": -0.20000000000000007,
+              "paper_roi": -0.03333333333333335
+            },
+            "unselected": {
+              "n": 18,
+              "W": 7,
+              "L": 11,
+              "P": 0,
+              "paper_profit": -4.18,
+              "paper_roi": -0.23222222222222222
+            }
+          }
+        },
+        "metrics": {
+          "FT": {
+            "total": {
+              "MAE": 11.24508928571428,
+              "bias": -4.944345238095241
+            },
+            "margin": {
+              "MAE": 11.323809523809523,
+              "bias": 3.4931547619047634
+            },
+            "market_total": {
+              "MAE": 11.145833333333334,
+              "bias": -3.5208333333333335
+            },
+            "market_margin": {
+              "MAE": 11.0625,
+              "bias": 1.0208333333333333
+            }
+          },
+          "HT": {
+            "total": {
+              "MAE": 8.696411281983554,
+              "bias": -1.2453030426351834
+            },
+            "margin": {
+              "MAE": 8.73973530384376,
+              "bias": 0.6927130044269166
+            },
+            "market_total": {
+              "MAE": 8.729166666666666,
+              "bias": -1.3541666666666667
+            },
+            "market_margin": {
+              "MAE": 8.333333333333334,
+              "bias": -0.5
+            }
+          }
+        }
+      }
+    },
+    "CBA": {
+      "scope": "P13/P17/P19 15 distinct fixtures, exclude P15",
+      "sources": [
+        {
+          "path": "archive/research/B013/P13-CBA-scoring-2.json",
+          "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+        },
+        {
+          "path": "archive/research/B017/P17-paper-scoring-1.json",
+          "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+        },
+        {
+          "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+          "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+        }
+      ],
+      "metrics": {
+        "HT": {
+          "fixtures": 15,
+          "metrics": {
+            "team": {
+              "n": 30,
+              "MAE": 6.600689484126983,
+              "RMSE": 7.8206839469331655,
+              "bias": 0.3001868386243378,
+              "p80": 9.832142857142856,
+              "p90": 10.462301587301582,
+              "max": 19.15674603174603,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 15,
+              "MAE": 10.013283730158728,
+              "RMSE": 11.353631868666366,
+              "bias": 0.6003736772486737,
+              "p80": 16.459126984126982,
+              "p90": 17.564285714285717,
+              "max": 19.55357142857143,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 15,
+              "MAE": 8.663773148148149,
+              "RMSE": 10.758598095573417,
+              "bias": 3.112979497354497,
+              "p80": 12.119047619047613,
+              "p90": 18.759920634920633,
+              "max": 19.589285714285715,
+              "over20": 0,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 15,
+          "metrics": {
+            "team": {
+              "n": 30,
+              "MAE": 9.57628384687208,
+              "RMSE": 11.420841267218556,
+              "bias": 0.6088468720821661,
+              "p80": 12.390873015873012,
+              "p90": 19.625,
+              "max": 23.575396825396822,
+              "over20": 2,
+              "over30": 0
+            },
+            "total": {
+              "n": 15,
+              "MAE": 14.894351073762836,
+              "RMSE": 18.585973020840186,
+              "bias": 1.2176937441643323,
+              "p80": 21.884920634920633,
+              "p90": 31.907563025210095,
+              "max": 38.03781512605042,
+              "over20": 5,
+              "over30": 2
+            },
+            "margin": {
+              "n": 15,
+              "MAE": 11.315717398070337,
+              "RMSE": 13.277954205095384,
+              "bias": 1.799377528789293,
+              "p80": 17.365079365079367,
+              "p90": 22.88655462184873,
+              "max": 26.269841269841265,
+              "over20": 2,
+              "over30": 0
+            }
+          }
+        }
+      }
+    },
+    "KBL": {
+      "scope": "P19 1 fixture, descriptive only",
+      "source": {
+        "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+        "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+      },
+      "metrics": {
+        "HT": {
+          "fixtures": 1,
+          "metrics": {
+            "team": {
+              "n": 2,
+              "MAE": 19.306250000000002,
+              "RMSE": 20.37422548452794,
+              "bias": 6.509821428571431,
+              "p80": 25.816071428571433,
+              "p90": 25.816071428571433,
+              "max": 25.816071428571433,
+              "over20": 1,
+              "over30": 0
+            },
+            "total": {
+              "n": 1,
+              "MAE": 13.019642857142856,
+              "RMSE": 13.019642857142856,
+              "bias": 13.019642857142856,
+              "p80": 13.019642857142856,
+              "p90": 13.019642857142856,
+              "max": 13.019642857142856,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 1,
+              "MAE": 38.612500000000004,
+              "RMSE": 38.612500000000004,
+              "bias": -38.612500000000004,
+              "p80": 38.612500000000004,
+              "p90": 38.612500000000004,
+              "max": 38.612500000000004,
+              "over20": 1,
+              "over30": 1
+            },
+            "market_total": {
+              "n": 1,
+              "MAE": 13,
+              "RMSE": 13,
+              "bias": 13,
+              "p80": 13,
+              "p90": 13,
+              "max": 13,
+              "over20": 0,
+              "over30": 0
+            },
+            "market_margin": {
+              "n": 1,
+              "MAE": 38,
+              "RMSE": 38,
+              "bias": -38,
+              "p80": 38,
+              "p90": 38,
+              "max": 38,
+              "over20": 1,
+              "over30": 1
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 1,
+          "metrics": {
+            "team": {
+              "n": 2,
+              "MAE": 15.019642857142856,
+              "RMSE": 15.802605095556945,
+              "bias": 4.912499999999994,
+              "p80": 19.93214285714285,
+              "p90": 19.93214285714285,
+              "max": 19.93214285714285,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 1,
+              "MAE": 9.824999999999989,
+              "RMSE": 9.824999999999989,
+              "bias": 9.824999999999989,
+              "p80": 9.824999999999989,
+              "p90": 9.824999999999989,
+              "max": 9.824999999999989,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 1,
+              "MAE": 30.03928571428571,
+              "RMSE": 30.03928571428571,
+              "bias": -30.03928571428571,
+              "p80": 30.03928571428571,
+              "p90": 30.03928571428571,
+              "max": 30.03928571428571,
+              "over20": 1,
+              "over30": 1
+            },
+            "market_total": {
+              "n": 1,
+              "MAE": 7,
+              "RMSE": 7,
+              "bias": 7,
+              "p80": 7,
+              "p90": 7,
+              "max": 7,
+              "over20": 0,
+              "over30": 0
+            },
+            "market_margin": {
+              "n": 1,
+              "MAE": 31.5,
+              "RMSE": 31.5,
+              "bias": -31.5,
+              "p80": 31.5,
+              "p90": 31.5,
+              "max": 31.5,
+              "over20": 1,
+              "over30": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "roadmap": {
+    "status": "PROPOSED_NOT_PROMOTION_RULE",
+    "stage": "G0_BASELINE",
+    "cohorts": {
+      "NBA": {
+        "n": 24,
+        "first_review": 50
+      },
+      "CBA": {
+        "n": 15,
+        "first_review": 50
+      },
+      "KBL": {
+        "n": 1,
+        "note": "P19 single match only; not total all-time KBL"
+      },
+      "NBL": {
+        "n": null,
+        "note": "No new comparable baseline established here"
+      }
+    },
+    "targets_MAE_NBA": {
+      "columns": [
+        "current",
+        "G1",
+        "G2",
+        "G3",
+        "G4_aspiration_range"
+      ],
+      "team_HT": [
+        5.6900769207536825,
+        5.5,
+        5.2,
+        4.8,
+        [
+          4,
+          4.5
+        ]
+      ],
+      "team_FT": [
+        8.850892857142854,
+        8.5,
+        8,
+        7.5,
+        [
+          6.5,
+          7.5
+        ]
+      ],
+      "total_HT": [
+        8.696411281983554,
+        8.3,
+        7.8,
+        7.4,
+        [
+          6.5,
+          7.5
+        ]
+      ],
+      "total_FT": [
+        11.245089285714284,
+        10.8,
+        10.2,
+        9.5,
+        [
+          9,
+          10
+        ]
+      ],
+      "margin_HT": [
+        8.73973530384376,
+        8.3,
+        7.8,
+        7.4,
+        [
+          6.5,
+          7.5
+        ]
+      ],
+      "margin_FT": [
+        11.323809523809523,
+        10.8,
+        10.2,
+        9.5,
+        [
+          9,
+          10
+        ]
+      ]
+    },
+    "stages": [
+      "G0: baseline by league and period, matched chronological cohorts; 50/100 fixtures review",
+      "G1: eliminate reproducible technical/data defects; test historical windows 60/90/120 days separately",
+      "G2: team strength/pace/opponent/rest, distinct total and margin models per period",
+      "G3: timestamp-safe availability, rotation, replacement depth and tail error research",
+      "G4: paired out-of-sample comparison, ablation, interval coverage and stability; do not promote without evidence"
+    ],
+    "milestones": [
+      50,
+      100,
+      200,
+      500,
+      1000
+    ],
+    "criteria": [
+      "Paired MAE and RMSE improvement",
+      "Lower severe-error frequency and calibrated interval coverage",
+      "No new systematic bias",
+      "Same chronological sample and version",
+      "Stable across batches, not a single result"
+    ],
+    "caveat": "Targets are aspirational, not validated. Historical 765-game NBA FT A1 MAE 14.43 and ridge 14.21 demonstrate why current 24-fixture baseline may be optimistic. Do not transplant NBA targets to CBA/KBL/NBL."
+  },
+  "pending": {
+    "P13": "Official HT/actual start for CBA; NBL late-freeze quarantine",
+    "P20": {
+      "status": "PENDING_PAPER_AUDIT",
+      "fixtures": 4,
+      "markets": 16,
+      "prices": 32,
+      "markers": 4,
+      "groups": 0,
+      "freeze_commit": "3faba72aaa48dcdb1fb2038a56e7999248023701",
+      "freeze_commit_at": "2026-12-28T19:49:20Z",
+      "actual_tipoff_verification_pending": true,
+      "strict_validation_not_admitted": true,
+      "history_HT_observations": 160,
+      "history_FT_observations": 160,
+      "error_tracking_path": "ledger/error-tracking/B020-pre-analysis.json",
+      "fixture_ids": [
+        "401910207",
+        "401910208",
+        "401910209",
+        "401910210"
+      ],
+      "forecast_ref": {
+        "path": "archive/research/B020/R1-paper-engine-analysis.json",
+        "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+      },
+      "detail_bundle": "archive/handoffs/B020-2026-12-29/B020-detail.json",
+      "note": "No P20 scores retrieved or graded in this export; ledger pending does not mean games have not started."
+    },
+    "P19_provider_reconciliation": "Latest collector after P19 contains six CBA finals and one KBL period record; not audited against P19 in this export. CBA provider HT remains 0/6. Preserve P19 paper closure; subsequent explicit update can append verified reconciliation without double counting."
+  },
+  "collector": {
+    "ref": {
+      "path": "archive/daily/latest-run.json",
+      "blob_sha": "9ff1ff6973567956c39b1b38ad3dea96a61e9502"
+    },
+    "latest": {
+      "path": "archive/daily/run-52341958683-1",
+      "schema": 2,
+      "collected_at": "2026-12-28T16:57:14.078911+00:00",
+      "collection_started_at": "2026-12-28T16:57:14.078911+00:00",
+      "date_basis": "provider_calendar",
+      "expected_days": [
+        "2026-12-27",
+        "2026-12-28"
+      ],
+      "expected_leagues": [
+        "NBA",
+        "CBA",
+        "KBL",
+        "NBL"
+      ],
+      "results": {
+        "2026-12-27": {
+          "NBA": {
+            "status": "OK",
+            "rows": 12,
+            "sha256": "45bbd9e460df39890145dcfaa6b61e0b45537e335ec6ab876c0a4070752e4bc5",
+            "observed_at": "2026-12-28T16:57:14.340565+00:00",
+            "available_at": null,
+            "attempts": [
+              {
+                "attempt": 1,
+                "started_at": "2026-12-28T16:57:14.078960+00:00",
+                "completed_at": "2026-12-28T16:57:14.340565+00:00",
+                "status": "OK",
+                "rows": 12
+              }
+            ]
+          },
+          "CBA": {
+            "status": "OK",
+            "rows": 4,
+            "sha256": "4dece8402920cf4dce8d37995cc9d35cabf9e27609499726dbb85233ced4067d",
+            "observed_at": "2026-12-28T16:57:15.276967+00:00",
+            "available_at": null,
+            "attempts": [
+              {
+                "attempt": 1,
+                "started_at": "2026-12-28T16:57:14.340886+00:00",
+                "completed_at": "2026-12-28T16:57:15.276967+00:00",
+                "status": "OK",
+                "rows": 4
+              }
+            ]
+          },
+          "KBL": {
+            "status": "OK",
+            "rows": 3,
+            "sha256": "231daafbf10b3cebfcfd570ba75cf5ae161b1ee9365df6abf641509b278d69ce",
+            "observed_at": "2026-12-28T16:57:16.164292+00:00",
+            "available_at": null,
+            "attempts": [
+              {
+                "attempt": 1,
+                "started_at": "2026-12-28T16:57:15.277190+00:00",
+                "completed_at": "2026-12-28T16:57:16.164292+00:00",
+                "status": "OK",
+                "rows": 3
+              }
+            ]
+          },
+          "NBL": {
+            "status": "OK",
+            "rows": 1,
+            "sha256": "186d8510345e3edb296212f07ed851c8c08f90ed03f3e951a840b38556d7e179",
+            "observed_at": "2026-12-28T16:57:16.377241+00:00",
+            "available_at": null,
+            "attempts": [
+              {
+                "attempt": 1,
+                "started_at": "2026-12-28T16:57:16.164495+00:00",
+                "completed_at": "2026-12-28T16:57:16.377241+00:00",
+                "status": "OK",
+                "rows": 1
+              }
+            ]
+          }
+        },
+        "2026-12-28": {
+          "NBA": {
+            "status": "OK",
+            "rows": 4,
+            "sha256": "43e67d99e49f8225a8a1efbef8602e0a9d3603dc45cc12022442db66ed52feb9",
+            "observed_at": "2026-12-28T16:57:16.523024+00:00",
+            "available_at": null,
+            "attempts": [
+              {
+                "attempt": 1,
+                "started_at": "2026-12-28T16:57:16.377497+00:00",
+                "completed_at": "2026-12-28T16:57:16.523024+00:00",
+                "status": "OK",
+                "rows": 4
+              }
+            ]
+          },
+          "CBA": {
+            "status": "OK",
+            "rows": 6,
+            "sha256": "880e3046f2a327207fb98b17a8c067361ff04248f2caba65074a1789100bfd20",
+            "observed_at": "2026-12-28T16:57:16.803044+00:00",
+            "available_at": null,
+            "attempts": [
+              {
+                "attempt": 1,
+                "started_at": "2026-12-28T16:57:16.523261+00:00",
+                "completed_at": "2026-12-28T16:57:16.803044+00:00",
+                "status": "OK",
+                "rows": 6
+              }
+            ]
+          },
+          "KBL": {
+            "status": "OK",
+            "rows": 1,
+            "sha256": "f7cf04461724a5a14ebddffb39a60a7d51d2b3fc304317ba86680cf5442495d1",
+            "observed_at": "2026-12-28T16:57:16.968911+00:00",
+            "available_at": null,
+            "attempts": [
+              {
+                "attempt": 1,
+                "started_at": "2026-12-28T16:57:16.803285+00:00",
+                "completed_at": "2026-12-28T16:57:16.968911+00:00",
+                "status": "OK",
+                "rows": 1
+              }
+            ]
+          },
+          "NBL": {
+            "status": "EMPTY_UNVERIFIED",
+            "rows": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "observed_at": "2026-12-28T16:57:21.312567+00:00",
+            "available_at": null,
+            "attempts": [
+              {
+                "attempt": 1,
+                "started_at": "2026-12-28T16:57:16.969097+00:00",
+                "completed_at": "2026-12-28T16:57:17.173987+00:00",
+                "status": "EMPTY_UNVERIFIED",
+                "rows": 0
+              },
+              {
+                "attempt": 2,
+                "started_at": "2026-12-28T16:57:18.174135+00:00",
+                "completed_at": "2026-12-28T16:57:18.281158+00:00",
+                "status": "EMPTY_UNVERIFIED",
+                "rows": 0
+              },
+              {
+                "attempt": 3,
+                "started_at": "2026-12-28T16:57:21.281278+00:00",
+                "completed_at": "2026-12-28T16:57:21.312567+00:00",
+                "status": "EMPTY_UNVERIFIED",
+                "rows": 0
+              }
+            ]
+          }
+        }
+      },
+      "timestamp_note": "observed_at is response receipt, not publication time. No strict as-of claim.",
+      "period_results": {
+        "2026-12-27": {
+          "NBA": {
+            "status": "OK",
+            "expected_finals": 12,
+            "reconciled": 12,
+            "sha256": "f879d864e64c2c54d50f5981345db57739fe297b93f84753ebf4a5e576a32128",
+            "path": "archive/daily/run-52341958683-1/2026-12-27/periods-NBA.json"
+          },
+          "CBA": {
+            "status": "PARTIAL_UNVERIFIED",
+            "expected_finals": 4,
+            "reconciled": 0,
+            "sha256": "a21ad0d754e2b5d1841b773be528ba1cca5bc9d4b7bccdd792ed34aeea20a93f",
+            "path": "archive/daily/run-52341958683-1/2026-12-27/periods-CBA.json"
+          },
+          "KBL": {
+            "status": "OK",
+            "expected_finals": 3,
+            "reconciled": 3,
+            "sha256": "cb727e563b8aa6fd9df84f06314e9266ade91e56217005aabfc8c0edf35f48d2",
+            "path": "archive/daily/run-52341958683-1/2026-12-27/periods-KBL.json"
+          },
+          "NBL": {
+            "status": "OK",
+            "expected_finals": 1,
+            "reconciled": 1,
+            "sha256": "b71ef583a35cdaaaed6ccd5d968bfb20ab18a665eef4c422ae9b910baa347b65",
+            "path": "archive/daily/run-52341958683-1/2026-12-27/periods-NBL.json"
+          }
+        },
+        "2026-12-28": {
+          "NBA": {
+            "status": "OK",
+            "expected_finals": 0,
+            "reconciled": 0,
+            "sha256": "63baa4250197ada11946c5ac40740d53a783b7fa87b871f6bcf51d3cb2e87726",
+            "path": "archive/daily/run-52341958683-1/2026-12-28/periods-NBA.json"
+          },
+          "CBA": {
+            "status": "PARTIAL_UNVERIFIED",
+            "expected_finals": 6,
+            "reconciled": 0,
+            "sha256": "9fd9ca15f6c2714a7048980e6a8dabd9c2ff907cba28aa9fff88a325c9577395",
+            "path": "archive/daily/run-52341958683-1/2026-12-28/periods-CBA.json"
+          },
+          "KBL": {
+            "status": "OK",
+            "expected_finals": 1,
+            "reconciled": 1,
+            "sha256": "17b36d5f63c98edb6af5d57de2ffdd1b7c8e8e851758108f09a5bb5cba649fa3",
+            "path": "archive/daily/run-52341958683-1/2026-12-28/periods-KBL.json"
+          },
+          "NBL": {
+            "status": "BASE_SOURCE_UNRESOLVED",
+            "expected_finals": null,
+            "reconciled": 0
+          }
+        }
+      },
+      "reconciled_period_records": 17,
+      "collection_completed_at": "2026-12-28T16:58:27.130808+00:00"
+    },
+    "notes": "Provider calendar dates not local dates; source published_at missing. NBA period results 12/12 Dec27; Dec28 CBA 0/6, KBL 1/1; Dec28 NBA pregame at snapshot. NBL empty unverified."
+  },
+  "blockers": [
+    "CBA period source AssetFetchError recurring; independent source/root cause not yet fixed",
+    "Original exact baseline_a1(1).py and some B001 attachments unavailable; previous checkpoint contains recovery notes",
+    "Current model not full live pipeline; no calibrated probabilities, roster model, exact as-of calendar, verified market provenance",
+    "Warehouse projection pinned historical; later records not automatically materialized",
+    "No independent actual start certification across recent paper batches; P13 NBL quarantine; P15 exception excluded",
+    "No validated B08 advantage; small heterogeneous cohorts; avoid causal attribution from outcome"
+  ],
+  "source_refs": {
+    "previous": {
+      "path": "archive/handoffs/P12-2026-12-25/checkpoint.json",
+      "blob_sha": "32896418253acdd43e819182bc84d246cc65d266"
+    },
+    "frozen_B020": [
+      {
+        "path": "archive/research/B020/2026-12-29-NBA-user-snapshot.json",
+        "blob_sha": "09f4647490feff35d7012bfd20f33c7102d8526d"
+      },
+      {
+        "path": "archive/research/B020/R1-history.json",
+        "blob_sha": "71b80230af847b0d02018607f96db52fba3785ad"
+      },
+      {
+        "path": "archive/research/B020/R1-paper-engine-analysis.json",
+        "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+      },
+      {
+        "path": "ledger/error-tracking/B020-pre-analysis.json",
+        "blob_sha": "25805722f06fdd36286ee40dcc0f27df620e7546"
+      }
+    ],
+    "audits": [
+      {
+        "path": "archive/research/B013/P13-CBA-scoring-2.json",
+        "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+      },
+      {
+        "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+        "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+      },
+      {
+        "path": "archive/research/B015-LIVE/P15-paper-scoring-1.json",
+        "blob_sha": "31f1788bbd5cc1e4ed51924a8cd99b6a9825ef8f"
+      },
+      {
+        "path": "archive/research/B016/P16-paper-scoring-1.json",
+        "blob_sha": "cbaf8ab6f2340db4d36671a3faca735f0a5bf618"
+      },
+      {
+        "path": "archive/research/B017/P17-paper-scoring-1.json",
+        "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+      },
+      {
+        "path": "archive/research/B018/P18-paper-scoring-1.json",
+        "blob_sha": "c4fbdfd07a55ef295d1aaa44062d8c2c0b557d78"
+      },
+      {
+        "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+        "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+      }
+    ],
+    "all_state_refs": [
+      {
+        "path": "archive/handoffs/P12-2026-12-25/checkpoint.json",
+        "blob_sha": "32896418253acdd43e819182bc84d246cc65d266"
+      },
+      {
+        "path": "B1.4.4_C1_SPEC.json",
+        "blob_sha": "13cb19d1739b73a35de6c5c28661460e7cfd4e79"
+      },
+      {
+        "path": "archive/research/B014/manual-upload-scope-addendum.json",
+        "blob_sha": "b231d360f9cb4cc4cd39ea7a2e374586f74181a7"
+      },
+      {
+        "path": "archive/research/B013/P13-freeze-audit-addendum.json",
+        "blob_sha": "38b8c40c4ad95a6b7efa48741c2e8acf6abe06b2"
+      },
+      {
+        "path": "archive/research/B013/P13-CBA-scoring-2.json",
+        "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+      },
+      {
+        "path": "archive/research/B014/R3-engine-reanalysis.json",
+        "blob_sha": "8a591bdb388969356fb6e4c27ea3aaf4bc78347c"
+      },
+      {
+        "path": "archive/research/B013/R1-NBL-paper-diagnostic.json",
+        "blob_sha": "85f5894db96281c6f1d0377555e20d8991edfc73"
+      },
+      {
+        "path": "archive/research/B013/R2-CBA-paper-diagnostic.json",
+        "blob_sha": "99a6957131847f3bf2b6938d7820fc7f5765f7a0"
+      },
+      {
+        "path": "archive/research/B014/R1-NYK-SAS-paper-diagnostic.json",
+        "blob_sha": "168259718bc4a027f49af7b48d344d7e461d3fab"
+      },
+      {
+        "path": "archive/research/B014/R2-remaining-NBA-paper-diagnostic.json",
+        "blob_sha": "5bdbede34e1fc2f9461ae2ab8a087277e8d285ad"
+      },
+      {
+        "path": "archive/daily/run-51817017790-1/2026-12-25/CBA.json",
+        "blob_sha": "7a2a8342d64d2ae5e3a7067eed42a657e6be4c54"
+      },
+      {
+        "path": "archive/daily/run-51817017790-1/2026-12-25/NBL.json",
+        "blob_sha": "caea0abf6fd8f9f5040bb568f47364049a17d85e"
+      },
+      {
+        "path": "archive/research/B014/2026-12-25-NBA-user-snapshot.json",
+        "blob_sha": "e4b171a1a4889175e6e430a9a29446f115b43554"
+      },
+      {
+        "path": "archive/research/B014/R3-primary-evidence.json",
+        "blob_sha": "e9940e7c4b0d6f6ec67865ada0ac70f5d21e9c98"
+      },
+      {
+        "path": "archive/research/B014/R3-primary-boxes-01.json",
+        "blob_sha": "d9bf514283dd46e7fa2a4948098a7b7f3864e87d"
+      },
+      {
+        "path": "archive/research/B014/R3-primary-boxes-02.json",
+        "blob_sha": "2b6508926b42dded88f068d8efcd588736c5016b"
+      },
+      {
+        "path": "archive/research/B013/P13-provider-FT-reconciliation-3.json",
+        "blob_sha": "12a56f0041649e039a1375f98367e5eabce92c70"
+      },
+      {
+        "path": "archive/research/B014/P14-partial-1.json",
+        "blob_sha": "a129e636ee498e18e93a8004df03308e877f43f8"
+      },
+      {
+        "path": "archive/research/B015-LIVE/2026-12-26-CBA-reference-diagnostic.json",
+        "blob_sha": "2901b2f6d9d931958a8325d7062567b19e0e3079"
+      },
+      {
+        "path": "archive/research/B015-LIVE/R1-user-authorized-exception-addendum.json",
+        "blob_sha": "ff952a90c2d7a210e693d97a8ecee38e3fde6a6c"
+      },
+      {
+        "path": "archive/research/B013/P13-result-reconciliation-4.json",
+        "blob_sha": "ebe66aa2434450774b7099507e6a58d8aaa6441b"
+      },
+      {
+        "path": "archive/research/B014/P14-final-paper-scoring-2.json",
+        "blob_sha": "f0bd87cae869fe04dcea51b8194cf88ead0b3235"
+      },
+      {
+        "path": "archive/research/B015-LIVE/P15-paper-scoring-1.json",
+        "blob_sha": "31f1788bbd5cc1e4ed51924a8cd99b6a9825ef8f"
+      },
+      {
+        "path": "archive/research/B016/2026-12-27-NBA-user-snapshot.json",
+        "blob_sha": "9bed3cfac910a5afc7d328851ff53be8de118119"
+      },
+      {
+        "path": "archive/research/B016/R1-history-assembly.json",
+        "blob_sha": "0aa86c466f817555e7e4e621fa5eddada9010ed6"
+      },
+      {
+        "path": "archive/research/B016/R1-computed-evidence.json",
+        "blob_sha": "ab935908f97e916debe7dcbc723887ac486127a5"
+      },
+      {
+        "path": "archive/research/B016/R1-paper-engine-analysis.json",
+        "blob_sha": "86c494118baf42c5e10e212bdeb89aaa1622c499"
+      },
+      {
+        "path": "archive/research/B016/P16-paper-scoring-1.json",
+        "blob_sha": "cbaf8ab6f2340db4d36671a3faca735f0a5bf618"
+      },
+      {
+        "path": "ledger/error-tracking/2026-12-27-initial.json",
+        "blob_sha": "f4c07fda45a90973c4b459d3b680c0a35266328c"
+      },
+      {
+        "path": "archive/research/B017/2026-12-27-CBA-user-snapshot.json",
+        "blob_sha": "22edfa128d7ce767d99e1b63a2fc3f2133cdde5a"
+      },
+      {
+        "path": "archive/research/B017/R1-history.json",
+        "blob_sha": "774eb9ec4b03de8b8c456f1ab8abf855b3697ad4"
+      },
+      {
+        "path": "archive/research/B017/R1-computed-evidence.json",
+        "blob_sha": "04a52d8ddb8c1a9e66be8f7fd58d69dfbbfb7f5c"
+      },
+      {
+        "path": "archive/research/B017/R1-paper-engine-analysis.json",
+        "blob_sha": "0ba139be0c1ccdd31e0dc11f40c9c803aef238f9"
+      },
+      {
+        "path": "ledger/error-tracking/B017-pre-analysis.json",
+        "blob_sha": "c3d599276ff0f6a285d04e5aa463c10504aed0dc"
+      },
+      {
+        "path": "archive/research/B017/P17-paper-scoring-1.json",
+        "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+      },
+      {
+        "path": "ledger/error-tracking/P17-postmortem.json",
+        "blob_sha": "6a13f39eafb87e6bf74d6d6a5862b9abd7866d21"
+      },
+      {
+        "path": "archive/research/B018/2026-12-28-NBA-user-snapshot.json",
+        "blob_sha": "58e9a5cd4476a95f774e7766925f33292bebcfb5"
+      },
+      {
+        "path": "archive/research/B018/R1-history.json",
+        "blob_sha": "96edd60a90c050e40b9550233dc838d0c39f3567"
+      },
+      {
+        "path": "archive/research/B018/R1-paper-engine-analysis.json",
+        "blob_sha": "e7f397e62685c643dd1a3d35bb97c8f4ba177e7c"
+      },
+      {
+        "path": "ledger/error-tracking/B018-pre-analysis.json",
+        "blob_sha": "9596187b2826e9999b42fd776fc6041c224c7e21"
+      },
+      {
+        "path": "archive/research/B018/P18-paper-scoring-1.json",
+        "blob_sha": "c4fbdfd07a55ef295d1aaa44062d8c2c0b557d78"
+      },
+      {
+        "path": "ledger/error-tracking/P18-postmortem.json",
+        "blob_sha": "1bd4cd991c7c17377cb801c34f68f80c184f2100"
+      },
+      {
+        "path": "archive/research/B017/P17-provider-FT-reconciliation-2.json",
+        "blob_sha": "8bf8b41c0662029a64303782d02a3436d6bde2c4"
+      },
+      {
+        "path": "ledger/error-tracking/2026-12-28-CBA-period-recheck.json",
+        "blob_sha": "bade32c6565a0753d09d68916d0249039a42c02b"
+      },
+      {
+        "path": "archive/research/B019/2026-12-28-user-snapshot.json",
+        "blob_sha": "c53209cc7e642ebdd1398cc0fe9573501048f82d"
+      },
+      {
+        "path": "archive/research/B019/R1-history.json",
+        "blob_sha": "b0cd95c3fb257e5ff46094da288dcb61e1f32c26"
+      },
+      {
+        "path": "archive/research/B019/R1-history-verified.json",
+        "blob_sha": "484b25aee19bf8fcc492cb172113ce7bcdcaf1a5"
+      },
+      {
+        "path": "archive/research/B019/R1-paper-engine-analysis.json",
+        "blob_sha": "17f30ede81738094404b3c7e7ee72882bea5cc6d"
+      },
+      {
+        "path": "ledger/error-tracking/B019-pre-analysis.json",
+        "blob_sha": "b4d31df34e5e4ebd13f7271284b66c986143db14"
+      },
+      {
+        "path": "archive/research/B019/P19-partial-1.json",
+        "blob_sha": "a1de137c5b34e65533ceb8b0255121f4bbccddde"
+      },
+      {
+        "path": "ledger/error-tracking/P19-partial-1.json",
+        "blob_sha": "a30968be61c80d77d35bf588b33501e664f8b627"
+      },
+      {
+        "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+        "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+      },
+      {
+        "path": "ledger/error-tracking/P19-final-reconciliation-2.json",
+        "blob_sha": "befcbc65e5c4983f38b0f2cf6b1675741a9a91a8"
+      },
+      {
+        "path": "archive/research/B020/2026-12-29-NBA-user-snapshot.json",
+        "blob_sha": "09f4647490feff35d7012bfd20f33c7102d8526d"
+      },
+      {
+        "path": "archive/research/B020/R1-history.json",
+        "blob_sha": "71b80230af847b0d02018607f96db52fba3785ad"
+      },
+      {
+        "path": "archive/research/B020/R1-paper-engine-analysis.json",
+        "blob_sha": "dacdf02d8ec0a1d4a0ab5747ff59eb413422927a"
+      },
+      {
+        "path": "ledger/error-tracking/B020-pre-analysis.json",
+        "blob_sha": "25805722f06fdd36286ee40dcc0f27df620e7546"
+      }
+    ],
+    "reference_mismatches": []
+  },
+  "next_work": [
+    "On [update], read current STATE, retrieve actual HT/FT for B020 and verify freeze, original quotes and source identities; append P20 and cumulative residuals once. Never infer current game status from archived PRE snapshot.",
+    "Check P19 provider FT and KBL period evidence as a separate reconciliation; keep HT CBA unresolved if provider failed.",
+    "Continue G0 and technical source repair; test roster/pace/opponent/selection hypotheses on distinct temporal samples. Do not silently change Champion.",
+    "Next new batch B021; next new postmortem P21 after P20; preserve open P13."
+  ],
+  "security": "Private repository; no credential material added, no public publication, no changes to F1.5, no scores fetched for this handoff."
+}
