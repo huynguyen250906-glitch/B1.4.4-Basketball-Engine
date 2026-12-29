@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "batch": "B019",
+  "postmortem": "P19",
+  "revision": "PROVIDER_RECONCILIATION_3",
+  "as_of_request_vn": "2026-12-29T14:56+07:00",
+  "status": "PAPER_COMPLETE_PROVIDER_FT_RECONCILED_CBA_HT_UNRESOLVED",
+  "parent_audit": {
+    "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+    "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+  },
+  "parent_error_record": {
+    "path": "ledger/error-tracking/P19-final-reconciliation-2.json",
+    "blob_sha": "befcbc65e5c4983f38b0f2cf6b1675741a9a91a8"
+  },
+  "sources": [
+    {
+      "path": "archive/daily/run-52464939111-1/2026-12-28/periods-CBA.json",
+      "blob_sha": "6ac99ffbb208278631f07ac9f1aedd6cf0436482"
+    },
+    {
+      "path": "archive/daily/run-52464939111-1/2026-12-28/periods-KBL.json",
+      "blob_sha": "dc6abb7359f539ecc7caddd066463274ef1bbd8b"
+    },
+    {
+      "path": "archive/daily/latest-run.json",
+      "blob_sha": "a140846f6ea01852ae91a8cd429a75a4456ea0fe"
+    }
+  ],
+  "rows": [
+    {
+      "fixture_id": "100110592",
+      "league": "CBA",
+      "home": "TJ",
+      "away": "JL",
+      "prior_FT": [
+        106,
+        97
+      ],
+      "prior_HT": [
+        57,
+        47
+      ],
+      "provider_FT": [
+        106,
+        97
+      ],
+      "provider_HT": null,
+      "provider_quarters": null,
+      "FT_match": true,
+      "HT_match": null,
+      "quarters_match": null,
+      "provider_period_status": "SOURCE_FAILED",
+      "error": "AssetFetchError",
+      "observed_at": null
+    },
+    {
+      "fixture_id": "100110597",
+      "league": "CBA",
+      "home": "ZGL",
+      "away": "QD",
+      "prior_FT": [
+        84,
+        100
+      ],
+      "prior_HT": [
+        37,
+        50
+      ],
+      "provider_FT": [
+        84,
+        100
+      ],
+      "provider_HT": null,
+      "provider_quarters": null,
+      "FT_match": true,
+      "HT_match": null,
+      "quarters_match": null,
+      "provider_period_status": "SOURCE_FAILED",
+      "error": "AssetFetchError",
+      "observed_at": null
+    },
+    {
+      "fixture_id": "S49G01N123",
+      "league": "KBL",
+      "home": "DB",
+      "away": "KT",
+      "prior_FT": [
+        75,
+        104
+      ],
+      "prior_HT": [
+        32,
+        69
+      ],
+      "provider_FT": [
+        75,
+        104
+      ],
+      "provider_HT": [
+        32,
+        69
+      ],
+      "provider_quarters": [
+        [
+          17,
+          15,
+          23,
+          20
+        ],
+        [
+          35,
+          34,
+          17,
+          18
+        ]
+      ],
+      "FT_match": true,
+      "HT_match": true,
+      "quarters_match": true,
+      "provider_period_status": "RECONCILED_PROVIDER_PERIODS",
+      "error": null,
+      "observed_at": "2026-12-29T06:32:26.868079+00:00"
+    },
+    {
+      "fixture_id": "100110587",
+      "league": "CBA",
+      "home": "BRF",
+      "away": "GD",
+      "prior_FT": [
+        97,
+        82
+      ],
+      "prior_HT": [
+        57,
+        43
+      ],
+      "provider_FT": [
+        97,
+        82
+      ],
+      "provider_HT": null,
+      "provider_quarters": null,
+      "FT_match": true,
+      "HT_match": null,
+      "quarters_match": null,
+      "provider_period_status": "SOURCE_FAILED",
+      "error": "AssetFetchError",
+      "observed_at": null
+    },
+    {
+      "fixture_id": "100110578",
+      "league": "CBA",
+      "home": "SD",
+      "away": "LN",
+      "prior_FT": [
+        96,
+        112
+      ],
+      "prior_HT": [
+        49,
+        58
+      ],
+      "provider_FT": [
+        96,
+        112
+      ],
+      "provider_HT": null,
+      "provider_quarters": null,
+      "FT_match": true,
+      "HT_match": null,
+      "quarters_match": null,
+      "provider_period_status": "SOURCE_FAILED",
+      "error": "AssetFetchError",
+      "observed_at": null
+    },
+    {
+      "fixture_id": "100110595",
+      "league": "CBA",
+      "home": "SX",
+      "away": "FJ",
+      "prior_FT": [
+        99,
+        68
+      ],
+      "prior_HT": [
+        49,
+        27
+      ],
+      "provider_FT": [
+        99,
+        68
+      ],
+      "provider_HT": null,
+      "provider_quarters": null,
+      "FT_match": true,
+      "HT_match": null,
+      "quarters_match": null,
+      "provider_period_status": "SOURCE_FAILED",
+      "error": "AssetFetchError",
+      "observed_at": null
+    },
+    {
+      "fixture_id": "100110581",
+      "league": "CBA",
+      "home": "SC",
+      "away": "BJ",
+      "prior_FT": [
+        76,
+        109
+      ],
+      "prior_HT": [
+        35,
+        60
+      ],
+      "provider_FT": [
+        76,
+        109
+      ],
+      "provider_HT": null,
+      "provider_quarters": null,
+      "FT_match": true,
+      "HT_match": null,
+      "quarters_match": null,
+      "provider_period_status": "SOURCE_FAILED",
+      "error": "AssetFetchError",
+      "observed_at": null
+    }
+  ],
+  "summary": {
+    "CBA_FT_confirmed": 6,
+    "CBA_HT_confirmed": 0,
+    "KBL_FT_confirmed": 1,
+    "KBL_HT_confirmed": 1,
+    "grade_changes": 0,
+    "new_fixtures": 0,
+    "new_market_outcomes": 0,
+    "primary_increment": 0,
+    "C1_increment": 0
+  },
+  "notes": [
+    "Tianjin final 106-97 matches archived provider; P19 grades remain 11W17L, selected 4W3L.",
+    "CBA periods 6/6 AssetFetchError; no provider HT confirmation. KBL provider HT/FT/quarters agree.",
+    "Actual start, quote provenance and historical as-of unresolved; no duplicate sample or residual."
+  ]
+}
