@@ -1,0 +1,331 @@
+{
+  "schema": 1,
+  "batch": "B021",
+  "stage": "DATA_OPERATIONS_ONLY",
+  "as_of_request_vn": "2026-12-30T11:51:24+07:00",
+  "status": "PARTIAL_PUBLIC_FINALS_NO_FORECAST",
+  "source_refs": [
+    {
+      "path": "archive/research/B021/2026-12-30-user-snapshot.json",
+      "blob_sha": "6509391684eaf8f4d9574c85bac82a734f1baa90"
+    },
+    {
+      "path": "archive/daily/latest-run.json",
+      "blob_sha": "bf517fcfbeea97dfd1d2c0d33f51f013abcb0006"
+    },
+    {
+      "path": "ledger/error-tracking/B021-intake-timing-audit.json",
+      "blob_sha": "6ca4c9254a996475307388204255718c895488b5"
+    },
+    {
+      "path": "archive/research/B013/P13-result-reconciliation-4.json",
+      "blob_sha": "ebe66aa2434450774b7099507e6a58d8aaa6441b"
+    }
+  ],
+  "collector_completed_at": "2026-12-29T16:56:12.079300+00:00",
+  "rows": [
+    {
+      "fixture_code": "B021-G01",
+      "fixture_id": "401910212",
+      "home": "CHA",
+      "away": "ORL",
+      "scheduled_start": "2026-12-30T00:00Z",
+      "status": "PUBLIC_FINAL_PERIODS_RECORDED",
+      "nba_id": "0022600463",
+      "quarters": [
+        [
+          31,
+          19,
+          29,
+          23
+        ],
+        [
+          23,
+          23,
+          16,
+          17
+        ]
+      ],
+      "HT": [
+        50,
+        46
+      ],
+      "FT": [
+        102,
+        79
+      ],
+      "OT_periods": 0,
+      "sources": [
+        "https://www.nba.com/game/orl-vs-cha-0022600463?watchFullGame=",
+        "https://www.cbssports.com/nba/gametracker/recap/NBA_20261229_ORL%40CHA/"
+      ],
+      "source_identity_basis": "NBA date and team orientation match frozen schedule; public final and period lines, not independent source lineage certification",
+      "provider_reconciled": false,
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_code": "B021-G02",
+      "fixture_id": "401910211",
+      "home": "ATL",
+      "away": "CHI",
+      "scheduled_start": "2026-12-30T00:00Z",
+      "status": "PUBLIC_FINAL_PERIODS_RECORDED",
+      "nba_id": "0022600462",
+      "quarters": [
+        [
+          22,
+          22,
+          33,
+          35
+        ],
+        [
+          28,
+          22,
+          22,
+          39
+        ]
+      ],
+      "HT": [
+        44,
+        50
+      ],
+      "FT": [
+        112,
+        111
+      ],
+      "OT_periods": 0,
+      "sources": [
+        "https://www.nba.com/game/chi-vs-atl-0022600462?watchFullGame=",
+        "https://www.realtimesportsapi.com/scoreboard/nba"
+      ],
+      "source_identity_basis": "NBA date and team orientation match frozen schedule; public final and period lines, not independent source lineage certification",
+      "provider_reconciled": false,
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_code": "B021-G03",
+      "fixture_id": "401910213",
+      "home": "IND",
+      "away": "LAC",
+      "scheduled_start": "2026-12-30T00:00Z",
+      "status": "PUBLIC_FINAL_PERIODS_RECORDED",
+      "nba_id": "0022600464",
+      "quarters": [
+        [
+          30,
+          18,
+          32,
+          40
+        ],
+        [
+          30,
+          37,
+          30,
+          21
+        ]
+      ],
+      "HT": [
+        48,
+        67
+      ],
+      "FT": [
+        120,
+        118
+      ],
+      "OT_periods": 0,
+      "sources": [
+        "https://www.nba.com/game/0022600464-clippers-vs-pacers-indianapolis-in-12-29-2026?watch=",
+        "https://www.cbssports.com/nba/gametracker/recap/NBA_20261229_LAC%40IND/"
+      ],
+      "source_identity_basis": "NBA date and team orientation match frozen schedule; public final and period lines, not independent source lineage certification",
+      "provider_reconciled": false,
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_code": "B021-G04",
+      "fixture_id": "401910214",
+      "home": "DAL",
+      "away": "MIA",
+      "scheduled_start": "2026-12-30T01:00Z",
+      "status": "PUBLIC_FINAL_PERIODS_RECORDED",
+      "nba_id": "0022600465",
+      "quarters": [
+        [
+          41,
+          28,
+          23,
+          23
+        ],
+        [
+          17,
+          26,
+          34,
+          22
+        ]
+      ],
+      "HT": [
+        69,
+        43
+      ],
+      "FT": [
+        115,
+        99
+      ],
+      "OT_periods": 0,
+      "sources": [
+        "https://www.cbssports.com/nba/gametracker/recap/NBA_20261229_MIA%40DAL/",
+        "https://www.landofbasketball.com/box_scores/2026/1229MIADAL.htm"
+      ],
+      "source_identity_basis": "NBA date and team orientation match frozen schedule; public final and period lines, not independent source lineage certification",
+      "provider_reconciled": false,
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_code": "B021-G05",
+      "fixture_id": "401910216",
+      "home": "OKC",
+      "away": "MIL",
+      "scheduled_start": "2026-12-30T01:00Z",
+      "status": "PUBLIC_FINAL_PERIODS_RECORDED",
+      "nba_id": "0022600467",
+      "quarters": [
+        [
+          30,
+          32,
+          26,
+          28
+        ],
+        [
+          25,
+          22,
+          30,
+          27
+        ]
+      ],
+      "HT": [
+        62,
+        47
+      ],
+      "FT": [
+        116,
+        104
+      ],
+      "OT_periods": 0,
+      "sources": [
+        "https://www.cbssports.com/nba/gametracker/recap/NBA_20261229_MIL%40OKC/",
+        "https://www.realtimesportsapi.com/scoreboard/nba"
+      ],
+      "source_identity_basis": "NBA date and team orientation match frozen schedule; public final and period lines, not independent source lineage certification",
+      "provider_reconciled": false,
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_code": "B021-G06",
+      "fixture_id": "401910215",
+      "home": "MEM",
+      "away": "SAS",
+      "scheduled_start": "2026-12-30T01:00Z",
+      "status": "PUBLIC_FINAL_PERIODS_RECORDED",
+      "nba_id": "0022600466",
+      "quarters": [
+        [
+          17,
+          18,
+          41,
+          28
+        ],
+        [
+          24,
+          41,
+          29,
+          29
+        ]
+      ],
+      "HT": [
+        35,
+        65
+      ],
+      "FT": [
+        104,
+        123
+      ],
+      "OT_periods": 0,
+      "sources": [
+        "https://www.nba.com/game/sas-vs-mem-0022600466?watchFullGame=",
+        "https://www.realtimesportsapi.com/scoreboard/nba"
+      ],
+      "source_identity_basis": "NBA date and team orientation match frozen schedule; public final and period lines, not independent source lineage certification",
+      "provider_reconciled": false,
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_code": "B021-G07",
+      "fixture_id": "401910217",
+      "home": "POR",
+      "away": "BKN",
+      "scheduled_start": "2026-12-30T03:00Z",
+      "status": "FINAL_NOT_VERIFIED",
+      "HT": null,
+      "FT": null,
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_code": "B021-G08",
+      "fixture_id": "401910218",
+      "home": "SAC",
+      "away": "PHI",
+      "scheduled_start": "2026-12-30T03:00Z",
+      "status": "FINAL_NOT_VERIFIED",
+      "HT": null,
+      "FT": null,
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_code": "B021-G09",
+      "fixture_id": "401910219",
+      "home": "LAL",
+      "away": "HOU",
+      "scheduled_start": "2026-12-30T03:30Z",
+      "status": "FINAL_NOT_VERIFIED",
+      "HT": null,
+      "FT": null,
+      "forecast_exists": false,
+      "scoring_eligible": false
+    }
+  ],
+  "coverage": {
+    "NBA_input": 9,
+    "public_FT": 6,
+    "public_HT": 6,
+    "remaining_NBA_final_unverified": 3,
+    "EuroLeague_outside_scope": 5
+  },
+  "last_public_scoreboard_time_ET": "2026-12-29T23:06:00-05:00",
+  "unverified_note": "Last public scoreboard showed remaining three in progress; current state not independently verified. Do not treat as still live at observation time.",
+  "limits": [
+    "No B021 pregame R1; no prediction grade, no retrospective pick, no calibration or admission.",
+    "Public period observations captured after game starts for historical score storage only; not pregame as-of evidence.",
+    "EuroLeague outside current model scope, not processed."
+  ],
+  "increments": {
+    "new_G0_fixtures": 0,
+    "graded_markets": 0,
+    "primary": 0,
+    "C1": 0
+  },
+  "P13": "Prior strict audit remains open; no new qualifying evidence in latest collector",
+  "model": {
+    "champion": "B1.4.4",
+    "challenger": "B1.4.4-C1",
+    "weights_changed": false,
+    "grade": "U"
+  }
+}
