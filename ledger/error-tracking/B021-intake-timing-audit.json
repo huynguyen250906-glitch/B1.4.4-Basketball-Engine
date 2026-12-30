@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "batch": "B021",
+  "stage": "INTAKE_TIMING_AUDIT",
+  "status": "INTAKE_ONLY_NO_PREMATCH_R1",
+  "observed_at": "2026-12-30T11:23:34+07:00",
+  "snapshot_ref": {
+    "path": "archive/research/B021/2026-12-30-user-snapshot.json",
+    "blob_sha": "6509391684eaf8f4d9574c85bac82a734f1baa90"
+  },
+  "snapshot_commit": "1957d2f26c5b3e2e4be2b54528e0fab297fcb00f",
+  "snapshot_commit_at": "2026-12-30T04:23:28Z",
+  "request_clock_vn": "2026-12-30T00:37+07:00",
+  "forecast_exists": false,
+  "fixtures": [
+    {
+      "fixture_code": "B021-G01",
+      "id": "401910212",
+      "league": "NBA",
+      "home": "CHA",
+      "away": "ORL",
+      "scheduled_start": "2026-12-30T00:00Z",
+      "status": "NOT_READY_SCHEDULED_DEADLINE_PASSED_NO_FROZEN_R1"
+    },
+    {
+      "fixture_code": "B021-G02",
+      "id": "401910211",
+      "league": "NBA",
+      "home": "ATL",
+      "away": "CHI",
+      "scheduled_start": "2026-12-30T00:00Z",
+      "status": "NOT_READY_SCHEDULED_DEADLINE_PASSED_NO_FROZEN_R1"
+    },
+    {
+      "fixture_code": "B021-G03",
+      "id": "401910213",
+      "league": "NBA",
+      "home": "IND",
+      "away": "LAC",
+      "scheduled_start": "2026-12-30T00:00Z",
+      "status": "NOT_READY_SCHEDULED_DEADLINE_PASSED_NO_FROZEN_R1"
+    },
+    {
+      "fixture_code": "B021-G04",
+      "id": "401910214",
+      "league": "NBA",
+      "home": "DAL",
+      "away": "MIA",
+      "scheduled_start": "2026-12-30T01:00Z",
+      "status": "NOT_READY_SCHEDULED_DEADLINE_PASSED_NO_FROZEN_R1"
+    },
+    {
+      "fixture_code": "B021-G05",
+      "id": "401910216",
+      "league": "NBA",
+      "home": "OKC",
+      "away": "MIL",
+      "scheduled_start": "2026-12-30T01:00Z",
+      "status": "NOT_READY_SCHEDULED_DEADLINE_PASSED_NO_FROZEN_R1"
+    },
+    {
+      "fixture_code": "B021-G06",
+      "id": "401910215",
+      "league": "NBA",
+      "home": "MEM",
+      "away": "SAS",
+      "scheduled_start": "2026-12-30T01:00Z",
+      "status": "NOT_READY_SCHEDULED_DEADLINE_PASSED_NO_FROZEN_R1"
+    },
+    {
+      "fixture_code": "B021-G07",
+      "id": "401910217",
+      "league": "NBA",
+      "home": "POR",
+      "away": "BKN",
+      "scheduled_start": "2026-12-30T03:00Z",
+      "status": "NOT_READY_SCHEDULED_DEADLINE_PASSED_NO_FROZEN_R1"
+    },
+    {
+      "fixture_code": "B021-G08",
+      "id": "401910218",
+      "league": "NBA",
+      "home": "SAC",
+      "away": "PHI",
+      "scheduled_start": "2026-12-30T03:00Z",
+      "status": "NOT_READY_SCHEDULED_DEADLINE_PASSED_NO_FROZEN_R1"
+    },
+    {
+      "fixture_code": "B021-G09",
+      "id": "401910219",
+      "league": "NBA",
+      "home": "LAL",
+      "away": "HOU",
+      "scheduled_start": "2026-12-30T03:30Z",
+      "status": "NOT_READY_SCHEDULED_DEADLINE_PASSED_NO_FROZEN_R1"
+    },
+    {
+      "fixture_code": "B021-X01",
+      "id": null,
+      "league": "EuroLeague",
+      "home": "Fenerbahce",
+      "away": "Panathinaikos",
+      "scheduled_start": "2026-12-29T17:45:00Z",
+      "status": "OUTSIDE_ENGINE_LEAGUE_SCOPE"
+    },
+    {
+      "fixture_code": "B021-X02",
+      "id": null,
+      "league": "EuroLeague",
+      "home": "Hapoel Tel Aviv",
+      "away": "Maccabi Tel Aviv",
+      "scheduled_start": "2026-12-29T19:00:00Z",
+      "status": "OUTSIDE_ENGINE_LEAGUE_SCOPE"
+    },
+    {
+      "fixture_code": "B021-X03",
+      "id": null,
+      "league": "EuroLeague",
+      "home": "Baskonia",
+      "away": "Valencia",
+      "scheduled_start": "2026-12-29T19:30:00Z",
+      "status": "OUTSIDE_ENGINE_LEAGUE_SCOPE"
+    },
+    {
+      "fixture_code": "B021-X04",
+      "id": null,
+      "league": "EuroLeague",
+      "home": "Partizan",
+      "away": "BC Zalgiris Kaunas",
+      "scheduled_start": "2026-12-29T19:45:00Z",
+      "status": "OUTSIDE_ENGINE_LEAGUE_SCOPE"
+    },
+    {
+      "fixture_code": "B021-X05",
+      "id": null,
+      "league": "EuroLeague",
+      "home": "Real Madrid",
+      "away": "Dubai Basketball",
+      "scheduled_start": "2026-12-29T20:00:00Z",
+      "status": "OUTSIDE_ENGINE_LEAGUE_SCOPE"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "B021-T01",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00/B12",
+      "stage": "INTAKE_TIMING_AUDIT",
+      "observed_at": "2026-12-30T11:23:34+07:00",
+      "batch": "B021",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "9 fixtures",
+      "observation": "Request received before scheduled start, but continuation resumed after all scheduled NBA start times. O1 commit at 11:23:28 VN; no pregame R1 committed. Actual tipoff not independently checked. No forecast reconstructed.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Commit clock and absence of R1 verified; cause of interruption not established.",
+      "counterevidence": "Original user request and archived schedule were pregame; this does not establish frozen forecast.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 9,
+        "missed_freezes": 9,
+        "admitted": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B021/2026-12-30-user-snapshot.json",
+        "blob_sha": "6509391684eaf8f4d9574c85bac82a734f1baa90"
+      },
+      "followup_status": "QUARANTINED_NO_SCORING"
+    },
+    {
+      "event_id": "B021-T02",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00",
+      "stage": "INTAKE_TIMING_AUDIT",
+      "observed_at": "2026-12-30T11:23:34+07:00",
+      "batch": "B021",
+      "league": "EuroLeague",
+      "fixture_id_or_process_scope": "5 fixtures",
+      "observation": "League outside STATE rules; O1 retained without forecasts.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Scope verified in STATE.",
+      "counterevidence": "Schedule tracking is distinct from model validation.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 5,
+        "admitted": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B021/2026-12-30-user-snapshot.json",
+        "blob_sha": "6509391684eaf8f4d9574c85bac82a734f1baa90"
+      },
+      "followup_status": "OUTSIDE_SCOPE"
+    }
+  ],
+  "review": {
+    "markets_received": 56,
+    "prices_received": 112,
+    "markets_forecast": 0,
+    "markers": 0,
+    "groups": 0,
+    "graded_markets": 0,
+    "new_G0_fixtures": 0,
+    "primary_increment": 0,
+    "C1_increment": 0,
+    "champion_changed": false,
+    "weights_changed": false,
+    "next_batch": "B022",
+    "last_completed_paper": "P20",
+    "postmortem_P21": "NOT_APPLICABLE_NO_FORECAST"
+  }
+}
