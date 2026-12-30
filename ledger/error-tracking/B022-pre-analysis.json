@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "batch": "B022",
+  "stage": "BEFORE_AND_DURING_ANALYSIS",
+  "as_of_vn": "2026-12-30T13:00:17+07:00",
+  "parent": {
+    "path": "ledger/error-tracking/B021-intake-timing-audit.json",
+    "blob_sha": "6ca4c9254a996475307388204255718c895488b5"
+  },
+  "frozen_forecast": {
+    "path": "archive/research/B022/R1-paper-engine-analysis.json",
+    "blob_sha": "a02da4143bea36c0a2c5165d0f6b3d679d5d1430"
+  },
+  "history": {
+    "path": "archive/research/B022/R1-history.json",
+    "blob_sha": "fcf3625205b2f8a0ccd7232038c8add918bca847"
+  },
+  "snapshot": {
+    "path": "archive/research/B022/2026-12-30-user-snapshot.json",
+    "blob_sha": "e20c283739c79809afa25b61a153d618b4a98c90"
+  },
+  "freeze_commit": "4b8f20c15f3905e4ef5808b5bdc6f39528e3b4d9",
+  "events": [
+    {
+      "event_id": "B022-E01",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00/B07/B12",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-30T06:00:17Z",
+      "batch": "B022",
+      "league": "MULTI",
+      "fixture_id_or_process_scope": "8 fixtures",
+      "observation": "O1 retained 64 HK prices; R1 committed 2026-12-30T06:00:17Z before all scheduled starts; provider IDs incomplete, actual starts and quote provenance uncertified.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Observed evidence; causal effects not established.",
+      "counterevidence": "B021 late freeze not repeated by scheduled deadline; this does not certify actual tipoffs.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 8,
+        "scheduled_pregame_freezes": 8,
+        "strict_admitted": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/R1-paper-engine-analysis.json",
+        "blob_sha": "a02da4143bea36c0a2c5165d0f6b3d679d5d1430"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "B022-E02",
+      "issue_id": "ERR-HISTORY-01",
+      "module": "B00/B01/B04",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-30T06:00:17Z",
+      "batch": "B022",
+      "league": "MULTI",
+      "fixture_id_or_process_scope": "16 teams",
+      "observation": "308 HT and 308 FT observations in second windows; no pair has 20 within 60 days; fallback is 19 CBA and latest20 KBL/NBL season rows. 274 merged keys, no observed conflicts or duplicate team dates in assembled history.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Observed evidence; causal effects not established.",
+      "counterevidence": "All 16 teams have seven recent HT and FT rows. MOB two missing old games lie outside used latest20 and 60d windows; full calendar not certified.",
+      "opportunity_denominator_if_known": {
+        "teams": 16,
+        "strict_pairs": 0,
+        "fixtures": 8
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/R1-paper-engine-analysis.json",
+        "blob_sha": "a02da4143bea36c0a2c5165d0f6b3d679d5d1430"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "B022-E03",
+      "issue_id": "ERR-ROSTER-01",
+      "module": "B02/B03",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-30T06:00:17Z",
+      "batch": "B022",
+      "league": "MULTI",
+      "fixture_id_or_process_scope": "8 fixtures",
+      "observation": "No confirmed final starting lineup; Prim expected back and Spellman departure, Adelaide coaching/rotation changes, several CBA injury reports secondary/unconfirmed.",
+      "classification": "ANALYSIS_OR_MODEL",
+      "attribution_confidence": "Observed evidence; causal effects not established.",
+      "counterevidence": "No fitted player effect available; raw baseline and original directions retained.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 8,
+        "confirmed_lineups": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/R1-paper-engine-analysis.json",
+        "blob_sha": "a02da4143bea36c0a2c5165d0f6b3d679d5d1430"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "B022-E04",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-30T06:00:17Z",
+      "batch": "B022",
+      "league": "CBA",
+      "fixture_id_or_process_scope": "B022-G05",
+      "observation": "Tianjin home vs Nanjing supported by Sina and Flashscore; another schedule lists reversed postponed duplicate. Exact provider ID and final fixture identity must be reconciled before scoring.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Observed evidence; causal effects not established.",
+      "counterevidence": "Both principal schedule sources agree on requested home orientation.",
+      "opportunity_denominator_if_known": {
+        "affected_fixtures": 1,
+        "fixtures": 6
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/R1-paper-engine-analysis.json",
+        "blob_sha": "a02da4143bea36c0a2c5165d0f6b3d679d5d1430"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "B022-E05",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "module": "B01/B04",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-30T06:00:17Z",
+      "batch": "B022",
+      "league": "CBA",
+      "fixture_id_or_process_scope": "B022-G04-FT-HDC",
+      "observation": "Numerical audit: second-window gap -1.4210854715202004e-14 represents zero. Original floating-point sign flagged agreement true. Treat as neutral at 1e-9 tolerance in descriptive agreement reporting; raw R1 unchanged; market not selected.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Observed evidence; causal effects not established.",
+      "counterevidence": "No direction or marker replacement; 24 raw concordant flags, 23 after neutral-tolerance interpretation. No validated model improvement.",
+      "opportunity_denominator_if_known": {
+        "affected_markets": 1,
+        "markets": 32,
+        "raw_concordant": 24,
+        "nonzero_concordant": 23
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/R1-paper-engine-analysis.json",
+        "blob_sha": "a02da4143bea36c0a2c5165d0f6b3d679d5d1430"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "B022-E06",
+      "issue_id": "ERR-SELECTION-EVAL-01",
+      "module": "B08/B09",
+      "stage": "BEFORE_AND_DURING_ANALYSIS",
+      "observed_at": "2026-12-30T06:00:17Z",
+      "batch": "B022",
+      "league": "MULTI",
+      "fixture_id_or_process_scope": "8 markers",
+      "observation": "Eight descriptive markers, all with 7/season direction agreement and venue/60d/recent5 support; no group, no probabilities, no primary admission.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Observed evidence; causal effects not established.",
+      "counterevidence": "Small-sample fallback indices are not validated selection advantages; historical selector deficit remains.",
+      "opportunity_denominator_if_known": {
+        "markers": 8,
+        "markets": 32,
+        "groups": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/R1-paper-engine-analysis.json",
+        "blob_sha": "a02da4143bea36c0a2c5165d0f6b3d679d5d1430"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    }
+  ],
+  "review": {
+    "forecast_changed": false,
+    "raw_concordance": 24,
+    "neutral_tolerance_concordance": 23,
+    "tolerance": 1e-9,
+    "marker_changes": 0,
+    "primary_increment": 0,
+    "C1_increment": 0,
+    "new_G0_fixtures": 0,
+    "champion_changed": false
+  }
+}
