@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "batch": "B022",
+  "stage": "LATE_PRE_SCHEDULED_START_GROUP_ADDENDUM",
+  "engine": "B1.4.4",
+  "as_of_checked_vn": "2026-12-30T17:23:09+07:00",
+  "parent_forecast": {
+    "path": "archive/research/B022/R1-paper-engine-analysis.json",
+    "blob_sha": "a02da4143bea36c0a2c5165d0f6b3d679d5d1430"
+  },
+  "original_r1_groups": 0,
+  "reason": "User explicitly requested separate xiên output; reassess grouping as paper-only without changing original R1 markers, directions, prices or model. No strict admission.",
+  "scope": {
+    "not_started_by_schedule": 6,
+    "excluded_started_by_schedule": [
+      "B022-M07",
+      "B022-M08"
+    ],
+    "excluded_identity_conflict": [
+      "B022-M05"
+    ],
+    "eligible_for_this_paper_addendum": 5,
+    "cap": 1,
+    "actual_tipoffs_independently_certified": false
+  },
+  "groups": [
+    {
+      "id": "B022-ADD1-D1",
+      "markers": [
+        "B022-M01",
+        "B022-M02",
+        "B022-M03"
+      ],
+      "legs": [
+        {
+          "id": "B022-M01",
+          "fixture": "B022-G01",
+          "fixture_id": "CBA|2026-12-30|GZ|BJ",
+          "market_code": "B022-G01-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "GZ",
+          "line": 8,
+          "hk": 0.97,
+          "diagnostic_index": 0.45474454862219926,
+          "venue_support": true,
+          "within60_support": true,
+          "recent5_support": true,
+          "grade": "U",
+          "paper_only": true,
+          "group_eligible": false,
+          "selection_note": "Descriptive frozen marker only; no strict 20/60 pair, no confirmed lineup, no calibrated probabilities.",
+          "scheduled_start": "2026-12-30T11:35:00Z"
+        },
+        {
+          "id": "B022-M02",
+          "fixture": "B022-G02",
+          "fixture_id": "CBA|2026-12-30|QD|SH",
+          "market_code": "B022-G02-FT-TX",
+          "period": "FT",
+          "kind": "TX",
+          "side": "UNDER",
+          "line": 191,
+          "hk": 0.95,
+          "diagnostic_index": 0.43432430601326866,
+          "venue_support": true,
+          "within60_support": true,
+          "recent5_support": true,
+          "grade": "U",
+          "paper_only": true,
+          "group_eligible": false,
+          "selection_note": "Descriptive frozen marker only; no strict 20/60 pair, no confirmed lineup, no calibrated probabilities.",
+          "scheduled_start": "2026-12-30T11:35:00Z"
+        },
+        {
+          "id": "B022-M03",
+          "fixture": "B022-G03",
+          "fixture_id": "CBA|2026-12-30|SX|BRF",
+          "market_code": "B022-G03-HT-HDC",
+          "period": "HT",
+          "kind": "HDC",
+          "side": "BRF",
+          "line": 4,
+          "hk": 0.91,
+          "diagnostic_index": 0.35583938189125436,
+          "venue_support": true,
+          "within60_support": true,
+          "recent5_support": true,
+          "grade": "U",
+          "paper_only": true,
+          "group_eligible": false,
+          "selection_note": "Descriptive frozen marker only; no strict 20/60 pair, no confirmed lineup, no calibrated probabilities.",
+          "scheduled_start": "2026-12-30T11:35:00Z"
+        }
+      ],
+      "decimal_product": 7.337265,
+      "grade": "U",
+      "paper_only": true,
+      "probability": null,
+      "EV": null,
+      "price_current_verified": false
+    }
+  ],
+  "selection_rule": "Top three original diagnostic indices among the five CBA markers after excluding the disputed Tianjin fixture; all three venue, recent5 and within60 support. This is a new group selection timestamp, not retrospective R1 grouping.",
+  "sources": [
+    "https://www.flashscoreusa.com/basketball/china/cba/fixtures/",
+    "https://www.scoremania.com/basketball-live-centre/league/cba/630/upcoming"
+  ],
+  "audit_rule": "P21 separately track this addendum if commit verified before scheduled starts; never count as original R1 group or independent additional fixture observations. Preserve all original R1 group eligibility flags; user-requested paper grouping exception only, no permanent hard gate or weight change."
+}
