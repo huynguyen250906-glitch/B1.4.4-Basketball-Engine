@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "league": "KBL",
+  "day": "2026-12-30",
+  "shared_response": null,
+  "records": [
+    {
+      "fixture_id": "S50G01N26",
+      "home_id": "67",
+      "away_id": "26",
+      "FT": [
+        78,
+        77
+      ],
+      "status": "RECONCILED_PROVIDER_PERIODS",
+      "error": null,
+      "observed_at": "2026-12-30T05:58:01.341234+00:00",
+      "available_at": null,
+      "HT": [
+        45,
+        35
+      ],
+      "strict_as_of_verified": false,
+      "source_identity_basis": "event_id_team_ids_and_final_score",
+      "raw_response": {
+        "started_at": "2026-12-30T05:58:00.371042+00:00",
+        "observed_at": "2026-12-30T05:58:01.341234+00:00",
+        "available_at": null,
+        "status": "RECEIVED",
+        "raw": [
+          {
+            "gmkey": "S50G01N26",
+            "season_code": 50,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 26,
+            "side": "home",
+            "team_code": "67",
+            "period": 1,
+            "period_label": "Q1",
+            "score": 21
+          },
+          {
+            "gmkey": "S50G01N26",
+            "season_code": 50,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 26,
+            "side": "home",
+            "team_code": "67",
+            "period": 2,
+            "period_label": "Q2",
+            "score": 24
+          },
+          {
+            "gmkey": "S50G01N26",
+            "season_code": 50,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 26,
+            "side": "home",
+            "team_code": "67",
+            "period": 3,
+            "period_label": "Q3",
+            "score": 17
+          },
+          {
+            "gmkey": "S50G01N26",
+            "season_code": 50,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 26,
+            "side": "home",
+            "team_code": "67",
+            "period": 4,
+            "period_label": "Q4",
+            "score": 16
+          },
+          {
+            "gmkey": "S50G01N26",
+            "season_code": 50,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 26,
+            "side": "away",
+            "team_code": "26",
+            "period": 1,
+            "period_label": "Q1",
+            "score": 20
+          },
+          {
+            "gmkey": "S50G01N26",
+            "season_code": 50,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 26,
+            "side": "away",
+            "team_code": "26",
+            "period": 2,
+            "period_label": "Q2",
+            "score": 15
+          },
+          {
+            "gmkey": "S50G01N26",
+            "season_code": 50,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 26,
+            "side": "away",
+            "team_code": "26",
+            "period": 3,
+            "period_label": "Q3",
+            "score": 28
+          },
+          {
+            "gmkey": "S50G01N26",
+            "season_code": 50,
+            "season": 2027,
+            "game_code": "01",
+            "game_no": 26,
+            "side": "away",
+            "team_code": "26",
+            "period": 4,
+            "period_label": "Q4",
+            "score": 14
+          }
+        ],
+        "attempts": [
+          {
+            "started_at": "2026-12-30T05:58:00.371042+00:00",
+            "observed_at": "2026-12-30T05:58:01.341234+00:00",
+            "available_at": null,
+            "status": "RECEIVED"
+          }
+        ]
+      },
+      "quarters": [
+        [
+          21,
+          24,
+          17,
+          16
+        ],
+        [
+          20,
+          15,
+          28,
+          14
+        ]
+      ],
+      "regulation": [
+        78,
+        77
+      ],
+      "OT_periods": 0
+    }
+  ],
+  "expected_finals": 1,
+  "reconciled": 1,
+  "status": "OK",
+  "independent_source_verified": false
+}
