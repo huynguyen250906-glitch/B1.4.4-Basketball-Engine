@@ -1,0 +1,963 @@
+{
+  "schema": "b1.4.4-paper-scoring-v1",
+  "postmortem_id": "P22-final",
+  "batch": "B022",
+  "as_of_vn": "2026-12-30T21:20:00+07:00",
+  "status": "FINAL_8_OF_8_SETTLED",
+  "actuals": {
+    "B022-G01": {
+      "status": "FINAL",
+      "FT": [
+        82,
+        92
+      ],
+      "HT": [
+        31,
+        47
+      ],
+      "sources": [
+        "Google Sports Data",
+        "Sohu Sports",
+        "NetEase Sports (2026-12-30)"
+      ]
+    },
+    "B022-G02": {
+      "status": "FINAL",
+      "FT": [
+        82,
+        91
+      ],
+      "HT": [
+        44,
+        48
+      ],
+      "sources": [
+        "Google Sports Data",
+        "NetEase Sports / Titan Sports (2026-12-30)"
+      ]
+    },
+    "B022-G03": {
+      "status": "FINAL",
+      "FT": [
+        118,
+        107
+      ],
+      "HT": [
+        48,
+        53
+      ],
+      "ot": true,
+      "sources": [
+        "Google Sports Data",
+        "Sofascore box score (2026-12-30)"
+      ]
+    },
+    "B022-G04": {
+      "status": "FINAL",
+      "FT": [
+        104,
+        103
+      ],
+      "HT": [
+        50,
+        54
+      ],
+      "sources": [
+        "Google Sports Data",
+        "Sohu Sports",
+        "NetEase Sports (2026-12-30)"
+      ]
+    },
+    "B022-G05": {
+      "status": "FINAL",
+      "FT": [
+        102,
+        97
+      ],
+      "HT": [
+        57,
+        41
+      ],
+      "sources": [
+        "Google Sports Data",
+        "Sohu Sports",
+        "NetEase Sports (2026-12-30)"
+      ]
+    },
+    "B022-G06": {
+      "status": "FINAL",
+      "FT": [
+        90,
+        82
+      ],
+      "HT": [
+        44,
+        38
+      ],
+      "sources": [
+        "Google Sports Data",
+        "NetEase Sports (2026-12-30)"
+      ]
+    },
+    "B022-G07": {
+      "status": "FINAL",
+      "FT": [
+        81,
+        89
+      ],
+      "HT": [
+        46,
+        43
+      ],
+      "sources": [
+        "Sofascore play-by-play (2026-12-30)"
+      ]
+    },
+    "B022-G08": {
+      "status": "FINAL",
+      "FT": [
+        83,
+        93
+      ],
+      "HT": [
+        46,
+        41
+      ],
+      "sources": [
+        "NBL.com.au official box score",
+        "Sofascore",
+        "SportyTrader (2026-12-30)"
+      ]
+    }
+  },
+  "summary_markets": {
+    "W": 15,
+    "L": 16,
+    "P": 1,
+    "PnL_1u": -1.81
+  },
+  "summary_by_period": {
+    "FT": {
+      "W": 8,
+      "L": 8,
+      "P": 0,
+      "PnL_1u": -0.41
+    },
+    "HT": {
+      "W": 7,
+      "L": 8,
+      "P": 1,
+      "PnL_1u": -1.4
+    }
+  },
+  "summary_by_kind": {
+    "TX": {
+      "W": 7,
+      "L": 9,
+      "P": 0,
+      "PnL_1u": -2.35
+    },
+    "HDC": {
+      "W": 8,
+      "L": 7,
+      "P": 1,
+      "PnL_1u": 0.54
+    }
+  },
+  "summary_by_league": {
+    "CBA": {
+      "W": 9,
+      "L": 14,
+      "P": 1,
+      "PnL_1u": -5.43
+    },
+    "KBL": {
+      "W": 4,
+      "L": 0,
+      "P": 0,
+      "PnL_1u": 3.75
+    },
+    "NBL": {
+      "W": 2,
+      "L": 2,
+      "P": 0,
+      "PnL_1u": -0.13
+    }
+  },
+  "summary_by_agreement": {
+    "agree_true": {
+      "W": 11,
+      "L": 12,
+      "P": 1,
+      "PnL_1u": -1.58
+    },
+    "agree_false": {
+      "W": 4,
+      "L": 4,
+      "P": 0,
+      "PnL_1u": -0.23
+    }
+  },
+  "summary_markers": {
+    "W": 5,
+    "L": 3,
+    "P": 0,
+    "PnL_1u": 1.71
+  },
+  "parlays": [
+    {
+      "group_id": "B022-R1-D1",
+      "decimal_odds": 7.3373,
+      "result": "WIN",
+      "pnl_1u": 6.3373,
+      "legs": [
+        {
+          "marker_id": "B022-M05",
+          "market_code": "B022-G05-FT-HDC",
+          "side": "NAN",
+          "line": 10.5,
+          "hk": 0.97,
+          "result": "WIN"
+        },
+        {
+          "marker_id": "B022-M02",
+          "market_code": "B022-G02-FT-TX",
+          "side": "UNDER",
+          "line": 191.0,
+          "hk": 0.95,
+          "result": "WIN"
+        },
+        {
+          "marker_id": "B022-M03",
+          "market_code": "B022-G03-HT-HDC",
+          "side": "BRF",
+          "line": 4.0,
+          "hk": 0.91,
+          "result": "WIN"
+        }
+      ]
+    },
+    {
+      "group_id": "B022-R1-D2",
+      "decimal_odds": 7.1487,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "legs": [
+        {
+          "marker_id": "B022-M01",
+          "market_code": "B022-G01-HT-HDC",
+          "side": "GZ",
+          "line": 8.0,
+          "hk": 0.97,
+          "result": "LOSS"
+        },
+        {
+          "marker_id": "B022-M06",
+          "market_code": "B022-G06-FT-HDC",
+          "side": "JL",
+          "line": 11.0,
+          "hk": 0.92,
+          "result": "WIN"
+        },
+        {
+          "marker_id": "B022-M04",
+          "market_code": "B022-G04-FT-TX",
+          "side": "UNDER",
+          "line": 182.5,
+          "hk": 0.89,
+          "result": "LOSS"
+        }
+      ]
+    }
+  ],
+  "forecast_diagnostics": {
+    "ft_total_bias": 4.54,
+    "ft_total_mae": 15.43,
+    "ft_margin_bias": 0.91,
+    "ft_margin_mae": 6.14,
+    "ht_total_bias": -2.18,
+    "ht_total_mae": 7.43,
+    "ht_margin_bias": 1.08,
+    "ht_margin_mae": 6.75,
+    "cba_ht_home_margin_mean_error": -0.09
+  },
+  "markets": [
+    {
+      "code": "B022-G01-FT-TX",
+      "fixture": "B022-G01",
+      "league": "CBA",
+      "period": "FT",
+      "kind": "TX",
+      "side": "OVER",
+      "line": 185.5,
+      "hk": 0.92,
+      "agree": false,
+      "DI": null,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -11.5
+    },
+    {
+      "code": "B022-G01-FT-HDC",
+      "fixture": "B022-G01",
+      "league": "CBA",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "GZ",
+      "line": 14.0,
+      "hk": 0.99,
+      "agree": true,
+      "DI": 0.1840824893512019,
+      "result": "WIN",
+      "pnl_1u": 0.99,
+      "margin_vs_line": 4.0
+    },
+    {
+      "code": "B022-G01-HT-TX",
+      "fixture": "B022-G01",
+      "league": "CBA",
+      "period": "HT",
+      "kind": "TX",
+      "side": "OVER",
+      "line": 94.0,
+      "hk": 0.95,
+      "agree": false,
+      "DI": null,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -16.0
+    },
+    {
+      "code": "B022-G01-HT-HDC",
+      "fixture": "B022-G01",
+      "league": "CBA",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "GZ",
+      "line": 8.0,
+      "hk": 0.97,
+      "agree": true,
+      "DI": 0.3333263005193724,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -8.0
+    },
+    {
+      "code": "B022-G02-FT-TX",
+      "fixture": "B022-G02",
+      "league": "CBA",
+      "period": "FT",
+      "kind": "TX",
+      "side": "UNDER",
+      "line": 191.0,
+      "hk": 0.95,
+      "agree": true,
+      "DI": 0.48998114801179066,
+      "result": "WIN",
+      "pnl_1u": 0.95,
+      "margin_vs_line": 18.0
+    },
+    {
+      "code": "B022-G02-FT-HDC",
+      "fixture": "B022-G02",
+      "league": "CBA",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "SH",
+      "line": 3.0,
+      "hk": 0.91,
+      "agree": true,
+      "DI": 0.1877707584568239,
+      "result": "WIN",
+      "pnl_1u": 0.91,
+      "margin_vs_line": 12.0
+    },
+    {
+      "code": "B022-G02-HT-TX",
+      "fixture": "B022-G02",
+      "league": "CBA",
+      "period": "HT",
+      "kind": "TX",
+      "side": "UNDER",
+      "line": 97.0,
+      "hk": 0.98,
+      "agree": true,
+      "DI": 0.2699531871475248,
+      "result": "WIN",
+      "pnl_1u": 0.98,
+      "margin_vs_line": 5.0
+    },
+    {
+      "code": "B022-G02-HT-HDC",
+      "fixture": "B022-G02",
+      "league": "CBA",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "QD",
+      "line": -2.0,
+      "hk": 0.99,
+      "agree": false,
+      "DI": null,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -6.0
+    },
+    {
+      "code": "B022-G03-FT-TX",
+      "fixture": "B022-G03",
+      "league": "CBA",
+      "period": "FT",
+      "kind": "TX",
+      "side": "UNDER",
+      "line": 188.0,
+      "hk": 0.95,
+      "agree": true,
+      "DI": 0.10534786462512266,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -37.0
+    },
+    {
+      "code": "B022-G03-FT-HDC",
+      "fixture": "B022-G03",
+      "league": "CBA",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "BRF",
+      "line": 6.5,
+      "hk": 0.96,
+      "agree": true,
+      "DI": 0.19984447875235936,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -4.5
+    },
+    {
+      "code": "B022-G03-HT-TX",
+      "fixture": "B022-G03",
+      "league": "CBA",
+      "period": "HT",
+      "kind": "TX",
+      "side": "OVER",
+      "line": 96.5,
+      "hk": 0.98,
+      "agree": false,
+      "DI": null,
+      "result": "WIN",
+      "pnl_1u": 0.98,
+      "margin_vs_line": 4.5
+    },
+    {
+      "code": "B022-G03-HT-HDC",
+      "fixture": "B022-G03",
+      "league": "CBA",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "BRF",
+      "line": 4.0,
+      "hk": 0.91,
+      "agree": true,
+      "DI": 0.35176273193305024,
+      "result": "WIN",
+      "pnl_1u": 0.91,
+      "margin_vs_line": 9.0
+    },
+    {
+      "code": "B022-G04-FT-TX",
+      "fixture": "B022-G04",
+      "league": "CBA",
+      "period": "FT",
+      "kind": "TX",
+      "side": "UNDER",
+      "line": 182.5,
+      "hk": 0.89,
+      "agree": true,
+      "DI": 0.27505314045275026,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -24.5
+    },
+    {
+      "code": "B022-G04-FT-HDC",
+      "fixture": "B022-G04",
+      "league": "CBA",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "SD",
+      "line": -8.5,
+      "hk": 0.93,
+      "agree": true,
+      "DI": 9.131829070850904e-16,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -9.5
+    },
+    {
+      "code": "B022-G04-HT-TX",
+      "fixture": "B022-G04",
+      "league": "CBA",
+      "period": "HT",
+      "kind": "TX",
+      "side": "UNDER",
+      "line": 93.0,
+      "hk": 0.98,
+      "agree": true,
+      "DI": 0.18366100594984486,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -11.0
+    },
+    {
+      "code": "B022-G04-HT-HDC",
+      "fixture": "B022-G04",
+      "league": "CBA",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "SD",
+      "line": -5.5,
+      "hk": 0.97,
+      "agree": false,
+      "DI": null,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -1.5
+    },
+    {
+      "code": "B022-G05-FT-TX",
+      "fixture": "B022-G05",
+      "league": "CBA",
+      "period": "FT",
+      "kind": "TX",
+      "side": "UNDER",
+      "line": 194.5,
+      "hk": 0.95,
+      "agree": true,
+      "DI": 0.1541663971757419,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -4.5
+    },
+    {
+      "code": "B022-G05-FT-HDC",
+      "fixture": "B022-G05",
+      "league": "CBA",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "NAN",
+      "line": 10.5,
+      "hk": 0.97,
+      "agree": true,
+      "DI": 0.6972935917450382,
+      "result": "WIN",
+      "pnl_1u": 0.97,
+      "margin_vs_line": 5.5
+    },
+    {
+      "code": "B022-G05-HT-TX",
+      "fixture": "B022-G05",
+      "league": "CBA",
+      "period": "HT",
+      "kind": "TX",
+      "side": "UNDER",
+      "line": 99.0,
+      "hk": 0.96,
+      "agree": true,
+      "DI": 0.01351780168218715,
+      "result": "WIN",
+      "pnl_1u": 0.96,
+      "margin_vs_line": 1.0
+    },
+    {
+      "code": "B022-G05-HT-HDC",
+      "fixture": "B022-G05",
+      "league": "CBA",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "NAN",
+      "line": 5.5,
+      "hk": 0.95,
+      "agree": true,
+      "DI": 0.4335578305353572,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -10.5
+    },
+    {
+      "code": "B022-G06-FT-TX",
+      "fixture": "B022-G06",
+      "league": "CBA",
+      "period": "FT",
+      "kind": "TX",
+      "side": "OVER",
+      "line": 177.5,
+      "hk": 0.95,
+      "agree": true,
+      "DI": 0.03346368484136194,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -5.5
+    },
+    {
+      "code": "B022-G06-FT-HDC",
+      "fixture": "B022-G06",
+      "league": "CBA",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "JL",
+      "line": 11.0,
+      "hk": 0.92,
+      "agree": true,
+      "DI": 0.3045677018290972,
+      "result": "WIN",
+      "pnl_1u": 0.92,
+      "margin_vs_line": 3.0
+    },
+    {
+      "code": "B022-G06-HT-TX",
+      "fixture": "B022-G06",
+      "league": "CBA",
+      "period": "HT",
+      "kind": "TX",
+      "side": "OVER",
+      "line": 90.0,
+      "hk": 0.93,
+      "agree": true,
+      "DI": 0.006444960069758835,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -8.0
+    },
+    {
+      "code": "B022-G06-HT-HDC",
+      "fixture": "B022-G06",
+      "league": "CBA",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "JL",
+      "line": 6.0,
+      "hk": 0.96,
+      "agree": true,
+      "DI": 0.21254486824347538,
+      "result": "PUSH",
+      "pnl_1u": 0.0,
+      "margin_vs_line": 0.0
+    },
+    {
+      "code": "B022-G07-FT-TX",
+      "fixture": "B022-G07",
+      "league": "KBL",
+      "period": "FT",
+      "kind": "TX",
+      "side": "OVER",
+      "line": 165.0,
+      "hk": 0.96,
+      "agree": false,
+      "DI": null,
+      "result": "WIN",
+      "pnl_1u": 0.96,
+      "margin_vs_line": 5.0
+    },
+    {
+      "code": "B022-G07-FT-HDC",
+      "fixture": "B022-G07",
+      "league": "KBL",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "KOGAS",
+      "line": -2.5,
+      "hk": 0.96,
+      "agree": true,
+      "DI": 0.1029222989947937,
+      "result": "WIN",
+      "pnl_1u": 0.96,
+      "margin_vs_line": 5.5
+    },
+    {
+      "code": "B022-G07-HT-TX",
+      "fixture": "B022-G07",
+      "league": "KBL",
+      "period": "HT",
+      "kind": "TX",
+      "side": "OVER",
+      "line": 85.0,
+      "hk": 0.89,
+      "agree": false,
+      "DI": null,
+      "result": "WIN",
+      "pnl_1u": 0.89,
+      "margin_vs_line": 4.0
+    },
+    {
+      "code": "B022-G07-HT-HDC",
+      "fixture": "B022-G07",
+      "league": "KBL",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "ULSAN",
+      "line": 1.0,
+      "hk": 0.94,
+      "agree": false,
+      "DI": null,
+      "result": "WIN",
+      "pnl_1u": 0.94,
+      "margin_vs_line": 4.0
+    },
+    {
+      "code": "B022-G08-FT-TX",
+      "fixture": "B022-G08",
+      "league": "NBL",
+      "period": "FT",
+      "kind": "TX",
+      "side": "UNDER",
+      "line": 190.5,
+      "hk": 0.93,
+      "agree": true,
+      "DI": 0.04671917211750695,
+      "result": "WIN",
+      "pnl_1u": 0.93,
+      "margin_vs_line": 14.5
+    },
+    {
+      "code": "B022-G08-FT-HDC",
+      "fixture": "B022-G08",
+      "league": "NBL",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "BRI",
+      "line": 3.5,
+      "hk": 0.95,
+      "agree": true,
+      "DI": 0.09585090206492224,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -6.5
+    },
+    {
+      "code": "B022-G08-HT-TX",
+      "fixture": "B022-G08",
+      "league": "NBL",
+      "period": "HT",
+      "kind": "TX",
+      "side": "OVER",
+      "line": 96.0,
+      "hk": 0.91,
+      "agree": true,
+      "DI": 0.02352543950996203,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -9.0
+    },
+    {
+      "code": "B022-G08-HT-HDC",
+      "fixture": "B022-G08",
+      "league": "NBL",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "BRI",
+      "line": 1.5,
+      "hk": 0.94,
+      "agree": true,
+      "DI": 0.03981770218971009,
+      "result": "WIN",
+      "pnl_1u": 0.94,
+      "margin_vs_line": 6.5
+    }
+  ],
+  "markers": [
+    {
+      "id": "B022-M01",
+      "fixture": "B022-G01",
+      "league": "CBA",
+      "market_code": "B022-G01-HT-HDC",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "GZ",
+      "line": 8.0,
+      "hk": 0.97,
+      "delta": 4.154,
+      "diagnostic_index": 0.3333,
+      "venue_support": true,
+      "within60_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "group_eligible": false,
+      "selection_note": "Descriptive marker, unvalidated. No strict 20/60 pair, no confirmed final lineup.",
+      "DI": 0.3333263005193724,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -8.0
+    },
+    {
+      "id": "B022-M02",
+      "fixture": "B022-G02",
+      "league": "CBA",
+      "market_code": "B022-G02-FT-TX",
+      "period": "FT",
+      "kind": "TX",
+      "side": "UNDER",
+      "line": 191.0,
+      "hk": 0.95,
+      "delta": -8.124,
+      "diagnostic_index": 0.49,
+      "venue_support": true,
+      "within60_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "group_eligible": false,
+      "selection_note": "Descriptive marker, unvalidated. No strict 20/60 pair, no confirmed final lineup.",
+      "DI": 0.48998114801179066,
+      "result": "WIN",
+      "pnl_1u": 0.95,
+      "margin_vs_line": 18.0
+    },
+    {
+      "id": "B022-M03",
+      "fixture": "B022-G03",
+      "league": "CBA",
+      "market_code": "B022-G03-HT-HDC",
+      "period": "HT",
+      "kind": "HDC",
+      "side": "BRF",
+      "line": 4.0,
+      "hk": 0.91,
+      "delta": -4.914,
+      "diagnostic_index": 0.3518,
+      "venue_support": true,
+      "within60_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "group_eligible": false,
+      "selection_note": "Descriptive marker, unvalidated. No strict 20/60 pair, no confirmed final lineup.",
+      "DI": 0.35176273193305024,
+      "result": "WIN",
+      "pnl_1u": 0.91,
+      "margin_vs_line": 9.0
+    },
+    {
+      "id": "B022-M04",
+      "fixture": "B022-G04",
+      "league": "CBA",
+      "market_code": "B022-G04-FT-TX",
+      "period": "FT",
+      "kind": "TX",
+      "side": "UNDER",
+      "line": 182.5,
+      "hk": 0.89,
+      "delta": -4.94,
+      "diagnostic_index": 0.2751,
+      "venue_support": true,
+      "within60_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "group_eligible": false,
+      "selection_note": "Descriptive marker, unvalidated. No strict 20/60 pair, no confirmed final lineup.",
+      "DI": 0.27505314045275026,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -24.5
+    },
+    {
+      "id": "B022-M05",
+      "fixture": "B022-G05",
+      "league": "CBA",
+      "market_code": "B022-G05-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "NAN",
+      "line": 10.5,
+      "hk": 0.97,
+      "delta": -8.209,
+      "diagnostic_index": 0.6973,
+      "venue_support": true,
+      "within60_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "group_eligible": false,
+      "selection_note": "Descriptive marker, unvalidated. No strict 20/60 pair, no confirmed final lineup.",
+      "DI": 0.6972935917450382,
+      "result": "WIN",
+      "pnl_1u": 0.97,
+      "margin_vs_line": 5.5
+    },
+    {
+      "id": "B022-M06",
+      "fixture": "B022-G06",
+      "league": "CBA",
+      "market_code": "B022-G06-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "JL",
+      "line": 11.0,
+      "hk": 0.92,
+      "delta": -6.724,
+      "diagnostic_index": 0.3046,
+      "venue_support": true,
+      "within60_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "group_eligible": false,
+      "selection_note": "Descriptive marker, unvalidated. No strict 20/60 pair, no confirmed final lineup.",
+      "DI": 0.3045677018290972,
+      "result": "WIN",
+      "pnl_1u": 0.92,
+      "margin_vs_line": 3.0
+    },
+    {
+      "id": "B022-M07",
+      "fixture": "B022-G07",
+      "league": "KBL",
+      "market_code": "B022-G07-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "KOGAS",
+      "line": -2.5,
+      "hk": 0.96,
+      "delta": -1.582,
+      "diagnostic_index": 0.1029,
+      "venue_support": true,
+      "within60_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "group_eligible": false,
+      "selection_note": "Descriptive marker, unvalidated. No strict 20/60 pair, no confirmed final lineup.",
+      "DI": 0.1029222989947937,
+      "result": "WIN",
+      "pnl_1u": 0.96,
+      "margin_vs_line": 5.5
+    },
+    {
+      "id": "B022-M08",
+      "fixture": "B022-G08",
+      "league": "NBL",
+      "market_code": "B022-G08-FT-HDC",
+      "period": "FT",
+      "kind": "HDC",
+      "side": "BRI",
+      "line": 3.5,
+      "hk": 0.95,
+      "delta": 1.673,
+      "diagnostic_index": 0.0959,
+      "venue_support": true,
+      "within60_support": true,
+      "recent5_support": true,
+      "grade": "U",
+      "paper_only": true,
+      "group_eligible": false,
+      "selection_note": "Descriptive marker, unvalidated. No strict 20/60 pair, no confirmed final lineup.",
+      "DI": 0.09585090206492224,
+      "result": "LOSS",
+      "pnl_1u": -1.0,
+      "margin_vs_line": -6.5
+    }
+  ],
+  "weights_changed": false,
+  "champion_changed": false,
+  "grade": "U"
+}
