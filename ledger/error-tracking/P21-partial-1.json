@@ -1,0 +1,732 @@
+{
+  "schema": 1,
+  "batch": "B022",
+  "postmortem": "P21",
+  "stage": "AFTER_RESULT_PARTIAL",
+  "parent": {
+    "path": "ledger/error-tracking/B022-pre-analysis.json",
+    "blob_sha": "e1dc7b9c8aae4f6f5659da2f50d78f9cf7552b40"
+  },
+  "result": {
+    "path": "archive/research/B022/P21-partial-1.json",
+    "blob_sha": "982c5bf298cf71663280ee3ec94f0d52242ce3e2"
+  },
+  "previous_CBA_metrics": {
+    "path": "ledger/error-tracking/P19-final-reconciliation-2.json",
+    "blob_sha": "befcbc65e5c4983f38b0f2cf6b1675741a9a91a8"
+  },
+  "events": [
+    {
+      "event_id": "P21-E01",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00/B07",
+      "stage": "AFTER_RESULT_PARTIAL",
+      "observed_at": "2026-12-30T21:20:52+07:00",
+      "batch": "B022",
+      "league": "MULTI",
+      "fixture_id_or_process_scope": "8 fixtures",
+      "observation": "All eight provider schedule IDs and home/away orientations matched; public HT 8/8, FT 7/8; actual tipoff, original odds publication and provider final results not independently certified.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Observation verified; causal effect unresolved unless stated.",
+      "counterevidence": "Tianjin orientation dispute resolved by provider ID 100110615 and matching public finals.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 8,
+        "HT_reconciled": 8,
+        "FT_reconciled": 7,
+        "provider_identity_verified": 8,
+        "strict_admitted": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/P21-partial-1.json",
+        "blob_sha": "982c5bf298cf71663280ee3ec94f0d52242ce3e2"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "P21-E02",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00/B04",
+      "stage": "AFTER_RESULT_PARTIAL",
+      "observed_at": "2026-12-30T21:20:52+07:00",
+      "batch": "B022",
+      "league": "CBA",
+      "fixture_id_or_process_scope": "100110623",
+      "observation": "Shanxi FT unresolved: Sina round Q4 91-93, NinjaScore Q4 93-93, individual Sina box 104-100 with OT period but no final status; no FT scoring.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Observation verified; causal effect unresolved unless stated.",
+      "counterevidence": "HT 48-53 verified by quarter lines and contemporaneous half-time article; marker and ADD1 leg are gradable.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 6,
+        "FT_pending": 1,
+        "pending_markets": 2
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/P21-partial-1.json",
+        "blob_sha": "982c5bf298cf71663280ee3ec94f0d52242ce3e2"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "P21-E03",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "module": "B01/B04",
+      "stage": "AFTER_RESULT_PARTIAL",
+      "observed_at": "2026-12-30T21:20:52+07:00",
+      "batch": "B022",
+      "league": "CBA",
+      "fixture_id_or_process_scope": "100110617",
+      "observation": "Guangzhou HT total residual -17.6278 and home margin -11.7857; HT marker loses. FT margin residual -0.25, so error localized to period rather than uniform full-game weakness.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Observation verified; causal effect unresolved unless stated.",
+      "counterevidence": "FT handicap correct; no validated roster or pace attribution.",
+      "opportunity_denominator_if_known": {
+        "HT_margin_observations": 6,
+        "HT_total_observations": 6
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/P21-partial-1.json",
+        "blob_sha": "982c5bf298cf71663280ee3ec94f0d52242ce3e2"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "P21-E04",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "module": "B01/B04",
+      "stage": "AFTER_RESULT_PARTIAL",
+      "observed_at": "2026-12-30T21:20:52+07:00",
+      "batch": "B022",
+      "league": "CBA",
+      "fixture_id_or_process_scope": "100110618",
+      "observation": "Sichuan-Shandong FT total residual +29.4398, Sichuan team +20.4342; 0W4L for four frozen directions.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Observation verified; causal effect unresolved unless stated.",
+      "counterevidence": "Other CBA total residuals negative; no verified causal contribution from roster or tactics.",
+      "opportunity_denominator_if_known": {
+        "FT_total_over20": 1,
+        "FT_completed_fixtures": 5,
+        "cumulative_FT_total_over20": 6,
+        "cumulative_FT_fixtures": 20
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/P21-partial-1.json",
+        "blob_sha": "982c5bf298cf71663280ee3ec94f0d52242ce3e2"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "P21-E05",
+      "issue_id": "ERR-SCORE-VARIANCE-01",
+      "module": "B01/B04",
+      "stage": "AFTER_RESULT_PARTIAL",
+      "observed_at": "2026-12-30T21:20:52+07:00",
+      "batch": "B022",
+      "league": "CBA",
+      "fixture_id_or_process_scope": "100110615",
+      "observation": "Tianjin HT total residual +0.2688 but margin +16.8139; actual HT +16 and FT +5. Reinforces separate total and margin research.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Observation verified; causal effect unresolved unless stated.",
+      "counterevidence": "No causal conclusion about second-half coaching or game state.",
+      "opportunity_denominator_if_known": {
+        "HT_margin_observations": 6,
+        "cumulative_HT_fixtures": 21
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/P21-partial-1.json",
+        "blob_sha": "982c5bf298cf71663280ee3ec94f0d52242ce3e2"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "P21-E06",
+      "issue_id": "ERR-ROSTER-01",
+      "module": "B02/B03/B04",
+      "stage": "AFTER_RESULT_PARTIAL",
+      "observed_at": "2026-12-30T21:20:52+07:00",
+      "batch": "B022",
+      "league": "NBL",
+      "fixture_id_or_process_scope": "401875335",
+      "observation": "Official Adelaide recap documents Q4 34-17 and 13 points by Cotton in final quarter; FT margin residual -8.1732. No pre-fitted roster, shot or rotation correction.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Observation verified; causal effect unresolved unless stated.",
+      "counterevidence": "BRI HT marker correct; cannot attribute entire FT residual to one player or coach.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 1,
+        "causal_effect_quantified": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/P21-partial-1.json",
+        "blob_sha": "982c5bf298cf71663280ee3ec94f0d52242ce3e2"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "P21-E07",
+      "issue_id": "ERR-SELECTION-EVAL-01",
+      "module": "B08/B09",
+      "stage": "AFTER_RESULT_PARTIAL",
+      "observed_at": "2026-12-30T21:20:52+07:00",
+      "batch": "B022",
+      "league": "MULTI",
+      "fixture_id_or_process_scope": "B022",
+      "observation": "6W2L markers vs unselected 9W12L1P2pending; separate group ADD1 L, 2/3 legs. No proof of edge or group profitability.",
+      "classification": "UNRESOLVED",
+      "attribution_confidence": "Observation verified; causal effect unresolved unless stated.",
+      "counterevidence": "Mixed leagues, correlated markets, small sample, no calibrated probability.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 8,
+        "markers": 8,
+        "groups": 1,
+        "unselected_markets": 24
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B022/P21-partial-1.json",
+        "blob_sha": "982c5bf298cf71663280ee3ec94f0d52242ce3e2"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    },
+    {
+      "event_id": "B021-REC2-E01",
+      "issue_id": "ERR-PROVENANCE-01",
+      "module": "B00/B12",
+      "stage": "AFTER_RESULT_PARTIAL",
+      "observed_at": "2026-12-30T21:20:52+07:00",
+      "batch": "B021",
+      "league": "NBA",
+      "fixture_id_or_process_scope": "9 B021 fixtures",
+      "observation": "All nine B021 HT/FT recorded, eight provider-reconciled and one NBA official supplementary. Six previous scores agree; three new history-only finals; no pregame forecast exists.",
+      "classification": "DATA_SOURCE_OR_TECHNICAL",
+      "attribution_confidence": "Observation verified; causal effect unresolved unless stated.",
+      "counterevidence": "No restoration of B021 into prediction cohort.",
+      "opportunity_denominator_if_known": {
+        "fixtures": 9,
+        "previous_matched": 6,
+        "new_finals": 3,
+        "new_G0_fixtures": 0
+      },
+      "frozen_evidence_ref": {
+        "path": "archive/research/B021/B021-data-only-results-2.json",
+        "blob_sha": "8afb709a56d9260ebb66c2f6b5f0a714e1761491"
+      },
+      "followup_status": "OPEN_RESEARCH_NO_WEIGHT_CHANGE"
+    }
+  ],
+  "review": {
+    "status": "PARTIAL_P21",
+    "CBA_cumulative": {
+      "scope": "P13/P17/P19/P21; exclude P15, no duplicates; interim HT 21, FT 20; complete HT+FT cohort 20",
+      "prior_sources": [
+        {
+          "path": "archive/research/B013/P13-CBA-scoring-2.json",
+          "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+        },
+        {
+          "path": "archive/research/B017/P17-paper-scoring-1.json",
+          "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+        },
+        {
+          "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+          "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+        }
+      ],
+      "fixture_ids": [
+        "100110886",
+        "100110890",
+        "100110893",
+        "100110896",
+        "100110898",
+        "100110566",
+        "100110575",
+        "100110568",
+        "100110572",
+        "100110592",
+        "100110597",
+        "100110587",
+        "100110578",
+        "100110595",
+        "100110581",
+        "100110617",
+        "100110621",
+        "100110623",
+        "100110618",
+        "100110615",
+        "100110624"
+      ],
+      "complete_fixture_ids": [
+        "100110886",
+        "100110890",
+        "100110893",
+        "100110896",
+        "100110898",
+        "100110566",
+        "100110575",
+        "100110568",
+        "100110572",
+        "100110592",
+        "100110597",
+        "100110587",
+        "100110578",
+        "100110595",
+        "100110581",
+        "100110617",
+        "100110621",
+        "100110618",
+        "100110615",
+        "100110624"
+      ],
+      "prior_metrics": {
+        "HT": {
+          "fixtures": 15,
+          "metrics": {
+            "team": {
+              "n": 30,
+              "MAE": 6.600689484126984,
+              "RMSE": 7.8206839469331655,
+              "bias_actual_minus_forecast": 0.3001868386243378,
+              "p80": 9.832142857142856,
+              "p90": 10.462301587301582,
+              "max": 19.15674603174603,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 15,
+              "MAE": 10.01328373015873,
+              "RMSE": 11.353631868666366,
+              "bias_actual_minus_forecast": 0.6003736772486737,
+              "p80": 16.459126984126982,
+              "p90": 17.564285714285717,
+              "max": 19.55357142857143,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 15,
+              "MAE": 8.663773148148149,
+              "RMSE": 10.758598095573417,
+              "bias_actual_minus_forecast": 3.112979497354497,
+              "p80": 12.119047619047613,
+              "p90": 18.759920634920633,
+              "max": 19.589285714285715,
+              "over20": 0,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 15,
+          "metrics": {
+            "team": {
+              "n": 30,
+              "MAE": 9.57628384687208,
+              "RMSE": 11.420841267218556,
+              "bias_actual_minus_forecast": 0.6088468720821661,
+              "p80": 12.390873015873012,
+              "p90": 19.625,
+              "max": 23.575396825396822,
+              "over20": 2,
+              "over30": 0
+            },
+            "total": {
+              "n": 15,
+              "MAE": 14.894351073762836,
+              "RMSE": 18.585973020840186,
+              "bias_actual_minus_forecast": 1.2176937441643323,
+              "p80": 21.884920634920633,
+              "p90": 31.907563025210095,
+              "max": 38.03781512605042,
+              "over20": 5,
+              "over30": 2
+            },
+            "margin": {
+              "n": 15,
+              "MAE": 11.315717398070339,
+              "RMSE": 13.277954205095384,
+              "bias_actual_minus_forecast": 1.799377528789293,
+              "p80": 17.365079365079367,
+              "p90": 22.88655462184873,
+              "max": 26.269841269841265,
+              "over20": 2,
+              "over30": 0
+            }
+          }
+        }
+      },
+      "available_period_metrics": {
+        "HT": {
+          "fixtures": 21,
+          "metrics": {
+            "team": {
+              "n": 42,
+              "MAE": 6.327023100907031,
+              "RMSE": 7.525805878504722,
+              "bias_actual_minus_forecast": -0.06860983062815829,
+              "p80": 9.593253968253961,
+              "p90": 10.462301587301582,
+              "max": 19.15674603174603,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 21,
+              "MAE": 9.356069116242985,
+              "RMSE": 10.97058884765821,
+              "bias_actual_minus_forecast": -0.13721966125631757,
+              "p80": 16.459126984126982,
+              "p90": 17.564285714285717,
+              "max": 19.55357142857143,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 21,
+              "MAE": 8.292419416597047,
+              "RMSE": 10.305202415255232,
+              "bias_actual_minus_forecast": 2.2086982088156892,
+              "p80": 12.119047619047613,
+              "p90": 17.011904761904766,
+              "max": 19.589285714285715,
+              "over20": 0,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 20,
+          "metrics": {
+            "team": {
+              "n": 40,
+              "MAE": 8.894477922748042,
+              "RMSE": 10.789111885667856,
+              "bias_actual_minus_forecast": 0.6384490638360607,
+              "p80": 12.098739495798313,
+              "p90": 19.625,
+              "max": 23.575396825396822,
+              "over20": 3,
+              "over30": 0
+            },
+            "total": {
+              "n": 20,
+              "MAE": 14.5952933805101,
+              "RMSE": 17.947733311224948,
+              "bias_actual_minus_forecast": 1.276898127672122,
+              "p80": 21.884920634920633,
+              "p90": 29.439849624060173,
+              "max": 38.03781512605042,
+              "over20": 6,
+              "over30": 2
+            },
+            "margin": {
+              "n": 20,
+              "MAE": 9.82109255983095,
+              "RMSE": 11.97909053789076,
+              "bias_actual_minus_forecast": 1.8013188608776847,
+              "p80": 13.982142857142861,
+              "p90": 18.21626984126985,
+              "max": 26.269841269841265,
+              "over20": 2,
+              "over30": 0
+            }
+          }
+        }
+      },
+      "complete_fixture_metrics": {
+        "HT": {
+          "fixtures": 20,
+          "metrics": {
+            "team": {
+              "n": 40,
+              "MAE": 6.541024631892232,
+              "RMSE": 7.684490408905759,
+              "bias_actual_minus_forecast": -0.17438994621971665,
+              "p80": 9.593253968253961,
+              "p90": 10.462301587301582,
+              "max": 19.15674603174603,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 20,
+              "MAE": 9.619173323934834,
+              "RMSE": 11.20417221413347,
+              "bias_actual_minus_forecast": -0.348779892439434,
+              "p80": 16.459126984126982,
+              "p90": 17.564285714285717,
+              "max": 19.55357142857143,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 20,
+              "MAE": 8.502717079156223,
+              "RMSE": 10.520080625845884,
+              "bias_actual_minus_forecast": 2.5234564275271505,
+              "p80": 12.119047619047613,
+              "p90": 17.011904761904766,
+              "max": 19.589285714285715,
+              "over20": 0,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 20,
+          "metrics": {
+            "team": {
+              "n": 40,
+              "MAE": 8.894477922748042,
+              "RMSE": 10.789111885667856,
+              "bias_actual_minus_forecast": 0.6384490638360607,
+              "p80": 12.098739495798313,
+              "p90": 19.625,
+              "max": 23.575396825396822,
+              "over20": 3,
+              "over30": 0
+            },
+            "total": {
+              "n": 20,
+              "MAE": 14.5952933805101,
+              "RMSE": 17.947733311224948,
+              "bias_actual_minus_forecast": 1.276898127672122,
+              "p80": 21.884920634920633,
+              "p90": 29.439849624060173,
+              "max": 38.03781512605042,
+              "over20": 6,
+              "over30": 2
+            },
+            "margin": {
+              "n": 20,
+              "MAE": 9.82109255983095,
+              "RMSE": 11.97909053789076,
+              "bias_actual_minus_forecast": 1.8013188608776847,
+              "p80": 13.982142857142861,
+              "p90": 18.21626984126985,
+              "max": 26.269841269841265,
+              "over20": 2,
+              "over30": 0
+            }
+          }
+        }
+      }
+    },
+    "KBL_cumulative": {
+      "scope": "P19 and P21 2 distinct fixtures, descriptive",
+      "metrics": {
+        "HT": {
+          "fixtures": 2,
+          "metrics": {
+            "team": {
+              "n": 4,
+              "MAE": 10.479017857142859,
+              "RMSE": 14.465434946628916,
+              "bias_actual_minus_forecast": 3.6611607142857157,
+              "p80": 25.816071428571433,
+              "p90": 25.816071428571433,
+              "max": 25.816071428571433,
+              "over20": 1,
+              "over30": 0
+            },
+            "total": {
+              "n": 2,
+              "MAE": 7.322321428571428,
+              "RMSE": 9.277707829187955,
+              "bias_actual_minus_forecast": 7.322321428571428,
+              "p80": 13.019642857142856,
+              "p90": 13.019642857142856,
+              "max": 13.019642857142856,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 2,
+              "MAE": 20.958035714285717,
+              "RMSE": 27.402908061314164,
+              "bias_actual_minus_forecast": -17.654464285714287,
+              "p80": 38.612500000000004,
+              "p90": 38.612500000000004,
+              "max": 38.612500000000004,
+              "over20": 1,
+              "over30": 1
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 2,
+          "metrics": {
+            "team": {
+              "n": 4,
+              "MAE": 8.489285714285714,
+              "RMSE": 11.31800674967612,
+              "bias_actual_minus_forecast": 3.267857142857139,
+              "p80": 19.93214285714285,
+              "p90": 19.93214285714285,
+              "max": 19.93214285714285,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 2,
+              "MAE": 6.535714285714278,
+              "RMSE": 7.316758963823651,
+              "bias_actual_minus_forecast": 6.535714285714278,
+              "p80": 9.824999999999989,
+              "p90": 9.824999999999989,
+              "max": 9.824999999999989,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 2,
+              "MAE": 16.978571428571424,
+              "RMSE": 21.420881060501763,
+              "bias_actual_minus_forecast": -16.978571428571424,
+              "p80": 30.03928571428571,
+              "p90": 30.03928571428571,
+              "max": 30.03928571428571,
+              "over20": 1,
+              "over30": 1
+            }
+          }
+        }
+      }
+    },
+    "NBL_current": {
+      "scope": "P21 first comparable complete fixture, exclude B013 quarantined",
+      "metrics": {
+        "HT": {
+          "fixtures": 1,
+          "metrics": {
+            "team": {
+              "n": 2,
+              "MAE": 4.632142857142856,
+              "RMSE": 5.0314178733560295,
+              "bias_actual_minus_forecast": -4.632142857142856,
+              "p80": 6.596428571428568,
+              "p90": 6.596428571428568,
+              "max": 6.596428571428568,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 1,
+              "MAE": 9.264285714285705,
+              "RMSE": 9.264285714285705,
+              "bias_actual_minus_forecast": -9.264285714285705,
+              "p80": 9.264285714285705,
+              "p90": 9.264285714285705,
+              "max": 9.264285714285705,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 1,
+              "MAE": 3.9285714285714235,
+              "RMSE": 3.9285714285714235,
+              "bias_actual_minus_forecast": 3.9285714285714235,
+              "p80": 3.9285714285714235,
+              "p90": 3.9285714285714235,
+              "max": 3.9285714285714235,
+              "over20": 0,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 1,
+          "metrics": {
+            "team": {
+              "n": 2,
+              "MAE": 6.466964285714283,
+              "RMSE": 7.649966340628899,
+              "bias_actual_minus_forecast": -6.466964285714283,
+              "p80": 10.55357142857143,
+              "p90": 10.55357142857143,
+              "max": 10.55357142857143,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 1,
+              "MAE": 12.933928571428567,
+              "RMSE": 12.933928571428567,
+              "bias_actual_minus_forecast": -12.933928571428567,
+              "p80": 12.933928571428567,
+              "p90": 12.933928571428567,
+              "max": 12.933928571428567,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 1,
+              "MAE": 8.173214285714295,
+              "RMSE": 8.173214285714295,
+              "bias_actual_minus_forecast": -8.173214285714295,
+              "p80": 8.173214285714295,
+              "p90": 8.173214285714295,
+              "max": 8.173214285714295,
+              "over20": 0,
+              "over30": 0
+            }
+          }
+        }
+      }
+    },
+    "NBA_unchanged": {
+      "source": {
+        "path": "ledger/error-tracking/P20-postmortem.json",
+        "blob_sha": "5d57881f4f6ea99c2e61aa5176508ea493be93f3"
+      },
+      "fixtures": 28
+    },
+    "group": {
+      "id": "B022-ADD1-D1",
+      "addendum": {
+        "path": "archive/research/B022/R1-group-addendum-1.json",
+        "blob_sha": "4728f5d6d390b1b64db906f834a76d7270943ed0"
+      },
+      "commit": "6fedf5c2f5ce2b685f2d6ab9c9c04ca7da77a9da",
+      "commit_at": "2026-12-30T10:23:41Z",
+      "legs": [
+        {
+          "marker_id": "B022-M01",
+          "fixture_id": "CBA|2026-12-30|GZ|BJ",
+          "market_code": "B022-G01-HT-HDC",
+          "grade": "L",
+          "settlement_margin": -8
+        },
+        {
+          "marker_id": "B022-M02",
+          "fixture_id": "CBA|2026-12-30|QD|SH",
+          "market_code": "B022-G02-FT-TX",
+          "grade": "W",
+          "settlement_margin": 18
+        },
+        {
+          "marker_id": "B022-M03",
+          "fixture_id": "CBA|2026-12-30|SX|BRF",
+          "market_code": "B022-G03-HT-HDC",
+          "grade": "W",
+          "settlement_margin": 9
+        }
+      ],
+      "grade": "L",
+      "original_R1_groups": 0,
+      "distinct_fixture_increment": 0,
+      "paper_only": true
+    },
+    "new_complete_paper_fixtures": {
+      "CBA": 5,
+      "KBL": 1,
+      "NBL": 1,
+      "NBA": 0
+    },
+    "pending_CBA_FT": 1,
+    "primary_increment": 0,
+    "C1_increment": 0,
+    "changes_applied": [],
+    "champion_changed": false,
+    "weights_changed": false,
+    "stage": "G0",
+    "next_review": 50
+  }
+}
