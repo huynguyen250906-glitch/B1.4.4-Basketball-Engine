@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "batch": "B021",
+  "stage": "DATA_OPERATIONS_ONLY",
+  "revision": "RESULTS_2",
+  "as_of_request_vn": "2026-12-30T21:20:52+07:00",
+  "status": "ALL_NBA_PUBLIC_FINALS_RECONCILED_NO_FORECAST",
+  "parent": {
+    "path": "archive/research/B021/B021-data-only-results-1.json",
+    "blob_sha": "b11b0a1437a98271964fc3cf71e45eb92c7969e8"
+  },
+  "sources": [
+    {
+      "path": "archive/daily/run-52690612731-1/2026-12-29/periods-NBA.json",
+      "blob_sha": "743ee9005dbc50803d2ba4430241e8b7850e8ca6"
+    },
+    {
+      "path": "archive/research/B021/2026-12-30-user-snapshot.json",
+      "blob_sha": "6509391684eaf8f4d9574c85bac82a734f1baa90"
+    },
+    {
+      "path": "archive/daily/latest-run.json",
+      "blob_sha": "82d6b32e4e4b4361c546d027fbe48cd39ea38f30"
+    }
+  ],
+  "rows": [
+    {
+      "fixture_id": "401910212",
+      "fixture_code": "B021-G01",
+      "home": "CHA",
+      "away": "ORL",
+      "HT": [
+        50,
+        46
+      ],
+      "FT": [
+        102,
+        79
+      ],
+      "quarters": [
+        [
+          31,
+          19,
+          29,
+          23
+        ],
+        [
+          23,
+          23,
+          16,
+          17
+        ]
+      ],
+      "OT_periods": 0,
+      "source_status": "PROVIDER_FINAL_PERIODS_RECONCILED",
+      "provider_reconciled": true,
+      "prior_result_matches": true,
+      "source_urls": [],
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_id": "401910211",
+      "fixture_code": "B021-G02",
+      "home": "ATL",
+      "away": "CHI",
+      "HT": [
+        44,
+        50
+      ],
+      "FT": [
+        112,
+        111
+      ],
+      "quarters": [
+        [
+          22,
+          22,
+          33,
+          35
+        ],
+        [
+          28,
+          22,
+          22,
+          39
+        ]
+      ],
+      "OT_periods": 0,
+      "source_status": "PROVIDER_FINAL_PERIODS_RECONCILED",
+      "provider_reconciled": true,
+      "prior_result_matches": true,
+      "source_urls": [],
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_id": "401910213",
+      "fixture_code": "B021-G03",
+      "home": "IND",
+      "away": "LAC",
+      "HT": [
+        48,
+        67
+      ],
+      "FT": [
+        120,
+        118
+      ],
+      "quarters": [
+        [
+          30,
+          18,
+          32,
+          40
+        ],
+        [
+          30,
+          37,
+          30,
+          21
+        ]
+      ],
+      "OT_periods": 0,
+      "source_status": "PROVIDER_FINAL_PERIODS_RECONCILED",
+      "provider_reconciled": true,
+      "prior_result_matches": true,
+      "source_urls": [],
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_id": "401910214",
+      "fixture_code": "B021-G04",
+      "home": "DAL",
+      "away": "MIA",
+      "HT": [
+        69,
+        43
+      ],
+      "FT": [
+        115,
+        99
+      ],
+      "quarters": [
+        [
+          41,
+          28,
+          23,
+          23
+        ],
+        [
+          17,
+          26,
+          34,
+          22
+        ]
+      ],
+      "OT_periods": 0,
+      "source_status": "PROVIDER_FINAL_PERIODS_RECONCILED",
+      "provider_reconciled": true,
+      "prior_result_matches": true,
+      "source_urls": [],
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_id": "401910216",
+      "fixture_code": "B021-G05",
+      "home": "OKC",
+      "away": "MIL",
+      "HT": [
+        62,
+        47
+      ],
+      "FT": [
+        116,
+        104
+      ],
+      "quarters": [
+        [
+          30,
+          32,
+          26,
+          28
+        ],
+        [
+          25,
+          22,
+          30,
+          27
+        ]
+      ],
+      "OT_periods": 0,
+      "source_status": "PROVIDER_FINAL_PERIODS_RECONCILED",
+      "provider_reconciled": true,
+      "prior_result_matches": true,
+      "source_urls": [],
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_id": "401910215",
+      "fixture_code": "B021-G06",
+      "home": "MEM",
+      "away": "SAS",
+      "HT": [
+        35,
+        65
+      ],
+      "FT": [
+        104,
+        123
+      ],
+      "quarters": [
+        [
+          17,
+          18,
+          41,
+          28
+        ],
+        [
+          24,
+          41,
+          29,
+          29
+        ]
+      ],
+      "OT_periods": 0,
+      "source_status": "PROVIDER_FINAL_PERIODS_RECONCILED",
+      "provider_reconciled": true,
+      "prior_result_matches": true,
+      "source_urls": [],
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_id": "401910217",
+      "fixture_code": "B021-G07",
+      "home": "POR",
+      "away": "BKN",
+      "HT": [
+        71,
+        58
+      ],
+      "FT": [
+        132,
+        118
+      ],
+      "quarters": [
+        [
+          29,
+          42,
+          29,
+          32
+        ],
+        [
+          28,
+          30,
+          34,
+          26
+        ]
+      ],
+      "OT_periods": 0,
+      "source_status": "PROVIDER_FINAL_PERIODS_RECONCILED",
+      "provider_reconciled": true,
+      "prior_result_matches": null,
+      "source_urls": [],
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_id": "401910218",
+      "fixture_code": "B021-G08",
+      "home": "SAC",
+      "away": "PHI",
+      "HT": [
+        32,
+        62
+      ],
+      "FT": [
+        85,
+        128
+      ],
+      "quarters": [
+        [
+          11,
+          21,
+          25,
+          28
+        ],
+        [
+          33,
+          29,
+          38,
+          28
+        ]
+      ],
+      "OT_periods": 0,
+      "source_status": "PROVIDER_FINAL_PERIODS_RECONCILED",
+      "provider_reconciled": true,
+      "prior_result_matches": null,
+      "source_urls": [],
+      "forecast_exists": false,
+      "scoring_eligible": false
+    },
+    {
+      "fixture_id": "401910219",
+      "fixture_code": "B021-G09",
+      "home": "LAL",
+      "away": "HOU",
+      "HT": [
+        60,
+        59
+      ],
+      "FT": [
+        131,
+        113
+      ],
+      "quarters": [
+        [
+          36,
+          24,
+          34,
+          37
+        ],
+        [
+          27,
+          32,
+          24,
+          30
+        ]
+      ],
+      "OT_periods": 0,
+      "source_status": "NBA_OFFICIAL_FINAL_AND_PUBLIC_HT",
+      "provider_reconciled": false,
+      "prior_result_matches": null,
+      "source_urls": [
+        "https://www.nba.com/game/0022600470-rockets-vs-lakers-los-angeles-ca-12-29-2026?watch=",
+        "https://www.sofascore.com/basketball/match/los-angeles-lakers-houston-rockets/mtbsCtb"
+      ],
+      "forecast_exists": false,
+      "scoring_eligible": false
+    }
+  ],
+  "coverage": {
+    "NBA_fixtures": 9,
+    "HT": 9,
+    "FT": 9,
+    "provider_period_reconciled": 8,
+    "NBA_official_supplement": 1,
+    "prior_six_match": 6,
+    "new_finals": 3,
+    "EuroLeague_outside_scope": 5
+  },
+  "increments": {
+    "new_G0_fixtures": 0,
+    "graded_markets": 0,
+    "primary": 0,
+    "C1": 0
+  },
+  "notes": [
+    "B021 remains intake-only quarantine. No new forecasts, no retrospective grading. B021 nine NBA finals complete; LAL-HOU supplementary official result not yet collector final. No change to F1.5."
+  ]
+}
