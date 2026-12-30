@@ -11,7 +11,7 @@
       "P13",
       "P21"
     ],
-    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes. P19 partial audit: HT 7/7, FT 6/7, 11W15L2pending, selected 4W2L1pending. Tianjin-Jilin FT not finalized in public sources; CBA cumulative and KBL tail errors logged. No model change. P19 paper completed 11W17L; selected 4W3L; no group. Sina final score 106-97 added; independent provider reconciliation pending. CBA cumulative updated in place conceptually (new append-only version; not duplicate sample). P20 paper outcome complete: 9W7L, selected 3W1L, no group; 4/4 provider and public quarters match. P19 CBA FT 6/6 and KBL HT/FT match; CBA provider HT 0/6, no grading or sample changes. NBA G0 28 distinct fixtures; no strict primary or C1 admission, no model change. Warehouse remains pinned historical. B021 intake only: O1 received before scheduled starts, persisted after NBA scheduled deadlines. No pregame R1, no retrospective prediction or paper scoring. All 14 input fixtures retained; 5 EuroLeague out of scope. P20 remains last completed paper; next valid forecast batch B022, next eligible postmortem P21. B022 R1 frozen at 13:00:17 VN before all scheduled starts, 8 paper fixtures/32 markets/64 prices/8 markers/0 groups. 0 strict20/60 pairs, no confirmed lineups; provider IDs and actual tipoffs pending. Tianjin fixture orientation unresolved across one source. Floating-point zero flag annotated separately; R1 unchanged. P21 open; no new validation samples yet. B022 user-requested separate pre-scheduled-start paper group ADD1 at 17:23:41 VN, one group from M01/M02/M03. Audit separately in P21; original R1 unchanged. No new fixture counts or model changes.",
+    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes. P19 partial audit: HT 7/7, FT 6/7, 11W15L2pending, selected 4W2L1pending. Tianjin-Jilin FT not finalized in public sources; CBA cumulative and KBL tail errors logged. No model change. P19 paper completed 11W17L; selected 4W3L; no group. Sina final score 106-97 added; independent provider reconciliation pending. CBA cumulative updated in place conceptually (new append-only version; not duplicate sample). P20 paper outcome complete: 9W7L, selected 3W1L, no group; 4/4 provider and public quarters match. P19 CBA FT 6/6 and KBL HT/FT match; CBA provider HT 0/6, no grading or sample changes. NBA G0 28 distinct fixtures; no strict primary or C1 admission, no model change. Warehouse remains pinned historical. B021 intake only: O1 received before scheduled starts, persisted after NBA scheduled deadlines. No pregame R1, no retrospective prediction or paper scoring. All 14 input fixtures retained; 5 EuroLeague out of scope. P20 remains last completed paper; next valid forecast batch B022, next eligible postmortem P21. B022 R1 frozen at 13:00:17 VN before all scheduled starts, 8 paper fixtures/32 markets/64 prices/8 markers/0 groups. 0 strict20/60 pairs, no confirmed lineups; provider IDs and actual tipoffs pending. Tianjin fixture orientation unresolved across one source. Floating-point zero flag annotated separately; R1 unchanged. P21 open; no new validation samples yet. B022 user-requested separate pre-scheduled-start paper group ADD1 at 17:23:41 VN, one group from M01/M02/M03. Audit separately in P21; original R1 unchanged. No new fixture counts or model changes. P21 interim: 15W14L1P2pending, markers 6W2L, ADD1 group L (2/3 legs), R1 groups unchanged 0. Tianjin schedule identity reconciled; Shanxi FT unresolved. CBA G0 20 complete fixtures, HT-only 21; KBL 2, NBL 1, NBA 28. B021 all 9 NBA history-only results reconciled, no forecasts/grades. P20 remains last completed paper. No weights or Champion changes.",
     "latest_updates": [
       {
         "id": "P13",
@@ -52,6 +52,11 @@
         "id": "P20",
         "path": "archive/research/B020/P20-paper-scoring-1.json",
         "blob_sha": "3168c373adcc67283df3aa49842a0b6369688069"
+      },
+      {
+        "id": "P21",
+        "path": "archive/research/B022/P21-partial-1.json",
+        "blob_sha": "982c5bf298cf71663280ee3ec94f0d52242ce3e2"
       }
     ],
     "batch_B015": {
@@ -109,7 +114,7 @@
       "P18": "12/12 provider final/period records and public quarters corroborated; tipoffs reported by secondary source after freeze, independent start and quote provenance not certified; no primary or C1 increment.",
       "P19": "CBA FT provider confirmed 6/6 and KBL provider HT/FT 1/1; CBA provider HT 0/6 AssetFetchError; actual tipoff, original quote publication and historical as-of provenance not certified. No primary or C1 increment.",
       "P20": "4/4 provider/public HT and FT match; freeze before all scheduled tipoffs. Actual starts, original quote publication/bookmaker terms, historical as-of and independent upstream lineage not certified; no primary or C1 increment.",
-      "P21": "B022 pre-scheduled-start freeze verified; actual tipoffs, provider identity, quote provenance, strict20/60 windows and final lineups unverified; paper audit pending, no primary or C1 admission."
+      "P21": "Partial P21: provider schedule identity 8/8, public HT 8/8, FT 7/8. Shanxi FT pending final source status after divergent Q4/OT snapshots. Actual tips, quote provenance, official provider periods and strict as-of not certified. ADD1 group L separately audited; no primary/C1 increment."
     },
     "batch_B016": {
       "status": "PAPER_OUTCOME_COMPLETE",
@@ -319,10 +324,18 @@
         "blob_sha": "6ca4c9254a996475307388204255718c895488b5"
       },
       "postmortem": "NOT_APPLICABLE_NO_FORECAST",
-      "next_batch": "B022"
+      "next_batch": "B022",
+      "data_only_results": {
+        "path": "archive/research/B021/B021-data-only-results-2.json",
+        "blob_sha": "8afb709a56d9260ebb66c2f6b5f0a714e1761491"
+      },
+      "NBA_public_HT_confirmed": 9,
+      "NBA_public_FT_confirmed": 9,
+      "provider_period_reconciled": 8,
+      "data_only_final_complete": true
     },
     "batch_B022": {
-      "status": "PENDING_PAPER_AUDIT_FALLBACK_DIAGNOSTICS",
+      "status": "PAPER_PARTIAL_FT_SHANXI_UNVERIFIED",
       "fixtures": 8,
       "markets": 32,
       "prices": 64,
@@ -331,7 +344,7 @@
       "freeze_commit": "4b8f20c15f3905e4ef5808b5bdc6f39528e3b4d9",
       "freeze_commit_at": "2026-12-30T06:00:17Z",
       "actual_tipoff_verification_pending": true,
-      "provider_fixture_identity_pending": true,
+      "provider_fixture_identity_pending": false,
       "strict_validation_not_admitted": true,
       "history_HT_observations": 308,
       "history_FT_observations": 308,
@@ -362,7 +375,71 @@
         "groups": 1,
         "paper_only": true,
         "original_R1_groups": 0,
-        "actual_tipoff_verification_pending": true
+        "actual_tipoff_verification_pending": true,
+        "audit": {
+          "path": "archive/research/B022/P21-partial-1.json",
+          "blob_sha": "982c5bf298cf71663280ee3ec94f0d52242ce3e2"
+        },
+        "result": "L",
+        "legs": {
+          "W": 2,
+          "L": 1,
+          "P": 0,
+          "pending": 0
+        },
+        "separate_from_original_R1": true
+      },
+      "partial_audit": {
+        "path": "archive/research/B022/P21-partial-1.json",
+        "blob_sha": "982c5bf298cf71663280ee3ec94f0d52242ce3e2"
+      },
+      "postmortem_error_tracking_path": "ledger/error-tracking/P21-partial-1.json",
+      "public_HT_confirmed": 8,
+      "public_FT_confirmed": 7,
+      "provider_schedule_identity_verified": 8,
+      "provider_final_periods_confirmed": 0,
+      "paper_counts": {
+        "n": 32,
+        "W": 15,
+        "L": 14,
+        "P": 1,
+        "pending": 2
+      },
+      "selected_counts": {
+        "n": 8,
+        "W": 6,
+        "L": 2,
+        "P": 0,
+        "pending": 0
+      },
+      "unselected_counts": {
+        "n": 24,
+        "W": 9,
+        "L": 12,
+        "P": 1,
+        "pending": 2
+      },
+      "concordant_counts": {
+        "n": 23,
+        "W": 11,
+        "L": 9,
+        "P": 1,
+        "pending": 2
+      },
+      "other_counts": {
+        "n": 9,
+        "W": 4,
+        "L": 5,
+        "P": 0,
+        "pending": 0
+      },
+      "pending_fixture_ids": [
+        "100110623"
+      ],
+      "new_complete_paper_fixtures": {
+        "CBA": 5,
+        "KBL": 1,
+        "NBL": 1
       }
     }
   },
@@ -685,6 +762,18 @@
     {
       "path": "archive/research/B022/R1-group-addendum-1.json",
       "blob_sha": "4728f5d6d390b1b64db906f834a76d7270943ed0"
+    },
+    {
+      "path": "archive/research/B022/P21-partial-1.json",
+      "blob_sha": "982c5bf298cf71663280ee3ec94f0d52242ce3e2"
+    },
+    {
+      "path": "ledger/error-tracking/P21-partial-1.json",
+      "blob_sha": "df28241062b139ee771c4e36e8c7550a00446384"
+    },
+    {
+      "path": "archive/research/B021/B021-data-only-results-2.json",
+      "blob_sha": "8afb709a56d9260ebb66c2f6b5f0a714e1761491"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
@@ -713,8 +802,8 @@
     "longitudinal_error_register": "ledger/error-tracking/2026-12-27-initial.json",
     "longitudinal_error_tracking_required": true,
     "longitudinal_error_latest": {
-      "path": "ledger/error-tracking/B022-pre-analysis.json",
-      "blob_sha": "e1dc7b9c8aae4f6f5659da2f50d78f9cf7552b40"
+      "path": "ledger/error-tracking/P21-partial-1.json",
+      "blob_sha": "df28241062b139ee771c4e36e8c7550a00446384"
     }
   },
   "c20_progress": {
@@ -816,7 +905,7 @@
       "P15",
       "P16"
     ],
-    "next_action": "P21 audit B022 immutable R1 only after actual finals and identity reconciliation; do not grade ambiguous or postponed fixture. Keep P13 open. G0 NBA 28/50, CBA 15/50 unchanged until eligible distinct new paper outcomes; no automatic model promotion.",
+    "next_action": "Finish P21 by verifying Shanxi FT including OT; append final revision and replace partial counts, do not double count HT or group. G0 NBA 28/50, CBA 20/50 complete (21 HT), KBL 2/50 and NBL 1/50 comparable cohort. P13 still open. Continue separate period total/margin and data-source repair; no automatic promotion. Next batch B023 if new valid pregame inputs.",
     "latest_events": [
       {
         "batch": "B017",
@@ -895,6 +984,12 @@
         "stage": "BEFORE_AND_DURING_ANALYSIS",
         "path": "ledger/error-tracking/B022-pre-analysis.json",
         "blob_sha": "e1dc7b9c8aae4f6f5659da2f50d78f9cf7552b40"
+      },
+      {
+        "batch": "B022",
+        "stage": "AFTER_RESULT_PARTIAL",
+        "path": "ledger/error-tracking/P21-partial-1.json",
+        "blob_sha": "df28241062b139ee771c4e36e8c7550a00446384"
       }
     ]
   }
