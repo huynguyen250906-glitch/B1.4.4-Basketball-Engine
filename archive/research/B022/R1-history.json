@@ -1,0 +1,5675 @@
+{
+  "schema": 1,
+  "batch": "B022",
+  "scope": "Archived CBA verified histories plus prior finals; KBL/NBL current regular-season public results. Date-level cutoff strictly before 2026-12-30. No target results used.",
+  "refs": [
+    {
+      "path": "archive/research/B017/R1-history.json",
+      "blob_sha": "774eb9ec4b03de8b8c456f1ab8abf855b3697ad4"
+    },
+    {
+      "path": "archive/research/B019/R1-history-verified.json",
+      "blob_sha": "484b25aee19bf8fcc492cb172113ce7bcdcaf1a5"
+    },
+    {
+      "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+      "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+    },
+    {
+      "path": "archive/research/B022/2026-12-30-user-snapshot.json",
+      "blob_sha": "e20c283739c79809afa25b61a153d618b4a98c90"
+    },
+    {
+      "path": "ledger/error-tracking/P20-postmortem.json",
+      "blob_sha": "5d57881f4f6ea99c2e61aa5176508ea493be93f3"
+    },
+    {
+      "path": "STATE.json",
+      "blob_sha": "e8e7ce5d350674e50b1e20e7ad4c9a99eb6d21ba"
+    }
+  ],
+  "sources": [
+    "https://ninjascore.com/en-us/league/cba-1367",
+    "https://www.livesport.com/basketball/china/cba/results/",
+    "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/",
+    "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/",
+    "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/",
+    "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+  ],
+  "raw_new_KBL_NBL": {
+    "MOB": "12-27 A SK 86 79 42 45\n12-25 A SONO 73 80 46 39\n12-22 A SAM 96 99 45 37\n12-19 A KCC 96 80 49 39\n12-17 H DB 67 70 37 35\n12-13 H KT 96 88 57 46\n12-12 A LG 81 94 40 51\n12-08 A ANY 70 86 28 44\n12-06 A DB 74 79 34 34\n12-04 A KT 69 85 37 45\n11-16 A SK 76 92 36 49\n11-14 A LG 79 78 41 41\n11-10 H SONO 79 86 34 47\n11-08 H ANY 85 91 37 40\n11-05 H SAM 76 81 35 38\n10-31 A KOGAS 67 94 36 41\n10-29 H KCC 96 89 48 54\n10-24 H SAM 71 91 39 44\n10-22 H LG 83 88 45 51\n10-18 A KT 96 80 59 38\n10-16 A SONO 82 95 39 43\n10-12 H DB 99 89 53 46\n10-10 H KOGAS 75 81 36 46",
+    "KOGAS": "12-27 H SAM 75 63 42 41\n12-25 A LG 77 72 36 42\n12-23 A SONO 99 105 58 64\n12-20 A ANY 99 92 47 50\n12-13 A KCC 100 79 48 40\n12-10 H DB 86 81 56 44\n12-06 H SAM 82 69 43 41\n12-05 A LG 73 58 45 31\n11-15 A KCC 77 80 47 34\n11-12 H SONO 87 88 47 46\n11-07 A KT 81 92 47 47\n11-04 A SK 82 76 44 41\n11-02 H ANY 71 77 34 40\n10-31 H MOB 94 67 41 36\n10-28 H DB 95 90 38 40\n10-25 H SAM 68 76 39 38\n10-19 A DB 78 104 34 50\n10-17 H LG 85 75 44 33\n10-14 H KT 82 69 36 41\n10-10 A MOB 81 75 46 36\n10-07 A KCC 98 103 50 58\n10-05 H ANY 80 86 38 48\n10-03 A SONO 73 82 43 47",
+    "BRI": "12-27 H CNS 104 88 47 40\n12-22 A NZL 86 98 47 48\n12-19 A ADL 94 101 56 48\n12-12 A CNS 107 104 57 55\n12-06 A MEL 81 101 48 49\n12-03 H PER 85 101 44 54\n11-22 H SYD 115 104 54 52\n11-15 H TAS 92 104 52 50\n11-13 A NZL 90 94 40 40\n11-07 A MEL 92 120 48 62\n11-04 H PER 109 104 63 43\n11-01 A ADL 96 89 50 43\n10-29 H CNS 85 107 42 57\n10-24 A ILL 98 81 55 35\n10-21 A TAS 85 106 44 56\n10-15 H SEM 115 105 56 55\n10-08 A CNS 91 97 50 47\n10-03 H TAS 99 109 47 40\n09-30 A SYD 78 93 44 43\n09-25 H ILL 103 95 50 42\n09-22 H NZL 88 85 37 44",
+    "ADL": "12-24 H PER 103 96 51 38\n12-21 A TAS 94 83 45 52\n12-19 H BRI 101 94 48 56\n12-13 H SYD 62 83 32 42\n12-09 A CNS 94 105 51 52\n12-05 H TAS 90 99 53 51\n12-02 H SEM 86 75 48 39\n11-19 A ILL 97 103 49 46\n11-12 H MEL 101 93 59 35\n11-07 H ILL 106 78 49 37\n11-01 H BRI 89 96 43 50\n10-30 A NZL 108 101 56 44\n10-24 A SEM 94 108 43 72\n10-16 A TAS 94 88 40 39\n10-11 A SYD 84 78 41 44\n10-07 H MEL 91 96 38 56\n10-04 H NZL 72 88 42 48\n10-02 A ILL 92 114 35 65\n09-27 H CNS 83 69 52 34\n09-24 A PER 97 98 48 48\n09-19 A MEL 97 95 49 48"
+  },
+  "teams": {
+    "GZ": [
+      {
+        "key": "CBA|2026-12-27|JS|GZ",
+        "date": "2026-12-27",
+        "venue": "A",
+        "opp": "JS",
+        "FT": [
+          84,
+          81
+        ],
+        "HT": [
+          43,
+          44
+        ],
+        "sources": [
+          "https://ninjascore.com/en-us/league/cba-1367",
+          "https://www.livesport.com/basketball/china/cba/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-25|SC|GZ",
+        "date": "2026-12-25",
+        "venue": "A",
+        "opp": "SC",
+        "FT": [
+          82,
+          97
+        ],
+        "HT": [
+          38,
+          43
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|GZ|ZGL",
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          101,
+          105
+        ],
+        "HT": [
+          57,
+          57
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-21|XJ|GZ",
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "XJ",
+        "FT": [
+          87,
+          83
+        ],
+        "HT": [
+          46,
+          39
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|SD|GZ",
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          92,
+          98
+        ],
+        "HT": [
+          57,
+          51
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|GZ|SC",
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          91,
+          85
+        ],
+        "HT": [
+          48,
+          40
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|GZ|BRF",
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "BRF",
+        "FT": [
+          104,
+          105
+        ],
+        "HT": [
+          51,
+          59
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|GZ|QD",
+        "date": "2026-12-11",
+        "venue": "H",
+        "opp": "QD",
+        "FT": [
+          84,
+          82
+        ],
+        "HT": [
+          52,
+          45
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|GZ|XJ",
+        "date": "2026-12-09",
+        "venue": "H",
+        "opp": "XJ",
+        "FT": [
+          77,
+          88
+        ],
+        "HT": [
+          41,
+          40
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|FJ|GZ",
+        "date": "2026-12-07",
+        "venue": "A",
+        "opp": "FJ",
+        "FT": [
+          103,
+          110
+        ],
+        "HT": [
+          54,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-05|QD|GZ",
+        "date": "2026-12-05",
+        "venue": "A",
+        "opp": "QD",
+        "FT": [
+          72,
+          93
+        ],
+        "HT": [
+          39,
+          51
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|LN|GZ",
+        "date": "2026-11-03",
+        "venue": "A",
+        "opp": "LN",
+        "FT": [
+          93,
+          100
+        ],
+        "HT": [
+          45,
+          59
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|JL|GZ",
+        "date": "2026-11-01",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          90,
+          79
+        ],
+        "HT": [
+          48,
+          45
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-30|GZ|SX",
+        "date": "2026-10-30",
+        "venue": "H",
+        "opp": "SX",
+        "FT": [
+          93,
+          113
+        ],
+        "HT": [
+          38,
+          54
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|GZ|BRF",
+        "date": "2026-10-27",
+        "venue": "H",
+        "opp": "BRF",
+        "FT": [
+          91,
+          90
+        ],
+        "HT": [
+          42,
+          36
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|BJ|GZ",
+        "date": "2026-10-25",
+        "venue": "A",
+        "opp": "BJ",
+        "FT": [
+          73,
+          117
+        ],
+        "HT": [
+          35,
+          64
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|TJ|GZ",
+        "date": "2026-10-23",
+        "venue": "A",
+        "opp": "TJ",
+        "FT": [
+          86,
+          102
+        ],
+        "HT": [
+          46,
+          52
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|NJ|GZ",
+        "date": "2026-10-20",
+        "venue": "A",
+        "opp": "NJ",
+        "FT": [
+          114,
+          81
+        ],
+        "HT": [
+          57,
+          40
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-18|GZ|ZCB",
+        "date": "2026-10-18",
+        "venue": "H",
+        "opp": "ZCB",
+        "FT": [
+          90,
+          79
+        ],
+        "HT": [
+          51,
+          32
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      }
+    ],
+    "BJ": [
+      {
+        "key": "CBA|2026-12-28|SC|BJ",
+        "date": "2026-12-28",
+        "venue": "A",
+        "opp": "SC",
+        "FT": [
+          109,
+          76
+        ],
+        "HT": [
+          60,
+          35
+        ],
+        "sources": [
+          "archive/research/B019/P19-final-paper-scoring-2.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-26|BJ|GD",
+        "date": "2026-12-26",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          128,
+          104
+        ],
+        "HT": [
+          67,
+          57
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-22|BJ|JS",
+        "date": "2026-12-22",
+        "venue": "H",
+        "opp": "JS",
+        "FT": [
+          98,
+          86
+        ],
+        "HT": [
+          53,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-20|BJ|LN",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          94,
+          84
+        ],
+        "HT": [
+          50,
+          38
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|TJ|BJ",
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "TJ",
+        "FT": [
+          101,
+          88
+        ],
+        "HT": [
+          50,
+          49
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|LN|BJ",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "LN",
+        "FT": [
+          96,
+          89
+        ],
+        "HT": [
+          51,
+          41
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|BJ|FJ",
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "FJ",
+        "FT": [
+          95,
+          88
+        ],
+        "HT": [
+          43,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-12|BJ|TJ",
+        "date": "2026-12-12",
+        "venue": "H",
+        "opp": "TJ",
+        "FT": [
+          92,
+          91
+        ],
+        "HT": [
+          37,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-10|BJ|JL",
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          95,
+          83
+        ],
+        "HT": [
+          46,
+          49
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|SX|BJ",
+        "date": "2026-12-07",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          84,
+          91
+        ],
+        "HT": [
+          45,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-05|BRF|BJ",
+        "date": "2026-12-05",
+        "venue": "A",
+        "opp": "BRF",
+        "FT": [
+          92,
+          89
+        ],
+        "HT": [
+          33,
+          36
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|BJ|NB",
+        "date": "2026-11-03",
+        "venue": "H",
+        "opp": "NB",
+        "FT": [
+          120,
+          88
+        ],
+        "HT": [
+          59,
+          42
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|BJ|ZGL",
+        "date": "2026-11-01",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          114,
+          76
+        ],
+        "HT": [
+          57,
+          45
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|QD|BJ",
+        "date": "2026-10-29",
+        "venue": "A",
+        "opp": "QD",
+        "FT": [
+          105,
+          86
+        ],
+        "HT": [
+          51,
+          49
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|SD|BJ",
+        "date": "2026-10-27",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          103,
+          92
+        ],
+        "HT": [
+          55,
+          37
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|BJ|GZ",
+        "date": "2026-10-25",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          117,
+          73
+        ],
+        "HT": [
+          64,
+          35
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-22|BJ|SZ",
+        "date": "2026-10-22",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          120,
+          62
+        ],
+        "HT": [
+          62,
+          29
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|BJ|GD",
+        "date": "2026-10-20",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          96,
+          78
+        ],
+        "HT": [
+          58,
+          44
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-18|JL|BJ",
+        "date": "2026-10-18",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          84,
+          82
+        ],
+        "HT": [
+          37,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      }
+    ],
+    "QD": [
+      {
+        "key": "CBA|2026-12-28|ZGL|QD",
+        "date": "2026-12-28",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          100,
+          84
+        ],
+        "HT": [
+          50,
+          37
+        ],
+        "sources": [
+          "archive/research/B019/P19-final-paper-scoring-2.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-26|SX|QD",
+        "date": "2026-12-26",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          95,
+          105
+        ],
+        "HT": [
+          48,
+          52
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-24|BRF|QD",
+        "date": "2026-12-24",
+        "venue": "A",
+        "opp": "BRF",
+        "FT": [
+          109,
+          96
+        ],
+        "HT": [
+          55,
+          60
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-20|QD|NB",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "NB",
+        "FT": [
+          107,
+          76
+        ],
+        "HT": [
+          63,
+          30
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|QD|SZ",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          95,
+          76
+        ],
+        "HT": [
+          51,
+          37
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-15|QD|XJ",
+        "date": "2026-12-15",
+        "venue": "H",
+        "opp": "XJ",
+        "FT": [
+          90,
+          75
+        ],
+        "HT": [
+          46,
+          34
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-13|SX|QD",
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          83,
+          92
+        ],
+        "HT": [
+          50,
+          42
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|GZ|QD",
+        "date": "2026-12-11",
+        "venue": "A",
+        "opp": "GZ",
+        "FT": [
+          82,
+          84
+        ],
+        "HT": [
+          45,
+          52
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|QD|NJ",
+        "date": "2026-12-09",
+        "venue": "H",
+        "opp": "NJ",
+        "FT": [
+          102,
+          82
+        ],
+        "HT": [
+          60,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|XJ|QD",
+        "date": "2026-12-07",
+        "venue": "A",
+        "opp": "XJ",
+        "FT": [
+          75,
+          81
+        ],
+        "HT": [
+          40,
+          45
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-05|QD|GZ",
+        "date": "2026-12-05",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          93,
+          72
+        ],
+        "HT": [
+          51,
+          39
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-02|GD|QD",
+        "date": "2026-11-02",
+        "venue": "A",
+        "opp": "GD",
+        "FT": [
+          112,
+          109
+        ],
+        "HT": [
+          54,
+          56
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-31|FJ|QD",
+        "date": "2026-10-31",
+        "venue": "A",
+        "opp": "FJ",
+        "FT": [
+          86,
+          95
+        ],
+        "HT": [
+          45,
+          49
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|QD|BJ",
+        "date": "2026-10-29",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          86,
+          105
+        ],
+        "HT": [
+          49,
+          51
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|QD|TJ",
+        "date": "2026-10-27",
+        "venue": "H",
+        "opp": "TJ",
+        "FT": [
+          94,
+          90
+        ],
+        "HT": [
+          56,
+          34
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|QD|NJ",
+        "date": "2026-10-25",
+        "venue": "H",
+        "opp": "NJ",
+        "FT": [
+          101,
+          80
+        ],
+        "HT": [
+          60,
+          39
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|ZCB|QD",
+        "date": "2026-10-23",
+        "venue": "A",
+        "opp": "ZCB",
+        "FT": [
+          80,
+          88
+        ],
+        "HT": [
+          43,
+          48
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-21|QD|LN",
+        "date": "2026-10-21",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          93,
+          97
+        ],
+        "HT": [
+          48,
+          52
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|XJ|QD",
+        "date": "2026-10-17",
+        "venue": "A",
+        "opp": "XJ",
+        "FT": [
+          80,
+          82
+        ],
+        "HT": [
+          47,
+          50
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      }
+    ],
+    "SH": [
+      {
+        "key": "CBA|2026-12-27|SH|XJ",
+        "date": "2026-12-27",
+        "venue": "H",
+        "opp": "XJ",
+        "FT": [
+          98,
+          97
+        ],
+        "HT": [
+          54,
+          46
+        ],
+        "sources": [
+          "https://ninjascore.com/en-us/league/cba-1367",
+          "https://www.livesport.com/basketball/china/cba/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-25|SH|SD",
+        "date": "2026-12-25",
+        "venue": "H",
+        "opp": "SD",
+        "FT": [
+          92,
+          96
+        ],
+        "HT": [
+          49,
+          50
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|SH|SC",
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          120,
+          91
+        ],
+        "HT": [
+          57,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-20|SH|JS",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "JS",
+        "FT": [
+          87,
+          72
+        ],
+        "HT": [
+          38,
+          36
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|NJ|SH",
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "NJ",
+        "FT": [
+          104,
+          98
+        ],
+        "HT": [
+          43,
+          52
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|SH|NB",
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "NB",
+        "FT": [
+          82,
+          76
+        ],
+        "HT": [
+          43,
+          44
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-13|NJ|SH",
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "NJ",
+        "FT": [
+          89,
+          75
+        ],
+        "HT": [
+          43,
+          43
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|SD|SH",
+        "date": "2026-12-11",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          90,
+          85
+        ],
+        "HT": [
+          53,
+          40
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|SH|SX",
+        "date": "2026-12-09",
+        "venue": "H",
+        "opp": "SX",
+        "FT": [
+          105,
+          92
+        ],
+        "HT": [
+          53,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|TJ|SH",
+        "date": "2026-12-07",
+        "venue": "A",
+        "opp": "TJ",
+        "FT": [
+          89,
+          91
+        ],
+        "HT": [
+          50,
+          37
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-04|XJ|SH",
+        "date": "2026-12-04",
+        "venue": "A",
+        "opp": "XJ",
+        "FT": [
+          87,
+          99
+        ],
+        "HT": [
+          40,
+          50
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|SH|JL",
+        "date": "2026-11-03",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          110,
+          109
+        ],
+        "HT": [
+          52,
+          49
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|SH|NJ",
+        "date": "2026-11-01",
+        "venue": "H",
+        "opp": "NJ",
+        "FT": [
+          100,
+          84
+        ],
+        "HT": [
+          61,
+          48
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-30|ZCB|SH",
+        "date": "2026-10-30",
+        "venue": "A",
+        "opp": "ZCB",
+        "FT": [
+          88,
+          81
+        ],
+        "HT": [
+          46,
+          39
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-26|SH|GD",
+        "date": "2026-10-26",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          99,
+          87
+        ],
+        "HT": [
+          55,
+          31
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-24|SH|FJ",
+        "date": "2026-10-24",
+        "venue": "H",
+        "opp": "FJ",
+        "FT": [
+          94,
+          89
+        ],
+        "HT": [
+          50,
+          43
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-22|SX|SH",
+        "date": "2026-10-22",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          92,
+          103
+        ],
+        "HT": [
+          46,
+          54
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-19|BRF|SH",
+        "date": "2026-10-19",
+        "venue": "A",
+        "opp": "BRF",
+        "FT": [
+          105,
+          92
+        ],
+        "HT": [
+          51,
+          50
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-16|SH|SZ",
+        "date": "2026-10-16",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          102,
+          68
+        ],
+        "HT": [
+          45,
+          32
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      }
+    ],
+    "SX": [
+      {
+        "key": "CBA|2026-12-28|SX|FJ",
+        "date": "2026-12-28",
+        "venue": "H",
+        "opp": "FJ",
+        "FT": [
+          99,
+          68
+        ],
+        "HT": [
+          49,
+          27
+        ],
+        "sources": [
+          "archive/research/B019/P19-final-paper-scoring-2.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-26|SX|QD",
+        "date": "2026-12-26",
+        "venue": "H",
+        "opp": "QD",
+        "FT": [
+          105,
+          95
+        ],
+        "HT": [
+          52,
+          48
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|NJ|SX",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "NJ",
+        "FT": [
+          98,
+          86
+        ],
+        "HT": [
+          53,
+          55
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-21|ZCB|SX",
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "ZCB",
+        "FT": [
+          91,
+          103
+        ],
+        "HT": [
+          45,
+          50
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|SX|JL",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          106,
+          81
+        ],
+        "HT": [
+          55,
+          38
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|SX|TJ",
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "TJ",
+        "FT": [
+          105,
+          113
+        ],
+        "HT": [
+          52,
+          58
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-13|SX|QD",
+        "date": "2026-12-13",
+        "venue": "H",
+        "opp": "QD",
+        "FT": [
+          92,
+          83
+        ],
+        "HT": [
+          42,
+          50
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|NJ|SX",
+        "date": "2026-12-11",
+        "venue": "A",
+        "opp": "NJ",
+        "FT": [
+          103,
+          91
+        ],
+        "HT": [
+          44,
+          43
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|SH|SX",
+        "date": "2026-12-09",
+        "venue": "A",
+        "opp": "SH",
+        "FT": [
+          92,
+          105
+        ],
+        "HT": [
+          46,
+          53
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|SX|BJ",
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          91,
+          84
+        ],
+        "HT": [
+          46,
+          45
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-05|FJ|SX",
+        "date": "2026-12-05",
+        "venue": "A",
+        "opp": "FJ",
+        "FT": [
+          107,
+          102
+        ],
+        "HT": [
+          59,
+          56
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|SX|XJ",
+        "date": "2026-11-03",
+        "venue": "H",
+        "opp": "XJ",
+        "FT": [
+          87,
+          84
+        ],
+        "HT": [
+          45,
+          50
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|SX|SC",
+        "date": "2026-11-01",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          95,
+          89
+        ],
+        "HT": [
+          54,
+          44
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-30|GZ|SX",
+        "date": "2026-10-30",
+        "venue": "A",
+        "opp": "GZ",
+        "FT": [
+          113,
+          93
+        ],
+        "HT": [
+          54,
+          38
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-28|SZ|SX",
+        "date": "2026-10-28",
+        "venue": "A",
+        "opp": "SZ",
+        "FT": [
+          83,
+          95
+        ],
+        "HT": [
+          54,
+          49
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|SX|JS",
+        "date": "2026-10-25",
+        "venue": "H",
+        "opp": "JS",
+        "FT": [
+          101,
+          79
+        ],
+        "HT": [
+          50,
+          42
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-22|SX|SH",
+        "date": "2026-10-22",
+        "venue": "H",
+        "opp": "SH",
+        "FT": [
+          103,
+          92
+        ],
+        "HT": [
+          54,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|NB|SX",
+        "date": "2026-10-20",
+        "venue": "A",
+        "opp": "NB",
+        "FT": [
+          103,
+          73
+        ],
+        "HT": [
+          52,
+          31
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|ZGL|SX",
+        "date": "2026-10-17",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          109,
+          115
+        ],
+        "HT": [
+          54,
+          47
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      }
+    ],
+    "BRF": [
+      {
+        "key": "CBA|2026-12-28|BRF|GD",
+        "date": "2026-12-28",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          97,
+          82
+        ],
+        "HT": [
+          57,
+          43
+        ],
+        "sources": [
+          "archive/research/B019/P19-final-paper-scoring-2.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-26|JL|BRF",
+        "date": "2026-12-26",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          89,
+          67
+        ],
+        "HT": [
+          46,
+          41
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-24|BRF|QD",
+        "date": "2026-12-24",
+        "venue": "H",
+        "opp": "QD",
+        "FT": [
+          96,
+          109
+        ],
+        "HT": [
+          60,
+          55
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-21|BRF|ZGL",
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          68,
+          83
+        ],
+        "HT": [
+          26,
+          43
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-19|GD|BRF",
+        "date": "2026-12-19",
+        "venue": "A",
+        "opp": "GD",
+        "FT": [
+          98,
+          103
+        ],
+        "HT": [
+          51,
+          57
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-17|FJ|BRF",
+        "date": "2026-12-17",
+        "venue": "A",
+        "opp": "FJ",
+        "FT": [
+          98,
+          82
+        ],
+        "HT": [
+          64,
+          49
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|GZ|BRF",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "GZ",
+        "FT": [
+          105,
+          104
+        ],
+        "HT": [
+          59,
+          51
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|ZGL|BRF",
+        "date": "2026-12-11",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          110,
+          79
+        ],
+        "HT": [
+          63,
+          48
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|BRF|FJ",
+        "date": "2026-12-09",
+        "venue": "H",
+        "opp": "FJ",
+        "FT": [
+          98,
+          75
+        ],
+        "HT": [
+          55,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|BRF|SC",
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          106,
+          80
+        ],
+        "HT": [
+          55,
+          32
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-05|BRF|BJ",
+        "date": "2026-12-05",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          89,
+          92
+        ],
+        "HT": [
+          36,
+          33
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-02|SD|BRF",
+        "date": "2026-11-02",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          99,
+          97
+        ],
+        "HT": [
+          42,
+          54
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-31|BRF|XJ",
+        "date": "2026-10-31",
+        "venue": "H",
+        "opp": "XJ",
+        "FT": [
+          106,
+          84
+        ],
+        "HT": [
+          48,
+          51
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|BRF|SC",
+        "date": "2026-10-29",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          115,
+          64
+        ],
+        "HT": [
+          59,
+          26
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|GZ|BRF",
+        "date": "2026-10-27",
+        "venue": "A",
+        "opp": "GZ",
+        "FT": [
+          90,
+          91
+        ],
+        "HT": [
+          36,
+          42
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|SZ|BRF",
+        "date": "2026-10-25",
+        "venue": "A",
+        "opp": "SZ",
+        "FT": [
+          103,
+          70
+        ],
+        "HT": [
+          60,
+          33
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|BRF|JS",
+        "date": "2026-10-23",
+        "venue": "H",
+        "opp": "JS",
+        "FT": [
+          93,
+          82
+        ],
+        "HT": [
+          51,
+          36
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-19|BRF|SH",
+        "date": "2026-10-19",
+        "venue": "H",
+        "opp": "SH",
+        "FT": [
+          92,
+          105
+        ],
+        "HT": [
+          50,
+          51
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|NB|BRF",
+        "date": "2026-10-17",
+        "venue": "A",
+        "opp": "NB",
+        "FT": [
+          95,
+          71
+        ],
+        "HT": [
+          59,
+          32
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      }
+    ],
+    "SC": [
+      {
+        "key": "CBA|2026-12-28|SC|BJ",
+        "date": "2026-12-28",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          76,
+          109
+        ],
+        "HT": [
+          35,
+          60
+        ],
+        "sources": [
+          "archive/research/B019/P19-final-paper-scoring-2.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-25|SC|GZ",
+        "date": "2026-12-25",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          97,
+          82
+        ],
+        "HT": [
+          43,
+          38
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|SH|SC",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "SH",
+        "FT": [
+          91,
+          120
+        ],
+        "HT": [
+          46,
+          57
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-21|SC|GD",
+        "date": "2026-12-21",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          70,
+          86
+        ],
+        "HT": [
+          41,
+          41
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-19|ZGL|SC",
+        "date": "2026-12-19",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          79,
+          101
+        ],
+        "HT": [
+          44,
+          54
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|GZ|SC",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "GZ",
+        "FT": [
+          85,
+          91
+        ],
+        "HT": [
+          40,
+          48
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|GD|SC",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "GD",
+        "FT": [
+          67,
+          99
+        ],
+        "HT": [
+          28,
+          56
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|SC|SZ",
+        "date": "2026-12-11",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          62,
+          86
+        ],
+        "HT": [
+          26,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|SC|GD",
+        "date": "2026-12-09",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          72,
+          82
+        ],
+        "HT": [
+          41,
+          39
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|BRF|SC",
+        "date": "2026-12-07",
+        "venue": "A",
+        "opp": "BRF",
+        "FT": [
+          80,
+          106
+        ],
+        "HT": [
+          32,
+          55
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-04|JS|SC",
+        "date": "2026-12-04",
+        "venue": "A",
+        "opp": "JS",
+        "FT": [
+          73,
+          87
+        ],
+        "HT": [
+          38,
+          53
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|SC|FJ",
+        "date": "2026-11-03",
+        "venue": "H",
+        "opp": "FJ",
+        "FT": [
+          74,
+          82
+        ],
+        "HT": [
+          42,
+          34
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|SX|SC",
+        "date": "2026-11-01",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          89,
+          95
+        ],
+        "HT": [
+          44,
+          54
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|BRF|SC",
+        "date": "2026-10-29",
+        "venue": "A",
+        "opp": "BRF",
+        "FT": [
+          64,
+          115
+        ],
+        "HT": [
+          26,
+          59
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|SC|NJ",
+        "date": "2026-10-27",
+        "venue": "H",
+        "opp": "NJ",
+        "FT": [
+          81,
+          91
+        ],
+        "HT": [
+          36,
+          53
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|SC|ZCB",
+        "date": "2026-10-25",
+        "venue": "H",
+        "opp": "ZCB",
+        "FT": [
+          49,
+          91
+        ],
+        "HT": [
+          24,
+          49
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|LN|SC",
+        "date": "2026-10-23",
+        "venue": "A",
+        "opp": "LN",
+        "FT": [
+          93,
+          104
+        ],
+        "HT": [
+          52,
+          59
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|JL|SC",
+        "date": "2026-10-20",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          91,
+          88
+        ],
+        "HT": [
+          48,
+          42
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|SC|TJ",
+        "date": "2026-10-17",
+        "venue": "H",
+        "opp": "TJ",
+        "FT": [
+          97,
+          85
+        ],
+        "HT": [
+          53,
+          48
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      }
+    ],
+    "SD": [
+      {
+        "key": "CBA|2026-12-28|SD|LN",
+        "date": "2026-12-28",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          96,
+          112
+        ],
+        "HT": [
+          49,
+          58
+        ],
+        "sources": [
+          "archive/research/B019/P19-final-paper-scoring-2.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-25|SH|SD",
+        "date": "2026-12-25",
+        "venue": "A",
+        "opp": "SH",
+        "FT": [
+          96,
+          92
+        ],
+        "HT": [
+          50,
+          49
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-22|JL|SD",
+        "date": "2026-12-22",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          80,
+          85
+        ],
+        "HT": [
+          43,
+          48
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-20|SD|SZ",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          92,
+          65
+        ],
+        "HT": [
+          47,
+          34
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|SD|GZ",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          98,
+          92
+        ],
+        "HT": [
+          51,
+          57
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-15|SZ|SD",
+        "date": "2026-12-15",
+        "venue": "A",
+        "opp": "SZ",
+        "FT": [
+          84,
+          81
+        ],
+        "HT": [
+          41,
+          40
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-13|NB|SD",
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "NB",
+        "FT": [
+          94,
+          63
+        ],
+        "HT": [
+          47,
+          30
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|SD|SH",
+        "date": "2026-12-11",
+        "venue": "H",
+        "opp": "SH",
+        "FT": [
+          85,
+          90
+        ],
+        "HT": [
+          40,
+          53
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-08|SD|ZGL",
+        "date": "2026-12-08",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          101,
+          94
+        ],
+        "HT": [
+          51,
+          54
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-06|SD|JL",
+        "date": "2026-12-06",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          101,
+          99
+        ],
+        "HT": [
+          52,
+          49
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-04|ZGL|SD",
+        "date": "2026-12-04",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          78,
+          99
+        ],
+        "HT": [
+          46,
+          55
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-02|SD|BRF",
+        "date": "2026-11-02",
+        "venue": "H",
+        "opp": "BRF",
+        "FT": [
+          97,
+          99
+        ],
+        "HT": [
+          54,
+          42
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-31|SD|GD",
+        "date": "2026-10-31",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          85,
+          76
+        ],
+        "HT": [
+          40,
+          39
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|FJ|SD",
+        "date": "2026-10-29",
+        "venue": "A",
+        "opp": "FJ",
+        "FT": [
+          90,
+          102
+        ],
+        "HT": [
+          55,
+          51
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|SD|BJ",
+        "date": "2026-10-27",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          92,
+          103
+        ],
+        "HT": [
+          37,
+          55
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|SD|TJ",
+        "date": "2026-10-25",
+        "venue": "H",
+        "opp": "TJ",
+        "FT": [
+          105,
+          93
+        ],
+        "HT": [
+          53,
+          44
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|NJ|SD",
+        "date": "2026-10-23",
+        "venue": "A",
+        "opp": "NJ",
+        "FT": [
+          106,
+          97
+        ],
+        "HT": [
+          48,
+          48
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-21|ZCB|SD",
+        "date": "2026-10-21",
+        "venue": "A",
+        "opp": "ZCB",
+        "FT": [
+          75,
+          89
+        ],
+        "HT": [
+          33,
+          44
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-18|SD|LN",
+        "date": "2026-10-18",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          84,
+          95
+        ],
+        "HT": [
+          44,
+          53
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      }
+    ],
+    "TJ": [
+      {
+        "key": "CBA|2026-12-28|TJ|JL",
+        "date": "2026-12-28",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          106,
+          97
+        ],
+        "HT": [
+          57,
+          47
+        ],
+        "sources": [
+          "archive/research/B019/P19-final-paper-scoring-2.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-25|LN|TJ",
+        "date": "2026-12-25",
+        "venue": "A",
+        "opp": "LN",
+        "FT": [
+          103,
+          109
+        ],
+        "HT": [
+          60,
+          67
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|TJ|SZ",
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          94,
+          101
+        ],
+        "HT": [
+          39,
+          63
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-20|TJ|JL",
+        "date": "2026-12-20",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          87,
+          93
+        ],
+        "HT": [
+          37,
+          55
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|TJ|BJ",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          88,
+          101
+        ],
+        "HT": [
+          49,
+          50
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|SX|TJ",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          113,
+          105
+        ],
+        "HT": [
+          58,
+          52
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|LN|TJ",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "LN",
+        "FT": [
+          102,
+          126
+        ],
+        "HT": [
+          50,
+          62
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-12|BJ|TJ",
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "BJ",
+        "FT": [
+          91,
+          92
+        ],
+        "HT": [
+          46,
+          37
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-10|TJ|LN",
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          106,
+          92
+        ],
+        "HT": [
+          65,
+          55
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-07|TJ|SH",
+        "date": "2026-12-07",
+        "venue": "H",
+        "opp": "SH",
+        "FT": [
+          91,
+          89
+        ],
+        "HT": [
+          37,
+          50
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-05|ZCB|TJ",
+        "date": "2026-12-05",
+        "venue": "A",
+        "opp": "ZCB",
+        "FT": [
+          81,
+          85
+        ],
+        "HT": [
+          46,
+          41
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|TJ|ZGL",
+        "date": "2026-11-03",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          88,
+          99
+        ],
+        "HT": [
+          41,
+          48
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|TJ|NB",
+        "date": "2026-11-01",
+        "venue": "H",
+        "opp": "NB",
+        "FT": [
+          95,
+          81
+        ],
+        "HT": [
+          48,
+          45
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-30|TJ|ZGL",
+        "date": "2026-10-30",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          92,
+          95
+        ],
+        "HT": [
+          52,
+          29
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|QD|TJ",
+        "date": "2026-10-27",
+        "venue": "A",
+        "opp": "QD",
+        "FT": [
+          90,
+          94
+        ],
+        "HT": [
+          34,
+          56
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|SD|TJ",
+        "date": "2026-10-25",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          93,
+          105
+        ],
+        "HT": [
+          44,
+          53
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|TJ|GZ",
+        "date": "2026-10-23",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          102,
+          86
+        ],
+        "HT": [
+          52,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|XJ|TJ",
+        "date": "2026-10-20",
+        "venue": "A",
+        "opp": "XJ",
+        "FT": [
+          92,
+          107
+        ],
+        "HT": [
+          54,
+          54
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|SC|TJ",
+        "date": "2026-10-17",
+        "venue": "A",
+        "opp": "SC",
+        "FT": [
+          85,
+          97
+        ],
+        "HT": [
+          48,
+          53
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      }
+    ],
+    "NJ": [
+      {
+        "key": "CBA|2026-12-27|SZ|NJ",
+        "date": "2026-12-27",
+        "venue": "A",
+        "opp": "SZ",
+        "FT": [
+          85,
+          97
+        ],
+        "HT": [
+          36,
+          56
+        ],
+        "sources": [
+          "https://ninjascore.com/en-us/league/cba-1367",
+          "https://www.livesport.com/basketball/china/cba/results/"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-25|NJ|ZCB",
+        "date": "2026-12-25",
+        "venue": "H",
+        "opp": "ZCB",
+        "FT": [
+          66,
+          83
+        ],
+        "HT": [
+          40,
+          39
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|NJ|SX",
+        "date": "2026-12-23",
+        "venue": "H",
+        "opp": "SX",
+        "FT": [
+          86,
+          98
+        ],
+        "HT": [
+          55,
+          53
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-21|FJ|NJ",
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "FJ",
+        "FT": [
+          87,
+          98
+        ],
+        "HT": [
+          44,
+          47
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|NJ|SH",
+        "date": "2026-12-18",
+        "venue": "H",
+        "opp": "SH",
+        "FT": [
+          98,
+          104
+        ],
+        "HT": [
+          52,
+          43
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|NJ|JL",
+        "date": "2026-12-16",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          104,
+          95
+        ],
+        "HT": [
+          42,
+          45
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-13|NJ|SH",
+        "date": "2026-12-13",
+        "venue": "H",
+        "opp": "SH",
+        "FT": [
+          75,
+          89
+        ],
+        "HT": [
+          43,
+          43
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|NJ|SX",
+        "date": "2026-12-11",
+        "venue": "H",
+        "opp": "SX",
+        "FT": [
+          91,
+          103
+        ],
+        "HT": [
+          43,
+          44
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-09|QD|NJ",
+        "date": "2026-12-09",
+        "venue": "A",
+        "opp": "QD",
+        "FT": [
+          82,
+          102
+        ],
+        "HT": [
+          46,
+          60
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-06|ZGL|NJ",
+        "date": "2026-12-06",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          93,
+          95
+        ],
+        "HT": [
+          54,
+          51
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-04|NB|NJ",
+        "date": "2026-12-04",
+        "venue": "A",
+        "opp": "NB",
+        "FT": [
+          110,
+          106
+        ],
+        "HT": [
+          46,
+          40
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|NJ|JS",
+        "date": "2026-11-03",
+        "venue": "H",
+        "opp": "JS",
+        "FT": [
+          93,
+          95
+        ],
+        "HT": [
+          42,
+          47
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|SH|NJ",
+        "date": "2026-11-01",
+        "venue": "A",
+        "opp": "SH",
+        "FT": [
+          84,
+          100
+        ],
+        "HT": [
+          48,
+          61
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-29|XJ|NJ",
+        "date": "2026-10-29",
+        "venue": "A",
+        "opp": "XJ",
+        "FT": [
+          83,
+          84
+        ],
+        "HT": [
+          47,
+          50
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|SC|NJ",
+        "date": "2026-10-27",
+        "venue": "A",
+        "opp": "SC",
+        "FT": [
+          91,
+          81
+        ],
+        "HT": [
+          53,
+          36
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-25|QD|NJ",
+        "date": "2026-10-25",
+        "venue": "A",
+        "opp": "QD",
+        "FT": [
+          80,
+          101
+        ],
+        "HT": [
+          39,
+          60
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-23|NJ|SD",
+        "date": "2026-10-23",
+        "venue": "H",
+        "opp": "SD",
+        "FT": [
+          97,
+          106
+        ],
+        "HT": [
+          48,
+          48
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|NJ|GZ",
+        "date": "2026-10-20",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          81,
+          114
+        ],
+        "HT": [
+          40,
+          57
+        ],
+        "sources": [
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-18|NJ|GD",
+        "date": "2026-10-18",
+        "venue": "H",
+        "opp": "GD",
+        "FT": [
+          96,
+          95
+        ],
+        "HT": [
+          42,
+          51
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      }
+    ],
+    "ZGL": [
+      {
+        "key": "CBA|2026-12-28|ZGL|QD",
+        "date": "2026-12-28",
+        "venue": "H",
+        "opp": "QD",
+        "FT": [
+          84,
+          100
+        ],
+        "HT": [
+          37,
+          50
+        ],
+        "sources": [
+          "archive/research/B019/P19-final-paper-scoring-2.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-25|SZ|ZGL",
+        "date": "2026-12-25",
+        "venue": "A",
+        "opp": "SZ",
+        "FT": [
+          70,
+          69
+        ],
+        "HT": [
+          37,
+          37
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-23|GZ|ZGL",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "GZ",
+        "FT": [
+          105,
+          101
+        ],
+        "HT": [
+          57,
+          57
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-21|BRF|ZGL",
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "BRF",
+        "FT": [
+          83,
+          68
+        ],
+        "HT": [
+          43,
+          26
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-19|ZGL|SC",
+        "date": "2026-12-19",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          101,
+          79
+        ],
+        "HT": [
+          54,
+          44
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|JS|ZGL",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "JS",
+        "FT": [
+          87,
+          77
+        ],
+        "HT": [
+          42,
+          35
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|JL|ZGL",
+        "date": "2026-12-14",
+        "venue": "A",
+        "opp": "JL",
+        "FT": [
+          97,
+          93
+        ],
+        "HT": [
+          54,
+          40
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-11|ZGL|BRF",
+        "date": "2026-12-11",
+        "venue": "H",
+        "opp": "BRF",
+        "FT": [
+          79,
+          110
+        ],
+        "HT": [
+          48,
+          63
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-08|SD|ZGL",
+        "date": "2026-12-08",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          94,
+          101
+        ],
+        "HT": [
+          54,
+          51
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-06|ZGL|NJ",
+        "date": "2026-12-06",
+        "venue": "H",
+        "opp": "NJ",
+        "FT": [
+          95,
+          93
+        ],
+        "HT": [
+          51,
+          54
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-04|ZGL|SD",
+        "date": "2026-12-04",
+        "venue": "H",
+        "opp": "SD",
+        "FT": [
+          99,
+          78
+        ],
+        "HT": [
+          55,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|TJ|ZGL",
+        "date": "2026-11-03",
+        "venue": "A",
+        "opp": "TJ",
+        "FT": [
+          99,
+          88
+        ],
+        "HT": [
+          48,
+          41
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|BJ|ZGL",
+        "date": "2026-11-01",
+        "venue": "A",
+        "opp": "BJ",
+        "FT": [
+          76,
+          114
+        ],
+        "HT": [
+          45,
+          57
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-30|TJ|ZGL",
+        "date": "2026-10-30",
+        "venue": "A",
+        "opp": "TJ",
+        "FT": [
+          95,
+          92
+        ],
+        "HT": [
+          29,
+          52
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-27|ZGL|LN",
+        "date": "2026-10-27",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          90,
+          84
+        ],
+        "HT": [
+          52,
+          42
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-24|ZGL|JL",
+        "date": "2026-10-24",
+        "venue": "H",
+        "opp": "JL",
+        "FT": [
+          81,
+          82
+        ],
+        "HT": [
+          47,
+          42
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-22|GD|ZGL",
+        "date": "2026-10-22",
+        "venue": "A",
+        "opp": "GD",
+        "FT": [
+          78,
+          96
+        ],
+        "HT": [
+          44,
+          43
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|FJ|ZGL",
+        "date": "2026-10-20",
+        "venue": "A",
+        "opp": "FJ",
+        "FT": [
+          99,
+          94
+        ],
+        "HT": [
+          51,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-17|ZGL|SX",
+        "date": "2026-10-17",
+        "venue": "H",
+        "opp": "SX",
+        "FT": [
+          115,
+          109
+        ],
+        "HT": [
+          47,
+          54
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      }
+    ],
+    "JL": [
+      {
+        "key": "CBA|2026-12-28|TJ|JL",
+        "date": "2026-12-28",
+        "venue": "A",
+        "opp": "TJ",
+        "FT": [
+          97,
+          106
+        ],
+        "HT": [
+          47,
+          57
+        ],
+        "sources": [
+          "archive/research/B019/P19-final-paper-scoring-2.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-26|JL|BRF",
+        "date": "2026-12-26",
+        "venue": "H",
+        "opp": "BRF",
+        "FT": [
+          67,
+          89
+        ],
+        "HT": [
+          41,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-22|JL|SD",
+        "date": "2026-12-22",
+        "venue": "H",
+        "opp": "SD",
+        "FT": [
+          85,
+          80
+        ],
+        "HT": [
+          48,
+          43
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-20|TJ|JL",
+        "date": "2026-12-20",
+        "venue": "A",
+        "opp": "TJ",
+        "FT": [
+          93,
+          87
+        ],
+        "HT": [
+          55,
+          37
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-18|SX|JL",
+        "date": "2026-12-18",
+        "venue": "A",
+        "opp": "SX",
+        "FT": [
+          81,
+          106
+        ],
+        "HT": [
+          38,
+          55
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-16|NJ|JL",
+        "date": "2026-12-16",
+        "venue": "A",
+        "opp": "NJ",
+        "FT": [
+          95,
+          104
+        ],
+        "HT": [
+          45,
+          42
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-14|JL|ZGL",
+        "date": "2026-12-14",
+        "venue": "H",
+        "opp": "ZGL",
+        "FT": [
+          93,
+          97
+        ],
+        "HT": [
+          40,
+          54
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-12|JL|FJ",
+        "date": "2026-12-12",
+        "venue": "H",
+        "opp": "FJ",
+        "FT": [
+          99,
+          93
+        ],
+        "HT": [
+          52,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-10|BJ|JL",
+        "date": "2026-12-10",
+        "venue": "A",
+        "opp": "BJ",
+        "FT": [
+          83,
+          95
+        ],
+        "HT": [
+          49,
+          46
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-06|SD|JL",
+        "date": "2026-12-06",
+        "venue": "A",
+        "opp": "SD",
+        "FT": [
+          99,
+          101
+        ],
+        "HT": [
+          49,
+          52
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-12-04|JL|LN",
+        "date": "2026-12-04",
+        "venue": "H",
+        "opp": "LN",
+        "FT": [
+          114,
+          106
+        ],
+        "HT": [
+          62,
+          64
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-03|SH|JL",
+        "date": "2026-11-03",
+        "venue": "A",
+        "opp": "SH",
+        "FT": [
+          109,
+          110
+        ],
+        "HT": [
+          49,
+          52
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-11-01|JL|GZ",
+        "date": "2026-11-01",
+        "venue": "H",
+        "opp": "GZ",
+        "FT": [
+          79,
+          90
+        ],
+        "HT": [
+          45,
+          48
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-30|JL|SZ",
+        "date": "2026-10-30",
+        "venue": "H",
+        "opp": "SZ",
+        "FT": [
+          81,
+          82
+        ],
+        "HT": [
+          44,
+          45
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-26|NB|JL",
+        "date": "2026-10-26",
+        "venue": "A",
+        "opp": "NB",
+        "FT": [
+          85,
+          76
+        ],
+        "HT": [
+          41,
+          50
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-24|ZGL|JL",
+        "date": "2026-10-24",
+        "venue": "A",
+        "opp": "ZGL",
+        "FT": [
+          82,
+          81
+        ],
+        "HT": [
+          42,
+          47
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-22|JL|XJ",
+        "date": "2026-10-22",
+        "venue": "H",
+        "opp": "XJ",
+        "FT": [
+          89,
+          83
+        ],
+        "HT": [
+          49,
+          39
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json",
+          "archive/research/B017/R1-history.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-20|JL|SC",
+        "date": "2026-10-20",
+        "venue": "H",
+        "opp": "SC",
+        "FT": [
+          88,
+          91
+        ],
+        "HT": [
+          42,
+          48
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      },
+      {
+        "key": "CBA|2026-10-18|JL|BJ",
+        "date": "2026-10-18",
+        "venue": "H",
+        "opp": "BJ",
+        "FT": [
+          82,
+          84
+        ],
+        "HT": [
+          46,
+          37
+        ],
+        "sources": [
+          "archive/research/B019/R1-history-verified.json"
+        ]
+      }
+    ],
+    "MOB": [
+      {
+        "key": "KBL|2026-12-27|SK|MOB",
+        "date": "2026-12-27",
+        "venue": "A",
+        "opp": "SK",
+        "FT": [
+          86,
+          79
+        ],
+        "HT": [
+          42,
+          45
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-25|SONO|MOB",
+        "date": "2026-12-25",
+        "venue": "A",
+        "opp": "SONO",
+        "FT": [
+          73,
+          80
+        ],
+        "HT": [
+          46,
+          39
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-22|SAM|MOB",
+        "date": "2026-12-22",
+        "venue": "A",
+        "opp": "SAM",
+        "FT": [
+          96,
+          99
+        ],
+        "HT": [
+          45,
+          37
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-19|KCC|MOB",
+        "date": "2026-12-19",
+        "venue": "A",
+        "opp": "KCC",
+        "FT": [
+          96,
+          80
+        ],
+        "HT": [
+          49,
+          39
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-17|MOB|DB",
+        "date": "2026-12-17",
+        "venue": "H",
+        "opp": "DB",
+        "FT": [
+          67,
+          70
+        ],
+        "HT": [
+          37,
+          35
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-13|MOB|KT",
+        "date": "2026-12-13",
+        "venue": "H",
+        "opp": "KT",
+        "FT": [
+          96,
+          88
+        ],
+        "HT": [
+          57,
+          46
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-12|LG|MOB",
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "LG",
+        "FT": [
+          81,
+          94
+        ],
+        "HT": [
+          40,
+          51
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-08|ANY|MOB",
+        "date": "2026-12-08",
+        "venue": "A",
+        "opp": "ANY",
+        "FT": [
+          70,
+          86
+        ],
+        "HT": [
+          28,
+          44
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-06|DB|MOB",
+        "date": "2026-12-06",
+        "venue": "A",
+        "opp": "DB",
+        "FT": [
+          74,
+          79
+        ],
+        "HT": [
+          34,
+          34
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-04|KT|MOB",
+        "date": "2026-12-04",
+        "venue": "A",
+        "opp": "KT",
+        "FT": [
+          69,
+          85
+        ],
+        "HT": [
+          37,
+          45
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-16|SK|MOB",
+        "date": "2026-11-16",
+        "venue": "A",
+        "opp": "SK",
+        "FT": [
+          76,
+          92
+        ],
+        "HT": [
+          36,
+          49
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-14|LG|MOB",
+        "date": "2026-11-14",
+        "venue": "A",
+        "opp": "LG",
+        "FT": [
+          79,
+          78
+        ],
+        "HT": [
+          41,
+          41
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-10|MOB|SONO",
+        "date": "2026-11-10",
+        "venue": "H",
+        "opp": "SONO",
+        "FT": [
+          79,
+          86
+        ],
+        "HT": [
+          34,
+          47
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-08|MOB|ANY",
+        "date": "2026-11-08",
+        "venue": "H",
+        "opp": "ANY",
+        "FT": [
+          85,
+          91
+        ],
+        "HT": [
+          37,
+          40
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-05|MOB|SAM",
+        "date": "2026-11-05",
+        "venue": "H",
+        "opp": "SAM",
+        "FT": [
+          76,
+          81
+        ],
+        "HT": [
+          35,
+          38
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-31|KOGAS|MOB",
+        "date": "2026-10-31",
+        "venue": "A",
+        "opp": "KOGAS",
+        "FT": [
+          67,
+          94
+        ],
+        "HT": [
+          36,
+          41
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/",
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-29|MOB|KCC",
+        "date": "2026-10-29",
+        "venue": "H",
+        "opp": "KCC",
+        "FT": [
+          96,
+          89
+        ],
+        "HT": [
+          48,
+          54
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-24|MOB|SAM",
+        "date": "2026-10-24",
+        "venue": "H",
+        "opp": "SAM",
+        "FT": [
+          71,
+          91
+        ],
+        "HT": [
+          39,
+          44
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-22|MOB|LG",
+        "date": "2026-10-22",
+        "venue": "H",
+        "opp": "LG",
+        "FT": [
+          83,
+          88
+        ],
+        "HT": [
+          45,
+          51
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-18|KT|MOB",
+        "date": "2026-10-18",
+        "venue": "A",
+        "opp": "KT",
+        "FT": [
+          96,
+          80
+        ],
+        "HT": [
+          59,
+          38
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-16|SONO|MOB",
+        "date": "2026-10-16",
+        "venue": "A",
+        "opp": "SONO",
+        "FT": [
+          82,
+          95
+        ],
+        "HT": [
+          39,
+          43
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-12|MOB|DB",
+        "date": "2026-10-12",
+        "venue": "H",
+        "opp": "DB",
+        "FT": [
+          99,
+          89
+        ],
+        "HT": [
+          53,
+          46
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-10|MOB|KOGAS",
+        "date": "2026-10-10",
+        "venue": "H",
+        "opp": "KOGAS",
+        "FT": [
+          75,
+          81
+        ],
+        "HT": [
+          36,
+          46
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/",
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      }
+    ],
+    "KOGAS": [
+      {
+        "key": "KBL|2026-12-27|KOGAS|SAM",
+        "date": "2026-12-27",
+        "venue": "H",
+        "opp": "SAM",
+        "FT": [
+          75,
+          63
+        ],
+        "HT": [
+          42,
+          41
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-25|LG|KOGAS",
+        "date": "2026-12-25",
+        "venue": "A",
+        "opp": "LG",
+        "FT": [
+          77,
+          72
+        ],
+        "HT": [
+          36,
+          42
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-23|SONO|KOGAS",
+        "date": "2026-12-23",
+        "venue": "A",
+        "opp": "SONO",
+        "FT": [
+          99,
+          105
+        ],
+        "HT": [
+          58,
+          64
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-20|ANY|KOGAS",
+        "date": "2026-12-20",
+        "venue": "A",
+        "opp": "ANY",
+        "FT": [
+          99,
+          92
+        ],
+        "HT": [
+          47,
+          50
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-13|KCC|KOGAS",
+        "date": "2026-12-13",
+        "venue": "A",
+        "opp": "KCC",
+        "FT": [
+          100,
+          79
+        ],
+        "HT": [
+          48,
+          40
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-10|KOGAS|DB",
+        "date": "2026-12-10",
+        "venue": "H",
+        "opp": "DB",
+        "FT": [
+          86,
+          81
+        ],
+        "HT": [
+          56,
+          44
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-06|KOGAS|SAM",
+        "date": "2026-12-06",
+        "venue": "H",
+        "opp": "SAM",
+        "FT": [
+          82,
+          69
+        ],
+        "HT": [
+          43,
+          41
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-12-05|LG|KOGAS",
+        "date": "2026-12-05",
+        "venue": "A",
+        "opp": "LG",
+        "FT": [
+          73,
+          58
+        ],
+        "HT": [
+          45,
+          31
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-15|KCC|KOGAS",
+        "date": "2026-11-15",
+        "venue": "A",
+        "opp": "KCC",
+        "FT": [
+          77,
+          80
+        ],
+        "HT": [
+          47,
+          34
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-12|KOGAS|SONO",
+        "date": "2026-11-12",
+        "venue": "H",
+        "opp": "SONO",
+        "FT": [
+          87,
+          88
+        ],
+        "HT": [
+          47,
+          46
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-07|KT|KOGAS",
+        "date": "2026-11-07",
+        "venue": "A",
+        "opp": "KT",
+        "FT": [
+          81,
+          92
+        ],
+        "HT": [
+          47,
+          47
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-04|SK|KOGAS",
+        "date": "2026-11-04",
+        "venue": "A",
+        "opp": "SK",
+        "FT": [
+          82,
+          76
+        ],
+        "HT": [
+          44,
+          41
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-11-02|KOGAS|ANY",
+        "date": "2026-11-02",
+        "venue": "H",
+        "opp": "ANY",
+        "FT": [
+          71,
+          77
+        ],
+        "HT": [
+          34,
+          40
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-31|KOGAS|MOB",
+        "date": "2026-10-31",
+        "venue": "H",
+        "opp": "MOB",
+        "FT": [
+          94,
+          67
+        ],
+        "HT": [
+          41,
+          36
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/",
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-28|KOGAS|DB",
+        "date": "2026-10-28",
+        "venue": "H",
+        "opp": "DB",
+        "FT": [
+          95,
+          90
+        ],
+        "HT": [
+          38,
+          40
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-25|KOGAS|SAM",
+        "date": "2026-10-25",
+        "venue": "H",
+        "opp": "SAM",
+        "FT": [
+          68,
+          76
+        ],
+        "HT": [
+          39,
+          38
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-19|DB|KOGAS",
+        "date": "2026-10-19",
+        "venue": "A",
+        "opp": "DB",
+        "FT": [
+          78,
+          104
+        ],
+        "HT": [
+          34,
+          50
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-17|KOGAS|LG",
+        "date": "2026-10-17",
+        "venue": "H",
+        "opp": "LG",
+        "FT": [
+          85,
+          75
+        ],
+        "HT": [
+          44,
+          33
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-14|KOGAS|KT",
+        "date": "2026-10-14",
+        "venue": "H",
+        "opp": "KT",
+        "FT": [
+          82,
+          69
+        ],
+        "HT": [
+          36,
+          41
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-10|MOB|KOGAS",
+        "date": "2026-10-10",
+        "venue": "A",
+        "opp": "MOB",
+        "FT": [
+          81,
+          75
+        ],
+        "HT": [
+          46,
+          36
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/mobis-phoebus/GzqLBy3r/results/",
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-07|KCC|KOGAS",
+        "date": "2026-10-07",
+        "venue": "A",
+        "opp": "KCC",
+        "FT": [
+          98,
+          103
+        ],
+        "HT": [
+          50,
+          58
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-05|KOGAS|ANY",
+        "date": "2026-10-05",
+        "venue": "H",
+        "opp": "ANY",
+        "FT": [
+          80,
+          86
+        ],
+        "HT": [
+          38,
+          48
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      },
+      {
+        "key": "KBL|2026-10-03|SONO|KOGAS",
+        "date": "2026-10-03",
+        "venue": "A",
+        "opp": "SONO",
+        "FT": [
+          73,
+          82
+        ],
+        "HT": [
+          43,
+          47
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/kogas/SOcl7DHD/results/"
+        ]
+      }
+    ],
+    "BRI": [
+      {
+        "key": "NBL|2026-12-27|BRI|CNS",
+        "date": "2026-12-27",
+        "venue": "H",
+        "opp": "CNS",
+        "FT": [
+          104,
+          88
+        ],
+        "HT": [
+          47,
+          40
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-12-22|NZL|BRI",
+        "date": "2026-12-22",
+        "venue": "A",
+        "opp": "NZL",
+        "FT": [
+          86,
+          98
+        ],
+        "HT": [
+          47,
+          48
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-12-19|ADL|BRI",
+        "date": "2026-12-19",
+        "venue": "A",
+        "opp": "ADL",
+        "FT": [
+          94,
+          101
+        ],
+        "HT": [
+          56,
+          48
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/",
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-12-12|CNS|BRI",
+        "date": "2026-12-12",
+        "venue": "A",
+        "opp": "CNS",
+        "FT": [
+          107,
+          104
+        ],
+        "HT": [
+          57,
+          55
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-12-06|MEL|BRI",
+        "date": "2026-12-06",
+        "venue": "A",
+        "opp": "MEL",
+        "FT": [
+          81,
+          101
+        ],
+        "HT": [
+          48,
+          49
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-12-03|BRI|PER",
+        "date": "2026-12-03",
+        "venue": "H",
+        "opp": "PER",
+        "FT": [
+          85,
+          101
+        ],
+        "HT": [
+          44,
+          54
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-11-22|BRI|SYD",
+        "date": "2026-11-22",
+        "venue": "H",
+        "opp": "SYD",
+        "FT": [
+          115,
+          104
+        ],
+        "HT": [
+          54,
+          52
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-11-15|BRI|TAS",
+        "date": "2026-11-15",
+        "venue": "H",
+        "opp": "TAS",
+        "FT": [
+          92,
+          104
+        ],
+        "HT": [
+          52,
+          50
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-11-13|NZL|BRI",
+        "date": "2026-11-13",
+        "venue": "A",
+        "opp": "NZL",
+        "FT": [
+          90,
+          94
+        ],
+        "HT": [
+          40,
+          40
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-11-07|MEL|BRI",
+        "date": "2026-11-07",
+        "venue": "A",
+        "opp": "MEL",
+        "FT": [
+          92,
+          120
+        ],
+        "HT": [
+          48,
+          62
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-11-04|BRI|PER",
+        "date": "2026-11-04",
+        "venue": "H",
+        "opp": "PER",
+        "FT": [
+          109,
+          104
+        ],
+        "HT": [
+          63,
+          43
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-11-01|ADL|BRI",
+        "date": "2026-11-01",
+        "venue": "A",
+        "opp": "ADL",
+        "FT": [
+          96,
+          89
+        ],
+        "HT": [
+          50,
+          43
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/",
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-29|BRI|CNS",
+        "date": "2026-10-29",
+        "venue": "H",
+        "opp": "CNS",
+        "FT": [
+          85,
+          107
+        ],
+        "HT": [
+          42,
+          57
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-24|ILL|BRI",
+        "date": "2026-10-24",
+        "venue": "A",
+        "opp": "ILL",
+        "FT": [
+          98,
+          81
+        ],
+        "HT": [
+          55,
+          35
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-21|TAS|BRI",
+        "date": "2026-10-21",
+        "venue": "A",
+        "opp": "TAS",
+        "FT": [
+          85,
+          106
+        ],
+        "HT": [
+          44,
+          56
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-15|BRI|SEM",
+        "date": "2026-10-15",
+        "venue": "H",
+        "opp": "SEM",
+        "FT": [
+          115,
+          105
+        ],
+        "HT": [
+          56,
+          55
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-08|CNS|BRI",
+        "date": "2026-10-08",
+        "venue": "A",
+        "opp": "CNS",
+        "FT": [
+          91,
+          97
+        ],
+        "HT": [
+          50,
+          47
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-03|BRI|TAS",
+        "date": "2026-10-03",
+        "venue": "H",
+        "opp": "TAS",
+        "FT": [
+          99,
+          109
+        ],
+        "HT": [
+          47,
+          40
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-09-30|SYD|BRI",
+        "date": "2026-09-30",
+        "venue": "A",
+        "opp": "SYD",
+        "FT": [
+          78,
+          93
+        ],
+        "HT": [
+          44,
+          43
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-09-25|BRI|ILL",
+        "date": "2026-09-25",
+        "venue": "H",
+        "opp": "ILL",
+        "FT": [
+          103,
+          95
+        ],
+        "HT": [
+          50,
+          42
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-09-22|BRI|NZL",
+        "date": "2026-09-22",
+        "venue": "H",
+        "opp": "NZL",
+        "FT": [
+          88,
+          85
+        ],
+        "HT": [
+          37,
+          44
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/"
+        ]
+      }
+    ],
+    "ADL": [
+      {
+        "key": "NBL|2026-12-24|ADL|PER",
+        "date": "2026-12-24",
+        "venue": "H",
+        "opp": "PER",
+        "FT": [
+          103,
+          96
+        ],
+        "HT": [
+          51,
+          38
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-12-21|TAS|ADL",
+        "date": "2026-12-21",
+        "venue": "A",
+        "opp": "TAS",
+        "FT": [
+          94,
+          83
+        ],
+        "HT": [
+          45,
+          52
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-12-19|ADL|BRI",
+        "date": "2026-12-19",
+        "venue": "H",
+        "opp": "BRI",
+        "FT": [
+          101,
+          94
+        ],
+        "HT": [
+          48,
+          56
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/",
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-12-13|ADL|SYD",
+        "date": "2026-12-13",
+        "venue": "H",
+        "opp": "SYD",
+        "FT": [
+          62,
+          83
+        ],
+        "HT": [
+          32,
+          42
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-12-09|CNS|ADL",
+        "date": "2026-12-09",
+        "venue": "A",
+        "opp": "CNS",
+        "FT": [
+          94,
+          105
+        ],
+        "HT": [
+          51,
+          52
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-12-05|ADL|TAS",
+        "date": "2026-12-05",
+        "venue": "H",
+        "opp": "TAS",
+        "FT": [
+          90,
+          99
+        ],
+        "HT": [
+          53,
+          51
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-12-02|ADL|SEM",
+        "date": "2026-12-02",
+        "venue": "H",
+        "opp": "SEM",
+        "FT": [
+          86,
+          75
+        ],
+        "HT": [
+          48,
+          39
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-11-19|ILL|ADL",
+        "date": "2026-11-19",
+        "venue": "A",
+        "opp": "ILL",
+        "FT": [
+          97,
+          103
+        ],
+        "HT": [
+          49,
+          46
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-11-12|ADL|MEL",
+        "date": "2026-11-12",
+        "venue": "H",
+        "opp": "MEL",
+        "FT": [
+          101,
+          93
+        ],
+        "HT": [
+          59,
+          35
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-11-07|ADL|ILL",
+        "date": "2026-11-07",
+        "venue": "H",
+        "opp": "ILL",
+        "FT": [
+          106,
+          78
+        ],
+        "HT": [
+          49,
+          37
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-11-01|ADL|BRI",
+        "date": "2026-11-01",
+        "venue": "H",
+        "opp": "BRI",
+        "FT": [
+          89,
+          96
+        ],
+        "HT": [
+          43,
+          50
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/brisbane-bullets/zHGDrK3i/results/",
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-30|NZL|ADL",
+        "date": "2026-10-30",
+        "venue": "A",
+        "opp": "NZL",
+        "FT": [
+          108,
+          101
+        ],
+        "HT": [
+          56,
+          44
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-24|SEM|ADL",
+        "date": "2026-10-24",
+        "venue": "A",
+        "opp": "SEM",
+        "FT": [
+          94,
+          108
+        ],
+        "HT": [
+          43,
+          72
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-16|TAS|ADL",
+        "date": "2026-10-16",
+        "venue": "A",
+        "opp": "TAS",
+        "FT": [
+          94,
+          88
+        ],
+        "HT": [
+          40,
+          39
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-11|SYD|ADL",
+        "date": "2026-10-11",
+        "venue": "A",
+        "opp": "SYD",
+        "FT": [
+          84,
+          78
+        ],
+        "HT": [
+          41,
+          44
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-07|ADL|MEL",
+        "date": "2026-10-07",
+        "venue": "H",
+        "opp": "MEL",
+        "FT": [
+          91,
+          96
+        ],
+        "HT": [
+          38,
+          56
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-04|ADL|NZL",
+        "date": "2026-10-04",
+        "venue": "H",
+        "opp": "NZL",
+        "FT": [
+          72,
+          88
+        ],
+        "HT": [
+          42,
+          48
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-10-02|ILL|ADL",
+        "date": "2026-10-02",
+        "venue": "A",
+        "opp": "ILL",
+        "FT": [
+          92,
+          114
+        ],
+        "HT": [
+          35,
+          65
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-09-27|ADL|CNS",
+        "date": "2026-09-27",
+        "venue": "H",
+        "opp": "CNS",
+        "FT": [
+          83,
+          69
+        ],
+        "HT": [
+          52,
+          34
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-09-24|PER|ADL",
+        "date": "2026-09-24",
+        "venue": "A",
+        "opp": "PER",
+        "FT": [
+          97,
+          98
+        ],
+        "HT": [
+          48,
+          48
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      },
+      {
+        "key": "NBL|2026-09-19|MEL|ADL",
+        "date": "2026-09-19",
+        "venue": "A",
+        "opp": "MEL",
+        "FT": [
+          97,
+          95
+        ],
+        "HT": [
+          49,
+          48
+        ],
+        "sources": [
+          "https://www.betexplorer.com/basketball/team/adelaide-36ers/IPtzLy4C/results/"
+        ]
+      }
+    ]
+  },
+  "coverage": {
+    "GZ": {
+      "n": 19,
+      "n60": 13,
+      "last": "2026-12-27",
+      "first": "2026-10-18",
+      "win": 8
+    },
+    "BJ": {
+      "n": 19,
+      "n60": 13,
+      "last": "2026-12-28",
+      "first": "2026-10-18",
+      "win": 18
+    },
+    "QD": {
+      "n": 19,
+      "n60": 13,
+      "last": "2026-12-28",
+      "first": "2026-10-17",
+      "win": 10
+    },
+    "SH": {
+      "n": 19,
+      "n60": 13,
+      "last": "2026-12-27",
+      "first": "2026-10-16",
+      "win": 15
+    },
+    "SX": {
+      "n": 19,
+      "n60": 13,
+      "last": "2026-12-28",
+      "first": "2026-10-17",
+      "win": 14
+    },
+    "BRF": {
+      "n": 19,
+      "n60": 13,
+      "last": "2026-12-28",
+      "first": "2026-10-17",
+      "win": 13
+    },
+    "SC": {
+      "n": 19,
+      "n60": 13,
+      "last": "2026-12-28",
+      "first": "2026-10-17",
+      "win": 3
+    },
+    "SD": {
+      "n": 19,
+      "n60": 13,
+      "last": "2026-12-28",
+      "first": "2026-10-18",
+      "win": 10
+    },
+    "TJ": {
+      "n": 19,
+      "n60": 13,
+      "last": "2026-12-28",
+      "first": "2026-10-17",
+      "win": 6
+    },
+    "NJ": {
+      "n": 19,
+      "n60": 13,
+      "last": "2026-12-27",
+      "first": "2026-10-18",
+      "win": 4
+    },
+    "ZGL": {
+      "n": 19,
+      "n60": 13,
+      "last": "2026-12-28",
+      "first": "2026-10-17",
+      "win": 13
+    },
+    "JL": {
+      "n": 19,
+      "n60": 13,
+      "last": "2026-12-28",
+      "first": "2026-10-18",
+      "win": 7
+    },
+    "MOB": {
+      "n": 23,
+      "n60": 16,
+      "last": "2026-12-27",
+      "first": "2026-10-10",
+      "win": 7
+    },
+    "KOGAS": {
+      "n": 23,
+      "n60": 14,
+      "last": "2026-12-27",
+      "first": "2026-10-03",
+      "win": 13
+    },
+    "BRI": {
+      "n": 21,
+      "n60": 12,
+      "last": "2026-12-27",
+      "first": "2026-09-22",
+      "win": 9
+    },
+    "ADL": {
+      "n": 21,
+      "n60": 11,
+      "last": "2026-12-24",
+      "first": "2026-09-19",
+      "win": 11
+    }
+  },
+  "checks": {
+    "unique_games": 274,
+    "conflicts": 0,
+    "duplicate_team_dates": 0,
+    "publication_timestamp_certified": false,
+    "provider_identity_pending": true
+  },
+  "limitations": [
+    "CBA season history may contain shared source lineage; no independent full calendar certification.",
+    "KBL and NBL secondary result rows transcribed; not certified official provider history.",
+    "All team HT explicitly recorded; no FT/2 inference.",
+    "Strict 20/60 window not met; fallback uses latest up to20 season matches."
+  ]
+}
