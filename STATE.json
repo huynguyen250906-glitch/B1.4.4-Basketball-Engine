@@ -11,7 +11,7 @@
       "P13",
       "P21"
     ],
-    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes. P19 partial audit: HT 7/7, FT 6/7, 11W15L2pending, selected 4W2L1pending. Tianjin-Jilin FT not finalized in public sources; CBA cumulative and KBL tail errors logged. No model change. P19 paper completed 11W17L; selected 4W3L; no group. Sina final score 106-97 added; independent provider reconciliation pending. CBA cumulative updated in place conceptually (new append-only version; not duplicate sample). P20 paper outcome complete: 9W7L, selected 3W1L, no group; 4/4 provider and public quarters match. P19 CBA FT 6/6 and KBL HT/FT match; CBA provider HT 0/6, no grading or sample changes. NBA G0 28 distinct fixtures; no strict primary or C1 admission, no model change. Warehouse remains pinned historical. B021 intake only: O1 received before scheduled starts, persisted after NBA scheduled deadlines. No pregame R1, no retrospective prediction or paper scoring. All 14 input fixtures retained; 5 EuroLeague out of scope. P20 remains last completed paper; next valid forecast batch B022, next eligible postmortem P21. B022 R1 frozen at 13:00:17 VN before all scheduled starts, 8 paper fixtures/32 markets/64 prices/8 markers/0 groups. 0 strict20/60 pairs, no confirmed lineups; provider IDs and actual tipoffs pending. Tianjin fixture orientation unresolved across one source. Floating-point zero flag annotated separately; R1 unchanged. P21 open; no new validation samples yet.",
+    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes. P19 partial audit: HT 7/7, FT 6/7, 11W15L2pending, selected 4W2L1pending. Tianjin-Jilin FT not finalized in public sources; CBA cumulative and KBL tail errors logged. No model change. P19 paper completed 11W17L; selected 4W3L; no group. Sina final score 106-97 added; independent provider reconciliation pending. CBA cumulative updated in place conceptually (new append-only version; not duplicate sample). P20 paper outcome complete: 9W7L, selected 3W1L, no group; 4/4 provider and public quarters match. P19 CBA FT 6/6 and KBL HT/FT match; CBA provider HT 0/6, no grading or sample changes. NBA G0 28 distinct fixtures; no strict primary or C1 admission, no model change. Warehouse remains pinned historical. B021 intake only: O1 received before scheduled starts, persisted after NBA scheduled deadlines. No pregame R1, no retrospective prediction or paper scoring. All 14 input fixtures retained; 5 EuroLeague out of scope. P20 remains last completed paper; next valid forecast batch B022, next eligible postmortem P21. B022 R1 frozen at 13:00:17 VN before all scheduled starts, 8 paper fixtures/32 markets/64 prices/8 markers/0 groups. 0 strict20/60 pairs, no confirmed lineups; provider IDs and actual tipoffs pending. Tianjin fixture orientation unresolved across one source. Floating-point zero flag annotated separately; R1 unchanged. P21 open; no new validation samples yet. B022 user-requested separate pre-scheduled-start paper group ADD1 at 17:23:41 VN, one group from M01/M02/M03. Audit separately in P21; original R1 unchanged. No new fixture counts or model changes.",
     "latest_updates": [
       {
         "id": "P13",
@@ -353,7 +353,17 @@
       },
       "error_tracking_path": "ledger/error-tracking/B022-pre-analysis.json",
       "primary_prospective_validation": false,
-      "postmortem": "P21"
+      "postmortem": "P21",
+      "group_addendum": {
+        "path": "archive/research/B022/R1-group-addendum-1.json",
+        "blob_sha": "4728f5d6d390b1b64db906f834a76d7270943ed0",
+        "commit": "6fedf5c2f5ce2b685f2d6ab9c9c04ca7da77a9da",
+        "commit_at": "2026-12-30T10:23:41Z",
+        "groups": 1,
+        "paper_only": true,
+        "original_R1_groups": 0,
+        "actual_tipoff_verification_pending": true
+      }
     }
   },
   "grade": "U",
@@ -671,6 +681,10 @@
     {
       "path": "ledger/error-tracking/B022-pre-analysis.json",
       "blob_sha": "e1dc7b9c8aae4f6f5659da2f50d78f9cf7552b40"
+    },
+    {
+      "path": "archive/research/B022/R1-group-addendum-1.json",
+      "blob_sha": "4728f5d6d390b1b64db906f834a76d7270943ed0"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
