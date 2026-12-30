@@ -1,0 +1,2922 @@
+{
+  "schema": 1,
+  "batch": "B022",
+  "postmortem": "P21",
+  "revision": "PARTIAL_1",
+  "engine": "B1.4.4",
+  "as_of_request_vn": "2026-12-30T21:19:12+07:00",
+  "status": "PAPER_PARTIAL_FT_SHANXI_UNVERIFIED",
+  "source_predictions": [
+    {
+      "path": "archive/research/B022/R1-paper-engine-analysis.json",
+      "blob_sha": "a02da4143bea36c0a2c5165d0f6b3d679d5d1430"
+    },
+    {
+      "path": "archive/research/B022/2026-12-30-user-snapshot.json",
+      "blob_sha": "e20c283739c79809afa25b61a153d618b4a98c90"
+    },
+    {
+      "path": "archive/research/B022/R1-group-addendum-1.json",
+      "blob_sha": "4728f5d6d390b1b64db906f834a76d7270943ed0"
+    }
+  ],
+  "source_results": [
+    {
+      "path": "archive/daily/latest-run.json",
+      "blob_sha": "82d6b32e4e4b4361c546d027fbe48cd39ea38f30"
+    },
+    {
+      "path": "archive/daily/run-52690612731-1/2026-12-30/CBA.json",
+      "blob_sha": "e9d321061967784d6a7cca3b615abed4da27ecff"
+    },
+    {
+      "path": "archive/daily/run-52690612731-1/2026-12-30/KBL.json",
+      "blob_sha": "25632c977fe9578d6abdeeabf538dede2091aa42"
+    },
+    {
+      "path": "archive/daily/run-52690612731-1/2026-12-30/NBL.json",
+      "blob_sha": "6f11b4a4150f402d27f91aaf55b3e99be2e4f0fb"
+    },
+    {
+      "url": "https://cba.sports.sina.com.cn/cba/schedule/live/"
+    },
+    {
+      "url": "https://ninjascore.com/en-us/league/cba-1367"
+    },
+    {
+      "url": "https://m.qiumiwu.com/news/2071459298865"
+    },
+    {
+      "url": "https://cba.sports.sina.com.cn/cba/schedule/show/22685/"
+    },
+    {
+      "url": "https://ninjascore.com/en-us/match/shanxi-zhongyu-beijing-royal-fighters-222582"
+    },
+    {
+      "url": "https://www.yna.co.kr/view/AKR20261230176500007"
+    },
+    {
+      "url": "https://www.yna.co.kr/view/AKR20261230177800007"
+    },
+    {
+      "url": "https://scorewave.live/basketball/m-30-12-2026-ulsan-mobis-daegu-kogas"
+    },
+    {
+      "url": "https://www.adelaide36ers.com/news/match-wrap-cotton-and-sixers-fire-late-to-make-it-four-straight"
+    },
+    {
+      "url": "https://www.nbl.com.au/tv/highlights/2337086"
+    }
+  ],
+  "freeze": {
+    "R1_commit": "4b8f20c15f3905e4ef5808b5bdc6f39528e3b4d9",
+    "R1_at": "2026-12-30T06:00:17Z",
+    "ADD1_commit": "6fedf5c2f5ce2b685f2d6ab9c9c04ca7da77a9da",
+    "ADD1_at": "2026-12-30T10:23:41Z",
+    "blobs_verified": true,
+    "before_scheduled_starts": true,
+    "actual_tipoff_independently_verified": false
+  },
+  "P1": {
+    "rows": [
+      {
+        "fixture": "B022-G01",
+        "fixture_id": "CBA|2026-12-30|GZ|BJ",
+        "provider_fixture_id": "100110617",
+        "provider_team_ids": [
+          29139,
+          29115
+        ],
+        "league": "CBA",
+        "home": "GZ",
+        "away": "BJ",
+        "scheduled_start": "2026-12-30T11:35:00Z",
+        "actual": {
+          "HT": [
+            31,
+            47
+          ],
+          "FT": [
+            82,
+            92
+          ],
+          "quarters": [
+            [
+              15,
+              16,
+              26,
+              25
+            ],
+            [
+              17,
+              30,
+              31,
+              14
+            ]
+          ],
+          "OT_periods": 0,
+          "final": true,
+          "source_urls": [
+            "https://cba.sports.sina.com.cn/cba/schedule/live/",
+            "https://ninjascore.com/en-us/league/cba-1367"
+          ],
+          "source_status": "PUBLIC_FINAL_PERIODS_CORROBORATED",
+          "actual_tipoff": null,
+          "provider_identity_verified_from_schedule": true,
+          "provider_final_verified": false,
+          "independent_upstream_lineage_verified": false,
+          "note": null,
+          "source_observations": null
+        },
+        "forecasts": {
+          "HT": {
+            "home": 45.70676691729323,
+            "away": 49.921052631578945,
+            "total": 95.62781954887217,
+            "margin": -4.214285714285715
+          },
+          "FT": {
+            "home": 88.44924812030075,
+            "away": 98.19924812030075,
+            "total": 186.6484962406015,
+            "margin": -9.75
+          }
+        },
+        "errors": {
+          "HT": {
+            "home": -14.70676691729323,
+            "away": -2.921052631578945,
+            "total": -17.627819548872168,
+            "margin": -11.785714285714285,
+            "market_total": -16,
+            "market_margin": -8
+          },
+          "FT": {
+            "home": -6.4492481203007515,
+            "away": -6.1992481203007515,
+            "total": -12.648496240601503,
+            "margin": -0.25,
+            "market_total": -11.5,
+            "market_margin": 4
+          }
+        },
+        "markets": [
+          {
+            "code": "B022-G01-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 185.5,
+            "hk": 0.92,
+            "delta": 1.148496240601503,
+            "window_gaps": [
+              2.428571428571445,
+              -0.131578947368439
+            ],
+            "agreement": false,
+            "venue_gap": -1.4375,
+            "venue_support": false,
+            "within60_gap": -0.2307692307692264,
+            "within60_support": false,
+            "recent5_gap": 2.3000000000000114,
+            "recent5_support": true,
+            "pooled_sd": 17.84856937044055,
+            "diagnostic_index": null,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -11.5,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": false
+          },
+          {
+            "code": "B022-G01-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "GZ",
+            "line": 14,
+            "hk": 0.99,
+            "delta": 4.25,
+            "window_gaps": [
+              5.5,
+              3
+            ],
+            "agreement": true,
+            "venue_gap": 7.9375,
+            "venue_support": true,
+            "within60_gap": 5.115384615384613,
+            "within60_support": true,
+            "recent5_gap": 3,
+            "recent5_support": true,
+            "pooled_sd": 8.591246929842246,
+            "diagnostic_index": 0.34919261714842675,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 4,
+            "paper_profit": 0.99,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G01-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 94,
+            "hk": 0.95,
+            "delta": 1.6278195488721678,
+            "window_gaps": [
+              3.0714285714285694,
+              0.1842105263157805
+            ],
+            "agreement": true,
+            "venue_gap": -2.5,
+            "venue_support": false,
+            "within60_gap": 0.8076923076923066,
+            "within60_support": true,
+            "recent5_gap": 4,
+            "recent5_support": true,
+            "pooled_sd": 13.098527725337247,
+            "diagnostic_index": 0.014063452792442567,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -16,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G01-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "GZ",
+            "line": 8,
+            "hk": 0.97,
+            "delta": 3.7857142857142847,
+            "window_gaps": [
+              4.071428571428569,
+              3.5
+            ],
+            "agreement": true,
+            "venue_gap": 6.375,
+            "venue_support": true,
+            "within60_gap": 5.115384615384613,
+            "within60_support": true,
+            "recent5_gap": 3.200000000000003,
+            "recent5_support": true,
+            "pooled_sd": 7.69662882293899,
+            "diagnostic_index": 0.45474454862219926,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B022-M01",
+            "settlement_margin": -8,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": true
+          }
+        ]
+      },
+      {
+        "fixture": "B022-G02",
+        "fixture_id": "CBA|2026-12-30|QD|SH",
+        "provider_fixture_id": "100110621",
+        "provider_team_ids": [
+          29135,
+          29125
+        ],
+        "league": "CBA",
+        "home": "QD",
+        "away": "SH",
+        "scheduled_start": "2026-12-30T11:35:00Z",
+        "actual": {
+          "HT": [
+            44,
+            48
+          ],
+          "FT": [
+            82,
+            91
+          ],
+          "quarters": [
+            [
+              19,
+              25,
+              22,
+              16
+            ],
+            [
+              26,
+              22,
+              22,
+              21
+            ]
+          ],
+          "OT_periods": 0,
+          "final": true,
+          "source_urls": [
+            "https://cba.sports.sina.com.cn/cba/schedule/live/",
+            "https://ninjascore.com/en-us/league/cba-1367"
+          ],
+          "source_status": "PUBLIC_FINAL_PERIODS_CORROBORATED",
+          "actual_tipoff": null,
+          "provider_identity_verified_from_schedule": true,
+          "provider_final_verified": false,
+          "independent_upstream_lineage_verified": false,
+          "note": null,
+          "source_observations": null
+        },
+        "forecasts": {
+          "HT": {
+            "home": 47.93045112781955,
+            "away": 45.55451127819549,
+            "total": 93.48496240601503,
+            "margin": 2.3759398496240607
+          },
+          "FT": {
+            "home": 91.22556390977444,
+            "away": 91.65037593984962,
+            "total": 182.87593984962405,
+            "margin": -0.42481203007518786
+          }
+        },
+        "errors": {
+          "HT": {
+            "home": -3.930451127819552,
+            "away": 2.4454887218045087,
+            "total": -1.484962406015029,
+            "margin": -6.375939849624061,
+            "market_total": -5,
+            "market_margin": -6
+          },
+          "FT": {
+            "home": -9.225563909774436,
+            "away": -0.6503759398496243,
+            "total": -9.875939849624046,
+            "margin": -8.575187969924812,
+            "market_total": -18,
+            "market_margin": -12
+          }
+        },
+        "markets": [
+          {
+            "code": "B022-G02-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 191,
+            "hk": 0.95,
+            "delta": -8.124060150375954,
+            "window_gaps": [
+              -8.142857142857139,
+              -8.10526315789474
+            ],
+            "agreement": true,
+            "venue_gap": -9.583333333333314,
+            "venue_support": true,
+            "within60_gap": -7.384615384615387,
+            "within60_support": true,
+            "recent5_gap": -1.1999999999999886,
+            "recent5_support": true,
+            "pooled_sd": 18.661776570356444,
+            "diagnostic_index": 0.43432430601326866,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B022-M02",
+            "settlement_margin": 18,
+            "paper_profit": 0.95,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G02-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "SH",
+            "line": 3,
+            "hk": 0.91,
+            "delta": -3.424812030075188,
+            "window_gaps": [
+              -2.4285714285714164,
+              -4.421052631578959
+            ],
+            "agreement": true,
+            "venue_gap": 1.75,
+            "venue_support": false,
+            "within60_gap": -2.461538461538481,
+            "within60_support": true,
+            "recent5_gap": -0.8000000000000114,
+            "recent5_support": true,
+            "pooled_sd": 13.099436556403413,
+            "diagnostic_index": 0.1853951059737951,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 12,
+            "paper_profit": 0.91,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G02-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 97,
+            "hk": 0.98,
+            "delta": -3.515037593984971,
+            "window_gaps": [
+              -4.214285714285722,
+              -2.8157894736842195
+            ],
+            "agreement": true,
+            "venue_gap": -3.9375,
+            "venue_support": true,
+            "within60_gap": -2.384615384615387,
+            "within60_support": true,
+            "recent5_gap": -1.5999999999999943,
+            "recent5_support": true,
+            "pooled_sd": 10.761483346152788,
+            "diagnostic_index": 0.2616544005237772,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 5,
+            "paper_profit": 0.98,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G02-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "QD",
+            "line": -2,
+            "hk": 0.99,
+            "delta": 0.3759398496240607,
+            "window_gaps": [
+              2.357142857142854,
+              -1.6052631578947327
+            ],
+            "agreement": false,
+            "venue_gap": 4.3402777777777715,
+            "venue_support": true,
+            "within60_gap": -0.8461538461538396,
+            "within60_support": false,
+            "recent5_gap": 2,
+            "recent5_support": true,
+            "pooled_sd": 10.167642419998472,
+            "diagnostic_index": null,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -6,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": false
+          }
+        ]
+      },
+      {
+        "fixture": "B022-G03",
+        "fixture_id": "CBA|2026-12-30|SX|BRF",
+        "provider_fixture_id": "100110623",
+        "provider_team_ids": [
+          29132,
+          29136
+        ],
+        "league": "CBA",
+        "home": "SX",
+        "away": "BRF",
+        "scheduled_start": "2026-12-30T11:35:00Z",
+        "actual": {
+          "HT": [
+            48,
+            53
+          ],
+          "FT": null,
+          "quarters": [
+            [
+              21,
+              27
+            ],
+            [
+              25,
+              28
+            ]
+          ],
+          "OT_periods": null,
+          "final": false,
+          "source_urls": [
+            "https://cba.sports.sina.com.cn/cba/schedule/live/",
+            "https://ninjascore.com/en-us/league/cba-1367",
+            "https://m.qiumiwu.com/news/2071459298865",
+            "https://cba.sports.sina.com.cn/cba/schedule/show/22685/",
+            "https://ninjascore.com/en-us/match/shanxi-zhongyu-beijing-royal-fighters-222582"
+          ],
+          "source_status": "HT_CORROBORATED_FT_PENDING",
+          "actual_tipoff": null,
+          "provider_identity_verified_from_schedule": true,
+          "provider_final_verified": false,
+          "independent_upstream_lineage_verified": false,
+          "note": "HT corroborated; divergent live/OT snapshots are not final. Both FT markets remain pending.",
+          "source_observations": [
+            {
+              "source": "https://cba.sports.sina.com.cn/cba/schedule/live/",
+              "status": "NOT_MARKED_FINAL",
+              "score": [
+                91,
+                93
+              ]
+            },
+            {
+              "source": "https://ninjascore.com/en-us/match/shanxi-zhongyu-beijing-royal-fighters-222582",
+              "status": "Q4",
+              "score": [
+                93,
+                93
+              ]
+            },
+            {
+              "source": "https://cba.sports.sina.com.cn/cba/schedule/show/22685/",
+              "status": "OT_SCORE_NO_FINAL_CERTIFICATION",
+              "score": [
+                104,
+                100
+              ],
+              "quarters": [
+                [
+                  21,
+                  27,
+                  24,
+                  28,
+                  4
+                ],
+                [
+                  25,
+                  28,
+                  21,
+                  26,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "forecasts": {
+          "HT": {
+            "home": 47.99624060150376,
+            "away": 48.909774436090224,
+            "total": 96.90601503759399,
+            "margin": -0.9135338345864668
+          },
+          "FT": {
+            "home": 93.44924812030075,
+            "away": 92.79323308270676,
+            "total": 186.24248120300751,
+            "margin": 0.6560150375939813
+          }
+        },
+        "errors": {
+          "HT": {
+            "home": 0.0037593984962427385,
+            "away": 4.090225563909776,
+            "total": 4.093984962406012,
+            "margin": -4.086466165413533,
+            "market_total": 4.5,
+            "market_margin": -9
+          },
+          "FT": null
+        },
+        "markets": [
+          {
+            "code": "B022-G03-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 188,
+            "hk": 0.95,
+            "delta": -1.7575187969924855,
+            "window_gaps": [
+              -1.8571428571428328,
+              -1.6578947368421098
+            ],
+            "agreement": true,
+            "venue_gap": -3.677777777777777,
+            "venue_support": true,
+            "within60_gap": -1.423076923076934,
+            "within60_support": true,
+            "recent5_gap": -5.600000000000023,
+            "recent5_support": true,
+            "pooled_sd": 20.3253301970484,
+            "diagnostic_index": 0.08156791160435196,
+            "full_window": false,
+            "grade": "PENDING",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": null,
+            "paper_profit": null,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G03-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "BRF",
+            "line": 6.5,
+            "hk": 0.96,
+            "delta": -5.843984962406019,
+            "window_gaps": [
+              -3.214285714285708,
+              -8.47368421052633
+            ],
+            "agreement": true,
+            "venue_gap": -7.533333333333331,
+            "venue_support": true,
+            "within60_gap": -7.84615384615384,
+            "within60_support": true,
+            "recent5_gap": -0.29999999999999716,
+            "recent5_support": true,
+            "pooled_sd": 15.2744729470291,
+            "diagnostic_index": 0.21043513091631028,
+            "full_window": false,
+            "grade": "PENDING",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": null,
+            "paper_profit": null,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G03-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 96.5,
+            "hk": 0.98,
+            "delta": 0.4060150375939884,
+            "window_gaps": [
+              1.7857142857142776,
+              -0.973684210526315
+            ],
+            "agreement": false,
+            "venue_gap": 0.12777777777776578,
+            "venue_support": true,
+            "within60_gap": 0.5769230769230802,
+            "within60_support": true,
+            "recent5_gap": -1.4000000000000057,
+            "recent5_support": false,
+            "pooled_sd": 14.343573307864927,
+            "diagnostic_index": null,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 4.5,
+            "paper_profit": 0.98,
+            "agreement_neutral_tolerance": false
+          },
+          {
+            "code": "B022-G03-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "BRF",
+            "line": 4,
+            "hk": 0.91,
+            "delta": -4.913533834586467,
+            "window_gaps": [
+              -4.142857142857139,
+              -5.684210526315795
+            ],
+            "agreement": true,
+            "venue_gap": -5.505555555555553,
+            "venue_support": true,
+            "within60_gap": -5.307692307692307,
+            "within60_support": true,
+            "recent5_gap": -0.5,
+            "recent5_support": true,
+            "pooled_sd": 11.642491960384557,
+            "diagnostic_index": 0.35583938189125436,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B022-M03",
+            "settlement_margin": 9,
+            "paper_profit": 0.91,
+            "agreement_neutral_tolerance": true
+          }
+        ]
+      },
+      {
+        "fixture": "B022-G04",
+        "fixture_id": "CBA|2026-12-30|SC|SD",
+        "provider_fixture_id": "100110618",
+        "provider_team_ids": [
+          29127,
+          29130
+        ],
+        "league": "CBA",
+        "home": "SC",
+        "away": "SD",
+        "scheduled_start": "2026-12-30T11:35:00Z",
+        "actual": {
+          "HT": [
+            50,
+            54
+          ],
+          "FT": [
+            104,
+            103
+          ],
+          "quarters": [
+            [
+              24,
+              26,
+              33,
+              21
+            ],
+            [
+              30,
+              24,
+              29,
+              20
+            ]
+          ],
+          "OT_periods": 0,
+          "final": true,
+          "source_urls": [
+            "https://cba.sports.sina.com.cn/cba/schedule/live/",
+            "https://ninjascore.com/en-us/league/cba-1367"
+          ],
+          "source_status": "PUBLIC_FINAL_PERIODS_CORROBORATED",
+          "actual_tipoff": null,
+          "provider_identity_verified_from_schedule": true,
+          "provider_final_verified": false,
+          "independent_upstream_lineage_verified": false,
+          "note": null,
+          "source_observations": null
+        },
+        "forecasts": {
+          "HT": {
+            "home": 42.78383458646617,
+            "away": 48.38345864661654,
+            "total": 91.16729323308272,
+            "margin": -5.599624060150372
+          },
+          "FT": {
+            "home": 83.5657894736842,
+            "away": 93.99436090225564,
+            "total": 177.56015037593983,
+            "margin": -10.428571428571438
+          }
+        },
+        "errors": {
+          "HT": {
+            "home": 7.21616541353383,
+            "away": 5.616541353383461,
+            "total": 12.832706766917283,
+            "margin": 1.5996240601503722,
+            "market_total": 11,
+            "market_margin": 1.5
+          },
+          "FT": {
+            "home": 20.434210526315795,
+            "away": 9.005639097744364,
+            "total": 29.439849624060173,
+            "margin": 11.428571428571438,
+            "market_total": 24.5,
+            "market_margin": 9.5
+          }
+        },
+        "markets": [
+          {
+            "code": "B022-G04-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 182.5,
+            "hk": 0.89,
+            "delta": -4.939849624060173,
+            "window_gaps": [
+              -5.142857142857139,
+              -4.736842105263179
+            ],
+            "agreement": true,
+            "venue_gap": -12.534722222222229,
+            "venue_support": true,
+            "within60_gap": -6.538461538461547,
+            "within60_support": true,
+            "recent5_gap": -0.5999999999999943,
+            "recent5_support": true,
+            "pooled_sd": 18.473919840838175,
+            "diagnostic_index": 0.2564069859603908,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B022-M04",
+            "settlement_margin": -24.5,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G04-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "SD",
+            "line": -8.5,
+            "hk": 0.93,
+            "delta": -1.9285714285714377,
+            "window_gaps": [
+              -3.857142857142861,
+              -1.4210854715202004e-14
+            ],
+            "agreement": true,
+            "venue_gap": 2.368055555555543,
+            "venue_support": false,
+            "within60_gap": -1.1538461538461462,
+            "within60_support": true,
+            "recent5_gap": -1.5999999999999943,
+            "recent5_support": true,
+            "pooled_sd": 17.00140050253564,
+            "diagnostic_index": 8.358637697572359e-16,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -9.5,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": false
+          },
+          {
+            "code": "B022-G04-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 93,
+            "hk": 0.98,
+            "delta": -1.8327067669172834,
+            "window_gaps": [
+              -1.9285714285714306,
+              -1.7368421052631504
+            ],
+            "agreement": true,
+            "venue_gap": -5.888888888888886,
+            "venue_support": true,
+            "within60_gap": -2.461538461538467,
+            "within60_support": true,
+            "recent5_gap": 1.5,
+            "recent5_support": false,
+            "pooled_sd": 10.9577109184094,
+            "diagnostic_index": 0.15850409982482608,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -11,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G04-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "SD",
+            "line": -5.5,
+            "hk": 0.97,
+            "delta": -0.09962406015037217,
+            "window_gaps": [
+              -0.857142857142847,
+              0.6578947368421026
+            ],
+            "agreement": false,
+            "venue_gap": 1.9027777777777715,
+            "venue_support": false,
+            "within60_gap": 0.1923076923076934,
+            "within60_support": false,
+            "recent5_gap": 2,
+            "recent5_support": false,
+            "pooled_sd": 11.00540992507992,
+            "diagnostic_index": null,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -1.5,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": false
+          }
+        ]
+      },
+      {
+        "fixture": "B022-G05",
+        "fixture_id": "CBA|2026-12-30|TJ|NJ",
+        "provider_fixture_id": "100110615",
+        "provider_team_ids": [
+          29138,
+          29133
+        ],
+        "league": "CBA",
+        "home": "TJ",
+        "away": "NJ",
+        "scheduled_start": "2026-12-30T11:35:00Z",
+        "actual": {
+          "HT": [
+            57,
+            41
+          ],
+          "FT": [
+            102,
+            97
+          ],
+          "quarters": [
+            [
+              22,
+              35,
+              24,
+              21
+            ],
+            [
+              22,
+              19,
+              21,
+              35
+            ]
+          ],
+          "OT_periods": 0,
+          "final": true,
+          "source_urls": [
+            "https://cba.sports.sina.com.cn/cba/schedule/live/",
+            "https://ninjascore.com/en-us/league/cba-1367"
+          ],
+          "source_status": "PUBLIC_FINAL_PERIODS_CORROBORATED",
+          "actual_tipoff": null,
+          "provider_identity_verified_from_schedule": true,
+          "provider_final_verified": false,
+          "independent_upstream_lineage_verified": false,
+          "note": "League-provider schedule and public finals agree Tianjin home; prior reversed postponed duplicate not used.",
+          "source_observations": null
+        },
+        "forecasts": {
+          "HT": {
+            "home": 48.45864661654136,
+            "away": 49.27255639097744,
+            "total": 97.7312030075188,
+            "margin": -0.8139097744360875
+          },
+          "FT": {
+            "home": 96.4248120300752,
+            "away": 94.13345864661655,
+            "total": 190.55827067669173,
+            "margin": 2.291353383458649
+          }
+        },
+        "errors": {
+          "HT": {
+            "home": 8.541353383458642,
+            "away": -8.272556390977442,
+            "total": 0.2687969924811995,
+            "margin": 16.813909774436087,
+            "market_total": -1,
+            "market_margin": 10.5
+          },
+          "FT": {
+            "home": 5.575187969924798,
+            "away": 2.866541353383454,
+            "total": 8.441729323308266,
+            "margin": 2.708646616541351,
+            "market_total": 4.5,
+            "market_margin": -5.5
+          }
+        },
+        "markets": [
+          {
+            "code": "B022-G05-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 194.5,
+            "hk": 0.95,
+            "delta": -3.941729323308266,
+            "window_gaps": [
+              -2.357142857142833,
+              -5.526315789473671
+            ],
+            "agreement": true,
+            "venue_gap": -8.183333333333337,
+            "venue_support": true,
+            "within60_gap": -4.730769230769226,
+            "within60_support": true,
+            "recent5_gap": -6.399999999999977,
+            "recent5_support": true,
+            "pooled_sd": 17.844567000310526,
+            "diagnostic_index": 0.13209302624725017,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -4.5,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G05-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "NJ",
+            "line": 10.5,
+            "hk": 0.97,
+            "delta": -8.208646616541351,
+            "window_gaps": [
+              -8.785714285714292,
+              -7.631578947368411
+            ],
+            "agreement": true,
+            "venue_gap": -5.916666666666671,
+            "venue_support": true,
+            "within60_gap": -7.192307692307679,
+            "within60_support": true,
+            "recent5_gap": -7.000000000000014,
+            "recent5_support": true,
+            "pooled_sd": 10.155927192672127,
+            "diagnostic_index": 0.7514408879255134,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B022-M05",
+            "settlement_margin": 5.5,
+            "paper_profit": 0.97,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G05-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 99,
+            "hk": 0.96,
+            "delta": -1.2687969924811995,
+            "window_gaps": [
+              -0.1428571428571388,
+              -2.39473684210526
+            ],
+            "agreement": true,
+            "venue_gap": -2.194444444444457,
+            "venue_support": true,
+            "within60_gap": -1.8846153846153868,
+            "within60_support": true,
+            "recent5_gap": -0.09999999999999432,
+            "recent5_support": true,
+            "pooled_sd": 10.192200566165894,
+            "diagnostic_index": 0.01401631982511887,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 1,
+            "paper_profit": 0.96,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G05-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "NJ",
+            "line": 5.5,
+            "hk": 0.95,
+            "delta": -6.3139097744360875,
+            "window_gaps": [
+              -7.785714285714285,
+              -4.84210526315789
+            ],
+            "agreement": true,
+            "venue_gap": -3.383333333333333,
+            "venue_support": true,
+            "within60_gap": -5.53846153846154,
+            "within60_support": true,
+            "recent5_gap": -8.399999999999999,
+            "recent5_support": true,
+            "pooled_sd": 10.81555317476598,
+            "diagnostic_index": 0.4476983456061331,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -10.5,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": true
+          }
+        ]
+      },
+      {
+        "fixture": "B022-G06",
+        "fixture_id": "CBA|2026-12-30|ZGL|JL",
+        "provider_fixture_id": "100110624",
+        "provider_team_ids": [
+          29128,
+          29137
+        ],
+        "league": "CBA",
+        "home": "ZGL",
+        "away": "JL",
+        "scheduled_start": "2026-12-30T11:35:00Z",
+        "actual": {
+          "HT": [
+            44,
+            38
+          ],
+          "FT": [
+            90,
+            82
+          ],
+          "quarters": [
+            [
+              19,
+              25,
+              17,
+              29
+            ],
+            [
+              21,
+              17,
+              24,
+              20
+            ]
+          ],
+          "OT_periods": 0,
+          "final": true,
+          "source_urls": [
+            "https://cba.sports.sina.com.cn/cba/schedule/live/",
+            "https://ninjascore.com/en-us/league/cba-1367"
+          ],
+          "source_status": "PUBLIC_FINAL_PERIODS_CORROBORATED",
+          "actual_tipoff": null,
+          "provider_identity_verified_from_schedule": true,
+          "provider_final_verified": false,
+          "independent_upstream_lineage_verified": false,
+          "note": null,
+          "source_observations": null
+        },
+        "forecasts": {
+          "HT": {
+            "home": 47.223684210526315,
+            "away": 44.74624060150376,
+            "total": 91.96992481203007,
+            "margin": 2.477443609022558
+          },
+          "FT": {
+            "home": 92.18045112781954,
+            "away": 87.90413533834587,
+            "total": 180.08458646616543,
+            "margin": 4.276315789473678
+          }
+        },
+        "errors": {
+          "HT": {
+            "home": -3.223684210526315,
+            "away": -6.746240601503757,
+            "total": -9.969924812030072,
+            "margin": 3.522556390977442,
+            "market_total": -8,
+            "market_margin": 0
+          },
+          "FT": {
+            "home": -2.1804511278195378,
+            "away": -5.904135338345867,
+            "total": -8.084586466165433,
+            "margin": 3.723684210526322,
+            "market_total": -5.5,
+            "market_margin": -3
+          }
+        },
+        "markets": [
+          {
+            "code": "B022-G06-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 177.5,
+            "hk": 0.95,
+            "delta": 2.584586466165433,
+            "window_gaps": [
+              0.6428571428571672,
+              4.526315789473671
+            ],
+            "agreement": true,
+            "venue_gap": 8.826388888888886,
+            "venue_support": true,
+            "within60_gap": 7.038461538461519,
+            "within60_support": true,
+            "recent5_gap": -2.4000000000000057,
+            "recent5_support": false,
+            "pooled_sd": 20.515383310602616,
+            "diagnostic_index": 0.03133537078612274,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -5.5,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G06-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "JL",
+            "line": 11,
+            "hk": 0.92,
+            "delta": -6.723684210526322,
+            "window_gaps": [
+              -4.000000000000014,
+              -9.44736842105263
+            ],
+            "agreement": true,
+            "venue_gap": -8.104166666666657,
+            "venue_support": true,
+            "within60_gap": -8.384615384615387,
+            "within60_support": true,
+            "recent5_gap": -3.9000000000000057,
+            "recent5_support": true,
+            "pooled_sd": 12.030714660322355,
+            "diagnostic_index": 0.33248232652313914,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B022-M06",
+            "settlement_margin": 3,
+            "paper_profit": 0.92,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G06-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 90,
+            "hk": 0.93,
+            "delta": 1.9699248120300723,
+            "window_gaps": [
+              0.0714285714285694,
+              3.868421052631575
+            ],
+            "agreement": true,
+            "venue_gap": 6.513888888888886,
+            "venue_support": true,
+            "within60_gap": 5.692307692307708,
+            "within60_support": true,
+            "recent5_gap": 0.9000000000000057,
+            "recent5_support": true,
+            "pooled_sd": 11.85829024855808,
+            "diagnostic_index": 0.006023513502484461,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -8,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G06-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "JL",
+            "line": 6,
+            "hk": 0.96,
+            "delta": -3.522556390977442,
+            "window_gaps": [
+              -2.0714285714285694,
+              -4.973684210526315
+            ],
+            "agreement": true,
+            "venue_gap": -4.9722222222222285,
+            "venue_support": true,
+            "within60_gap": -4.2307692307692335,
+            "within60_support": true,
+            "recent5_gap": -3.6999999999999957,
+            "recent5_support": true,
+            "pooled_sd": 11.324226032630012,
+            "diagnostic_index": 0.18292010115833826,
+            "full_window": false,
+            "grade": "P",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 0,
+            "paper_profit": 0,
+            "agreement_neutral_tolerance": true
+          }
+        ]
+      },
+      {
+        "fixture": "B022-G07",
+        "fixture_id": "KBL|2026-12-30|MOB|KOGAS",
+        "provider_fixture_id": "S49G01N125",
+        "provider_team_ids": [
+          "10",
+          "64"
+        ],
+        "league": "KBL",
+        "home": "MOB",
+        "away": "KOGAS",
+        "scheduled_start": "2026-12-30T10:00:00Z",
+        "actual": {
+          "HT": [
+            46,
+            43
+          ],
+          "FT": [
+            81,
+            89
+          ],
+          "quarters": [
+            [
+              27,
+              19,
+              16,
+              19
+            ],
+            [
+              23,
+              20,
+              30,
+              16
+            ]
+          ],
+          "OT_periods": 0,
+          "final": true,
+          "source_urls": [
+            "https://www.yna.co.kr/view/AKR20261230176500007",
+            "https://www.yna.co.kr/view/AKR20261230177800007",
+            "https://scorewave.live/basketball/m-30-12-2026-ulsan-mobis-daegu-kogas"
+          ],
+          "source_status": "PUBLIC_FINAL_PERIODS_CORROBORATED",
+          "actual_tipoff": null,
+          "provider_identity_verified_from_schedule": true,
+          "provider_final_verified": false,
+          "independent_upstream_lineage_verified": false,
+          "note": null,
+          "source_observations": null
+        },
+        "forecasts": {
+          "HT": {
+            "home": 43.535714285714285,
+            "away": 43.839285714285715,
+            "total": 87.375,
+            "margin": -0.3035714285714306
+          },
+          "FT": {
+            "home": 81.33571428571429,
+            "away": 85.41785714285714,
+            "total": 166.75357142857143,
+            "margin": -4.082142857142863
+          }
+        },
+        "errors": {
+          "HT": {
+            "home": 2.4642857142857153,
+            "away": -0.8392857142857153,
+            "total": 1.625,
+            "margin": 3.3035714285714306,
+            "market_total": 4,
+            "market_margin": 4
+          },
+          "FT": {
+            "home": -0.33571428571428896,
+            "away": 3.5821428571428555,
+            "total": 3.2464285714285666,
+            "margin": -3.9178571428571374,
+            "market_total": 5,
+            "market_margin": -5.5
+          }
+        },
+        "markets": [
+          {
+            "code": "B022-G07-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 165,
+            "hk": 0.96,
+            "delta": 1.7535714285714334,
+            "window_gaps": [
+              3.857142857142861,
+              -0.35000000000002274
+            ],
+            "agreement": false,
+            "venue_gap": 2.5625,
+            "venue_support": true,
+            "within60_gap": -1.25,
+            "within60_support": false,
+            "recent5_gap": 3.6999999999999886,
+            "recent5_support": true,
+            "pooled_sd": 21.94148061158525,
+            "diagnostic_index": null,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 5,
+            "paper_profit": 0.96,
+            "agreement_neutral_tolerance": false
+          },
+          {
+            "code": "B022-G07-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "KOGAS",
+            "line": -2.5,
+            "hk": 0.96,
+            "delta": -1.5821428571428626,
+            "window_gaps": [
+              -1.2142857142857224,
+              -1.9500000000000028
+            ],
+            "agreement": true,
+            "venue_gap": -0.13749999999998863,
+            "venue_support": true,
+            "within60_gap": -3.375,
+            "within60_support": true,
+            "recent5_gap": -0.3999999999999915,
+            "recent5_support": true,
+            "pooled_sd": 9.247908386430389,
+            "diagnostic_index": 0.1313038217449758,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B022-M07",
+            "settlement_margin": 5.5,
+            "paper_profit": 0.96,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G07-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 85,
+            "hk": 0.89,
+            "delta": 2.375,
+            "window_gaps": [
+              5,
+              -0.25
+            ],
+            "agreement": false,
+            "venue_gap": 2.2874999999999943,
+            "venue_support": true,
+            "within60_gap": -0.21875,
+            "within60_support": false,
+            "recent5_gap": 3.1999999999999886,
+            "recent5_support": true,
+            "pooled_sd": 12.462324173665351,
+            "diagnostic_index": null,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 4,
+            "paper_profit": 0.89,
+            "agreement_neutral_tolerance": false
+          },
+          {
+            "code": "B022-G07-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "MOB",
+            "line": 1,
+            "hk": 0.94,
+            "delta": 0.6964285714285694,
+            "window_gaps": [
+              2.142857142857139,
+              -0.75
+            ],
+            "agreement": false,
+            "venue_gap": -1.2875000000000014,
+            "venue_support": false,
+            "within60_gap": -1.5133928571428612,
+            "within60_support": false,
+            "recent5_gap": 3.999999999999993,
+            "recent5_support": true,
+            "pooled_sd": 7.475356338058567,
+            "diagnostic_index": null,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 4,
+            "paper_profit": 0.94,
+            "agreement_neutral_tolerance": false
+          }
+        ]
+      },
+      {
+        "fixture": "B022-G08",
+        "fixture_id": "NBL|2026-12-30|BRI|ADL",
+        "provider_fixture_id": "401875335",
+        "provider_team_ids": [
+          2,
+          1
+        ],
+        "league": "NBL",
+        "home": "BRI",
+        "away": "ADL",
+        "scheduled_start": "2026-12-30T08:30:00Z",
+        "actual": {
+          "HT": [
+            46,
+            41
+          ],
+          "FT": [
+            83,
+            93
+          ],
+          "quarters": [
+            [
+              24,
+              22,
+              20,
+              17
+            ],
+            [
+              17,
+              24,
+              18,
+              34
+            ]
+          ],
+          "OT_periods": 0,
+          "final": true,
+          "source_urls": [
+            "https://www.adelaide36ers.com/news/match-wrap-cotton-and-sixers-fire-late-to-make-it-four-straight",
+            "https://www.nbl.com.au/tv/highlights/2337086"
+          ],
+          "source_status": "PUBLIC_FINAL_PERIODS_CORROBORATED",
+          "actual_tipoff": null,
+          "provider_identity_verified_from_schedule": true,
+          "provider_final_verified": false,
+          "independent_upstream_lineage_verified": false,
+          "note": "Club recap provides every period; league highlights confirm FT.",
+          "source_observations": null
+        },
+        "forecasts": {
+          "HT": {
+            "home": 48.667857142857144,
+            "away": 47.59642857142857,
+            "total": 96.2642857142857,
+            "margin": 1.0714285714285765
+          },
+          "FT": {
+            "home": 93.55357142857143,
+            "away": 95.38035714285714,
+            "total": 188.93392857142857,
+            "margin": -1.8267857142857054
+          }
+        },
+        "errors": {
+          "HT": {
+            "home": -2.6678571428571445,
+            "away": -6.596428571428568,
+            "total": -9.264285714285705,
+            "margin": 3.9285714285714235,
+            "market_total": -9,
+            "market_margin": 6.5
+          },
+          "FT": {
+            "home": -10.55357142857143,
+            "away": -2.380357142857136,
+            "total": -12.933928571428567,
+            "margin": -8.173214285714295,
+            "market_total": -14.5,
+            "market_margin": -6.5
+          }
+        },
+        "markets": [
+          {
+            "code": "B022-G08-FT-TX",
+            "period": "FT",
+            "kind": "TX",
+            "side": "UNDER",
+            "line": 190.5,
+            "hk": 0.93,
+            "delta": -1.5660714285714334,
+            "window_gaps": [
+              -2.357142857142861,
+              -0.7750000000000057
+            ],
+            "agreement": true,
+            "venue_gap": 7.055555555555543,
+            "venue_support": false,
+            "within60_gap": -0.0265151515151274,
+            "within60_support": true,
+            "recent5_gap": -2.5999999999999943,
+            "recent5_support": true,
+            "pooled_sd": 17.86323705533905,
+            "diagnostic_index": 0.04338519371372111,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": 14.5,
+            "paper_profit": 0.93,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G08-FT-HDC",
+            "period": "FT",
+            "kind": "HDC",
+            "side": "BRI",
+            "line": 3.5,
+            "hk": 0.95,
+            "delta": 1.6732142857142946,
+            "window_gaps": [
+              2.0714285714285836,
+              1.2750000000000057
+            ],
+            "agreement": true,
+            "venue_gap": 4.2777777777777715,
+            "venue_support": true,
+            "within60_gap": 0.3068181818181728,
+            "within60_support": true,
+            "recent5_gap": 2.200000000000017,
+            "recent5_support": true,
+            "pooled_sd": 13.30771348110704,
+            "diagnostic_index": 0.09580909611633306,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -6.5,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": true
+          },
+          {
+            "code": "B022-G08-HT-TX",
+            "period": "HT",
+            "kind": "TX",
+            "side": "OVER",
+            "line": 96,
+            "hk": 0.91,
+            "delta": 0.26428571428570535,
+            "window_gaps": [
+              0.9285714285714306,
+              -0.4000000000000057
+            ],
+            "agreement": false,
+            "venue_gap": 1.6666666666666714,
+            "venue_support": true,
+            "within60_gap": 0.21969696969696884,
+            "within60_support": true,
+            "recent5_gap": 0.20000000000000284,
+            "recent5_support": true,
+            "pooled_sd": 9.86093784779598,
+            "diagnostic_index": null,
+            "full_window": false,
+            "grade": "L",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": false,
+            "marker_id": null,
+            "settlement_margin": -9,
+            "paper_profit": -1,
+            "agreement_neutral_tolerance": false
+          },
+          {
+            "code": "B022-G08-HT-HDC",
+            "period": "HT",
+            "kind": "HDC",
+            "side": "BRI",
+            "line": 1.5,
+            "hk": 0.94,
+            "delta": 2.5714285714285765,
+            "window_gaps": [
+              2.142857142857153,
+              3
+            ],
+            "agreement": true,
+            "venue_gap": 5.722222222222214,
+            "venue_support": true,
+            "within60_gap": 1.0530303030303116,
+            "within60_support": true,
+            "recent5_gap": 4.299999999999997,
+            "recent5_support": true,
+            "pooled_sd": 7.546680127869536,
+            "diagnostic_index": 0.28394699477770124,
+            "full_window": false,
+            "grade": "W",
+            "probability": null,
+            "EV": null,
+            "status": "PAPER_DIAGNOSTIC",
+            "forecast_grade": "U",
+            "selected": true,
+            "marker_id": "B022-M08",
+            "settlement_margin": 6.5,
+            "paper_profit": 0.94,
+            "agreement_neutral_tolerance": true
+          }
+        ]
+      }
+    ],
+    "counts": {
+      "all": {
+        "n": 32,
+        "W": 15,
+        "L": 14,
+        "P": 1,
+        "pending": 2
+      },
+      "selected": {
+        "n": 8,
+        "W": 6,
+        "L": 2,
+        "P": 0,
+        "pending": 0
+      },
+      "unselected": {
+        "n": 24,
+        "W": 9,
+        "L": 12,
+        "P": 1,
+        "pending": 2
+      },
+      "concordant": {
+        "n": 23,
+        "W": 11,
+        "L": 9,
+        "P": 1,
+        "pending": 2
+      },
+      "other": {
+        "n": 9,
+        "W": 4,
+        "L": 5,
+        "P": 0,
+        "pending": 0
+      },
+      "strata": {
+        "HT_TX": {
+          "n": 8,
+          "W": 4,
+          "L": 4,
+          "P": 0,
+          "pending": 0
+        },
+        "HT_HDC": {
+          "n": 8,
+          "W": 3,
+          "L": 4,
+          "P": 1,
+          "pending": 0
+        },
+        "FT_TX": {
+          "n": 8,
+          "W": 3,
+          "L": 4,
+          "P": 0,
+          "pending": 1
+        },
+        "FT_HDC": {
+          "n": 8,
+          "W": 5,
+          "L": 2,
+          "P": 0,
+          "pending": 1
+        }
+      }
+    },
+    "counts_by_league": {
+      "CBA": {
+        "counts": {
+          "all": {
+            "n": 24,
+            "W": 9,
+            "L": 12,
+            "P": 1,
+            "pending": 2
+          },
+          "selected": {
+            "n": 6,
+            "W": 4,
+            "L": 2,
+            "P": 0,
+            "pending": 0
+          },
+          "unselected": {
+            "n": 18,
+            "W": 5,
+            "L": 10,
+            "P": 1,
+            "pending": 2
+          },
+          "concordant": {
+            "n": 19,
+            "W": 8,
+            "L": 8,
+            "P": 1,
+            "pending": 2
+          },
+          "other": {
+            "n": 5,
+            "W": 1,
+            "L": 4,
+            "P": 0,
+            "pending": 0
+          },
+          "strata": {
+            "HT_TX": {
+              "n": 6,
+              "W": 3,
+              "L": 3,
+              "P": 0,
+              "pending": 0
+            },
+            "HT_HDC": {
+              "n": 6,
+              "W": 1,
+              "L": 4,
+              "P": 1,
+              "pending": 0
+            },
+            "FT_TX": {
+              "n": 6,
+              "W": 1,
+              "L": 4,
+              "P": 0,
+              "pending": 1
+            },
+            "FT_HDC": {
+              "n": 6,
+              "W": 4,
+              "L": 1,
+              "P": 0,
+              "pending": 1
+            }
+          }
+        },
+        "errors": {
+          "HT": {
+            "fixtures": 6,
+            "metrics": {
+              "team": {
+                "n": 12,
+                "MAE": 5.6428571428571415,
+                "RMSE": 6.732339558335688,
+                "bias_actual_minus_forecast": -0.9906015037593985,
+                "p80": 8.272556390977442,
+                "p90": 8.541353383458642,
+                "max": 14.70676691729323,
+                "over20": 0,
+                "over30": 0
+              },
+              "total": {
+                "n": 6,
+                "MAE": 7.713032581453628,
+                "RMSE": 9.948667111843582,
+                "bias_actual_minus_forecast": -1.9812030075187959,
+                "p80": 12.832706766917283,
+                "p90": 17.627819548872168,
+                "max": 17.627819548872168,
+                "over20": 0,
+                "over30": 0
+              },
+              "margin": {
+                "n": 6,
+                "MAE": 7.364035087719297,
+                "RMSE": 9.07312550407235,
+                "bias_actual_minus_forecast": -0.05200501253132946,
+                "p80": 11.785714285714285,
+                "p90": 16.813909774436087,
+                "max": 16.813909774436087,
+                "over20": 0,
+                "over30": 0
+              }
+            }
+          },
+          "FT": {
+            "fixtures": 5,
+            "metrics": {
+              "team": {
+                "n": 10,
+                "MAE": 6.849060150375938,
+                "RMSE": 8.620492756961784,
+                "bias_actual_minus_forecast": 0.7272556390977443,
+                "p80": 9.005639097744364,
+                "p90": 9.225563909774436,
+                "max": 20.434210526315795,
+                "over20": 1,
+                "over30": 0
+              },
+              "total": {
+                "n": 5,
+                "MAE": 13.698120300751885,
+                "RMSE": 15.879840825688941,
+                "bias_actual_minus_forecast": 1.4545112781954912,
+                "p80": 12.648496240601503,
+                "p90": 29.439849624060173,
+                "max": 29.439849624060173,
+                "over20": 1,
+                "over30": 0
+              },
+              "margin": {
+                "n": 5,
+                "MAE": 5.337218045112785,
+                "RMSE": 6.714330706936121,
+                "bias_actual_minus_forecast": 1.8071428571428598,
+                "p80": 8.575187969924812,
+                "p90": 11.428571428571438,
+                "max": 11.428571428571438,
+                "over20": 0,
+                "over30": 0
+              }
+            }
+          }
+        }
+      },
+      "KBL": {
+        "counts": {
+          "all": {
+            "n": 4,
+            "W": 4,
+            "L": 0,
+            "P": 0,
+            "pending": 0
+          },
+          "selected": {
+            "n": 1,
+            "W": 1,
+            "L": 0,
+            "P": 0,
+            "pending": 0
+          },
+          "unselected": {
+            "n": 3,
+            "W": 3,
+            "L": 0,
+            "P": 0,
+            "pending": 0
+          },
+          "concordant": {
+            "n": 1,
+            "W": 1,
+            "L": 0,
+            "P": 0,
+            "pending": 0
+          },
+          "other": {
+            "n": 3,
+            "W": 3,
+            "L": 0,
+            "P": 0,
+            "pending": 0
+          },
+          "strata": {
+            "HT_TX": {
+              "n": 1,
+              "W": 1,
+              "L": 0,
+              "P": 0,
+              "pending": 0
+            },
+            "HT_HDC": {
+              "n": 1,
+              "W": 1,
+              "L": 0,
+              "P": 0,
+              "pending": 0
+            },
+            "FT_TX": {
+              "n": 1,
+              "W": 1,
+              "L": 0,
+              "P": 0,
+              "pending": 0
+            },
+            "FT_HDC": {
+              "n": 1,
+              "W": 1,
+              "L": 0,
+              "P": 0,
+              "pending": 0
+            }
+          }
+        },
+        "errors": {
+          "HT": {
+            "fixtures": 1,
+            "metrics": {
+              "team": {
+                "n": 2,
+                "MAE": 1.6517857142857153,
+                "RMSE": 1.840802079507292,
+                "bias_actual_minus_forecast": 0.8125,
+                "p80": 2.4642857142857153,
+                "p90": 2.4642857142857153,
+                "max": 2.4642857142857153,
+                "over20": 0,
+                "over30": 0
+              },
+              "total": {
+                "n": 1,
+                "MAE": 1.625,
+                "RMSE": 1.625,
+                "bias_actual_minus_forecast": 1.625,
+                "p80": 1.625,
+                "p90": 1.625,
+                "max": 1.625,
+                "over20": 0,
+                "over30": 0
+              },
+              "margin": {
+                "n": 1,
+                "MAE": 3.3035714285714306,
+                "RMSE": 3.3035714285714306,
+                "bias_actual_minus_forecast": 3.3035714285714306,
+                "p80": 3.3035714285714306,
+                "p90": 3.3035714285714306,
+                "max": 3.3035714285714306,
+                "over20": 0,
+                "over30": 0
+              }
+            }
+          },
+          "FT": {
+            "fixtures": 1,
+            "metrics": {
+              "team": {
+                "n": 2,
+                "MAE": 1.9589285714285722,
+                "RMSE": 2.54405695009096,
+                "bias_actual_minus_forecast": 1.6232142857142833,
+                "p80": 3.5821428571428555,
+                "p90": 3.5821428571428555,
+                "max": 3.5821428571428555,
+                "over20": 0,
+                "over30": 0
+              },
+              "total": {
+                "n": 1,
+                "MAE": 3.2464285714285666,
+                "RMSE": 3.2464285714285666,
+                "bias_actual_minus_forecast": 3.2464285714285666,
+                "p80": 3.2464285714285666,
+                "p90": 3.2464285714285666,
+                "max": 3.2464285714285666,
+                "over20": 0,
+                "over30": 0
+              },
+              "margin": {
+                "n": 1,
+                "MAE": 3.9178571428571374,
+                "RMSE": 3.9178571428571374,
+                "bias_actual_minus_forecast": -3.9178571428571374,
+                "p80": 3.9178571428571374,
+                "p90": 3.9178571428571374,
+                "max": 3.9178571428571374,
+                "over20": 0,
+                "over30": 0
+              }
+            }
+          }
+        }
+      },
+      "NBL": {
+        "counts": {
+          "all": {
+            "n": 4,
+            "W": 2,
+            "L": 2,
+            "P": 0,
+            "pending": 0
+          },
+          "selected": {
+            "n": 1,
+            "W": 1,
+            "L": 0,
+            "P": 0,
+            "pending": 0
+          },
+          "unselected": {
+            "n": 3,
+            "W": 1,
+            "L": 2,
+            "P": 0,
+            "pending": 0
+          },
+          "concordant": {
+            "n": 3,
+            "W": 2,
+            "L": 1,
+            "P": 0,
+            "pending": 0
+          },
+          "other": {
+            "n": 1,
+            "W": 0,
+            "L": 1,
+            "P": 0,
+            "pending": 0
+          },
+          "strata": {
+            "HT_TX": {
+              "n": 1,
+              "W": 0,
+              "L": 1,
+              "P": 0,
+              "pending": 0
+            },
+            "HT_HDC": {
+              "n": 1,
+              "W": 1,
+              "L": 0,
+              "P": 0,
+              "pending": 0
+            },
+            "FT_TX": {
+              "n": 1,
+              "W": 1,
+              "L": 0,
+              "P": 0,
+              "pending": 0
+            },
+            "FT_HDC": {
+              "n": 1,
+              "W": 0,
+              "L": 1,
+              "P": 0,
+              "pending": 0
+            }
+          }
+        },
+        "errors": {
+          "HT": {
+            "fixtures": 1,
+            "metrics": {
+              "team": {
+                "n": 2,
+                "MAE": 4.632142857142856,
+                "RMSE": 5.0314178733560295,
+                "bias_actual_minus_forecast": -4.632142857142856,
+                "p80": 6.596428571428568,
+                "p90": 6.596428571428568,
+                "max": 6.596428571428568,
+                "over20": 0,
+                "over30": 0
+              },
+              "total": {
+                "n": 1,
+                "MAE": 9.264285714285705,
+                "RMSE": 9.264285714285705,
+                "bias_actual_minus_forecast": -9.264285714285705,
+                "p80": 9.264285714285705,
+                "p90": 9.264285714285705,
+                "max": 9.264285714285705,
+                "over20": 0,
+                "over30": 0
+              },
+              "margin": {
+                "n": 1,
+                "MAE": 3.9285714285714235,
+                "RMSE": 3.9285714285714235,
+                "bias_actual_minus_forecast": 3.9285714285714235,
+                "p80": 3.9285714285714235,
+                "p90": 3.9285714285714235,
+                "max": 3.9285714285714235,
+                "over20": 0,
+                "over30": 0
+              }
+            }
+          },
+          "FT": {
+            "fixtures": 1,
+            "metrics": {
+              "team": {
+                "n": 2,
+                "MAE": 6.466964285714283,
+                "RMSE": 7.649966340628899,
+                "bias_actual_minus_forecast": -6.466964285714283,
+                "p80": 10.55357142857143,
+                "p90": 10.55357142857143,
+                "max": 10.55357142857143,
+                "over20": 0,
+                "over30": 0
+              },
+              "total": {
+                "n": 1,
+                "MAE": 12.933928571428567,
+                "RMSE": 12.933928571428567,
+                "bias_actual_minus_forecast": -12.933928571428567,
+                "p80": 12.933928571428567,
+                "p90": 12.933928571428567,
+                "max": 12.933928571428567,
+                "over20": 0,
+                "over30": 0
+              },
+              "margin": {
+                "n": 1,
+                "MAE": 8.173214285714295,
+                "RMSE": 8.173214285714295,
+                "bias_actual_minus_forecast": -8.173214285714295,
+                "p80": 8.173214285714295,
+                "p90": 8.173214285714295,
+                "max": 8.173214285714295,
+                "over20": 0,
+                "over30": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "groups": [
+      {
+        "id": "B022-ADD1-D1",
+        "addendum": {
+          "path": "archive/research/B022/R1-group-addendum-1.json",
+          "blob_sha": "4728f5d6d390b1b64db906f834a76d7270943ed0"
+        },
+        "commit": "6fedf5c2f5ce2b685f2d6ab9c9c04ca7da77a9da",
+        "commit_at": "2026-12-30T10:23:41Z",
+        "legs": [
+          {
+            "marker_id": "B022-M01",
+            "fixture_id": "CBA|2026-12-30|GZ|BJ",
+            "market_code": "B022-G01-HT-HDC",
+            "grade": "L",
+            "settlement_margin": -8
+          },
+          {
+            "marker_id": "B022-M02",
+            "fixture_id": "CBA|2026-12-30|QD|SH",
+            "market_code": "B022-G02-FT-TX",
+            "grade": "W",
+            "settlement_margin": 18
+          },
+          {
+            "marker_id": "B022-M03",
+            "fixture_id": "CBA|2026-12-30|SX|BRF",
+            "market_code": "B022-G03-HT-HDC",
+            "grade": "W",
+            "settlement_margin": 9
+          }
+        ],
+        "grade": "L",
+        "original_R1_groups": 0,
+        "distinct_fixture_increment": 0,
+        "paper_only": true
+      }
+    ],
+    "original_R1_groups": [],
+    "unit_convention": "Original frozen line; HT=Q1+Q2, FT includes OT, P=push. No live FT grades."
+  },
+  "P2": {
+    "coverage": {
+      "fixtures": 8,
+      "HT_confirmed_public": 8,
+      "FT_confirmed_public": 7,
+      "provider_schedule_identity": 8,
+      "provider_final_periods": 0,
+      "original_prices": 64
+    },
+    "limitations": [
+      "Collector prior to all target tips; provider finals not yet archived",
+      "Shanxi FT pending, source clocks/status differ",
+      "Tianjin orientation resolved by exact provider schedule ID and matching home public final",
+      "Strict history, quote provenance, actual starts, independent upstream lineage not certified"
+    ]
+  },
+  "P3": {
+    "B00_B07": "Keep separate HT/FT statuses; do not treat tied Q4 or OT snapshot as FT; no quote rewrite.",
+    "B01_B04": "GZ HT total error -17.6278, margin -11.7857; SC FT total error +29.4398. KBL and NBL single-game results cannot establish model edge.",
+    "B02_B03": "No quantified roster counterfactual; Adelaide Q4 34-17 verified, causal model attribution unresolved.",
+    "B05_B06": "No new causal attribution to rest or H2H.",
+    "B08_B09": "Marker 6W2L; group 2/3 legs and L; no proof of validated selection effect."
+  },
+  "P4": {
+    "CBA_cumulative": {
+      "scope": "P13/P17/P19/P21; exclude P15, no duplicates; interim HT 21, FT 20; complete HT+FT cohort 20",
+      "prior_sources": [
+        {
+          "path": "archive/research/B013/P13-CBA-scoring-2.json",
+          "blob_sha": "5d735c23823b8b6b1179eeea3c786b322bc5e364"
+        },
+        {
+          "path": "archive/research/B017/P17-paper-scoring-1.json",
+          "blob_sha": "9cf1ea7611b5666c0c5c135b3eb460c80e6f1d96"
+        },
+        {
+          "path": "archive/research/B019/P19-final-paper-scoring-2.json",
+          "blob_sha": "fefbfbe01374be4dfab0af693d95f63f4dcbba06"
+        }
+      ],
+      "fixture_ids": [
+        "100110886",
+        "100110890",
+        "100110893",
+        "100110896",
+        "100110898",
+        "100110566",
+        "100110575",
+        "100110568",
+        "100110572",
+        "100110592",
+        "100110597",
+        "100110587",
+        "100110578",
+        "100110595",
+        "100110581",
+        "100110617",
+        "100110621",
+        "100110623",
+        "100110618",
+        "100110615",
+        "100110624"
+      ],
+      "complete_fixture_ids": [
+        "100110886",
+        "100110890",
+        "100110893",
+        "100110896",
+        "100110898",
+        "100110566",
+        "100110575",
+        "100110568",
+        "100110572",
+        "100110592",
+        "100110597",
+        "100110587",
+        "100110578",
+        "100110595",
+        "100110581",
+        "100110617",
+        "100110621",
+        "100110618",
+        "100110615",
+        "100110624"
+      ],
+      "prior_metrics": {
+        "HT": {
+          "fixtures": 15,
+          "metrics": {
+            "team": {
+              "n": 30,
+              "MAE": 6.600689484126984,
+              "RMSE": 7.8206839469331655,
+              "bias_actual_minus_forecast": 0.3001868386243378,
+              "p80": 9.832142857142856,
+              "p90": 10.462301587301582,
+              "max": 19.15674603174603,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 15,
+              "MAE": 10.01328373015873,
+              "RMSE": 11.353631868666366,
+              "bias_actual_minus_forecast": 0.6003736772486737,
+              "p80": 16.459126984126982,
+              "p90": 17.564285714285717,
+              "max": 19.55357142857143,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 15,
+              "MAE": 8.663773148148149,
+              "RMSE": 10.758598095573417,
+              "bias_actual_minus_forecast": 3.112979497354497,
+              "p80": 12.119047619047613,
+              "p90": 18.759920634920633,
+              "max": 19.589285714285715,
+              "over20": 0,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 15,
+          "metrics": {
+            "team": {
+              "n": 30,
+              "MAE": 9.57628384687208,
+              "RMSE": 11.420841267218556,
+              "bias_actual_minus_forecast": 0.6088468720821661,
+              "p80": 12.390873015873012,
+              "p90": 19.625,
+              "max": 23.575396825396822,
+              "over20": 2,
+              "over30": 0
+            },
+            "total": {
+              "n": 15,
+              "MAE": 14.894351073762836,
+              "RMSE": 18.585973020840186,
+              "bias_actual_minus_forecast": 1.2176937441643323,
+              "p80": 21.884920634920633,
+              "p90": 31.907563025210095,
+              "max": 38.03781512605042,
+              "over20": 5,
+              "over30": 2
+            },
+            "margin": {
+              "n": 15,
+              "MAE": 11.315717398070339,
+              "RMSE": 13.277954205095384,
+              "bias_actual_minus_forecast": 1.799377528789293,
+              "p80": 17.365079365079367,
+              "p90": 22.88655462184873,
+              "max": 26.269841269841265,
+              "over20": 2,
+              "over30": 0
+            }
+          }
+        }
+      },
+      "available_period_metrics": {
+        "HT": {
+          "fixtures": 21,
+          "metrics": {
+            "team": {
+              "n": 42,
+              "MAE": 6.327023100907031,
+              "RMSE": 7.525805878504722,
+              "bias_actual_minus_forecast": -0.06860983062815829,
+              "p80": 9.593253968253961,
+              "p90": 10.462301587301582,
+              "max": 19.15674603174603,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 21,
+              "MAE": 9.356069116242985,
+              "RMSE": 10.97058884765821,
+              "bias_actual_minus_forecast": -0.13721966125631757,
+              "p80": 16.459126984126982,
+              "p90": 17.564285714285717,
+              "max": 19.55357142857143,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 21,
+              "MAE": 8.292419416597047,
+              "RMSE": 10.305202415255232,
+              "bias_actual_minus_forecast": 2.2086982088156892,
+              "p80": 12.119047619047613,
+              "p90": 17.011904761904766,
+              "max": 19.589285714285715,
+              "over20": 0,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 20,
+          "metrics": {
+            "team": {
+              "n": 40,
+              "MAE": 8.894477922748042,
+              "RMSE": 10.789111885667856,
+              "bias_actual_minus_forecast": 0.6384490638360607,
+              "p80": 12.098739495798313,
+              "p90": 19.625,
+              "max": 23.575396825396822,
+              "over20": 3,
+              "over30": 0
+            },
+            "total": {
+              "n": 20,
+              "MAE": 14.5952933805101,
+              "RMSE": 17.947733311224948,
+              "bias_actual_minus_forecast": 1.276898127672122,
+              "p80": 21.884920634920633,
+              "p90": 29.439849624060173,
+              "max": 38.03781512605042,
+              "over20": 6,
+              "over30": 2
+            },
+            "margin": {
+              "n": 20,
+              "MAE": 9.82109255983095,
+              "RMSE": 11.97909053789076,
+              "bias_actual_minus_forecast": 1.8013188608776847,
+              "p80": 13.982142857142861,
+              "p90": 18.21626984126985,
+              "max": 26.269841269841265,
+              "over20": 2,
+              "over30": 0
+            }
+          }
+        }
+      },
+      "complete_fixture_metrics": {
+        "HT": {
+          "fixtures": 20,
+          "metrics": {
+            "team": {
+              "n": 40,
+              "MAE": 6.541024631892232,
+              "RMSE": 7.684490408905759,
+              "bias_actual_minus_forecast": -0.17438994621971665,
+              "p80": 9.593253968253961,
+              "p90": 10.462301587301582,
+              "max": 19.15674603174603,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 20,
+              "MAE": 9.619173323934834,
+              "RMSE": 11.20417221413347,
+              "bias_actual_minus_forecast": -0.348779892439434,
+              "p80": 16.459126984126982,
+              "p90": 17.564285714285717,
+              "max": 19.55357142857143,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 20,
+              "MAE": 8.502717079156223,
+              "RMSE": 10.520080625845884,
+              "bias_actual_minus_forecast": 2.5234564275271505,
+              "p80": 12.119047619047613,
+              "p90": 17.011904761904766,
+              "max": 19.589285714285715,
+              "over20": 0,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 20,
+          "metrics": {
+            "team": {
+              "n": 40,
+              "MAE": 8.894477922748042,
+              "RMSE": 10.789111885667856,
+              "bias_actual_minus_forecast": 0.6384490638360607,
+              "p80": 12.098739495798313,
+              "p90": 19.625,
+              "max": 23.575396825396822,
+              "over20": 3,
+              "over30": 0
+            },
+            "total": {
+              "n": 20,
+              "MAE": 14.5952933805101,
+              "RMSE": 17.947733311224948,
+              "bias_actual_minus_forecast": 1.276898127672122,
+              "p80": 21.884920634920633,
+              "p90": 29.439849624060173,
+              "max": 38.03781512605042,
+              "over20": 6,
+              "over30": 2
+            },
+            "margin": {
+              "n": 20,
+              "MAE": 9.82109255983095,
+              "RMSE": 11.97909053789076,
+              "bias_actual_minus_forecast": 1.8013188608776847,
+              "p80": 13.982142857142861,
+              "p90": 18.21626984126985,
+              "max": 26.269841269841265,
+              "over20": 2,
+              "over30": 0
+            }
+          }
+        }
+      }
+    },
+    "KBL_cumulative": {
+      "scope": "P19 and P21 2 distinct fixtures, descriptive",
+      "metrics": {
+        "HT": {
+          "fixtures": 2,
+          "metrics": {
+            "team": {
+              "n": 4,
+              "MAE": 10.479017857142859,
+              "RMSE": 14.465434946628916,
+              "bias_actual_minus_forecast": 3.6611607142857157,
+              "p80": 25.816071428571433,
+              "p90": 25.816071428571433,
+              "max": 25.816071428571433,
+              "over20": 1,
+              "over30": 0
+            },
+            "total": {
+              "n": 2,
+              "MAE": 7.322321428571428,
+              "RMSE": 9.277707829187955,
+              "bias_actual_minus_forecast": 7.322321428571428,
+              "p80": 13.019642857142856,
+              "p90": 13.019642857142856,
+              "max": 13.019642857142856,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 2,
+              "MAE": 20.958035714285717,
+              "RMSE": 27.402908061314164,
+              "bias_actual_minus_forecast": -17.654464285714287,
+              "p80": 38.612500000000004,
+              "p90": 38.612500000000004,
+              "max": 38.612500000000004,
+              "over20": 1,
+              "over30": 1
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 2,
+          "metrics": {
+            "team": {
+              "n": 4,
+              "MAE": 8.489285714285714,
+              "RMSE": 11.31800674967612,
+              "bias_actual_minus_forecast": 3.267857142857139,
+              "p80": 19.93214285714285,
+              "p90": 19.93214285714285,
+              "max": 19.93214285714285,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 2,
+              "MAE": 6.535714285714278,
+              "RMSE": 7.316758963823651,
+              "bias_actual_minus_forecast": 6.535714285714278,
+              "p80": 9.824999999999989,
+              "p90": 9.824999999999989,
+              "max": 9.824999999999989,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 2,
+              "MAE": 16.978571428571424,
+              "RMSE": 21.420881060501763,
+              "bias_actual_minus_forecast": -16.978571428571424,
+              "p80": 30.03928571428571,
+              "p90": 30.03928571428571,
+              "max": 30.03928571428571,
+              "over20": 1,
+              "over30": 1
+            }
+          }
+        }
+      }
+    },
+    "NBL_current": {
+      "scope": "P21 first comparable complete fixture, exclude B013 quarantined",
+      "metrics": {
+        "HT": {
+          "fixtures": 1,
+          "metrics": {
+            "team": {
+              "n": 2,
+              "MAE": 4.632142857142856,
+              "RMSE": 5.0314178733560295,
+              "bias_actual_minus_forecast": -4.632142857142856,
+              "p80": 6.596428571428568,
+              "p90": 6.596428571428568,
+              "max": 6.596428571428568,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 1,
+              "MAE": 9.264285714285705,
+              "RMSE": 9.264285714285705,
+              "bias_actual_minus_forecast": -9.264285714285705,
+              "p80": 9.264285714285705,
+              "p90": 9.264285714285705,
+              "max": 9.264285714285705,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 1,
+              "MAE": 3.9285714285714235,
+              "RMSE": 3.9285714285714235,
+              "bias_actual_minus_forecast": 3.9285714285714235,
+              "p80": 3.9285714285714235,
+              "p90": 3.9285714285714235,
+              "max": 3.9285714285714235,
+              "over20": 0,
+              "over30": 0
+            }
+          }
+        },
+        "FT": {
+          "fixtures": 1,
+          "metrics": {
+            "team": {
+              "n": 2,
+              "MAE": 6.466964285714283,
+              "RMSE": 7.649966340628899,
+              "bias_actual_minus_forecast": -6.466964285714283,
+              "p80": 10.55357142857143,
+              "p90": 10.55357142857143,
+              "max": 10.55357142857143,
+              "over20": 0,
+              "over30": 0
+            },
+            "total": {
+              "n": 1,
+              "MAE": 12.933928571428567,
+              "RMSE": 12.933928571428567,
+              "bias_actual_minus_forecast": -12.933928571428567,
+              "p80": 12.933928571428567,
+              "p90": 12.933928571428567,
+              "max": 12.933928571428567,
+              "over20": 0,
+              "over30": 0
+            },
+            "margin": {
+              "n": 1,
+              "MAE": 8.173214285714295,
+              "RMSE": 8.173214285714295,
+              "bias_actual_minus_forecast": -8.173214285714295,
+              "p80": 8.173214285714295,
+              "p90": 8.173214285714295,
+              "max": 8.173214285714295,
+              "over20": 0,
+              "over30": 0
+            }
+          }
+        }
+      }
+    },
+    "NBA_unchanged": {
+      "source": {
+        "path": "ledger/error-tracking/P20-postmortem.json",
+        "blob_sha": "5d57881f4f6ea99c2e61aa5176508ea493be93f3"
+      },
+      "fixtures": 28
+    },
+    "selection_note": "Descriptive paper counts, correlated markets; no causal selector edge."
+  },
+  "P5": {
+    "observations": [
+      "GZ-BJ HT actual 31-47, FT 82-92; selected HT handicap fails while FT handicap holds.",
+      "SC-SD HT 50-54 and FT 104-103; FT total residual +29.4398.",
+      "Tianjin-Nanjing HT 57-41, FT 102-97; margin swings from +16 to +5.",
+      "Adelaide Q4 34-17; official club recap, no fitted coaching/lineup causal effect.",
+      "SX-BRF HT 48-53 verified, FT remains unresolved; OT risk retained."
+    ],
+    "external_causal_misses_confirmed": 0
+  },
+  "P6": {
+    "proposals": [
+      "Continue G0 separately by period and league",
+      "G1 repair CBA period source and final-status checks; regression test neutral floating-point gaps",
+      "G2 investigate CBA total and margin bias and tail separately",
+      "G3 evaluate timestamp-safe lineup changes and rotations",
+      "B08 compare all vs marker and group separate chronological samples"
+    ],
+    "changes_applied": []
+  },
+  "P7": {
+    "primary_eligible": false,
+    "C1_increment": 0,
+    "grade": "U"
+  },
+  "P8": {
+    "execution": "Partial paper audit; group ADD1 separately; no new forecasts or group selection."
+  },
+  "P9": {
+    "append_only": true,
+    "complete": false,
+    "pending_markets": 2,
+    "primary_ledger_increment": 0,
+    "C1_validated_increment": 0,
+    "weights_changed": false,
+    "champion_changed": false,
+    "warehouse_refresh_pending": true
+  }
+}
