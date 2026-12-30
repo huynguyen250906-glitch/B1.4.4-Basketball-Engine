@@ -1,0 +1,278 @@
+{
+  "schema": 1,
+  "batch": "B022",
+  "engine": "B1.4.4",
+  "mode": "manual",
+  "request_clock_vn": "2026-12-30T12:57+07:00",
+  "clock_verified_vn": "2026-12-30T12:57:18+07:00",
+  "bookmaker": null,
+  "quote_published_at": null,
+  "columns": [
+    "total",
+    "over_hk",
+    "under_hk",
+    "home_handicap",
+    "home_hk",
+    "away_hk"
+  ],
+  "entries": [
+    {
+      "fixture_code": "B022-G01",
+      "id": "CBA|2026-12-30|GZ|BJ",
+      "provider_fixture_id": null,
+      "league": "CBA",
+      "home": "GZ",
+      "away": "BJ",
+      "FT": [
+        185.5,
+        0.92,
+        0.97,
+        14,
+        0.99,
+        0.91
+      ],
+      "HT": [
+        94,
+        0.95,
+        0.95,
+        8,
+        0.97,
+        0.92
+      ],
+      "scheduled_start": "2026-12-30T11:35:00Z",
+      "schedule_sources": [
+        "https://cba.sports.sina.com.cn/cba/schedule",
+        "https://www.flashscoreusa.com/basketball/china/cba/fixtures/"
+      ],
+      "scope_status": "IN_SCOPE_AT_REQUEST",
+      "identity_basis": "public schedule date/home/away; provider ID pending"
+    },
+    {
+      "fixture_code": "B022-G02",
+      "id": "CBA|2026-12-30|QD|SH",
+      "provider_fixture_id": null,
+      "league": "CBA",
+      "home": "QD",
+      "away": "SH",
+      "FT": [
+        191,
+        0.95,
+        0.95,
+        -3,
+        0.99,
+        0.91
+      ],
+      "HT": [
+        97,
+        0.91,
+        0.98,
+        -2,
+        0.99,
+        0.9
+      ],
+      "scheduled_start": "2026-12-30T11:35:00Z",
+      "schedule_sources": [
+        "https://cba.sports.sina.com.cn/cba/schedule",
+        "https://www.flashscoreusa.com/basketball/china/cba/fixtures/"
+      ],
+      "scope_status": "IN_SCOPE_AT_REQUEST",
+      "identity_basis": "public schedule date/home/away; provider ID pending"
+    },
+    {
+      "fixture_code": "B022-G03",
+      "id": "CBA|2026-12-30|SX|BRF",
+      "provider_fixture_id": null,
+      "league": "CBA",
+      "home": "SX",
+      "away": "BRF",
+      "FT": [
+        188,
+        0.95,
+        0.95,
+        -6.5,
+        0.94,
+        0.96
+      ],
+      "HT": [
+        96.5,
+        0.98,
+        0.91,
+        -4,
+        0.98,
+        0.91
+      ],
+      "scheduled_start": "2026-12-30T11:35:00Z",
+      "schedule_sources": [
+        "https://cba.sports.sina.com.cn/cba/schedule",
+        "https://www.flashscoreusa.com/basketball/china/cba/fixtures/"
+      ],
+      "scope_status": "IN_SCOPE_AT_REQUEST",
+      "identity_basis": "public schedule date/home/away; provider ID pending"
+    },
+    {
+      "fixture_code": "B022-G04",
+      "id": "CBA|2026-12-30|SC|SD",
+      "provider_fixture_id": null,
+      "league": "CBA",
+      "home": "SC",
+      "away": "SD",
+      "FT": [
+        182.5,
+        1,
+        0.89,
+        8.5,
+        0.97,
+        0.93
+      ],
+      "HT": [
+        93,
+        0.91,
+        0.98,
+        5.5,
+        0.92,
+        0.97
+      ],
+      "scheduled_start": "2026-12-30T11:35:00Z",
+      "schedule_sources": [
+        "https://cba.sports.sina.com.cn/cba/schedule",
+        "https://www.flashscoreusa.com/basketball/china/cba/fixtures/"
+      ],
+      "scope_status": "IN_SCOPE_AT_REQUEST",
+      "identity_basis": "public schedule date/home/away; provider ID pending"
+    },
+    {
+      "fixture_code": "B022-G05",
+      "id": "CBA|2026-12-30|TJ|NJ",
+      "provider_fixture_id": null,
+      "league": "CBA",
+      "home": "TJ",
+      "away": "NJ",
+      "FT": [
+        194.5,
+        0.95,
+        0.95,
+        -10.5,
+        0.93,
+        0.97
+      ],
+      "HT": [
+        99,
+        0.93,
+        0.96,
+        -5.5,
+        0.95,
+        0.95
+      ],
+      "scheduled_start": "2026-12-30T11:35:00Z",
+      "schedule_sources": [
+        "https://cba.sports.sina.com.cn/cba/schedule",
+        "https://www.flashscoreusa.com/basketball/china/cba/fixtures/"
+      ],
+      "scope_status": "IN_SCOPE_AT_REQUEST",
+      "identity_basis": "public schedule date/home/away; provider ID pending"
+    },
+    {
+      "fixture_code": "B022-G06",
+      "id": "CBA|2026-12-30|ZGL|JL",
+      "provider_fixture_id": null,
+      "league": "CBA",
+      "home": "ZGL",
+      "away": "JL",
+      "FT": [
+        177.5,
+        0.95,
+        0.95,
+        -11,
+        0.98,
+        0.92
+      ],
+      "HT": [
+        90,
+        0.93,
+        0.96,
+        -6,
+        0.94,
+        0.96
+      ],
+      "scheduled_start": "2026-12-30T11:35:00Z",
+      "schedule_sources": [
+        "https://cba.sports.sina.com.cn/cba/schedule",
+        "https://www.flashscoreusa.com/basketball/china/cba/fixtures/"
+      ],
+      "scope_status": "IN_SCOPE_AT_REQUEST",
+      "identity_basis": "public schedule date/home/away; provider ID pending"
+    },
+    {
+      "fixture_code": "B022-G07",
+      "id": "KBL|2026-12-30|MOB|KOGAS",
+      "provider_fixture_id": null,
+      "league": "KBL",
+      "home": "MOB",
+      "away": "KOGAS",
+      "FT": [
+        165,
+        0.96,
+        0.94,
+        2.5,
+        0.94,
+        0.96
+      ],
+      "HT": [
+        85,
+        0.89,
+        1,
+        1,
+        0.94,
+        0.96
+      ],
+      "scheduled_start": "2026-12-30T10:00:00Z",
+      "schedule_sources": [
+        "https://www.kbl.or.kr/match/schedule",
+        "https://www.sofascore.com/basketball/match/daegu-kogas-pegasus-ulsan-hyundai-mobis-phoebus/FAabsPAab"
+      ],
+      "scope_status": "IN_SCOPE_AT_REQUEST",
+      "identity_basis": "public schedule date/home/away; provider ID pending"
+    },
+    {
+      "fixture_code": "B022-G08",
+      "id": "NBL|2026-12-30|BRI|ADL",
+      "provider_fixture_id": null,
+      "league": "NBL",
+      "home": "BRI",
+      "away": "ADL",
+      "FT": [
+        190.5,
+        0.96,
+        0.93,
+        3.5,
+        0.95,
+        0.95
+      ],
+      "HT": [
+        96,
+        0.91,
+        0.99,
+        1.5,
+        0.94,
+        0.95
+      ],
+      "scheduled_start": "2026-12-30T08:30:00Z",
+      "schedule_sources": [
+        "https://www.brisbanebullets.com.au/news/preview-r15-home-v-adelaide-36ers",
+        "https://www.adelaide36ers.com/news/match-preview-four-straight-and-ignite-cup-points-on-offer-in-brisbane"
+      ],
+      "scope_status": "IN_SCOPE_AT_REQUEST",
+      "identity_basis": "public schedule date/home/away; provider ID pending"
+    }
+  ],
+  "coverage": {
+    "fixtures": 8,
+    "markets": 32,
+    "prices": 64
+  },
+  "settlement_assumption": "paper only, FT includes OT, HT Q1+Q2",
+  "warnings": [
+    "Tianjin/Nanjing reversed duplicate appears in other schedules as postponed; Sina and Flashscore support home Tianjin, verify provider identity before result admission.",
+    "No forecast yet; O1 alone is not a forecast freeze."
+  ]
+}
