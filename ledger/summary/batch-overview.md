@@ -8,6 +8,7 @@ Tệp này được tạo tự động bởi engine/build-summary.py từ các h
 | B023 | 31/12/2026 | NBA | 6 | 2W–4L (33,3%) | −2,07u | 9W–15L (37,5%) | −6,33u | 0/2 (D1 0/3 · D2 2/3) | 10,18 | 8,46 | Đã hậu kiểm (P23) |
 | B024 | 31/12/2026 | CBA · KBL · NBL | 5 | 3W–2L (60,0%) | +0,77u | 4W–10L (28,6%) | −6,29u | 0/1 (D1 2/3) | 9,98 | 19,16 | Đã hậu kiểm (P24) |
 | B025 | 01/01/2027 | NBA | 9 | Chờ | — | Chờ (36 kèo) | — | Chờ kết quả | — | — | Đã khóa R1 (chờ P25) |
+| B026 | 01/01/2027 | CBA | 6 | Chờ | — | Chờ (24 kèo) | — | Chờ kết quả | — | — | Đã khóa R1 (chờ P26) |
 
 **Tích lũy B022–B024 (19 trận · 70 thị trường đã chấm):**
 - **Marker chắt lọc:** 10W – 9L (52,6% · PnL +0,41u)
