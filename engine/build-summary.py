@@ -71,6 +71,7 @@ def norm_res(r):
 
 
 def find_postmortem_file(bdir):
+    # Prefer Pxx-final-paper-scoring.json, else latest Pxx-paper-scoring-*.json
     finals = sorted(glob.glob(os.path.join(bdir, "P*-final-paper-scoring.json")))
     if finals:
         return finals[-1]
@@ -89,6 +90,7 @@ def parse_batch(bname, bdir):
         with open(pfile, "r", encoding="utf-8") as f:
             data = json.load(f)
 
+        # Schema A: B022 style (markets list + actuals dict)
         if isinstance(data.get("markets"), list) and isinstance(data.get("actuals"), dict):
             date_iso = str(data.get("as_of_vn", "2026-12-30"))[:10]
             marker_codes = {m.get("market_code") for m in data.get("markers", [])}
@@ -150,6 +152,7 @@ def parse_batch(bname, bdir):
             }
             return overview, rows
 
+        # Schema B: B023/B024+ style (games list with nested markets)
         date_iso = data.get("date", "")
         leagues_list = data.get("leagues") or ([data.get("league")] if data.get("league") else [])
         for g in data.get("games", []):
@@ -215,6 +218,7 @@ def parse_batch(bname, bdir):
         }
         return overview, rows
 
+    # Pending R1-only batch (e.g. B025)
     if os.path.exists(r1file):
         with open(r1file, "r", encoding="utf-8") as f:
             r1 = json.load(f)
@@ -258,17 +262,27 @@ def render_outputs():
             overviews.append(ov)
             all_rows.extend(rows)
 
+    def classify_pipeline(league_str):
+        lg = (league_str or "").strip().upper()
+        return "nba_primary" if lg == "NBA" else "intl_regional"
+
+    for r in all_rows:
+        r.setdefault("pipeline", classify_pipeline(r.get("league", "")))
+        r.setdefault("clv_points", "")
+
+    # Build CSV in memory
     fieldnames = [
-        "batch", "date", "league", "game_id", "match", "market",
-        "is_marker", "pick", "actual_ht", "actual_ft", "result", "pnl_u"
+        "batch", "date", "pipeline", "league", "game_id", "match", "market",
+        "is_marker", "pick", "actual_ht", "actual_ft", "result", "pnl_u", "clv_points"
     ]
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=fieldnames, lineterminator="\n")
     writer.writeheader()
     for r in all_rows:
-        writer.writerow(r)
+        writer.writerow({k: r.get(k, "") for k in fieldnames})
     csv_text = buf.getvalue()
 
+    # Build Markdown overview
     lines = [
         "# Tổng hợp thống kê hậu kiểm B1.4.4 (Từ B022 trở đi)",
         "",
@@ -317,6 +331,25 @@ def render_outputs():
     a_all_rate = (tot_aW / (tot_aW + tot_aL) * 100.0) if (tot_aW + tot_aL) else 0.0
     b_range = f"{settled_batches[0]}–{settled_batches[-1]}" if len(settled_batches) >= 2 else (settled_batches[0] if settled_batches else "—")
 
+    # Pipeline split breakdown (NBA vs Quốc tế CBA·KBL·NBL)
+    pipe_stats = {
+        "nba_primary": {"label": "NBA (luồng chính)", "games": 0, "mW": 0, "mL": 0, "mPnl": 0.0, "aW": 0, "aL": 0, "aP": 0, "aPnl": 0.0},
+        "intl_regional": {"label": "Quốc tế (CBA · KBL · NBL)", "games": 0, "mW": 0, "mL": 0, "mPnl": 0.0, "aW": 0, "aL": 0, "aP": 0, "aPnl": 0.0},
+    }
+    for ov in overviews:
+        if not ov["settled"]:
+            continue
+        pk = "nba_primary" if ov["leagues"].strip().upper() == "NBA" else "intl_regional"
+        ps = pipe_stats[pk]
+        ps["games"] += ov["games"]
+        ps["mW"] += ov["mW"]
+        ps["mL"] += ov["mL"]
+        ps["mPnl"] += ov["mPnl"]
+        ps["aW"] += ov["aW"]
+        ps["aL"] += ov["aL"]
+        ps["aP"] += ov["aP"]
+        ps["aPnl"] += ov["aPnl"]
+
     lines.extend([
         "",
         f"**Tích lũy {b_range} ({tot_games} trận · {tot_mkts} thị trường đã chấm):**",
@@ -324,7 +357,23 @@ def render_outputs():
         f"- **Toàn bộ thị trường:** {tot_aW}W – {tot_aL}L – {tot_aP}P ({fmt_vn(a_all_rate, 1)}% · PnL {fmt_vn(tot_aPnl, 2, True)}u)",
         f"- **Xiên 3:** {tot_pW}W – {tot_pL}L (PnL {fmt_vn(tot_pPnl, 2, True)}u)",
         "",
+        "## Phân tách hiệu suất theo luồng giải đấu",
+        "",
+        "| Luồng giải đấu | Trận | Marker W–L | PnL Marker | Toàn bộ thị trường | PnL Tổng |",
+        "| :--- | :---: | :---: | :---: | :---: | :---: |",
     ])
+    for pk in ("nba_primary", "intl_regional"):
+        ps = pipe_stats[pk]
+        if ps["games"] == 0:
+            continue
+        mr = (ps["mW"] / (ps["mW"] + ps["mL"]) * 100.0) if (ps["mW"] + ps["mL"]) else 0.0
+        ar = (ps["aW"] / (ps["aW"] + ps["aL"]) * 100.0) if (ps["aW"] + ps["aL"]) else 0.0
+        astr = f"{ps['aW']}W–{ps['aL']}L" + (f"–{ps['aP']}P" if ps["aP"] else "") + f" ({fmt_vn(ar, 1)}%)"
+        mstr = f"{ps['mW']}W–{ps['mL']}L ({fmt_vn(mr, 1)}%)"
+        lines.append(
+            f"| {ps['label']} | {ps['games']} | {mstr} | {fmt_vn(ps['mPnl'], 2, True)}u | {astr} | {fmt_vn(ps['aPnl'], 2, True)}u |"
+        )
+    lines.append("")
     md_text = "\n".join(lines)
     return csv_text, md_text, len(all_rows), len(overviews)
 

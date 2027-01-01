@@ -13,3 +13,10 @@ Tệp này được tạo tự động bởi engine/build-summary.py từ các h
 - **Marker chắt lọc:** 10W – 9L (52,6% · PnL +0,41u)
 - **Toàn bộ thị trường:** 28W – 41L – 1P (40,6% · PnL −14,43u)
 - **Xiên 3:** 1W – 4L (PnL +2,34u)
+
+## Phân tách hiệu suất theo luồng giải đấu
+
+| Luồng giải đấu | Trận | Marker W–L | PnL Marker | Toàn bộ thị trường | PnL Tổng |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| NBA (luồng chính) | 6 | 2W–4L (33,3%) | −2,07u | 9W–15L (37,5%) | −6,33u |
+| Quốc tế (CBA · KBL · NBL) | 13 | 8W–5L (61,5%) | +2,48u | 19W–26L–1P (42,2%) | −8,10u |

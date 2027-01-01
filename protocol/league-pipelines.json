@@ -1,0 +1,79 @@
+{
+  "schema": "b1.4.4-league-pipelines-v1",
+  "effective_date": "2027-01-01",
+  "sport": "basketball",
+  "champion_frozen": "B1.4.4",
+  "cross_pipeline_pooling_allowed": false,
+  "pipelines": {
+    "nba_primary": {
+      "label": "NBA",
+      "leagues": [
+        "NBA"
+      ],
+      "regulation_minutes": 48,
+      "quarters": 4,
+      "quarter_minutes": 12,
+      "min_observed_ft_games": 5,
+      "min_observed_ht_games": 5,
+      "ht_estimation_allowed": false,
+      "hard_not_ready_on_unobserved_ht": true,
+      "cutoff_lead_minutes": 15,
+      "injury_report_required": true,
+      "clv_tracking_enabled": true,
+      "baseline_sigma": {
+        "ft_total": 18.0,
+        "ft_margin": 14.0,
+        "ht_total": 12.0,
+        "ht_margin": 9.5
+      }
+    },
+    "intl_regional": {
+      "label": "Quốc tế (CBA · KBL · NBL)",
+      "leagues": [
+        "CBA",
+        "KBL",
+        "NBL"
+      ],
+      "league_formats": {
+        "CBA": {
+          "regulation_minutes": 48,
+          "quarters": 4,
+          "quarter_minutes": 12
+        },
+        "KBL": {
+          "regulation_minutes": 40,
+          "quarters": 4,
+          "quarter_minutes": 10
+        },
+        "NBL": {
+          "regulation_minutes": 40,
+          "quarters": 4,
+          "quarter_minutes": 10
+        }
+      },
+      "min_observed_ft_games": 5,
+      "min_observed_ht_games": 5,
+      "ht_estimation_allowed": false,
+      "hard_not_ready_on_unobserved_ht": true,
+      "cutoff_lead_minutes": 20,
+      "injury_report_required": false,
+      "clv_tracking_enabled": true,
+      "baseline_sigma": {
+        "ft_total": 16.5,
+        "ft_margin": 13.0,
+        "ht_total": 11.0,
+        "ht_margin": 8.5
+      }
+    }
+  },
+  "not_ready_reason_codes": [
+    "UNOBSERVED_HT_HISTORY",
+    "INSUFFICIENT_FT_SAMPLE",
+    "MISSING_CUTOFF_TIMESTAMP",
+    "SNAPSHOT_AFTER_CUTOFF",
+    "CUTOFF_TOO_CLOSE_TO_TIPOFF",
+    "UNMAPPED_LEAGUE",
+    "MIXED_PIPELINE_BATCH",
+    "INCOMPLETE_MARKET_LINES"
+  ]
+}

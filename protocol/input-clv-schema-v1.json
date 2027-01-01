@@ -1,0 +1,61 @@
+{
+  "schema": "b1.4.4-input-clv-schema-v1",
+  "effective_date": "2027-01-01",
+  "applies_from_batch": "B026",
+  "batch_required_fields": [
+    "batch",
+    "date",
+    "pipeline",
+    "snapshot_at_iso",
+    "timezone",
+    "games"
+  ],
+  "game_required_fields": [
+    "id",
+    "league",
+    "home",
+    "away",
+    "tipoff_iso",
+    "cutoff_iso",
+    "observed_history",
+    "markets"
+  ],
+  "observed_history_fields": {
+    "home_ft_games": "integer >= 0",
+    "away_ft_games": "integer >= 0",
+    "home_ht_games": "integer >= 0",
+    "away_ht_games": "integer >= 0",
+    "ht_observed_verified": "boolean (must be true for HT markets to be READY)"
+  },
+  "market_quote_fields": {
+    "required_at_r1_lock": [
+      "pick_side",
+      "lock_line",
+      "lock_odds",
+      "lock_observed_at"
+    ],
+    "optional_opening_clv": [
+      "open_line",
+      "open_odds",
+      "open_observed_at"
+    ],
+    "required_at_postmortem_if_available": [
+      "close_line",
+      "close_odds",
+      "close_observed_at"
+    ]
+  },
+  "clv_formulas": {
+    "over": "close_line - lock_line (positive means locked a lower total before market moved up)",
+    "under": "lock_line - close_line (positive means locked a higher total before market dropped)",
+    "handicap_side": "lock_side_handicap - close_side_handicap (e.g., locked +9 and closed +7.5 => +1.5 CLV; locked -5.5 and closed -7.0 => +1.5 CLV)",
+    "odds_edge": "lock_odds - close_odds when lock_line == close_line"
+  },
+  "hard_gates": {
+    "require_timezone_aware_iso": true,
+    "require_snapshot_before_cutoff": true,
+    "require_cutoff_before_tipoff": true,
+    "hard_block_unobserved_ht": true,
+    "allow_estimated_ht_fallback": false
+  }
+}
