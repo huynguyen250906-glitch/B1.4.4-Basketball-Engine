@@ -1,0 +1,494 @@
+{
+  "schema": "b144-postmortem-v1",
+  "batch": "B026",
+  "postmortem": "P26",
+  "date": "2027-01-01",
+  "leagues": [
+    "CBA"
+  ],
+  "grade": "U",
+  "weights_changed": false,
+  "markers": {
+    "total": 6,
+    "W": 3,
+    "L": 3,
+    "P": 0,
+    "pnl_1u": -0.19,
+    "pnl": -0.19
+  },
+  "shadow_v2_markers": {
+    "selected": 2,
+    "passed": 4,
+    "W": 1,
+    "L": 1,
+    "P": 0,
+    "pnl_1u": -0.08
+  },
+  "all_markets_scored": {
+    "total": 24,
+    "W": 13,
+    "L": 11,
+    "P": 0,
+    "pnl_1u": 1.38,
+    "pnl": 1.38
+  },
+  "parlays": [
+    {
+      "id": "B026-D1",
+      "decimal": 7.2259,
+      "status": "L",
+      "hits": "2/3",
+      "pnl_1u": -1.0,
+      "legs": [
+        {
+          "game": "B026-G06",
+          "pick": "FT SC +15",
+          "odds": 0.95,
+          "res": "W",
+          "margin": 10.0
+        },
+        {
+          "game": "B026-G01",
+          "pick": "HT JS +2,5",
+          "odds": 0.92,
+          "res": "W",
+          "margin": 3.5
+        },
+        {
+          "game": "B026-G04",
+          "pick": "FT ZGL +4,5",
+          "odds": 0.93,
+          "res": "L",
+          "margin": -9.5
+        }
+      ],
+      "wins": 2,
+      "pnl": -1.0,
+      "dec_odds": 7.2259
+    }
+  ],
+  "errors": {
+    "ft_total_mae": 10.28,
+    "ft_total_bias": 2.03,
+    "ft_margin_mae": 8.52,
+    "ft_margin_bias": -1.02,
+    "ht_total_mae": 9.99,
+    "ht_total_bias": 0.91,
+    "ht_margin_mae": 5.05,
+    "ht_margin_bias": -3.17,
+    "ft_tot_mae": 10.28,
+    "ft_mgn_mae": 8.52,
+    "ht_tot_mae": 9.99,
+    "ht_mgn_mae": 5.05
+  },
+  "games": [
+    {
+      "id": "B026-G01",
+      "league": "CBA",
+      "match": "Guangzhou Loong Lions – Jiangsu Dragons",
+      "pred_ht": [
+        43.67,
+        45.7
+      ],
+      "pred_ft": [
+        88.34,
+        89.35
+      ],
+      "act_ht": [
+        53,
+        54
+      ],
+      "act_ft": [
+        95,
+        91
+      ],
+      "source": "Google Sports / Sohu (GZ 27-26-26-16, JS 24-30-20-17)",
+      "ft_tot_err": -8.31,
+      "ft_mgn_err": -5.01,
+      "ht_tot_err": -17.63,
+      "ht_mgn_err": -1.03,
+      "markets": {
+        "ft_tx": {
+          "pick": "Tài 176",
+          "res": "W",
+          "margin": 10.0,
+          "pnl": 0.96
+        },
+        "ft_hdc": {
+          "pick": "JS +4,5",
+          "res": "W",
+          "margin": 0.5,
+          "pnl": 0.95
+        },
+        "ht_tx": {
+          "pick": "Xỉu 89,5",
+          "res": "L",
+          "margin": -17.5,
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "pick": "JS +2,5",
+          "res": "W",
+          "margin": 3.5,
+          "pnl": 0.92
+        }
+      },
+      "marker": {
+        "market": "ht_hdc",
+        "pick": "HT JS +2,5",
+        "di": 0.477,
+        "odds": 0.92,
+        "res": "W",
+        "margin": 3.5,
+        "pnl": 0.92
+      },
+      "shadow_v2_marker": {
+        "market": "ht_hdc",
+        "pick": "HT JS +2,5",
+        "di": 0.477,
+        "odds": 0.92,
+        "res": "W",
+        "margin": 3.5,
+        "pnl": 0.92
+      }
+    },
+    {
+      "id": "B026-G02",
+      "league": "CBA",
+      "match": "Ningbo Rockets – Xinjiang Flying Tigers",
+      "pred_ht": [
+        44.0,
+        46.91
+      ],
+      "pred_ft": [
+        84.74,
+        89.03
+      ],
+      "act_ht": [
+        38,
+        43
+      ],
+      "act_ft": [
+        81,
+        94
+      ],
+      "source": "Google Sports / Sohu (NB 17-21-21-22, XJ 22-21-27-24)",
+      "ft_tot_err": -1.23,
+      "ft_mgn_err": 8.71,
+      "ht_tot_err": 9.91,
+      "ht_mgn_err": 2.09,
+      "markets": {
+        "ft_tx": {
+          "pick": "Tài 173",
+          "res": "W",
+          "margin": 2.0,
+          "pnl": 0.96
+        },
+        "ft_hdc": {
+          "pick": "NB +4,5",
+          "res": "L",
+          "margin": -8.5,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "Tài 87,5",
+          "res": "L",
+          "margin": -6.5,
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "pick": "XJ −2",
+          "res": "W",
+          "margin": 3.0,
+          "pnl": 0.95
+        }
+      },
+      "marker": {
+        "market": "ht_tx",
+        "pick": "HT Tài 87,5",
+        "di": 0.284,
+        "odds": 0.95,
+        "res": "L",
+        "margin": -6.5,
+        "pnl": -1.0
+      },
+      "shadow_v2_marker": {
+        "market": null,
+        "pick": "PASS",
+        "res": "PASS",
+        "pnl": 0.0
+      }
+    },
+    {
+      "id": "B026-G03",
+      "league": "CBA",
+      "match": "Qingdao Eagles – Shanxi Loongs",
+      "pred_ht": [
+        48.74,
+        47.64
+      ],
+      "pred_ft": [
+        93.64,
+        95.16
+      ],
+      "act_ht": [
+        61,
+        45
+      ],
+      "act_ft": [
+        106,
+        98
+      ],
+      "source": "Google Sports / Sohu / Flashscore (QD 29-32-23-22, SX 19-26-30-23)",
+      "ft_tot_err": -15.2,
+      "ft_mgn_err": -9.52,
+      "ht_tot_err": -9.62,
+      "ht_mgn_err": -14.9,
+      "markets": {
+        "ft_tx": {
+          "pick": "Xỉu 191,5",
+          "res": "L",
+          "margin": -12.5,
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "pick": "SX +2",
+          "res": "L",
+          "margin": -6.0,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "Xỉu 98,5",
+          "res": "L",
+          "margin": -7.5,
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "pick": "QD −1",
+          "res": "W",
+          "margin": 15.0,
+          "pnl": 0.98
+        }
+      },
+      "marker": {
+        "market": "ft_hdc",
+        "pick": "FT SX +2",
+        "di": 0.252,
+        "odds": 0.94,
+        "res": "L",
+        "margin": -6.0,
+        "pnl": -1.0
+      },
+      "shadow_v2_marker": {
+        "market": null,
+        "pick": "PASS",
+        "res": "PASS",
+        "pnl": 0.0
+      }
+    },
+    {
+      "id": "B026-G04",
+      "league": "CBA",
+      "match": "Shandong Hi-Speed – Zhejiang Lions",
+      "pred_ht": [
+        45.72,
+        46.3
+      ],
+      "pred_ft": [
+        90.0,
+        90.09
+      ],
+      "act_ht": [
+        45,
+        39
+      ],
+      "act_ft": [
+        93,
+        79
+      ],
+      "source": "Google Sports / Sohu (SD 28-17-22-26, ZGL 22-17-16-24)",
+      "ft_tot_err": 8.09,
+      "ft_mgn_err": -14.09,
+      "ht_tot_err": 8.02,
+      "ht_mgn_err": -6.58,
+      "markets": {
+        "ft_tx": {
+          "pick": "Xỉu 184,5",
+          "res": "W",
+          "margin": 12.5,
+          "pnl": 0.91
+        },
+        "ft_hdc": {
+          "pick": "ZGL +4,5",
+          "res": "L",
+          "margin": -9.5,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "Xỉu 93,5",
+          "res": "W",
+          "margin": 9.5,
+          "pnl": 0.95
+        },
+        "ht_hdc": {
+          "pick": "ZGL +2,5",
+          "res": "L",
+          "margin": -3.5,
+          "pnl": -1.0
+        }
+      },
+      "marker": {
+        "market": "ft_hdc",
+        "pick": "FT ZGL +4,5",
+        "di": 0.328,
+        "odds": 0.93,
+        "res": "L",
+        "margin": -9.5,
+        "pnl": -1.0
+      },
+      "shadow_v2_marker": {
+        "market": "ft_hdc",
+        "pick": "FT ZGL +4,5",
+        "di": 0.328,
+        "odds": 0.93,
+        "res": "L",
+        "margin": -9.5,
+        "pnl": -1.0
+      }
+    },
+    {
+      "id": "B026-G05",
+      "league": "CBA",
+      "match": "Shanghai Sharks – Beijing Ducks",
+      "pred_ht": [
+        45.42,
+        48.87
+      ],
+      "pred_ft": [
+        91.15,
+        95.47
+      ],
+      "act_ht": [
+        40,
+        47
+      ],
+      "act_ft": [
+        78,
+        95
+      ],
+      "source": "Google Sports / 163.com / Sohu (HT 40-47, FT 78-95)",
+      "ft_tot_err": 13.62,
+      "ft_mgn_err": 12.68,
+      "ht_tot_err": 7.29,
+      "ht_mgn_err": 3.55,
+      "markets": {
+        "ft_tx": {
+          "pick": "Tài 185,5",
+          "res": "L",
+          "margin": -12.5,
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "pick": "SH +4,5",
+          "res": "L",
+          "margin": -12.5,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "Tài 93,5",
+          "res": "L",
+          "margin": -6.5,
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "pick": "BJ −1,5",
+          "res": "W",
+          "margin": 5.5,
+          "pnl": 0.94
+        }
+      },
+      "marker": {
+        "market": "ht_hdc",
+        "pick": "HT BJ −1,5",
+        "di": 0.206,
+        "odds": 0.94,
+        "res": "W",
+        "margin": 5.5,
+        "pnl": 0.94
+      },
+      "shadow_v2_marker": {
+        "market": null,
+        "pick": "PASS",
+        "res": "PASS",
+        "pnl": 0.0
+      }
+    },
+    {
+      "id": "B026-G06",
+      "league": "CBA",
+      "match": "Tianjin Pioneers – Sichuan Blue Whales",
+      "pred_ht": [
+        49.66,
+        46.81
+      ],
+      "pred_ft": [
+        97.15,
+        91.06
+      ],
+      "act_ht": [
+        47,
+        42
+      ],
+      "act_ft": [
+        89,
+        84
+      ],
+      "source": "Google Sports / Sohu / 163.com (TJ 21-26-25-17, SC 26-16-25-17)",
+      "ft_tot_err": 15.21,
+      "ft_mgn_err": 1.09,
+      "ht_tot_err": 7.47,
+      "ht_mgn_err": -2.15,
+      "markets": {
+        "ft_tx": {
+          "pick": "Xỉu 190",
+          "res": "W",
+          "margin": 17.0,
+          "pnl": 0.96
+        },
+        "ft_hdc": {
+          "pick": "SC +15",
+          "res": "W",
+          "margin": 10.0,
+          "pnl": 0.95
+        },
+        "ht_tx": {
+          "pick": "Xỉu 97",
+          "res": "W",
+          "margin": 8.0,
+          "pnl": 0.97
+        },
+        "ht_hdc": {
+          "pick": "SC +8",
+          "res": "W",
+          "margin": 3.0,
+          "pnl": 0.98
+        }
+      },
+      "marker": {
+        "market": "ft_hdc",
+        "pick": "FT SC +15",
+        "di": 0.637,
+        "odds": 0.95,
+        "res": "W",
+        "margin": 10.0,
+        "pnl": 0.95
+      },
+      "shadow_v2_marker": {
+        "market": null,
+        "pick": "PASS",
+        "res": "PASS",
+        "pnl": 0.0
+      }
+    }
+  ]
+}

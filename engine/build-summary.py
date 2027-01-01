@@ -161,14 +161,16 @@ def parse_batch(bname, bdir):
             ft = g.get("act_ft")
             ht_s = f"{ht[0]}-{ht[1]}" if isinstance(ht, list) and len(ht) == 2 else "N/A"
             ft_s = f"{ft[0]}-{ft[1]}" if isinstance(ft, list) and len(ft) == 2 else "N/A"
-            mk_label = (g.get("marker") or {}).get("label", "")
+            mk_obj = g.get("marker") or {}
+            mk_label = mk_obj.get("label") or mk_obj.get("pick") or ""
+            mk_market = (mk_obj.get("market") or "").upper()
             for mkey, mval in (g.get("markets") or {}).items():
                 res = norm_res(mval.get("res"))
                 if res == "SKIP":
                     continue
                 mkt_code = mkey.upper()
                 pick = mval.get("pick") or ""
-                is_mk = "YES" if (pick and pick in mk_label) or (mkt_code == "FT_HDC" and mk_label.startswith("FT ") and not pick) else "NO"
+                is_mk = "YES" if (mk_market and mkt_code == mk_market) or (pick and pick in mk_label) or (mkt_code == "FT_HDC" and mk_label.startswith("FT ") and not pick) else "NO"
                 if not pick and is_mk == "YES":
                     pick = mk_label.replace("FT ", "").replace("HT ", "")
                 rows.append({
@@ -228,7 +230,12 @@ def parse_batch(bname, bdir):
         overview = {
             "batch": bname,
             "date": fmt_date_vn(r1.get("date", "")),
-            "leagues": "NBA" if all("home" in g for g in games) else "—",
+            "leagues": " · ".join(
+                r1.get("leagues")
+                or ([r1.get("league")] if r1.get("league") else [])
+                or sorted({g.get("league") for g in games if g.get("league")})
+                or (["NBA"] if r1.get("pipeline") == "nba_primary" or all("home" in g for g in games) else ["—"])
+            ),
             "games": len(games),
             "mW": 0, "mL": 0, "mP": 0, "mPnl": 0.0,
             "aW": 0, "aL": 0, "aP": 0, "aPnl": 0.0,

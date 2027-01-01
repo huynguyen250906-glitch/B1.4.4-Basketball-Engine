@@ -1,0 +1,701 @@
+{
+  "schema": "b144-postmortem-v1",
+  "batch": "B025",
+  "postmortem": "P25",
+  "date": "2027-01-01",
+  "leagues": [
+    "NBA"
+  ],
+  "grade": "U",
+  "weights_changed": false,
+  "markers": {
+    "total": 9,
+    "W": 4,
+    "L": 5,
+    "P": 0,
+    "pnl_1u": -1.07,
+    "pnl": -1.07
+  },
+  "shadow_v2_markers": {
+    "selected": 4,
+    "passed": 5,
+    "W": 2,
+    "L": 2,
+    "P": 0,
+    "pnl_1u": -0.02
+  },
+  "all_markets_scored": {
+    "total": 36,
+    "W": 14,
+    "L": 20,
+    "P": 2,
+    "pnl_1u": -6.42,
+    "pnl": -6.42
+  },
+  "parlays": [
+    {
+      "id": "B025-D1",
+      "decimal": 7.7618,
+      "status": "L",
+      "hits": "2/3",
+      "pnl_1u": -1.0,
+      "legs": [
+        {
+          "game": "B025-G01",
+          "pick": "FT CHA +9",
+          "odds": 0.96,
+          "res": "L",
+          "margin": -13.0
+        },
+        {
+          "game": "B025-G08",
+          "pick": "FT NOP +10,5",
+          "odds": 0.99,
+          "res": "W",
+          "margin": 5.5
+        },
+        {
+          "game": "B025-G09",
+          "pick": "HT PHX +1",
+          "odds": 0.99,
+          "res": "W",
+          "margin": 20.0
+        }
+      ],
+      "wins": 2,
+      "pnl": -1.0,
+      "dec_odds": 7.7618
+    }
+  ],
+  "errors": {
+    "ft_total_mae": 12.65,
+    "ft_total_bias": -9.8,
+    "ft_margin_mae": 12.41,
+    "ft_margin_bias": 6.62,
+    "ht_total_mae": 9.17,
+    "ht_total_bias": -3.35,
+    "ht_margin_mae": 7.26,
+    "ht_margin_bias": 0.99,
+    "ft_tot_mae": 12.65,
+    "ft_mgn_mae": 12.41,
+    "ht_tot_mae": 9.17,
+    "ht_mgn_mae": 7.26
+  },
+  "games": [
+    {
+      "id": "B025-G01",
+      "league": "NBA",
+      "match": "Charlotte – San Antonio",
+      "pred_ht": [
+        53.23,
+        53.73
+      ],
+      "pred_ft": [
+        107.9,
+        106.07
+      ],
+      "act_ht": [
+        58,
+        55
+      ],
+      "act_ft": [
+        93,
+        115
+      ],
+      "source": "RealGM / Basketball-Reference (Q1 29-24, Q2 29-31, Q3 18-27, Q4 17-33)",
+      "ft_tot_err": 5.97,
+      "ft_mgn_err": 23.83,
+      "ht_tot_err": -6.04,
+      "ht_mgn_err": -3.5,
+      "markets": {
+        "ft_tx": {
+          "pick": "Tài 206,5",
+          "res": "W",
+          "margin": 1.5,
+          "pnl": 0.95
+        },
+        "ft_hdc": {
+          "pick": "CHA +9",
+          "res": "L",
+          "margin": -13.0,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "Tài 105,5",
+          "res": "W",
+          "margin": 7.5,
+          "pnl": 0.94
+        },
+        "ht_hdc": {
+          "pick": "CHA +5",
+          "res": "W",
+          "margin": 8.0,
+          "pnl": 0.97
+        }
+      },
+      "marker": {
+        "market": "ft_hdc",
+        "pick": "FT CHA +9",
+        "di": 0.774,
+        "odds": 0.96,
+        "res": "L",
+        "margin": -13.0,
+        "pnl": -1.0
+      },
+      "shadow_v2_marker": {
+        "market": "ft_hdc",
+        "pick": "FT CHA +9",
+        "di": 0.774,
+        "odds": 0.96,
+        "res": "L",
+        "margin": -13.0,
+        "pnl": -1.0
+      }
+    },
+    {
+      "id": "B025-G02",
+      "league": "NBA",
+      "match": "Cleveland – LA Clippers",
+      "pred_ht": [
+        57.4,
+        54.56
+      ],
+      "pred_ft": [
+        117.76,
+        108.32
+      ],
+      "act_ht": [
+        65,
+        63
+      ],
+      "act_ft": [
+        135,
+        123
+      ],
+      "source": "RealGM (CLE 35-30-36-34, LAC 24-39-22-38)",
+      "ft_tot_err": -31.92,
+      "ft_mgn_err": -2.56,
+      "ht_tot_err": -16.04,
+      "ht_mgn_err": 0.84,
+      "markets": {
+        "ft_tx": {
+          "pick": "Xỉu 230",
+          "res": "L",
+          "margin": -28.0,
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "pick": "LAC +12",
+          "res": "P",
+          "margin": 0.0,
+          "pnl": 0.0
+        },
+        "ht_tx": {
+          "pick": "Xỉu 112",
+          "res": "L",
+          "margin": -16.0,
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "pick": "LAC +7",
+          "res": "W",
+          "margin": 5.0,
+          "pnl": 0.99
+        }
+      },
+      "marker": {
+        "market": "ht_hdc",
+        "pick": "HT LAC +7",
+        "di": 0.438,
+        "odds": 0.99,
+        "res": "W",
+        "margin": 5.0,
+        "pnl": 0.99
+      },
+      "shadow_v2_marker": {
+        "market": null,
+        "pick": "PASS",
+        "res": "PASS",
+        "pnl": 0.0
+      }
+    },
+    {
+      "id": "B025-G03",
+      "league": "NBA",
+      "match": "Atlanta – Milwaukee",
+      "pred_ht": [
+        58.76,
+        53.83
+      ],
+      "pred_ft": [
+        117.13,
+        107.69
+      ],
+      "act_ht": [
+        56,
+        46
+      ],
+      "act_ft": [
+        128,
+        111
+      ],
+      "source": "RealGM / Google Sports (ATL 31-25-37-35, MIL 26-20-34-31)",
+      "ft_tot_err": -14.18,
+      "ft_mgn_err": -7.56,
+      "ht_tot_err": 10.59,
+      "ht_mgn_err": -5.07,
+      "markets": {
+        "ft_tx": {
+          "pick": "Xỉu 228,5",
+          "res": "L",
+          "margin": -10.5,
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "pick": "MIL +10,5",
+          "res": "L",
+          "margin": -6.5,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "Tài 111",
+          "res": "L",
+          "margin": -9.0,
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "pick": "MIL +6,5",
+          "res": "L",
+          "margin": -3.5,
+          "pnl": -1.0
+        }
+      },
+      "marker": {
+        "market": "ft_tx",
+        "pick": "FT Xỉu 228,5",
+        "di": 0.204,
+        "odds": 0.99,
+        "res": "L",
+        "margin": -10.5,
+        "pnl": -1.0
+      },
+      "shadow_v2_marker": {
+        "market": null,
+        "pick": "PASS",
+        "res": "PASS",
+        "pnl": 0.0
+      }
+    },
+    {
+      "id": "B025-G04",
+      "league": "NBA",
+      "match": "Indiana – Orlando",
+      "pred_ht": [
+        56.82,
+        54.86
+      ],
+      "pred_ft": [
+        112.11,
+        108.68
+      ],
+      "act_ht": [
+        46,
+        61
+      ],
+      "act_ft": [
+        110,
+        135
+      ],
+      "source": "RealGM (IND 19-27-..., ORL 32-29-...)",
+      "ft_tot_err": -24.21,
+      "ft_mgn_err": 28.43,
+      "ht_tot_err": 4.68,
+      "ht_mgn_err": 16.96,
+      "markets": {
+        "ft_tx": {
+          "pick": "Tài 217",
+          "res": "W",
+          "margin": 28.0,
+          "pnl": 0.96
+        },
+        "ft_hdc": {
+          "pick": "IND −2",
+          "res": "L",
+          "margin": -27.0,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "Tài 111,5",
+          "res": "L",
+          "margin": -4.5,
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "pick": "IND −0,5",
+          "res": "L",
+          "margin": -15.5,
+          "pnl": -1.0
+        }
+      },
+      "marker": {
+        "market": "ft_tx",
+        "pick": "FT Tài 217",
+        "di": 0.21,
+        "odds": 0.96,
+        "res": "W",
+        "margin": 28.0,
+        "pnl": 0.96
+      },
+      "shadow_v2_marker": {
+        "market": null,
+        "pick": "PASS",
+        "res": "PASS",
+        "pnl": 0.0
+      }
+    },
+    {
+      "id": "B025-G05",
+      "league": "NBA",
+      "match": "Minnesota – Denver",
+      "pred_ht": [
+        55.67,
+        56.7
+      ],
+      "pred_ft": [
+        112.96,
+        114.11
+      ],
+      "act_ht": [
+        53,
+        53
+      ],
+      "act_ft": [
+        114,
+        123
+      ],
+      "source": "RealGM (MIN 25-28-30-31, DEN 32-21-38-32)",
+      "ft_tot_err": -9.93,
+      "ft_mgn_err": 7.85,
+      "ht_tot_err": 6.37,
+      "ht_mgn_err": -1.03,
+      "markets": {
+        "ft_tx": {
+          "pick": "Xỉu 230,5",
+          "res": "L",
+          "margin": -6.5,
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "pick": "MIN +2",
+          "res": "L",
+          "margin": -7.0,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "Xỉu 112,5",
+          "res": "W",
+          "margin": 6.5,
+          "pnl": 0.97
+        },
+        "ht_hdc": {
+          "pick": "DEN −0,5",
+          "res": "L",
+          "margin": -0.5,
+          "pnl": -1.0
+        }
+      },
+      "marker": {
+        "market": "ft_tx",
+        "pick": "FT Xỉu 230,5",
+        "di": 0.191,
+        "odds": 0.97,
+        "res": "L",
+        "margin": -6.5,
+        "pnl": -1.0
+      },
+      "shadow_v2_marker": {
+        "market": null,
+        "pick": "PASS",
+        "res": "PASS",
+        "pnl": 0.0
+      }
+    },
+    {
+      "id": "B025-G06",
+      "league": "NBA",
+      "match": "Sacramento – Brooklyn",
+      "pred_ht": [
+        53.61,
+        57.6
+      ],
+      "pred_ft": [
+        109.0,
+        111.19
+      ],
+      "act_ht": [
+        52,
+        66
+      ],
+      "act_ft": [
+        105,
+        129
+      ],
+      "source": "RealGM (SAC 31-21-24-29, BKN 25-41-31-32)",
+      "ft_tot_err": -13.81,
+      "ft_mgn_err": 21.81,
+      "ht_tot_err": -6.79,
+      "ht_mgn_err": 10.01,
+      "markets": {
+        "ft_tx": {
+          "pick": "Xỉu 225",
+          "res": "L",
+          "margin": -9.0,
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "pick": "SAC +5",
+          "res": "L",
+          "margin": -19.0,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "Xỉu 115,5",
+          "res": "L",
+          "margin": -2.5,
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "pick": "BKN −2,5",
+          "res": "W",
+          "margin": 11.5,
+          "pnl": 0.98
+        }
+      },
+      "marker": {
+        "market": "ht_tx",
+        "pick": "HT Xỉu 115,5",
+        "di": 0.358,
+        "odds": 0.97,
+        "res": "L",
+        "margin": -2.5,
+        "pnl": -1.0
+      },
+      "shadow_v2_marker": {
+        "market": "ht_tx",
+        "pick": "HT Xỉu 115,5",
+        "di": 0.358,
+        "odds": 0.97,
+        "res": "L",
+        "margin": -2.5,
+        "pnl": -1.0
+      }
+    },
+    {
+      "id": "B025-G07",
+      "league": "NBA",
+      "match": "Oklahoma City – Miami",
+      "pred_ht": [
+        56.8,
+        57.71
+      ],
+      "pred_ft": [
+        117.29,
+        112.57
+      ],
+      "act_ht": [
+        56,
+        54
+      ],
+      "act_ft": [
+        114,
+        109
+      ],
+      "source": "RealGM / Google Sports (OKC 23-33-30-28, MIA 24-30-33-22)",
+      "ft_tot_err": 6.86,
+      "ft_mgn_err": -0.28,
+      "ht_tot_err": 4.51,
+      "ht_mgn_err": -2.91,
+      "markets": {
+        "ft_tx": {
+          "pick": "Tài 226,5",
+          "res": "L",
+          "margin": -3.5,
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "pick": "OKC −2",
+          "res": "W",
+          "margin": 3.0,
+          "pnl": 0.95
+        },
+        "ht_tx": {
+          "pick": "Xỉu 116",
+          "res": "W",
+          "margin": 6.0,
+          "pnl": 0.99
+        },
+        "ht_hdc": {
+          "pick": "MIA +1",
+          "res": "L",
+          "margin": -1.0,
+          "pnl": -1.0
+        }
+      },
+      "marker": {
+        "market": "ht_hdc",
+        "pick": "HT MIA +1",
+        "di": 0.201,
+        "odds": 0.92,
+        "res": "L",
+        "margin": -1.0,
+        "pnl": -1.0
+      },
+      "shadow_v2_marker": {
+        "market": null,
+        "pick": "PASS",
+        "res": "PASS",
+        "pnl": 0.0
+      }
+    },
+    {
+      "id": "B025-G08",
+      "league": "NBA",
+      "match": "New Orleans – LA Lakers",
+      "pred_ht": [
+        56.41,
+        57.1
+      ],
+      "pred_ft": [
+        110.95,
+        112.22
+      ],
+      "act_ht": [
+        59,
+        69
+      ],
+      "act_ft": [
+        111,
+        116
+      ],
+      "source": "RealGM (NOP 28-31-19-33, LAL 32-37-21-26)",
+      "ft_tot_err": -3.83,
+      "ft_mgn_err": 3.73,
+      "ht_tot_err": -14.49,
+      "ht_mgn_err": 9.31,
+      "markets": {
+        "ft_tx": {
+          "pick": "Xỉu 227",
+          "res": "P",
+          "margin": 0.0,
+          "pnl": 0.0
+        },
+        "ft_hdc": {
+          "pick": "NOP +10,5",
+          "res": "W",
+          "margin": 5.5,
+          "pnl": 0.99
+        },
+        "ht_tx": {
+          "pick": "Xỉu 116,5",
+          "res": "L",
+          "margin": -11.5,
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "pick": "NOP +6,5",
+          "res": "L",
+          "margin": -3.5,
+          "pnl": -1.0
+        }
+      },
+      "marker": {
+        "market": "ft_hdc",
+        "pick": "FT NOP +10,5",
+        "di": 0.659,
+        "odds": 0.99,
+        "res": "W",
+        "margin": 5.5,
+        "pnl": 0.99
+      },
+      "shadow_v2_marker": {
+        "market": "ft_hdc",
+        "pick": "FT NOP +10,5",
+        "di": 0.659,
+        "odds": 0.99,
+        "res": "W",
+        "margin": 5.5,
+        "pnl": 0.99
+      }
+    },
+    {
+      "id": "B025-G09",
+      "league": "NBA",
+      "match": "Phoenix – New York",
+      "pred_ht": [
+        56.66,
+        53.36
+      ],
+      "pred_ft": [
+        111.59,
+        108.27
+      ],
+      "act_ht": [
+        71,
+        52
+      ],
+      "act_ft": [
+        121,
+        102
+      ],
+      "source": "AP News / Basketball-Reference / TotalCorner (PHX 33-38-23-27, NYK 25-27-29-21)",
+      "ft_tot_err": -3.14,
+      "ft_mgn_err": -15.68,
+      "ht_tot_err": -12.98,
+      "ht_mgn_err": -15.7,
+      "markets": {
+        "ft_tx": {
+          "pick": "Tài 214",
+          "res": "W",
+          "margin": 9.0,
+          "pnl": 0.97
+        },
+        "ft_hdc": {
+          "pick": "PHX +2,5",
+          "res": "W",
+          "margin": 21.5,
+          "pnl": 0.98
+        },
+        "ht_tx": {
+          "pick": "Tài 109,5",
+          "res": "W",
+          "margin": 13.5,
+          "pnl": 0.95
+        },
+        "ht_hdc": {
+          "pick": "PHX +1",
+          "res": "W",
+          "margin": 20.0,
+          "pnl": 0.99
+        }
+      },
+      "marker": {
+        "market": "ht_hdc",
+        "pick": "HT PHX +1",
+        "di": 0.452,
+        "odds": 0.99,
+        "res": "W",
+        "margin": 20.0,
+        "pnl": 0.99
+      },
+      "shadow_v2_marker": {
+        "market": "ht_hdc",
+        "pick": "HT PHX +1",
+        "di": 0.452,
+        "odds": 0.99,
+        "res": "W",
+        "margin": 20.0,
+        "pnl": 0.99
+      }
+    }
+  ]
+}
