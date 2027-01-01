@@ -1,0 +1,44 @@
+name: Auto-sync summary ledger and verify STATE
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'archive/research/**'
+      - 'ledger/error-tracking/**'
+      - 'STATE.json'
+      - 'engine/build-summary.py'
+      - 'protocol/batch-contract-v2.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-summary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify STATE.json pinned references
+        run: node engine/verify-state.mjs
+      - name: Rebuild summary CSV and Markdown overview
+        run: python3 engine/build-summary.py
+      - name: Validate summary outputs
+        run: python3 engine/build-summary.py --check
+      - name: Commit updated summary files if changed
+        run: |
+          if [ -n "$(git status --porcelain ledger/summary/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add ledger/summary/postmortem-ledger.csv ledger/summary/batch-overview.md
+            git commit -m "Auto-sync ledger summary from archive/research [skip ci]"
+            git push
+          fi

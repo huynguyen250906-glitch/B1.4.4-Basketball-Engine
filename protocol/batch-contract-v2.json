@@ -1,0 +1,37 @@
+{
+  "schema": "b1.4.4-batch-contract-v2",
+  "effective_date": "2027-01-01",
+  "sport": "basketball",
+  "champion_frozen": "B1.4.4",
+  "challenger_branch_policy": "All model/weight changes must run on a separate Challenger track in shadow mode alongside frozen B1.4.4.",
+  "mandatory_github_sync": {
+    "auto_push_required": true,
+    "target_branch": "main",
+    "block_completion_until_pushed": true,
+    "summary_auto_builder": "engine/build-summary.py",
+    "summary_workflow_template": "protocol/workflows/summary-sync.yml"
+  },
+  "required_files_per_batch": {
+    "R1_lock": [
+      "archive/research/{BATCH}/user-snapshot.json",
+      "archive/research/{BATCH}/R1-history.json",
+      "archive/research/{BATCH}/R1-paper-engine-analysis.json",
+      "archive/research/{BATCH}/README.md",
+      "STATE.json"
+    ],
+    "Pxx_postmortem": [
+      "archive/research/{BATCH}/{PXX}-paper-scoring-1.json",
+      "archive/research/{BATCH}/README.md",
+      "ledger/error-tracking/{PXX}-postmortem.json",
+      "ledger/summary/postmortem-ledger.csv",
+      "ledger/summary/batch-overview.md",
+      "STATE.json"
+    ]
+  },
+  "postmortem_display_rules": {
+    "show_pregame_pick_and_margin": true,
+    "color_code_win_loss": true,
+    "no_dot_only_matrix": true,
+    "skip_unobserved_ht_as_not_ready": true
+  }
+}
