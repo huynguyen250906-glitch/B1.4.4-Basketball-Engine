@@ -11,7 +11,7 @@
       "P13",
       "P25"
     ],
-    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes. P19 partial audit: HT 7/7, FT 6/7, 11W15L2pending, selected 4W2L1pending. Tianjin-Jilin FT not finalized in public sources; CBA cumulative and KBL tail errors logged. No model change. P19 paper completed 11W17L; selected 4W3L; no group. Sina final score 106-97 added; independent provider reconciliation pending. CBA cumulative updated in place conceptually (new append-only version; not duplicate sample). P20 paper outcome complete: 9W7L, selected 3W1L, no group; 4/4 provider and public quarters match. P19 CBA FT 6/6 and KBL HT/FT match; CBA provider HT 0/6, no grading or sample changes. NBA G0 28 distinct fixtures; no strict primary or C1 admission, no model change. Warehouse remains pinned historical. B021 intake only: O1 received before scheduled starts, persisted after NBA scheduled deadlines. No pregame R1, no retrospective prediction or paper scoring. All 14 input fixtures retained; 5 EuroLeague out of scope. P20 remains last completed paper; next valid forecast batch B022, next eligible postmortem P21. B022 P22 final complete (15W16L1P, markers 5W3L, parlay 1W1L). B023 P23 complete (6 NBA, 9W15L, markers 2W4L, parlays 0/2). B024 P24 complete (5 CBA/KBL/NBL, 4W10L scored + 6 HT skipped, markers 3W2L, parlay 0/1). B025 R1 frozen (9 NBA, 36 markets, 9 markers, 1 parlay B025-D1); P25 open. Step 1 governance upgrade applied: STATE synced to B025, batch-contract-v2 locked, automated summary builder added. Champion B1.4.4 unchanged, weights_changed=false.",
+    "notes": "P13 CBA 7/7 quarter/FT results reconciled; NBL official FT and corroborated HT, still quarantined freeze; strict CBA source/start checks remain open. P14 all 5 NBA official HT/FT complete, paired paper revisions 9W11L / 10W10L, both selected 2W3L and groups L. P15 authorized timing exception paper complete 3W9L, selected 0W3L (original highlighted 0W2L; one late marker separately tracked). No primary or C1 admission. last_completed P12 retained as previous fully closed checkpoint. P16 paper outcome complete (16W11L1P; selected 4W3L; group L). P16 appended as immutable result; pinned warehouse projection remains historical snapshot until a versioned refresh. No change to C1 admission, weights or Champion. P17 secondary-corroborated paper outcome complete (10W5L1P; selected 2W2L; group L). Error register updated, positive CBA HT home-margin residual recurring hypothesis, no model change. Warehouse pinned snapshot not refreshed. P18 paper outcome complete (22W26L; selected 4W8L; group L); 12/12 final period reconciliation. NBA P14-R3/P16/P18 selection deficit and FT handicap stratum prioritized; no model change; pinned warehouse refresh pending. P17 FT addendum: 4/4 provider final score matches, 0/4 provider HT (12 failed attempts). No grade changes. P19 partial audit: HT 7/7, FT 6/7, 11W15L2pending, selected 4W2L1pending. Tianjin-Jilin FT not finalized in public sources; CBA cumulative and KBL tail errors logged. No model change. P19 paper completed 11W17L; selected 4W3L; no group. Sina final score 106-97 added; independent provider reconciliation pending. CBA cumulative updated in place conceptually (new append-only version; not duplicate sample). P20 paper outcome complete: 9W7L, selected 3W1L, no group; 4/4 provider and public quarters match. P19 CBA FT 6/6 and KBL HT/FT match; CBA provider HT 0/6, no grading or sample changes. NBA G0 28 distinct fixtures; no strict primary or C1 admission, no model change. Warehouse remains pinned historical. B021 intake only: O1 received before scheduled starts, persisted after NBA scheduled deadlines. No pregame R1, no retrospective prediction or paper scoring. All 14 input fixtures retained; 5 EuroLeague out of scope. P20 remains last completed paper; next valid forecast batch B022, next eligible postmortem P21. B022 P22 final complete (15W16L1P, markers 5W3L, parlay 1W1L). B023 P23 complete (6 NBA, 9W15L, markers 2W4L, parlays 0/2). B024 P24 complete (5 CBA/KBL/NBL, 4W10L scored + 6 HT skipped, markers 3W2L, parlay 0/1). B025 R1 frozen (9 NBA, 36 markets, 9 markers, 1 parlay B025-D1); P25 open. Step 1 governance upgrade applied: STATE synced to B025, batch-contract-v2 locked, automated summary-sync workflow added. Step 2 input/pipeline upgrade applied: NBA vs Intl pipelines separated, cutoff/CLV schema locked, validate-inputs.py gate live with hard NOT_READY on unobserved HT. Champion B1.4.4 unchanged, weights_changed=false.",
     "latest_updates": [
       {
         "id": "P13",
@@ -858,6 +858,18 @@
     {
       "path": "archive/research/B025/R1-paper-engine-analysis.json",
       "blob_sha": "61e275001a9709f42d7af5c711e69e98715c2878"
+    },
+    {
+      "path": "protocol/league-pipelines.json",
+      "blob_sha": "e46a2fa864aef1e6d521e786a3268d80254dfce1"
+    },
+    {
+      "path": "protocol/input-clv-schema-v1.json",
+      "blob_sha": "0f77dbcfd40b368d4930d9a6d067ecd590296dcd"
+    },
+    {
+      "path": "engine/validate-inputs.py",
+      "blob_sha": "14cbbb161ef3e67b6d246471aa5277e7ed13f088"
     }
   ],
   "base_commit": "d2b072548943f9a35bb7be5d83a75d9af12539bb",
@@ -892,12 +904,17 @@
     "batch_contract_v2": "protocol/batch-contract-v2.json",
     "summary_auto_sync": {
       "script": "engine/build-summary.py",
-      "workflow_template": "protocol/workflows/summary-sync.yml",
+      "workflow": ".github/workflows/summary-sync.yml",
       "outputs": [
         "ledger/summary/postmortem-ledger.csv",
         "ledger/summary/batch-overview.md"
       ]
-    }
+    },
+    "league_pipelines_v1": "protocol/league-pipelines.json",
+    "input_clv_schema_v1": "protocol/input-clv-schema-v1.json",
+    "input_validator_gate": "engine/validate-inputs.py",
+    "hard_not_ready_on_unobserved_ht": true,
+    "clv_tracking_enabled": true
   },
   "c20_progress": {
     "scope": "basketball",
@@ -998,7 +1015,7 @@
       "P15",
       "P16"
     ],
-    "next_action": "Complete P25 postmortem for B025 once all 9 NBA games finish; proceed to Step 2 (input/cutoff standardization and league pipeline separation). Champion B1.4.4 remains frozen.",
+    "next_action": "Step 2 complete (league pipelines separated, cutoff/CLV schema and input validator gate live); proceed to Step 3 (Marker selection layer: No-Bet zone, Underdog HDC cap, hard Injury Gate) and P25 postmortem once B025 finishes. Champion B1.4.4 remains frozen.",
     "latest_events": [
       {
         "batch": "B017",
