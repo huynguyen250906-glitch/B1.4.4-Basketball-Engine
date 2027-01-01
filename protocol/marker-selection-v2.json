@@ -1,0 +1,66 @@
+{
+  "schema": "b1.4.4-marker-selection-v2",
+  "effective_date": "2027-01-01",
+  "applies_from_batch": "B026",
+  "execution_mode": "SHADOW_CANDIDATE_ALONGSIDE_FROZEN_B144",
+  "champion_frozen": "B1.4.4",
+  "weights_changed": false,
+  "no_bet_pass_zone": {
+    "allow_zero_markers_per_game": true,
+    "require_two_window_agreement": true,
+    "min_di_by_pipeline": {
+      "nba_primary": 0.35,
+      "intl_regional": 0.3
+    },
+    "min_abs_edge_points": {
+      "ft_tx": 4.5,
+      "ft_hdc": 3.5,
+      "ht_tx": 3.0,
+      "ht_hdc": 2.5
+    }
+  },
+  "underdog_hdc_cap": {
+    "enabled": true,
+    "max_underdog_line_by_pipeline": {
+      "nba_primary": {
+        "ft_hdc": 7.5,
+        "ht_hdc": 4.5
+      },
+      "intl_regional": {
+        "ft_hdc": 11.5,
+        "ht_hdc": 6.5
+      }
+    },
+    "max_underdog_hdc_share_per_batch": 0.6,
+    "emit_concentration_warning": true
+  },
+  "injury_gate": {
+    "enabled": true,
+    "nba_primary": {
+      "require_injury_report_checked": true,
+      "block_on_new_star_out": true,
+      "max_uncertain_starters_allowed": 1
+    },
+    "intl_regional": {
+      "require_injury_report_checked": false,
+      "block_on_confirmed_import_out": true,
+      "max_uncertain_starters_allowed": 1
+    }
+  },
+  "ranking_rules": {
+    "primary_sort": "di_desc",
+    "prefer_ft_over_ht_within_di_delta": 0.05
+  },
+  "reason_codes": [
+    "SELECTED",
+    "MARKET_NOT_READY",
+    "NO_TWO_WINDOW_AGREEMENT",
+    "BELOW_MIN_DI",
+    "BELOW_MIN_EDGE",
+    "UNDERDOG_HDC_CAP_EXCEEDED",
+    "UNCHECKED_INJURY_REPORT",
+    "INJURY_GATE_BLOCKED",
+    "PASS_NO_QUALIFYING_MARKET",
+    "CONCENTRATION_WARNING_UNDERDOG_HDC"
+  ]
+}

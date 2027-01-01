@@ -31,6 +31,8 @@ jobs:
         run: node engine/verify-state.mjs
       - name: Run Step 2 input & CLV validator self-test
         run: python3 engine/validate-inputs.py --self-test
+      - name: Run Step 3 Marker selection gate self-test
+        run: python3 engine/marker-selector.py --self-test
 
       - name: Rebuild summary CSV and Markdown overview
         run: python3 engine/build-summary.py
