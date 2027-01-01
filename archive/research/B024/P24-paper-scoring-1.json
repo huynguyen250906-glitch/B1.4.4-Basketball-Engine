@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "batch": "B024",
+  "postmortem": "P24",
+  "date": "2026-12-31",
+  "leagues": [
+    "CBA",
+    "KBL",
+    "NBL"
+  ],
+  "grade": "U",
+  "weights_changed": false,
+  "markers": {
+    "W": 3,
+    "L": 2,
+    "P": 0,
+    "win_rate": 60.0,
+    "pnl": 0.77
+  },
+  "all_markets_scored": {
+    "W": 4,
+    "L": 10,
+    "P": 0,
+    "skipped_ht": 6,
+    "win_rate": 28.6,
+    "pnl": -6.29
+  },
+  "parlays": [
+    {
+      "id": "B024-D1",
+      "legs": [
+        "FT FJ +17 (L)",
+        "FT Xỉu 189 (W)",
+        "FT Tài 160,5 (W)"
+      ],
+      "wins": 2,
+      "status": "L",
+      "dec_odds": 7.152,
+      "pnl": -1.0
+    }
+  ],
+  "errors": {
+    "ft_tot_mae": 9.98,
+    "ft_tot_bias": -4.64,
+    "ft_mgn_mae": 19.16,
+    "ft_mgn_bias": 10.05,
+    "cba_ht_tot_mae": 8.43,
+    "cba_ht_mgn_mae": 14.18
+  },
+  "games": [
+    {
+      "id": "B024-G01",
+      "league": "CBA",
+      "match": "Zhejiang Golden Bulls – Fujian Sturgeons",
+      "pred_ht": [
+        46.14,
+        41.68
+      ],
+      "pred_ft": [
+        91.9,
+        80.65
+      ],
+      "act_ht": [
+        48,
+        32
+      ],
+      "act_ft": [
+        90,
+        66
+      ],
+      "ft_tot_err": -16.55,
+      "ft_mgn_err": 12.75,
+      "ht_tot_err": -7.82,
+      "ht_mgn_err": 11.54,
+      "markets": {
+        "ft_tx": {
+          "pick": "Tài 170",
+          "res": "L",
+          "margin": -14.0,
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "pick": "FJ +17",
+          "res": "L",
+          "margin": -7.0,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "Tài 86",
+          "res": "L",
+          "margin": -6.0,
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "pick": "FJ +9,5",
+          "res": "L",
+          "margin": -6.5,
+          "pnl": -1.0
+        }
+      },
+      "marker": {
+        "code": "M01",
+        "label": "FT FJ +17",
+        "res": "L",
+        "pnl": -1.0
+      }
+    },
+    {
+      "id": "B024-G02",
+      "league": "CBA",
+      "match": "Guangdong Southern Tigers – Liaoning Flying Leopards",
+      "pred_ht": [
+        49.12,
+        46.93
+      ],
+      "pred_ft": [
+        93.81,
+        92.23
+      ],
+      "act_ht": [
+        53,
+        34
+      ],
+      "act_ft": [
+        98,
+        69
+      ],
+      "ft_tot_err": -19.04,
+      "ft_mgn_err": 27.42,
+      "ht_tot_err": -9.05,
+      "ht_mgn_err": 16.81,
+      "markets": {
+        "ft_tx": {
+          "pick": "Xỉu 189",
+          "res": "W",
+          "margin": 22.0,
+          "pnl": 0.92
+        },
+        "ft_hdc": {
+          "pick": "LN +4",
+          "res": "L",
+          "margin": -25.0,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "Tài 95,5",
+          "res": "L",
+          "margin": -8.5,
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "pick": "LN +2,5",
+          "res": "L",
+          "margin": -16.5,
+          "pnl": -1.0
+        }
+      },
+      "marker": {
+        "code": "M02",
+        "label": "FT Xỉu 189",
+        "res": "W",
+        "pnl": 0.92
+      }
+    },
+    {
+      "id": "B024-G03",
+      "league": "KBL",
+      "match": "Suwon KT Sonicboom – Goyang Sono Sky Gunners",
+      "pred_ht": null,
+      "pred_ft": [
+        85.23,
+        84.44
+      ],
+      "act_ht": null,
+      "act_ft": [
+        92,
+        90
+      ],
+      "ft_tot_err": 12.33,
+      "ft_mgn_err": 1.21,
+      "ht_tot_err": null,
+      "ht_mgn_err": null,
+      "markets": {
+        "ft_tx": {
+          "pick": "Xỉu 170",
+          "res": "L",
+          "margin": -12.0,
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "pick": "SONO +1",
+          "res": "L",
+          "margin": -1.0,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "NOT_READY",
+          "res": "SKIP",
+          "margin": null,
+          "pnl": 0.0
+        },
+        "ht_hdc": {
+          "pick": "NOT_READY",
+          "res": "SKIP",
+          "margin": null,
+          "pnl": 0.0
+        }
+      },
+      "marker": {
+        "code": "M05",
+        "label": "FT Xỉu 170",
+        "res": "L",
+        "pnl": -1.0
+      }
+    },
+    {
+      "id": "B024-G04",
+      "league": "KBL",
+      "match": "Anyang CheongKwanJang Red Boosters – Seoul Samsung Thunders",
+      "pred_ht": null,
+      "pred_ft": [
+        83.67,
+        79.31
+      ],
+      "act_ht": [
+        57,
+        34
+      ],
+      "act_ft": [
+        100,
+        64
+      ],
+      "ft_tot_err": 1.02,
+      "ft_mgn_err": 31.64,
+      "ht_tot_err": null,
+      "ht_mgn_err": null,
+      "markets": {
+        "ft_tx": {
+          "pick": "Tài 160,5",
+          "res": "W",
+          "margin": 3.5,
+          "pnl": 0.92
+        },
+        "ft_hdc": {
+          "pick": "SAM +6",
+          "res": "L",
+          "margin": -30.0,
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "pick": "NOT_READY",
+          "res": "SKIP",
+          "margin": null,
+          "pnl": 0.0
+        },
+        "ht_hdc": {
+          "pick": "NOT_READY",
+          "res": "SKIP",
+          "margin": null,
+          "pnl": 0.0
+        }
+      },
+      "marker": {
+        "code": "M03",
+        "label": "FT Tài 160,5",
+        "res": "W",
+        "pnl": 0.92
+      }
+    },
+    {
+      "id": "B024-G05",
+      "league": "NBL",
+      "match": "Cairns Taipans – New Zealand Breakers",
+      "pred_ht": null,
+      "pred_ft": [
+        94.88,
+        93.1
+      ],
+      "act_ht": [
+        48,
+        48
+      ],
+      "act_ft": [
+        83,
+        104
+      ],
+      "ft_tot_err": -0.98,
+      "ft_mgn_err": -22.78,
+      "ht_tot_err": null,
+      "ht_mgn_err": null,
+      "markets": {
+        "ft_tx": {
+          "pick": "Xỉu 189,5",
+          "res": "W",
+          "margin": 2.5,
+          "pnl": 0.94
+        },
+        "ft_hdc": {
+          "pick": "NZB +5,5",
+          "res": "W",
+          "margin": 26.5,
+          "pnl": 0.93
+        },
+        "ht_tx": {
+          "pick": "NOT_READY",
+          "res": "SKIP",
+          "margin": null,
+          "pnl": 0.0
+        },
+        "ht_hdc": {
+          "pick": "NOT_READY",
+          "res": "SKIP",
+          "margin": null,
+          "pnl": 0.0
+        }
+      },
+      "marker": {
+        "code": "M04",
+        "label": "FT NZB +5,5",
+        "res": "W",
+        "pnl": 0.93
+      }
+    }
+  ]
+}

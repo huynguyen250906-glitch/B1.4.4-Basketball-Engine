@@ -1,0 +1,445 @@
+{
+  "batch": "B023",
+  "postmortem": "P23",
+  "date": "2026-12-31",
+  "league": "NBA",
+  "games_count": 6,
+  "markers": {
+    "W": 2,
+    "L": 4,
+    "P": 0,
+    "pnl": -2.07,
+    "win_rate": 33.3
+  },
+  "all_markets": {
+    "W": 9,
+    "L": 15,
+    "P": 0,
+    "pnl": -6.33,
+    "win_rate": 37.5
+  },
+  "by_market": {
+    "ft_tx": {
+      "W": 2,
+      "L": 4,
+      "P": 0,
+      "pnl": -2.03
+    },
+    "ft_hdc": {
+      "W": 2,
+      "L": 4,
+      "P": 0,
+      "pnl": -2.07
+    },
+    "ht_tx": {
+      "W": 3,
+      "L": 3,
+      "P": 0,
+      "pnl": -0.16
+    },
+    "ht_hdc": {
+      "W": 2,
+      "L": 4,
+      "P": 0,
+      "pnl": -2.07
+    }
+  },
+  "by_agreement": {
+    "agree": {
+      "W": 7,
+      "L": 10,
+      "P": 0,
+      "pnl": -3.3
+    },
+    "disagree": {
+      "W": 2,
+      "L": 5,
+      "P": 0,
+      "pnl": -3.03
+    }
+  },
+  "parlays": [
+    {
+      "id": "B023-D1",
+      "legs": [
+        [
+          "M01",
+          "L",
+          "FT NOP +9,5"
+        ],
+        [
+          "M02",
+          "L",
+          "FT WAS +8,5"
+        ],
+        [
+          "M03",
+          "L",
+          "FT CHI +12"
+        ]
+      ],
+      "wins": 0,
+      "status": "L",
+      "dec_odds": 7.645,
+      "pnl": -1.0
+    },
+    {
+      "id": "B023-D2",
+      "legs": [
+        [
+          "M05",
+          "W",
+          "FT UTA +5"
+        ],
+        [
+          "M06",
+          "W",
+          "FT GSW +8,5"
+        ],
+        [
+          "M04",
+          "L",
+          "FT PHI +3,5"
+        ]
+      ],
+      "wins": 2,
+      "status": "L",
+      "dec_odds": 7.567,
+      "pnl": -1.0
+    }
+  ],
+  "errors": {
+    "ht_team_mae": 3.84,
+    "ht_team_bias": 1.36,
+    "ht_tot_mae": 4.57,
+    "ht_tot_bias": 2.71,
+    "ht_mgn_mae": 5.75,
+    "ht_mgn_bias": -0.81,
+    "ft_team_mae": 6.4,
+    "ft_team_bias": -2.07,
+    "ft_tot_mae": 10.18,
+    "ft_tot_bias": -4.15,
+    "ft_mgn_mae": 8.46,
+    "ft_mgn_bias": 4.22
+  },
+  "games": [
+    {
+      "id": "B023-G01",
+      "match": "Detroit – New Orleans",
+      "short": "DET – NOP",
+      "act_ht": [
+        54,
+        57
+      ],
+      "act_ft": [
+        115,
+        97
+      ],
+      "act_ht_tot": 111,
+      "act_ft_tot": 212,
+      "act_ht_mgn": -3,
+      "act_ft_mgn": 18,
+      "pred_ht": [
+        56.93,
+        54.78
+      ],
+      "pred_ft": [
+        111.3,
+        107.76
+      ],
+      "ht_tot_err": -0.71,
+      "ht_mgn_err": -5.15,
+      "ft_tot_err": -7.06,
+      "ft_mgn_err": 14.46,
+      "markets": {
+        "ft_tx": {
+          "res": "L",
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "res": "L",
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "res": "L",
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "res": "W",
+          "pnl": 1.01
+        }
+      },
+      "marker": {
+        "code": "M01",
+        "label": "FT NOP +9,5",
+        "res": "L",
+        "pnl": -1.0
+      }
+    },
+    {
+      "id": "B023-G02",
+      "match": "Toronto – Washington",
+      "short": "TOR – WAS",
+      "act_ht": [
+        64,
+        58
+      ],
+      "act_ft": [
+        113,
+        100
+      ],
+      "act_ht_tot": 122,
+      "act_ft_tot": 213,
+      "act_ht_mgn": 6,
+      "act_ft_mgn": 13,
+      "pred_ht": [
+        55.88,
+        54.96
+      ],
+      "pred_ft": [
+        109.9,
+        109.56
+      ],
+      "ht_tot_err": 11.16,
+      "ht_mgn_err": 5.08,
+      "ft_tot_err": -6.46,
+      "ft_mgn_err": 12.66,
+      "markets": {
+        "ft_tx": {
+          "res": "L",
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "res": "L",
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "res": "L",
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "res": "L",
+          "pnl": -1.0
+        }
+      },
+      "marker": {
+        "code": "M02",
+        "label": "FT WAS +8,5",
+        "res": "L",
+        "pnl": -1.0
+      }
+    },
+    {
+      "id": "B023-G03",
+      "match": "Chicago – Boston",
+      "short": "CHI – BOS",
+      "act_ht": [
+        51,
+        57
+      ],
+      "act_ft": [
+        100,
+        115
+      ],
+      "act_ht_tot": 108,
+      "act_ft_tot": 215,
+      "act_ht_mgn": -6,
+      "act_ft_mgn": -15,
+      "pred_ht": [
+        54.06,
+        58.53
+      ],
+      "pred_ft": [
+        112.06,
+        116.85
+      ],
+      "ht_tot_err": -4.59,
+      "ht_mgn_err": -1.53,
+      "ft_tot_err": -13.91,
+      "ft_mgn_err": -10.21,
+      "markets": {
+        "ft_tx": {
+          "res": "L",
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "res": "L",
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "res": "W",
+          "pnl": 0.97
+        },
+        "ht_hdc": {
+          "res": "W",
+          "pnl": 0.92
+        }
+      },
+      "marker": {
+        "code": "M03",
+        "label": "FT CHI +12",
+        "res": "L",
+        "pnl": -1.0
+      }
+    },
+    {
+      "id": "B023-G04",
+      "match": "Phoenix – Philadelphia",
+      "short": "PHX – PHI",
+      "act_ht": [
+        55,
+        58
+      ],
+      "act_ft": [
+        123,
+        117
+      ],
+      "act_ht_tot": 113,
+      "act_ft_tot": 240,
+      "act_ht_mgn": -3,
+      "act_ft_mgn": 6,
+      "pred_ht": [
+        57.39,
+        55.51
+      ],
+      "pred_ft": [
+        111.3,
+        110.99
+      ],
+      "ht_tot_err": 0.1,
+      "ht_mgn_err": -4.88,
+      "ft_tot_err": 17.71,
+      "ft_mgn_err": 5.69,
+      "markets": {
+        "ft_tx": {
+          "res": "W",
+          "pnl": 0.98
+        },
+        "ft_hdc": {
+          "res": "L",
+          "pnl": -1.0
+        },
+        "ht_tx": {
+          "res": "W",
+          "pnl": 0.92
+        },
+        "ht_hdc": {
+          "res": "L",
+          "pnl": -1.0
+        }
+      },
+      "marker": {
+        "code": "M04",
+        "label": "FT PHI +3,5",
+        "res": "L",
+        "pnl": -1.0
+      }
+    },
+    {
+      "id": "B023-G05",
+      "match": "Utah – New York",
+      "short": "UTA – NYK",
+      "act_ht": [
+        57,
+        67
+      ],
+      "act_ft": [
+        111,
+        115
+      ],
+      "act_ht_tot": 124,
+      "act_ft_tot": 226,
+      "act_ht_mgn": -10,
+      "act_ft_mgn": -4,
+      "pred_ht": [
+        55.76,
+        57.66
+      ],
+      "pred_ft": [
+        112.07,
+        113.54
+      ],
+      "ht_tot_err": 10.58,
+      "ht_mgn_err": -8.1,
+      "ft_tot_err": 0.39,
+      "ft_mgn_err": -2.53,
+      "markets": {
+        "ft_tx": {
+          "res": "W",
+          "pnl": 0.99
+        },
+        "ft_hdc": {
+          "res": "W",
+          "pnl": 0.99
+        },
+        "ht_tx": {
+          "res": "L",
+          "pnl": -1.0
+        },
+        "ht_hdc": {
+          "res": "L",
+          "pnl": -1.0
+        }
+      },
+      "marker": {
+        "code": "M05",
+        "label": "FT UTA +5",
+        "res": "W",
+        "pnl": 0.99
+      }
+    },
+    {
+      "id": "B023-G06",
+      "match": "Golden State – Houston",
+      "short": "GSW – HOU",
+      "act_ht": [
+        57,
+        54
+      ],
+      "act_ft": [
+        106,
+        105
+      ],
+      "act_ht_tot": 111,
+      "act_ft_tot": 211,
+      "act_ht_mgn": 3,
+      "act_ft_mgn": 1,
+      "pred_ht": [
+        52.26,
+        59.0
+      ],
+      "pred_ft": [
+        111.16,
+        115.38
+      ],
+      "ht_tot_err": -0.26,
+      "ht_mgn_err": 9.74,
+      "ft_tot_err": -15.54,
+      "ft_mgn_err": 5.22,
+      "markets": {
+        "ft_tx": {
+          "res": "L",
+          "pnl": -1.0
+        },
+        "ft_hdc": {
+          "res": "W",
+          "pnl": 0.94
+        },
+        "ht_tx": {
+          "res": "W",
+          "pnl": 0.95
+        },
+        "ht_hdc": {
+          "res": "L",
+          "pnl": -1.0
+        }
+      },
+      "marker": {
+        "code": "M06",
+        "label": "FT GSW +8,5",
+        "res": "W",
+        "pnl": 0.94
+      }
+    }
+  ]
+}

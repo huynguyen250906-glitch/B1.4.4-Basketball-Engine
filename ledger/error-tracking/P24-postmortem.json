@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "batch": "B024",
+  "postmortem": "P24",
+  "date": "2026-12-31",
+  "leagues": [
+    "CBA",
+    "KBL",
+    "NBL"
+  ],
+  "errors": {
+    "ft_tot_mae": 9.98,
+    "ft_tot_bias": -4.64,
+    "ft_mgn_mae": 19.16,
+    "ft_mgn_bias": 10.05,
+    "cba_ht_tot_mae": 8.43,
+    "cba_ht_mgn_mae": 14.18
+  },
+  "priority_notes": [
+    "B01/B04/B08: FT total predictions on ANY-SAM (+1.02) and CNS-NZB (-0.98) were sharp, while margins blew out by 22-31 pts.",
+    "Markers finished positive (+0.77u, 60%) despite 28.6% overall market hit rate."
+  ],
+  "weights_changed": false
+}

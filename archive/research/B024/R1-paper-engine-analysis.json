@@ -1,0 +1,253 @@
+{
+  "batch": "B024",
+  "date": "2026-12-31",
+  "grade": "U",
+  "weights_changed": false,
+  "games": [
+    {
+      "id": "B024-G01",
+      "league": "CBA",
+      "match": "Zhejiang Golden Bulls – Fujian Sturgeons",
+      "tipoff_vn": "18:35",
+      "pred_ht": [
+        46.14,
+        41.68
+      ],
+      "pred_ft": [
+        91.9,
+        80.65
+      ],
+      "lines": {
+        "ft_tx": [
+          170.0,
+          0.97,
+          0.92
+        ],
+        "ft_hdc": [
+          -17.0,
+          0.96,
+          0.94
+        ],
+        "ht_tx": [
+          86.0,
+          0.95,
+          0.95
+        ],
+        "ht_hdc": [
+          -9.5,
+          0.98,
+          0.91
+        ]
+      },
+      "picks": {
+        "ft_tx": "Tài 170",
+        "ft_hdc": "FJ +17",
+        "ht_tx": "Tài 86",
+        "ht_hdc": "FJ +9,5"
+      },
+      "marker": {
+        "code": "M01",
+        "market": "ft_hdc",
+        "label": "FT FJ +17",
+        "odds": 0.94,
+        "index": 0.575
+      }
+    },
+    {
+      "id": "B024-G02",
+      "league": "CBA",
+      "match": "Guangdong Southern Tigers – Liaoning Flying Leopards",
+      "tipoff_vn": "19:00",
+      "pred_ht": [
+        49.12,
+        46.93
+      ],
+      "pred_ft": [
+        93.81,
+        92.23
+      ],
+      "lines": {
+        "ft_tx": [
+          189.0,
+          0.97,
+          0.92
+        ],
+        "ft_hdc": [
+          -4.0,
+          0.96,
+          0.94
+        ],
+        "ht_tx": [
+          95.5,
+          0.97,
+          0.92
+        ],
+        "ht_hdc": [
+          -2.5,
+          0.98,
+          0.91
+        ]
+      },
+      "picks": {
+        "ft_tx": "Xỉu 189",
+        "ft_hdc": "LN +4",
+        "ht_tx": "Tài 95,5",
+        "ht_hdc": "LN +2,5"
+      },
+      "marker": {
+        "code": "M02",
+        "market": "ft_tx",
+        "label": "FT Xỉu 189",
+        "odds": 0.92,
+        "index": 0.296
+      }
+    },
+    {
+      "id": "B024-G03",
+      "league": "KBL",
+      "match": "Suwon KT Sonicboom – Goyang Sono Sky Gunners",
+      "tipoff_vn": "17:00",
+      "pred_ht": null,
+      "pred_ft": [
+        85.23,
+        84.44
+      ],
+      "lines": {
+        "ft_tx": [
+          170.0,
+          0.96,
+          0.94
+        ],
+        "ft_hdc": [
+          -1.0,
+          0.93,
+          0.97
+        ],
+        "ht_tx": [
+          88.0,
+          0.92,
+          0.97
+        ],
+        "ht_hdc": [
+          -1.0,
+          1.05,
+          0.84
+        ]
+      },
+      "picks": {
+        "ft_tx": "Xỉu 170",
+        "ft_hdc": "SONO +1",
+        "ht_tx": "Xỉu 88 (ước lượng)",
+        "ht_hdc": "SONO +1 (ước lượng)"
+      },
+      "marker": {
+        "code": "M05",
+        "market": "ft_tx",
+        "label": "FT Xỉu 170",
+        "odds": 0.94,
+        "index": 0.033
+      }
+    },
+    {
+      "id": "B024-G04",
+      "league": "KBL",
+      "match": "Anyang CheongKwanJang Red Boosters – Seoul Samsung Thunders",
+      "tipoff_vn": "19:30",
+      "pred_ht": null,
+      "pred_ft": [
+        83.67,
+        79.31
+      ],
+      "lines": {
+        "ft_tx": [
+          160.5,
+          0.92,
+          0.97
+        ],
+        "ft_hdc": [
+          -6.0,
+          0.98,
+          0.92
+        ],
+        "ht_tx": [
+          82.0,
+          0.99,
+          0.9
+        ],
+        "ht_hdc": [
+          -3.0,
+          0.94,
+          0.96
+        ]
+      },
+      "picks": {
+        "ft_tx": "Tài 160,5",
+        "ft_hdc": "SAM +6",
+        "ht_tx": "Tài 82 (ước lượng)",
+        "ht_hdc": "SAM +3 (ước lượng)"
+      },
+      "marker": {
+        "code": "M03",
+        "market": "ft_tx",
+        "label": "FT Tài 160,5",
+        "odds": 0.92,
+        "index": 0.446
+      }
+    },
+    {
+      "id": "B024-G05",
+      "league": "NBL",
+      "match": "Cairns Taipans – New Zealand Breakers",
+      "tipoff_vn": "15:30",
+      "pred_ht": null,
+      "pred_ft": [
+        94.88,
+        93.1
+      ],
+      "lines": {
+        "ft_tx": [
+          189.5,
+          0.96,
+          0.94
+        ],
+        "ft_hdc": [
+          -5.5,
+          0.96,
+          0.93
+        ],
+        "ht_tx": [
+          95.5,
+          0.95,
+          0.95
+        ],
+        "ht_hdc": [
+          -2.5,
+          0.93,
+          0.96
+        ]
+      },
+      "picks": {
+        "ft_tx": "Xỉu 189,5",
+        "ft_hdc": "NZB +5,5",
+        "ht_tx": "Xỉu 95,5 (ước lượng)",
+        "ht_hdc": "NZB +2,5 (ước lượng)"
+      },
+      "marker": {
+        "code": "M04",
+        "market": "ft_hdc",
+        "label": "FT NZB +5,5",
+        "odds": 0.93,
+        "index": 0.372
+      }
+    }
+  ],
+  "parlay": {
+    "id": "B024-D1",
+    "legs": [
+      "M01",
+      "M02",
+      "M03"
+    ],
+    "dec_odds": 7.152
+  }
+}

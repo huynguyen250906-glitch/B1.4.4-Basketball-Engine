@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "batch": "B023",
+  "postmortem": "P23",
+  "date": "2026-12-31",
+  "league": "NBA",
+  "errors": {
+    "ht_team_mae": 3.84,
+    "ht_team_bias": 1.36,
+    "ht_tot_mae": 4.57,
+    "ht_tot_bias": 2.71,
+    "ht_mgn_mae": 5.75,
+    "ht_mgn_bias": -0.81,
+    "ft_team_mae": 6.4,
+    "ft_team_bias": -2.07,
+    "ft_tot_mae": 10.18,
+    "ft_tot_bias": -4.15,
+    "ft_mgn_mae": 8.46,
+    "ft_mgn_bias": 4.22
+  },
+  "priority_notes": [
+    "B08/B09: All 6 markers fell on NBA FT underdog HDC; 4/6 lost as favorites pulled away in Q3-Q4.",
+    "B01/B04: HT total MAE was tight (4.57), but FT total MAE expanded to 10.18 with -4.15 bias."
+  ],
+  "weights_changed": false
+}
