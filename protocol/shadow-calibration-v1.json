@@ -1,0 +1,38 @@
+{
+  "schema_version": "shadow-calibration-v1",
+  "champion_frozen": "B1.4.4",
+  "challenger": "B1.5-dev",
+  "grade": "U",
+  "weights_changed": false,
+  "calibrated_sigma": {
+    "nba_primary": {
+      "ft_tx": 17.18,
+      "ft_hdc": 14.48,
+      "ht_tx": 10.94,
+      "ht_hdc": 10.97,
+      "source": "Step 4 out-of-sample RMSE on 194 NBA walk-forward games (B1.5-dev)"
+    },
+    "intl_regional": {
+      "ft_tx": 15.5,
+      "ft_hdc": 13.5,
+      "ht_tx": 9.8,
+      "ht_hdc": 9.5,
+      "source": "Empirical baseline from B022-B024 intl residuals (to be refined in Shadow Mode)"
+    }
+  },
+  "ev_gate": {
+    "min_ev": 0.02,
+    "min_p_win": 0.535,
+    "require_step3_guardrails": true
+  },
+  "promotion_gates": {
+    "min_prospective_games": 30,
+    "target_prospective_games": 50,
+    "min_distinct_game_days": 10,
+    "min_bootstrap_prob_better": 0.8,
+    "max_ece": 0.05,
+    "min_mean_clv_points": 0.0,
+    "require_zero_unobserved_ht_leaks": true,
+    "require_human_approval": true
+  }
+}

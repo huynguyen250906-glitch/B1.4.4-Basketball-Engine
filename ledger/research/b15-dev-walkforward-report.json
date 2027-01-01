@@ -1,0 +1,253 @@
+{
+  "spec": {
+    "model_id": "B1.5-dev",
+    "status": "CHALLENGER_RESEARCH_ONLY",
+    "champion_frozen": "B1.4.4",
+    "grade": "U",
+    "half_life_days": 21.0,
+    "ridge_alpha_ft": 14.0,
+    "ridge_alpha_ht": 18.0,
+    "venue_shrink_k": 10.0,
+    "pace_shrink_k": 12.0,
+    "venue_weight": 0.25,
+    "pace_weight": 0.15,
+    "b2b_penalty_ft": -1.4,
+    "b2b_penalty_ht": -0.7,
+    "min_team_games": 8,
+    "min_league_games": 60
+  },
+  "dataset": {
+    "total_unique_nba_games": 319,
+    "observed_ht_games": 315,
+    "date_range": [
+      "2026-11-06",
+      "2026-12-27"
+    ],
+    "teams": 30
+  },
+  "walkforward_ft": {
+    "n_games": 194,
+    "date_range": [
+      "2026-11-24",
+      "2026-12-27"
+    ],
+    "total": {
+      "league_average": {
+        "n": 194,
+        "mae": 13.515,
+        "rmse": 17.2386,
+        "bias": -1.5255
+      },
+      "champion_B1.4.4": {
+        "n": 194,
+        "mae": 13.7469,
+        "rmse": 17.3226,
+        "bias": -0.811
+      },
+      "b15_opp_ridge_only": {
+        "n": 194,
+        "mae": 13.5239,
+        "rmse": 17.1308,
+        "bias": -0.9548
+      },
+      "challenger_B1.5_dev": {
+        "n": 194,
+        "mae": 13.5188,
+        "rmse": 17.1845,
+        "bias": -0.5845
+      }
+    },
+    "margin": {
+      "league_average": {
+        "n": 194,
+        "mae": 11.8294,
+        "rmse": 15.0077,
+        "bias": -0.7629
+      },
+      "champion_B1.4.4": {
+        "n": 194,
+        "mae": 11.0923,
+        "rmse": 14.4854,
+        "bias": 0.0005
+      },
+      "b15_opp_ridge_only": {
+        "n": 194,
+        "mae": 11.2528,
+        "rmse": 14.5627,
+        "bias": -0.8835
+      },
+      "challenger_B1.5_dev": {
+        "n": 194,
+        "mae": 11.1906,
+        "rmse": 14.4834,
+        "bias": -0.9812
+      }
+    },
+    "win_direction_accuracy": {
+      "league_average": 0.4691,
+      "champion_B1.4.4": 0.6082,
+      "b15_opp_ridge_only": 0.5773,
+      "challenger_B1.5_dev": 0.6031
+    },
+    "bootstrap_total_b15_minus_b144": {
+      "paired_mae_diff_challenger_minus_champion": -0.2281,
+      "ci_95": [
+        -0.5188,
+        0.0269
+      ],
+      "prob_challenger_better": 0.9625,
+      "date_clusters": 29,
+      "repetitions": 2000
+    },
+    "bootstrap_margin_b15_minus_b144": {
+      "paired_mae_diff_challenger_minus_champion": 0.0983,
+      "ci_95": [
+        -0.1278,
+        0.3129
+      ],
+      "prob_challenger_better": 0.1985,
+      "date_clusters": 29,
+      "repetitions": 2000
+    },
+    "subperiod_stability": {
+      "first_half": {
+        "n": 97,
+        "dates": [
+          "2026-11-24",
+          "2026-12-14"
+        ],
+        "b144_tot_mae": 14.0662,
+        "b15_tot_mae": 13.8071,
+        "b144_mgn_mae": 11.1952,
+        "b15_mgn_mae": 11.3855
+      },
+      "second_half": {
+        "n": 97,
+        "dates": [
+          "2026-12-14",
+          "2026-12-27"
+        ],
+        "b144_tot_mae": 13.4276,
+        "b15_tot_mae": 13.2305,
+        "b144_mgn_mae": 10.9894,
+        "b15_mgn_mae": 10.9957
+      }
+    }
+  },
+  "walkforward_ht": {
+    "n_games": 194,
+    "date_range": [
+      "2026-11-24",
+      "2026-12-27"
+    ],
+    "total": {
+      "league_average": {
+        "n": 194,
+        "mae": 8.6627,
+        "rmse": 10.8945,
+        "bias": -0.1422
+      },
+      "champion_B1.4.4": {
+        "n": 194,
+        "mae": 8.964,
+        "rmse": 11.0607,
+        "bias": 0.1547
+      },
+      "b15_opp_ridge_only": {
+        "n": 194,
+        "mae": 8.7176,
+        "rmse": 10.9259,
+        "bias": 0.1097
+      },
+      "challenger_B1.5_dev": {
+        "n": 194,
+        "mae": 8.7051,
+        "rmse": 10.9411,
+        "bias": 0.3009
+      }
+    },
+    "margin": {
+      "league_average": {
+        "n": 194,
+        "mae": 8.8741,
+        "rmse": 11.2494,
+        "bias": -0.7182
+      },
+      "champion_B1.4.4": {
+        "n": 194,
+        "mae": 8.7657,
+        "rmse": 10.8913,
+        "bias": -0.4374
+      },
+      "b15_opp_ridge_only": {
+        "n": 194,
+        "mae": 8.7286,
+        "rmse": 10.9823,
+        "bias": -0.7513
+      },
+      "challenger_B1.5_dev": {
+        "n": 194,
+        "mae": 8.7111,
+        "rmse": 10.9704,
+        "bias": -0.8085
+      }
+    },
+    "win_direction_accuracy": {
+      "league_average": 0.5027,
+      "champion_B1.4.4": 0.5676,
+      "b15_opp_ridge_only": 0.5189,
+      "challenger_B1.5_dev": 0.5568
+    },
+    "bootstrap_total_b15_minus_b144": {
+      "paired_mae_diff_challenger_minus_champion": -0.259,
+      "ci_95": [
+        -0.4576,
+        -0.0633
+      ],
+      "prob_challenger_better": 0.995,
+      "date_clusters": 29,
+      "repetitions": 2000
+    },
+    "bootstrap_margin_b15_minus_b144": {
+      "paired_mae_diff_challenger_minus_champion": -0.0545,
+      "ci_95": [
+        -0.2341,
+        0.1205
+      ],
+      "prob_challenger_better": 0.743,
+      "date_clusters": 29,
+      "repetitions": 2000
+    },
+    "subperiod_stability": {
+      "first_half": {
+        "n": 97,
+        "dates": [
+          "2026-11-24",
+          "2026-12-14"
+        ],
+        "b144_tot_mae": 8.7693,
+        "b15_tot_mae": 8.3203,
+        "b144_mgn_mae": 9.7482,
+        "b15_mgn_mae": 9.6277
+      },
+      "second_half": {
+        "n": 97,
+        "dates": [
+          "2026-12-14",
+          "2026-12-27"
+        ],
+        "b144_tot_mae": 9.1588,
+        "b15_tot_mae": 9.0899,
+        "b144_mgn_mae": 7.7831,
+        "b15_mgn_mae": 7.7946
+      }
+    }
+  },
+  "governance": {
+    "champion_frozen": "B1.4.4",
+    "weights_changed": false,
+    "grade": "U",
+    "promotion_eligible": false,
+    "next_gate": "Step 5 Shadow Mode (30-50 prospective games) + market probability calibration"
+  }
+}

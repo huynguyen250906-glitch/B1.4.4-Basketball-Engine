@@ -1,0 +1,45 @@
+{
+  "schema_version": "b15-challenger-spec-v1",
+  "model_id": "B1.5-dev",
+  "status": "CHALLENGER_RESEARCH_ONLY",
+  "champion_frozen": "B1.4.4",
+  "weights_changed_on_champion": false,
+  "grade": "U",
+  "promotion_eligible": false,
+  "target_pipeline": "nba_primary",
+  "architecture": {
+    "opponent_adjusted_ridge": {
+      "description": "Recency-weighted Ridge regression estimating per-team offense, defense, and explicit home-court advantage separately for FT and observed HT.",
+      "half_life_days": 21.0,
+      "ridge_alpha_ft": 14.0,
+      "ridge_alpha_ht": 18.0,
+      "hca_alpha": 2.0
+    },
+    "venue_split_shrinkage": {
+      "description": "Empirical Bayes shrinkage of home-only and away-only offensive/defensive residuals toward zero.",
+      "venue_shrink_k": 10.0,
+      "venue_weight": 0.25
+    },
+    "pace_tempo_synergy": {
+      "description": "Shrunk team game-total tempo deviation relative to recency-weighted league total mean.",
+      "pace_shrink_k": 12.0,
+      "pace_weight": 0.15
+    },
+    "rest_b2b_adjustment": {
+      "description": "Back-to-back (rest_days == 1) scoring fatigue adjustment.",
+      "b2b_penalty_ft": -1.4,
+      "b2b_penalty_ht": -0.7
+    }
+  },
+  "leakage_policy": {
+    "strict_prior_date_only": true,
+    "assertion": "max_train_date < target_date on every day D",
+    "min_team_games": 8,
+    "min_league_games": 60
+  },
+  "promotion_gate_step5": {
+    "required_prospective_shadow_games": "30-50",
+    "requires_market_probability_calibration": true,
+    "requires_positive_clv_or_mae_dominance": true
+  }
+}

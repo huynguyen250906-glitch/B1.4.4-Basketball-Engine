@@ -1,0 +1,102 @@
+{
+  "protocol": {
+    "schema_version": "shadow-calibration-v1",
+    "champion_frozen": "B1.4.4",
+    "challenger": "B1.5-dev",
+    "grade": "U",
+    "weights_changed": false,
+    "calibrated_sigma": {
+      "nba_primary": {
+        "ft_tx": 17.18,
+        "ft_hdc": 14.48,
+        "ht_tx": 10.94,
+        "ht_hdc": 10.97,
+        "source": "Step 4 out-of-sample RMSE on 194 NBA walk-forward games (B1.5-dev)"
+      },
+      "intl_regional": {
+        "ft_tx": 15.5,
+        "ft_hdc": 13.5,
+        "ht_tx": 9.8,
+        "ht_hdc": 9.5,
+        "source": "Empirical baseline from B022-B024 intl residuals (to be refined in Shadow Mode)"
+      }
+    },
+    "ev_gate": {
+      "min_ev": 0.02,
+      "min_p_win": 0.535,
+      "require_step3_guardrails": true
+    },
+    "promotion_gates": {
+      "min_prospective_games": 30,
+      "target_prospective_games": 50,
+      "min_distinct_game_days": 10,
+      "min_bootstrap_prob_better": 0.8,
+      "max_ece": 0.05,
+      "min_mean_clv_points": 0.0,
+      "require_zero_unobserved_ht_leaks": true,
+      "require_human_approval": true
+    }
+  },
+  "historical_calibration_audit_B022_B024": {
+    "total_settled_non_push": 69,
+    "all_markets": {
+      "n": 69,
+      "W": 28,
+      "L": 41,
+      "win_rate": 0.4058,
+      "pnl_1u": -14.43,
+      "mean_pred_prob": 0.5275,
+      "brier": 0.2491,
+      "log_loss": 0.6909,
+      "ece": 0.1367
+    },
+    "all_markers": {
+      "n": 0
+    },
+    "ev_gate_all_markets": {
+      "n": 16,
+      "W": 8,
+      "L": 8,
+      "win_rate": 0.5,
+      "pnl_1u": -0.41,
+      "mean_pred_prob": 0.6138,
+      "brier": 0.2471,
+      "log_loss": 0.685,
+      "ece": 0.1787
+    },
+    "ev_gate_markers": {
+      "n": 0
+    },
+    "by_pipeline": {
+      "nba_primary": {
+        "n": 24,
+        "W": 9,
+        "L": 15,
+        "win_rate": 0.375,
+        "pnl_1u": -6.33,
+        "mean_pred_prob": 0.5,
+        "brier": 0.25,
+        "log_loss": 0.6931,
+        "ece": 0.125
+      },
+      "intl_regional": {
+        "n": 45,
+        "W": 19,
+        "L": 26,
+        "win_rate": 0.4222,
+        "pnl_1u": -8.1,
+        "mean_pred_prob": 0.5421,
+        "brier": 0.2487,
+        "log_loss": 0.6897,
+        "ece": 0.143
+      }
+    }
+  },
+  "prospective_shadow_tracker": {
+    "status": "INITIALIZED_ACTIVE",
+    "starting_from_batch": "B027",
+    "prospective_games": 0,
+    "target_range": "30-50",
+    "current_gate_decision": "HOLD_CHAMPION_B1.4.4"
+  }
+}
